@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "t11",
+  "group": "finance_verte",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Obligations vertes : comment ça marche et où en est le Maroc",
+   "ary": "Green bonds: كيفاش خدامين وفين وصل المغرب"
+  },
+  "hook": {
+   "fr": "Un emprunt dont l'argent doit servir uniquement à des projets verts : qui vérifie, et combien le Maroc en a-t-il vraiment émis ?",
+   "ary": "قرض فلوسو خاصها تمشي غير لمشاريع خضرا: شكون كيتحقق، وشحال دار المغرب منو بصح؟"
+  },
+  "explainer": {
+   "fr": "Une obligation verte (green bond) est un emprunt classique : l'émetteur reçoit l'argent d'investisseurs, verse des intérêts et rembourse à l'échéance. La particularité : il s'engage à utiliser les fonds pour des projets verts définis à l'avance (énergie renouvelable, train électrique, eau), à rendre compte de leur usage et, souvent, à faire vérifier son cadre par un avis externe. Les référentiels sont volontaires, par exemple le Climate Bonds Standard, utilisé pour une émission de l'ONCF.\n\nAu Maroc, l'AMMC a publié un guide sur les green bonds dès 2016. Selon ce guide, une émission verte ne demande pas d'autorisation en plus de celle d'une obligation classique, mais l'AMMC doit être informée avant. Masen a ouvert le marché en novembre 2016 (1,15 milliard de dirhams). Des banques et Al Omrane ont suivi, puis l'ONCF, très actif depuis 2022. Le marché reste petit : l'encours stagnait depuis 2019 selon une analyse de 2022.",
+   "ary": "الـ green bond (السند الأخضر) هو قرض عادي: الجهة لي كتصدر السند كتاخد الفلوس من المستثمرين، كتخلص الفوائد وكترجع الفلوس فالأجل. الفرق هو بلي كتلتزم تستعمل هاد الفلوس غير فمشاريع خضرا محددة من قبل (طاقة متجددة، قطار كهربائي، الما)، وكتدير تقرير على كيفاش تخدمات، وبزاف ديال المرات كتعرض الإطار ديالها على جهة خارجية تقيمو. المعايير اختيارية، بحال Climate Bonds Standard لي تستعمل فإصدار ديال ONCF.\n\nفالمغرب، AMMC نشرات دليل على green bonds من 2016. حسب هاد الدليل، الإصدار الأخضر ما كيحتاجش ترخيص زايد على السند العادي، ولاكن خاص تعلم AMMC قبل. Masen كانت الأولى فنونبر 2016 (1,15 مليار درهم). من بعد جاو بنوك وAl Omrane، ومن بعدهم ONCF لي نشيطة بزاف من 2022. السوق باقي صغير: حسب تحليل ديال 2022، المبلغ القائم ما تحركش بزاف من 2019."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Masen a lancé le marché marocain des obligations vertes en novembre 2016 : 1,15 milliard de dirhams, placés auprès d'investisseurs institutionnels pour cofinancer Noor PV 1.",
+     "ary": "Masen هي لي بدات سوق green bonds فالمغرب فنونبر 2016: 1,15 مليار درهم، تباعو لمستثمرين مؤسساتيين باش يمولو Noor PV 1."
+    },
+    "source": "https://lematin.ma/express/2022/green-bonds-maroc-top-3-africain-mais/376939.html",
+    "as_of": "2016-11"
+   },
+   {
+    "fact": {
+     "fr": "L'ONCF a clos en mars 2026 sa troisième émission verte de 2 milliards de dirhams, portant ses obligations vertes à 5 milliards de dirhams cumulés depuis 2022.",
+     "ary": "ONCF سدات فمارس 2026 الإصدار الأخضر التالت ديالها بـ 2 مليار درهم، وولات السندات الخضرا ديالها 5 ملايير درهم من 2022."
+    },
+    "source": "https://ledesk.ma/encontinu/loncf-leve-2-milliards-de-dirhams-via-une-nouvelle-emission-dobligations-vertes/",
+    "as_of": "2026-03"
+   },
+   {
+    "fact": {
+     "fr": "En février 2025, la BERD a investi jusqu'à 400 millions de dirhams dans une obligation verte de 2 milliards de dirhams de l'ONCF, alignée sur le Climate Bonds Standard (transport terrestre).",
+     "ary": "فبراير 2025، BERD استثمرات حتى 400 مليون درهم فسند أخضر ديال ONCF بـ 2 مليار درهم، موافق لمعيار Climate Bonds Standard (النقل البري)."
+    },
+    "source": "https://www.ebrd.com/news/2025/ebrd-invests-in-green-bond-to-support-railway-sector-in-morocco.html",
+    "as_of": "2025-02"
+   },
+   {
+    "fact": {
+     "fr": "Le Maroc a rédigé un cadre pour de futures obligations souveraines vertes ; la liste des projets éligibles était encore en préparation en 2026. Aucune émission souveraine verte n'est confirmée.",
+     "ary": "المغرب كتب إطار لسندات سيادية خضرا فالمستقبل؛ لائحة المشاريع المؤهلة كانت باقا كتتحضر فـ 2026. ما كاين حتى إصدار سيادي أخضر مؤكد."
+    },
+    "source": "https://blogs.worldbank.org/fr/arabvoices/morocco-s-whole-of-government-approach-to-climate-policy-in-acti",
+    "as_of": "2026"
+   },
+   {
+    "fact": {
+     "fr": "Dans le monde, l'encours d'obligations vertes a dépassé 3 000 milliards de dollars fin septembre 2025 ; l'Europe a fourni 256 milliards de dollars d'émissions en 2025 (55 % du total).",
+     "ary": "فالعالم، مجموع green bonds تعدا 3000 مليار دولار آخر شتنبر 2025؛ أوروبا صدرات 256 مليار دولار فـ 2025 (55 % من المجموع)."
+    },
+    "source": "https://www.lseg.com/en/insights/green-debt-market-passes-3-trillion-milestone",
+    "as_of": "2025-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc dispose du cadre de l'AMMC depuis 2016 et d'émetteurs publics actifs (Masen, ONCF), mais l'encours reste modeste. Le Trésor a rédigé un cadre pour des obligations souveraines vertes ; sa liste de projets éligibles était en préparation en 2026 et aucune première émission n'est confirmée.",
+   "ary": "المغرب عندو الإطار ديال AMMC من 2016 وشركات عمومية نشيطة (Masen، ONCF)، ولاكن المبلغ القائم باقي صغير. الخزينة كتبات إطار لسندات سيادية خضرا، ولائحة المشاريع كانت كتتحضر فـ 2026 وما كاينش أول إصدار مؤكد."
+  },
+  "global": {
+   "fr": "Selon LSEG, le marché mondial des obligations vertes a franchi 3 000 milliards de dollars d'encours fin septembre 2025, avec l'Europe en tête. Le mot « vert » repose sur la confiance dans le cadre et le reporting, d'où l'importance des avis externes et des labels.",
+   "ary": "حسب LSEG، السوق العالمي ديال green bonds تعدا 3000 مليار دولار آخر شتنبر 2025، وأوروبا هي الأولى. كلمة « أخضر » كتعتامد على الثقة فالإطار والـ reporting، وهادشي علاش الآراء الخارجية والـ labels مهمين."
+  },
+  "watch": {
+   "fr": "À suivre : une éventuelle première émission verte souveraine, les prochaines émissions d'entreprises publiques, et l'effet de la taxonomie verte marocaine sur ce qu'on peut appeler un projet « vert ».",
+   "ary": "غادي نتابعو: واش غادي يكون أول إصدار أخضر سيادي، الإصدارات الجاية ديال المؤسسات العمومية، وتأثير la taxonomie verte المغربية على شنو يتسمى مشروع « أخضر »."
+  },
+  "angles": [
+   "Green bond, c'est quoi ? Explication en 60 secondes",
+   "ONCF : comment le train finance sa transition avec 5 milliards de dirhams d'obligations vertes",
+   "Vert ou greenwashing : 3 questions à poser avant de croire un green bond"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Guide sur les Green Bonds",
+    "publisher": "AMMC",
+    "url": "https://www.ammc.ma/sites/default/files/AMMC_Guide%20sur%20les%20Green%20Bonds_VF.pdf",
+    "date": "2016"
+   },
+   {
+    "title": "Green Bonds : Le Maroc dans le Top 3 africain, mais…",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/express/2022/green-bonds-maroc-top-3-africain-mais/376939.html",
+    "date": "2022-06-12"
+   },
+   {
+    "title": "L'ONCF lève 2 milliards de dirhams via une nouvelle émission d'obligations vertes",
+    "publisher": "Le Desk",
+    "url": "https://ledesk.ma/encontinu/loncf-leve-2-milliards-de-dirhams-via-une-nouvelle-emission-dobligations-vertes/",
+    "date": "2026-03-07"
+   },
+   {
+    "title": "EBRD invests in green bond to support railway sector in Morocco",
+    "publisher": "BERD / EBRD",
+    "url": "https://www.ebrd.com/news/2025/ebrd-invests-in-green-bond-to-support-railway-sector-in-morocco.html",
+    "date": "2025-02-11"
+   },
+   {
+    "title": "L'approche pangouvernementale du Maroc en matière de politique climatique en action",
+    "publisher": "Banque mondiale",
+    "url": "https://blogs.worldbank.org/fr/arabvoices/morocco-s-whole-of-government-approach-to-climate-policy-in-acti",
+    "date": "2026"
+   },
+   {
+    "title": "Green debt market passes $3 trillion milestone",
+    "publisher": "LSEG",
+    "url": "https://www.lseg.com/en/insights/green-debt-market-passes-3-trillion-milestone",
+    "date": "2025-10"
+   }
+  ],
+  "verify": "Aucun encours cumulé officiel récent n'a été trouvé : vérifier le total des émissions vertes marocaines auprès de l'AMMC ou de la Bourse de Casablanca. Vérifier si le Trésor a publié son cadre souverain vert et émis une première obligation. Les chiffres mondiaux dépendent de la méthode (LSEG, Climate Bonds Initiative, ICE) : ne pas les comparer entre eux."
+ },
+ {
+  "id": "t12",
+  "group": "finance_verte",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Finance durable au Maroc : qui fait quoi (BAM, AMMC, taxonomie)",
+   "ary": "الفينانس المستدام فالمغرب: شكون كيدير شنو (BAM، AMMC، taxonomie)"
+  },
+  "hook": {
+   "fr": "Qu'est-ce qui rend un projet « vert » aux yeux d'une banque marocaine ? Une grille commune est en cours d'écriture.",
+   "ary": "شنو لي كيخلي مشروع « أخضر » عند بنك مغربي؟ كاينة grille مشتركة كتتحضر دابا."
+  },
+  "explainer": {
+   "fr": "La finance durable regroupe les prêts, obligations, assurances et fonds qui tiennent compte du climat et de l'environnement. Au Maroc, plusieurs autorités se partagent le travail. Bank Al-Maghrib supervise les banques : sa directive n°2/W/2025 les oblige à analyser l'exposition climatique de leurs grands emprunteurs, avec 24 mois pour s'y conformer (48 pour les filiales). L'AMMC encadre les marchés de capitaux, dont les obligations vertes et le reporting ESG. L'ACAPS suit les assurances.\n\nLe chantier du moment est la taxonomie financière verte du Maroc : une grille qui classe les activités en vert, orange ou rouge. Un projet a été soumis à consultation publique jusqu'au 31 juillet 2026. Elle est volontaire, sans sanction ni avantage financier automatique, et sa première phase couvre l'énergie, le transport et l'industrie, avec un volet adaptation au climat.",
+   "ary": "الفينانس المستدام هو القروض، السندات، التأمينات والصناديق لي كتحسب حساب المناخ والبيئة. فالمغرب كاينين بزاف ديال الجهات لي مقسمين الخدمة. Bank Al-Maghrib كتراقب البنوك: التوجيه n°2/W/2025 كيلزمهم يحللو تعرض الكليان الكبار للمخاطر المناخية، وعندهم 24 شهر باش يطبقوه (48 للفروع). AMMC كتنظم أسواق الرساميل، منها green bonds والـ reporting ESG. وACAPS كتتبع التأمينات.\n\nالورش الحالي هو la taxonomie financière verte du Maroc: grille كتصنف الأنشطة فخضرا، برتقالية ولا حمرا. المشروع تحط للاستشارة العمومية حتى 31 يوليوز 2026. هي اختيارية، بلا عقوبة وبلا امتياز مالي أوتوماتيكي، والمرحلة الأولى كتغطي الطاقة، النقل والصناعة، مع جزء ديال التكيف مع المناخ."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Directive n°2/W/2025 de Bank Al-Maghrib (janvier 2025) : les banques doivent collecter des données sur les risques climatiques physiques et de transition et analyser l'exposition de leurs grands emprunteurs ; délai de 24 mois (48 pour les filiales).",
+     "ary": "توجيه n°2/W/2025 ديال Bank Al-Maghrib (يناير 2025): البنوك خاصها تجمع معطيات على المخاطر المناخية الفيزيائية ومخاطر الانتقال وتحلل تعرض الكليان الكبار؛ أجل 24 شهر (48 للفروع)."
+    },
+    "source": "https://fnh.ma/article/actualite-economique/secteur-bancaire-bam-maroc-climat-risque",
+    "as_of": "2025-01"
+   },
+   {
+    "fact": {
+     "fr": "La consultation sur la taxonomie financière verte a été lancée ensemble par le ministère de l'Économie et des Finances, Bank Al-Maghrib, l'AMMC, l'ACAPS et le ministère de la Transition énergétique ; contributions jusqu'au 31 juillet 2026.",
+     "ary": "الاستشارة على la taxonomie financière verte تطلقات بجوج بين وزارة الاقتصاد والمالية، Bank Al-Maghrib، AMMC، ACAPS ووزارة الانتقال الطاقي؛ المساهمات حتى 31 يوليوز 2026."
+    },
+    "source": "https://www.ammc.ma/fr/actualites/lancement-de-la-consultation-publique-elargie-sur-le-projet-de-taxonomie-financiere",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "Le projet classe les activités en trois couleurs (vert, orange, rouge). Il est volontaire : ni sanction, ni taxe, ni financement préférentiel automatique. L'orange est généralement limité à fin 2035.",
+     "ary": "المشروع كيصنف الأنشطة فتلات ألوان (خضر، برتقالي، حمر). هو اختياري: بلا عقوبة، بلا taxe، وبلا تمويل تفضيلي أوتوماتيكي. البرتقالي غالبا محدود حتى نهاية 2035."
+    },
+    "source": "https://medias24.com/2026/07/14/finance-verte-la-nouvelle-classification-qui-peut-changer-lacces-des-entreprises-marocaines-aux-capitaux-1722115/",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "Première phase : réduction des émissions pour l'énergie, le transport et l'industrie manufacturière ; l'adaptation couvre aussi l'agriculture, la sylviculture, les infrastructures et l'eau.",
+     "ary": "المرحلة الأولى: تقليص الانبعاثات فالطاقة، النقل والصناعة التحويلية؛ والتكيف كيشمل حتى الفلاحة، الغابات، البنيات التحتية والما."
+    },
+    "source": "https://medias24.com/2026/07/14/finance-verte-la-nouvelle-classification-qui-peut-changer-lacces-des-entreprises-marocaines-aux-capitaux-1722115/",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "Le projet de taxonomie a bénéficié de l'appui technique de la Banque mondiale, d'Expertise France et du groupe AFD.",
+     "ary": "مشروع taxonomie استافد من الدعم التقني ديال البنك الدولي، Expertise France ومجموعة AFD."
+    },
+    "source": "https://fr.le360.ma/economie/le-maroc-lance-sa-taxonomie-verte-pour-accelerer-le-financement-de-sa-transition-ecologique_MDWUSNMPNBBGFFNMXU6Q3WFIXU/",
+    "as_of": "2026-07"
+   }
+  ],
+  "morocco": {
+   "fr": "La taxonomie s'inscrit dans la stratégie nationale de développement de la finance climat à l'horizon 2030. Après la fin de la consultation en juillet 2026, les sources consultées ne confirment pas encore son adoption définitive ni sa date d'entrée en usage.",
+   "ary": "la taxonomie داخلة فالاستراتيجية الوطنية ديال تطوير تمويل المناخ حتى 2030. من بعد ما سالات الاستشارة فيوليوز 2026، المصادر لي لقينا ما كتأكدش بعد واش تصادق عليها نهائيا ولا فاش غادي تبدا تستعمل."
+  },
+  "global": {
+   "fr": "Partout dans le monde, les taxonomies se multiplient pour définir ce qui est « vert » et limiter le greenwashing. En Europe, le cadre de reporting durable a été allégé en 2026 : un rappel que ces règles évoluent vite et qu'il faut toujours vérifier la version en vigueur.",
+   "ary": "فالعالم كامل، taxonomies كتكثر باش يتحدد شنو هو « أخضر » وباش ينقص greenwashing. فأوروبا، إطار reporting المستدام تخفف فـ 2026: تذكير بلي هاد القوانين كتتبدل بسرعة وخاص التأكد ديما من النسخة الجارية."
+  },
+  "watch": {
+   "fr": "À suivre : la version finale de la taxonomie, son usage réel par les banques pour leurs prêts verts, la notice technique de Bank Al-Maghrib sur la directive climat, et l'extension à d'autres secteurs dans les phases suivantes.",
+   "ary": "غادي نتابعو: النسخة النهائية ديال taxonomie، واش البنوك غادي يستعملوها فعلا فالقروض الخضرا، الإشعار التقني ديال Bank Al-Maghrib على توجيه المناخ، وتوسيعها لقطاعات أخرى فالمراحل الجاية."
+  },
+  "angles": [
+   "Vert, orange, rouge : la grille qui va classer les projets marocains",
+   "Bank Al-Maghrib et le climat : ce que les banques doivent faire d'ici 2027",
+   "Finance durable au Maroc : qui est responsable de quoi ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Lancement de la consultation publique élargie sur le projet de Taxonomie Financière Verte du Maroc",
+    "publisher": "AMMC",
+    "url": "https://www.ammc.ma/fr/actualites/lancement-de-la-consultation-publique-elargie-sur-le-projet-de-taxonomie-financiere",
+    "date": "2026-07-14"
+   },
+   {
+    "title": "Finance verte : la nouvelle classification qui peut changer l'accès des entreprises marocaines aux capitaux",
+    "publisher": "Médias24",
+    "url": "https://medias24.com/2026/07/14/finance-verte-la-nouvelle-classification-qui-peut-changer-lacces-des-entreprises-marocaines-aux-capitaux-1722115/",
+    "date": "2026-07-14"
+   },
+   {
+    "title": "Secteur bancaire : Bank Al-Maghrib publie une nouvelle directive sur les risques climatiques",
+    "publisher": "Finances News Hebdo",
+    "url": "https://fnh.ma/article/actualite-economique/secteur-bancaire-bam-maroc-climat-risque",
+    "date": "2025-01-24"
+   },
+   {
+    "title": "Le Maroc lance sa taxonomie verte pour accélérer le financement de sa transition écologique",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/le-maroc-lance-sa-taxonomie-verte-pour-accelerer-le-financement-de-sa-transition-ecologique_MDWUSNMPNBBGFFNMXU6Q3WFIXU/",
+    "date": "2026-07"
+   },
+   {
+    "title": "Conférence sur le rôle de la finance dans le verdissement des actifs",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/content/download/518503/5225788/Role%20de%20la%20finance%20dans%20le%20verdissement.pdf",
+    "date": "2018"
+   }
+  ],
+  "verify": "Vérifier si la taxonomie a été adoptée après la consultation close le 31 juillet 2026 (aucune adoption confirmée trouvée). Vérifier le numéro et les délais de la directive de Bank Al-Maghrib dans le texte officiel sur bkam.ma (la presse parle de une ou deux directives) et l'existence d'une feuille de route de finance durable mise à jour (la feuille de route lancée après la COP22 n'a pas pu être relue en détail)."
+ },
+ {
+  "id": "t13",
+  "group": "finance_verte",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Marchés du carbone : quotas, taxe, crédits et place du Maroc",
+   "ary": "أسواق الكاربون: quotas، taxe، crédits وفين وصل المغرب"
+  },
+  "hook": {
+   "fr": "Polluer a-t-il un prix ? Dans le monde, oui pour près de 30 % des émissions ; au Maroc, pas encore de façon générale.",
+   "ary": "واش التلويث عندو تمن؟ فالعالم أه، على تقريبا 30 % من الانبعاثات؛ ولاكن فالمغرب باقي ماشي بشكل عام."
+  },
+  "explainer": {
+   "fr": "Il existe trois outils différents. La taxe carbone : l'État fixe un prix par tonne de CO₂. Le marché de quotas (comme le SEQE-UE) : l'État plafonne les émissions et les entreprises s'échangent des permis. Les crédits carbone : un projet qui réduit ou capte des émissions vend des « tonnes évitées », sur le marché volontaire ou dans le cadre de l'article 6 de l'Accord de Paris.\n\nSelon la Banque mondiale, 87 instruments de tarification directe couvraient un peu plus de 29 % des émissions mondiales en 2025 et ont rapporté plus de 107 milliards de dollars aux États. Au Maroc, il n'existe pas de prix du carbone général : une taxe carbone est à l'étude, sans texte déposé au Parlement. Un avant-projet de loi 62.25, sur les crédits carbone, a été mis en consultation le 14 septembre 2026.",
+   "ary": "كاين تلاتة ديال الوسائل مختلفين. taxe carbone: الدولة كتحدد تمن لكل طن د CO₂. سوق quotas (بحال SEQE-UE): الدولة كتحدد سقف للانبعاثات والشركات كيتبادلو التراخيص. crédits carbone: مشروع كيقلل ولا كيمتص انبعاثات وكيدير « أطنان متفادية » كيتباعو فالسوق الطوعي ولا فإطار المادة 6 ديال اتفاق باريس.\n\nحسب البنك الدولي، 87 أداة ديال التسعير المباشر كانت كتغطي شوية أكثر من 29 % من الانبعاثات العالمية فـ 2025 وجابت للدول أكثر من 107 مليار دولار. فالمغرب ما كاينش تمن عام للكاربون: taxe carbone كتدرس، بلا نص مودع فالبرلمان. وكاين avant-projet de loi 62.25 على crédits carbone تحط للاستشارة فـ 14 شتنبر 2026."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "87 instruments de tarification directe du carbone couvrent un peu plus de 29 % des émissions mondiales ; ils ont rapporté plus de 107 milliards de dollars en 2025, pour un prix moyen d'environ 21 dollars par tonne.",
+     "ary": "87 أداة ديال تسعير الكاربون المباشر كتغطي شوية أكثر من 29 % من الانبعاثات العالمية؛ جابت أكثر من 107 مليار دولار فـ 2025، بتمن متوسط حوالي 21 دولار للطن."
+    },
+    "source": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions",
+    "as_of": "2025"
+   },
+   {
+    "fact": {
+     "fr": "Le quota européen (EUA) s'échangeait autour de 90 euros la tonne en novembre 2026, son plus haut niveau depuis janvier 2026 ; ce prix sert de référence aux certificats MACF.",
+     "ary": "quota الأوروبي (EUA) كان كيتبادل حوالي 90 أورو للطن فنونبر 2026، وهو أعلى مستوى من يناير 2026؛ وهاد التمن هو المرجع ديال certificats MACF."
+    },
+    "source": "https://gmk.center/en/news/european-carbon-prices-exceeded-e90-t-in-november/",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Le Maroc n'applique pas de prix du carbone : la taxe carbone nationale est en préparation et aucun texte n'a encore été déposé au Parlement.",
+     "ary": "المغرب ما كيطبق حتى تمن للكاربون: taxe carbone الوطنية كتتحضر وما تودع حتى نص فالبرلمان."
+    },
+    "source": "https://mobile.ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "L'avant-projet de loi 62.25 (64 articles, publié le 14 septembre 2026) crée un registre national et encadre trois marchés de crédits : article 6.2, article 6.4 et marché volontaire. Il n'instaure ni taxe générale ni quota de réduction.",
+     "ary": "avant-projet de loi 62.25 (64 مادة، تنشر فـ 14 شتنبر 2026) كيخلق سجل وطني وكينظم تلات أسواق ديال crédits: المادة 6.2، المادة 6.4 والسوق الطوعي. ما كيفرض لا taxe عامة لا quota ديال التقليص."
+    },
+    "source": "https://leseco.ma/business/marche-du-carbone-le-maroc-fixe-les-regles-du-jeu.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "La Norvège prévoit d'acheter jusqu'à 8,78 millions de tonnes de réductions d'émissions marocaines (solaire et éolien) sur 2027-2036, payées seulement une fois réalisées, vérifiées et livrées.",
+     "ary": "النرويج غادي تشري حتى 8,78 مليون طن د تخفيض الانبعاثات من المغرب (شمسي وريحي) من 2027 حتى 2036، وكتخلص غير من بعد ما تنجز، تتحقق وتتسلم."
+    },
+    "source": "https://www.regjeringen.no/en/whats-new/norway-to-purchase-carbon-credits-from-solar-and-wind-power-in-morocco/id3192555/",
+    "as_of": "2026-11"
+   }
+  ],
+  "morocco": {
+   "fr": "Le projet 62.25 organise un marché de crédits tourné vers l'export, sans contrainte de réduction pour les industriels, et permet à l'État de réserver une partie des réductions à ses propres engagements climatiques. L'accord avec la Norvège (article 6.2) en est un exemple concret. Ces crédits ne dispensent pas de payer le MACF européen.",
+   "ary": "مشروع 62.25 كينظم سوق ديال crédits موجه للتصدير، بلا إلزام التقليص للصناعيين، وكيعطي للدولة الحق تحبس جزء من التخفيضات لالتزاماتها المناخية. الاتفاق مع النرويج (المادة 6.2) مثال ملموس. وهاد crédits ما كيعفيوش من خلاص MACF الأوروبي."
+  },
+  "global": {
+   "fr": "Le prix varie énormément d'un système à l'autre : la moyenne mondiale est d'environ 21 dollars la tonne, alors que le quota européen avoisine 90 euros. Les États ont encaissé plus de 107 milliards de dollars en 2025, soit environ le triple de 2016.",
+   "ary": "التمن كيتبدل بزاف من نظام لنظام: المعدل العالمي حوالي 21 دولار للطن، وquota الأوروبي قريب من 90 أورو. الدول جمعات أكثر من 107 مليار دولار فـ 2025، يعني تقريبا تلات مرات أكثر من 2016."
+  },
+  "watch": {
+   "fr": "À suivre : la suite parlementaire du projet 62.25, un éventuel texte sur la taxe carbone nationale, l'ouverture de la vente des certificats MACF en février 2027 et les prochains accords article 6 du Maroc.",
+   "ary": "غادي نتابعو: مصير مشروع 62.25 فالبرلمان، واش غادي يجي نص على taxe carbone الوطنية، فتح السوق ديال certificats MACF فبراير 2027، وصفقات المادة 6 الجاية ديال المغرب."
+  },
+  "angles": [
+   "Taxe, quotas, crédits : les trois façons de mettre un prix sur le carbone",
+   "Loi 62.25 : le Maroc veut vendre des tonnes de CO₂ évitées",
+   "Pourquoi le prix du carbone européen intéresse les exportateurs marocains"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Direct carbon pricing covers nearly one-third of global emissions",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions",
+    "date": "2026-05-19"
+   },
+   {
+    "title": "Marché du carbone : le Maroc fixe les règles du jeu",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/business/marche-du-carbone-le-maroc-fixe-les-regles-du-jeu.html",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "Bruxelles confirme des échanges avec le Maroc sur sa taxe carbone aux frontières",
+    "publisher": "Le Desk",
+    "url": "https://mobile.ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/",
+    "date": "2026-11-10"
+   },
+   {
+    "title": "Norway to purchase carbon credits from solar and wind power in Morocco",
+    "publisher": "Gouvernement norvégien",
+    "url": "https://www.regjeringen.no/en/whats-new/norway-to-purchase-carbon-credits-from-solar-and-wind-power-in-morocco/id3192555/",
+    "date": "2026-11"
+   },
+   {
+    "title": "European carbon prices exceeded €90/t in November",
+    "publisher": "GMK Center",
+    "url": "https://gmk.center/en/news/european-carbon-prices-exceeded-e90-t-in-november/",
+    "date": "2026-11"
+   }
+  ],
+  "verify": "Le prix du quota européen change chaque jour : le rafraîchir avant publication. Le projet de loi 62.25 est un avant-projet (consultation d'un mois ouverte le 14 septembre 2026), pas une loi : vérifier son statut. Les dates de publication du communiqué norvégien diffèrent selon les versions (12 ou 16 novembre 2026)."
+ },
+ {
+  "id": "t14",
+  "group": "finance_verte",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "MACF/CBAM : le vrai calendrier et l'impact sur les exportateurs marocains",
+   "ary": "CBAM: الجدول الحقيقي وتأثيرو على المصدرين المغاربة"
+  },
+  "hook": {
+   "fr": "La taxe carbone aux frontières de l'UE s'applique depuis 2026... mais la première facture n'arrive qu'en 2027.",
+   "ary": "taxe carbone ديال حدود الاتحاد الأوروبي بدات فـ 2026... ولاكن أول فاتورة غادي توصل غير فـ 2027."
+  },
+  "explainer": {
+   "fr": "Le MACF (CBAM en anglais) fait payer aux importateurs européens un coût carbone sur le ciment, le fer et l'acier, l'aluminium, les engrais, l'électricité et l'hydrogène, comparable à celui des industriels européens. La phase définitive a commencé le 1er janvier 2026, après une phase de simple déclaration de 2023 à 2025.\n\nEn octobre 2025, l'UE a assoupli le dispositif : seuil de 50 tonnes par an et par importateur (en dessous, exemption), achat des certificats possible seulement à partir de février 2027, première déclaration annuelle (importations 2026) avant le 30 septembre 2027. La charge monte ensuite à mesure que les quotas gratuits européens disparaissent, d'ici 2034. Un accord provisoire du 1er décembre 2026 prévoit d'étendre le MACF à 417 produits dérivés de l'acier et de l'aluminium dès 2028, mais il doit encore être adopté formellement.",
+   "ary": "الـ MACF (CBAM) كيخلص المستوردين الأوروبيين ثمن الكاربون على السمنت، الحديد والصلب، الألمنيوم، الأسمدة، الكهرباء والهيدروجين، بحال لي كيخلصو الصناعيين الأوروبيين. المرحلة النهائية بدات فاتح يناير 2026، من بعد مرحلة ديال التصريح غير من 2023 حتى 2025.\n\nفأكتوبر 2025، الاتحاد الأوروبي خفف الإجراءات: عتبة 50 طن فالعام لكل مستورد (تحتها كاين إعفاء)، شراء les certificats ما غاديش يكون ممكن حتى فبراير 2027، والتصريح السنوي الأول (واردات 2026) خاصو يتودع قبل 30 شتنبر 2027. من بعد الفاتورة كتزيد بحال ما كيتنقصو الحصص المجانية الأوروبية، حتى 2034. اتفاق مؤقت فاتح دجنبر 2026 كيتوقع يوسع MACF لـ 417 منتوج مشتق من الحديد والألمنيوم من 2028، ولاكن باقي خاصو يتصادق عليه رسميا."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le MACF s'applique dans son régime définitif depuis le 1er janvier 2026, après une phase transitoire de 2023 à 2025 ; il couvre ciment, fer et acier, aluminium, engrais, électricité et hydrogène.",
+     "ary": "MACF كيتطبق فالنظام النهائي من فاتح يناير 2026، من بعد مرحلة انتقالية من 2023 حتى 2025؛ كيغطي السمنت، الحديد والصلب، الألمنيوم، الأسمدة، الكهرباء والهيدروجين."
+    },
+    "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+    "as_of": "2026-01"
+   },
+   {
+    "fact": {
+     "fr": "Le règlement (UE) 2025/2083, en vigueur depuis le 20 octobre 2025, fixe un seuil de 50 tonnes par an et par importateur, l'achat de certificats à partir de février 2027 et la déclaration annuelle avant le 30 septembre.",
+     "ary": "التنظيم (UE) 2025/2083، ساري من 20 أكتوبر 2025، حدد عتبة 50 طن فالعام لكل مستورد، شراء certificats من فبراير 2027 والتصريح السنوي قبل 30 شتنبر."
+    },
+    "source": "https://www.ey.com/en_gl/technical/tax-alerts/eu-adopts-cbam-omnibus-regulation",
+    "as_of": "2025-10"
+   },
+   {
+    "fact": {
+     "fr": "Selon le CESE, les produits couverts représentent 3,7 % des exportations marocaines vers l'UE, surtout des engrais azotés.",
+     "ary": "حسب CESE، المنتوجات المعنية كتمثل 3,7 % من الصادرات المغربية نحو الاتحاد الأوروبي، خصوصا الأسمدة الأزوتية."
+    },
+    "source": "https://www.cese.ma/media/2025/11/Avis-MACF.pdf",
+    "as_of": "2025-11"
+   },
+   {
+    "fact": {
+     "fr": "Accord provisoire du 1er décembre 2026 : extension du MACF à 417 produits dérivés de l'acier et de l'aluminium à partir du 1er janvier 2028 ; adoption formelle encore attendue.",
+     "ary": "اتفاق مؤقت فاتح دجنبر 2026: توسيع MACF لـ 417 منتوج مشتق من الحديد والألمنيوم من فاتح يناير 2028؛ باقي خاصو يتصادق عليه رسميا."
+    },
+    "source": "https://eurometal.net/eu-reaches-long-awaited-deal-on-cbam-extension-to-downstream-goods/",
+    "as_of": "2026-12"
+   },
+   {
+    "fact": {
+     "fr": "Le rapport de la Commission du 9 novembre 2026 cite des échanges avec des acteurs marocains sur le MACF, sans annoncer d'accord ni de traitement particulier pour les exportateurs du Maroc.",
+     "ary": "تقرير اللجنة الأوروبية ديال 9 نونبر 2026 كيذكر مناقشات مع فاعلين مغاربة على MACF، بلا ما يعلن لا اتفاق لا معاملة خاصة للمصدرين المغاربة."
+    },
+    "source": "https://mobile.ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/",
+    "as_of": "2026-11"
+   }
+  ],
+  "morocco": {
+   "fr": "L'exposition directe est limitée mais concentrée : surtout les engrais, donc OCP, et le ciment dans une moindre mesure. Un exportateur qui fait vérifier ses émissions réelles évite les valeurs par défaut, majorées de 10 % en 2026. Le Maroc n'applique pas de prix du carbone : il n'y a donc rien à déduire à ce stade.",
+   "ary": "التعرض المباشر محدود ولاكن مركز: خصوصا الأسمدة، يعني OCP، والسمنت بدرجة أقل. المصدر لي كيتحقق من انبعاثاتو الحقيقية كيتفادى القيم الافتراضية، لي مزيدة عليها 10 % فـ 2026. المغرب ما كيطبق حتى تمن للكاربون، يعني ما كاين والو يتنقص دابا."
+  },
+  "global": {
+   "fr": "Le MACF vise à éviter la « fuite de carbone » : que la production aille là où le CO₂ est gratuit. Selon la Commission, des discussions ont eu lieu en 2026 avec le Canada, le Chili, la Chine, l'Égypte, l'Inde, le Japon, la Corée du Sud, la Turquie et l'Ukraine ; certains partenaires y voient une barrière commerciale.",
+   "ary": "MACF هدفو يتفادى « fuite de carbone »: يعني الإنتاج يمشي للبلاصة لي CO₂ فيها بلاش. حسب اللجنة الأوروبية، وقعات مناقشات فـ 2026 مع كندا، الشيلي، الصين، مصر، الهند، اليابان، كوريا الجنوبية، تركيا وأوكرانيا؛ شي شركاء كيشوفو فيه حاجز تجاري."
+  },
+  "watch": {
+   "fr": "À suivre : l'ouverture de la vente des certificats le 1er février 2027, l'adoption formelle de l'extension aux produits dérivés (2028) et la publication de la liste des 417 produits, ainsi que la suite de la taxe carbone marocaine et du registre des certificats d'électricité verte.",
+   "ary": "غادي نتابعو: فتح السوق ديال les certificats فاتح فبراير 2027، المصادقة الرسمية على التوسيع للمنتوجات المشتقة (2028) ونشر لائحة 417 منتوج، وكذلك مصير taxe carbone المغربية وسجل شواهد الكهرباء الخضرا."
+  },
+  "angles": [
+   "CBAM : ce qui change vraiment pour OCP et les cimentiers marocains",
+   "Taxe carbone européenne : le calendrier en 5 dates (2026-2034)",
+   "Pourquoi le Maroc n'a pas encore de prix du carbone alors que Bruxelles en a un"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Carbon Border Adjustment Mechanism",
+    "publisher": "Commission européenne",
+    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+    "date": "2026"
+   },
+   {
+    "title": "EU adopts CBAM Omnibus Regulation",
+    "publisher": "EY",
+    "url": "https://www.ey.com/en_gl/technical/tax-alerts/eu-adopts-cbam-omnibus-regulation",
+    "date": "2025-10-22"
+   },
+   {
+    "title": "Avis du CESE : l'impact du MACF sur les exportations du Maroc (auto-saisine n°86/2025)",
+    "publisher": "CESE Maroc",
+    "url": "https://www.cese.ma/media/2025/11/Avis-MACF.pdf",
+    "date": "2025-11"
+   },
+   {
+    "title": "EU reaches long-awaited deal on CBAM extension to downstream goods",
+    "publisher": "Eurometal",
+    "url": "https://eurometal.net/eu-reaches-long-awaited-deal-on-cbam-extension-to-downstream-goods/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Bruxelles confirme des échanges avec le Maroc sur sa taxe carbone aux frontières",
+    "publisher": "Le Desk",
+    "url": "https://mobile.ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/",
+    "date": "2026-11-10"
+   }
+  ],
+  "verify": "Distinguer en vigueur (régime définitif 2026), décidé (règlement 2025/2083) et provisoire (extension à 417 produits, accord du 1er décembre 2026, non encore adopté, liste non publiée). Le chiffre de 3,7 % vient d'estimations de la Commission reprises par le CESE : vérifier contre les données douanières à jour. Le seuil de 50 tonnes ne s'applique pas à l'électricité ni à l'hydrogène. Le nombre de produits (180, 417, 457) a changé selon les étapes : toujours citer l'étape."
+ },
+ {
+  "id": "t15",
+  "group": "finance_verte",
+  "scope": [
+   "global",
+   "maroc"
+  ],
+  "title": {
+   "fr": "Finance climat : ce que les COP ont promis et ce qui arrive à l'Afrique",
+   "ary": "تمويل المناخ: شنو وعدو COP وشنو كيوصل لإفريقيا"
+  },
+  "hook": {
+   "fr": "300 milliards de dollars par an promis pour 2035, mais la COP31 s'est terminée sans texte d'ensemble : où en est-on vraiment ?",
+   "ary": "300 مليار دولار فالعام موعودين حتى 2035، ولاكن COP31 سالات بلا نص رئيسي: فين وصلنا بصح؟"
+  },
+  "explainer": {
+   "fr": "À Bakou (COP29, 2024), les pays ont fixé un objectif d'au moins 300 milliards de dollars par an d'ici 2035 pour les pays en développement, les pays riches montrant la voie, dans un cadre plus large de 1 300 milliards de toutes sources. À Belém (COP30, novembre 2025), les États ont appelé à tripler le financement de l'adaptation d'ici 2035 et ont seulement « pris note » de la feuille de route Bakou-Belém vers 1 300 milliards.\n\nLa COP31 d'Antalya (9-22 novembre 2026) a été la plus longue de l'histoire : le texte politique d'ensemble, le « pacte d'Antalya », a été rejeté en séance finale, et aucun chiffre ni année de référence n'a été fixé pour le triplement de l'adaptation. Côté pertes et dommages, le fonds démarre : 176 demandes de 119 pays, pour 2,8 milliards de dollars, ont été déposées face à une enveloppe initiale de 250 millions.",
+   "ary": "فباكو (COP29، 2024)، الدول حددو هدف ديال 300 مليار دولار على الأقل فالعام حتى 2035 للدول النامية، والدول الغنية هي لي تقود، فإطار أوسع ديال 1300 مليار من جميع المصادر. فبيليم (COP30، نونبر 2025)، الدول طلبو تضاعف تمويل التكيف 3 مرات حتى 2035 و« أخدو علم » غير بخريطة الطريق باكو-بيليم نحو 1300 مليار.\n\nCOP31 ديال أنطاليا (9-22 نونبر 2026) كانت الأطول فالتاريخ: النص السياسي العام، « pacte d'Antalya »، تّرفض فالجلسة الأخيرة، وما تحدد لا رقم لا سنة مرجعية لتضاعف التكيف. فالخسائر والأضرار، الصندوق بدا: 176 طلب من 119 بلاد، بقيمة 2,8 مليار دولار، قدمو قدام غلاف أولي ديال 250 مليون."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "COP29 : objectif d'au moins 300 milliards de dollars par an d'ici 2035 pour les pays en développement, avec les pays développés en tête, dans un cadre plus large de 1 300 milliards de dollars par an de toutes sources.",
+     "ary": "COP29: هدف 300 مليار دولار على الأقل فالعام حتى 2035 للدول النامية، والدول المتقدمة كتقود، فإطار أوسع ديال 1300 مليار دولار فالعام من جميع المصادر."
+    },
+    "source": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/11/Landscape-of-Climate-Finance-in-Africa-2026.pdf",
+    "as_of": "2024-11"
+   },
+   {
+    "fact": {
+     "fr": "COP30 (22 novembre 2025) : engagement de tripler le financement de l'adaptation d'ici 2035 ; les Parties ont « pris note » de la feuille de route Bakou-Belém vers 1 300 milliards de dollars.",
+     "ary": "COP30 (22 نونبر 2025): التزام بمضاعفة تمويل التكيف 3 مرات حتى 2035؛ الأطراف « أخدو علم » بخريطة الطريق باكو-بيليم نحو 1300 مليار دولار."
+    },
+    "source": "https://cop30.br/en/news-about-cop30/cop30-approves-belem-package",
+    "as_of": "2025-11"
+   },
+   {
+    "fact": {
+     "fr": "Selon le PNUE, les besoins d'adaptation des pays en développement atteignent environ 310 milliards de dollars par an d'ici 2035, contre 26 milliards de financement public international en 2023.",
+     "ary": "حسب PNUE، حاجيات التكيف ديال الدول النامية كتوصل لحوالي 310 مليار دولار فالعام حتى 2035، مقابل 26 مليار دولار د التمويل العمومي الدولي فـ 2023."
+    },
+    "source": "https://www.unep.org/resources/adaptation-gap-report-2025",
+    "as_of": "2025-10"
+   },
+   {
+    "fact": {
+     "fr": "COP31 (Antalya, 9-22 novembre 2026) : le « pacte d'Antalya » a été rejeté en plénière par au moins 32 pays ; pas de chiffre ni de base de référence pour tripler l'adaptation. COP32 : Éthiopie, novembre 2027.",
+     "ary": "COP31 (أنطاليا، 9-22 نونبر 2026): « pacte d'Antalya » تّرفض فالجلسة العامة من طرف 32 بلاد على الأقل؛ ما تحدد لا رقم لا سنة مرجعية لمضاعفة التكيف. COP32: إثيوبيا، نونبر 2027."
+    },
+    "source": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "En Afrique, les flux climatiques suivis ont atteint 74 milliards de dollars par an en 2023/24 (dont près de 16 pour l'adaptation), contre au moins 207 milliards de besoins annuels chiffrés dans les CDN pour 2025-2030.",
+     "ary": "فإفريقيا، التدفقات المناخية لي تتبعات وصلات 74 مليار دولار فالعام فـ 2023/24 (منها تقريبا 16 للتكيف)، مقابل 207 مليار دولار على الأقل ديال الحاجيات السنوية المحسوبة فالـ CDN لـ 2025-2030."
+    },
+    "source": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/11/Landscape-of-Climate-Finance-in-Africa-2026.pdf",
+    "as_of": "2026-11"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc reçoit surtout de la finance climat sous forme de prêts de banques de développement et de mécanismes de marché : en 2026, la Banque mondiale et la BAD ont approuvé de nouveaux financements, et la Norvège a signé un accord d'achat de réductions d'émissions (article 6.2). Pour l'Afrique, les flux suivis couvrent environ 36 % de la borne basse des besoins déclarés.",
+   "ary": "المغرب كيتوصل بتمويل المناخ بالأساس على شكل قروض من بنوك التنمية وآليات السوق: فـ 2026، البنك الدولي وBAD صادقو على تمويلات جديدة، والنرويج وقعات اتفاق لشراء تخفيضات الانبعاثات (المادة 6.2). وبالنسبة لإفريقيا، التدفقات المتتبعة كتغطي تقريبا 36 % من الحد الأدنى ديال الحاجيات المصرح بها."
+  },
+  "global": {
+   "fr": "Ces objectifs sont politiques, non contraignants, et une grande part des flux d'adaptation est de la dette (59 % selon le PNUE). La COP31 n'a pas ajouté de nouveaux fonds. Le fonds pertes et dommages reste très petit face aux demandes : 2,8 milliards de dollars réclamés pour une enveloppe initiale de 250 millions.",
+   "ary": "هاد الأهداف سياسية، ماشي ملزمة، وجزء كبير من تدفقات التكيف هو ديون (59 % حسب PNUE). COP31 ما زادت حتى فلوس جديدة. صندوق الخسائر والأضرار باقي صغير بزاف قدام الطلبات: 2,8 مليار دولار مطلوبة لغلاف أولي ديال 250 مليون."
+  },
+  "watch": {
+   "fr": "À suivre : les sessions de Bonn en 2027 (mécanisme de transition juste, programme de travail sur la finance), la COP32 en Éthiopie (novembre 2027), les premiers décaissements du fonds pertes et dommages (attendus à partir de décembre 2026 selon Carbon Brief) et sa reconstitution dès 2027.",
+   "ary": "غادي نتابعو: جلسات بون فـ 2027 (آلية الانتقال العادل، برنامج العمل على التمويل)، COP32 فإثيوبيا (نونبر 2027)، أولى التسبيقات من صندوق الخسائر والأضرار (متوقعة من دجنبر 2026 حسب Carbon Brief) وإعادة تمويلو من 2027."
+  },
+  "angles": [
+   "COP31 : pourquoi le « pacte d'Antalya » a échoué, en 3 minutes",
+   "300 milliards, 1 300 milliards : qui paie quoi dans la finance climat ?",
+   "Afrique : 74 milliards reçus, 207 milliards nécessaires"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Landscape of Climate Finance in Africa 2026",
+    "publisher": "Climate Policy Initiative",
+    "url": "https://www.climatepolicyinitiative.org/wp-content/uploads/2026/11/Landscape-of-Climate-Finance-in-Africa-2026.pdf",
+    "date": "2026-11"
+   },
+   {
+    "title": "COP30 approves the Belém Package",
+    "publisher": "Présidence de la COP30",
+    "url": "https://cop30.br/en/news-about-cop30/cop30-approves-belem-package",
+    "date": "2025-11-22"
+   },
+   {
+    "title": "Adaptation Gap Report 2025 : Running on Empty",
+    "publisher": "PNUE (UNEP)",
+    "url": "https://www.unep.org/resources/adaptation-gap-report-2025",
+    "date": "2025-10-29"
+   },
+   {
+    "title": "COP31 : key outcomes agreed at the UN climate talks in Antalya",
+    "publisher": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+    "date": "2026-11"
+   },
+   {
+    "title": "Barbados Implementation Modalities",
+    "publisher": "Fund for responding to Loss and Damage (FRLD)",
+    "url": "https://www.frld.org/nodebim",
+    "date": "2026"
+   }
+  ],
+  "verify": "Les chiffres du fonds pertes et dommages (176 demandes, 119 pays, 2,8 Md$, enveloppe de 250 M$) viennent de recoupements de presse et d'analyses ; une autre source parle de 342 M$ : vérifier sur frld.org avant publication. Carbon Brief et le PNUE donnent des besoins d'adaptation légèrement différents (305 vs 310 Md$ par an) : citer la source. Le sort final de la décision de couverture de la COP31 et le texte exact des décisions sont à relire sur unfccc.int."
+ },
+ {
+  "id": "t16",
+  "group": "finance_verte",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Bailleurs de fonds au Maroc : Banque mondiale, BEI, BAD, AFD, KfW",
+   "ary": "الممولين فالمغرب: البنك الدولي، BEI، BAD، AFD، KfW"
+  },
+  "hook": {
+   "fr": "Qui finance la transition verte du Maroc ? En 2026, des centaines de millions de dollars et d'euros ont été approuvés ou signés.",
+   "ary": "شكون كيمول التحول الأخضر فالمغرب؟ فـ 2026 تصادق ولا تسجل مئات الملايين د الدولار والأورو."
+  },
+  "explainer": {
+   "fr": "Les bailleurs de fonds sont des banques publiques de développement qui prêtent à des conditions souvent plus douces que le marché. Ils financent surtout l'État, des établissements publics (ONEE, ONCF, ADM) et parfois des entreprises. Il faut distinguer trois étapes : approuvé par un conseil, signé, puis décaissé au fil des travaux.\n\nEn 2026, la Banque mondiale a approuvé 500 millions de dollars pour un prêt d'appui à l'emploi et à la croissance verte (10 avril), puis 400 millions pour un programme de finance climat et de gestion des risques (juin). La BAD a approuvé 487 millions de dollars en octobre pour des réformes incluant l'eau et le climat. En 2025, la BEI a signé 740 millions d'euros au Maroc, un record depuis 2012. L'AFD a approuvé 100 millions d'euros pour des ports verts en mai 2026.",
+   "ary": "الممولين هما بنوك عمومية ديال التنمية كتسلف بشروط غالبا أخف من السوق. كيمولو بالخصوص الدولة، المؤسسات العمومية (ONEE، ONCF، ADM) وأحيانا الشركات. خاص نفرقو بين تلات مراحل: تصادق عليه مجلس، تسجل، ومن بعد كيتصرف شوية بشوية مع الأشغال.\n\nفـ 2026، البنك الدولي صادق على 500 مليون دولار لقرض دعم الشغل والنمو الأخضر (10 أبريل)، ومن بعد 400 مليون لبرنامج تمويل المناخ وتدبير المخاطر (يونيو). BAD صادق على 487 مليون دولار فأكتوبر لإصلاحات فيها الما والمناخ. فـ 2025، BEI سجلات 740 مليون أورو فالمغرب، رقم قياسي من 2012. وAFD صادقات على 100 مليون أورو لموانئ خضرا فماي 2026."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Banque mondiale, 10 avril 2026 : 500 millions de dollars, premier d'une série de trois prêts d'appui « emploi et croissance verte », notamment pour lever les freins à l'investissement privé dans les énergies renouvelables et l'efficacité énergétique.",
+     "ary": "البنك الدولي، 10 أبريل 2026: 500 مليون دولار، الأول من سلسلة ديال تلات قروض دعم « الشغل والنمو الأخضر »، بالخصوص باش تتحيد العراقيل قدام الاستثمار الخاص فالطاقات المتجددة والنجاعة الطاقية."
+    },
+    "source": "https://www.worldbank.org/en/news/press-release/2026/04/10/world-bank-approves-500-million-to-power-morocco-s-jobs-and-green-growth-agenda",
+    "as_of": "2026-04"
+   },
+   {
+    "fact": {
+     "fr": "Banque mondiale, juin 2026 : programme Climat et finance du risque de 400 millions de dollars (assurance catastrophe, objectif de 1 milliard de dollars de financement de crise prépositionné, jusqu'à 400 millions de capitaux privés mobilisés en cinq ans).",
+     "ary": "البنك الدولي، يونيو 2026: برنامج المناخ وتمويل المخاطر بـ 400 مليون دولار (تأمين الكوارث، هدف 1 مليار دولار د التمويل المسبق للأزمات، وتعبئة حتى 400 مليون د الرساميل الخاصة فخمس سنوات)."
+    },
+    "source": "https://www.worldbank.org/en/news/press-release/2026/06/12/two-new-programs-to-advance-morocco-s-digital-transformation-and-climate-resilience",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "BEI : 740 millions d'euros signés au Maroc en 2025, le plus haut niveau annuel depuis 2012, dont 170 millions pour le réseau électrique de l'ONEE, 70 millions pour l'eau potable et 500 millions pour la reconstruction post-séisme.",
+     "ary": "BEI: 740 مليون أورو تسجلو فالمغرب فـ 2025، أعلى مستوى سنوي من 2012، منها 170 مليون لشبكة الكهرباء ديال ONEE، 70 مليون للما الصالح للشرب و500 مليون لإعادة البناء من بعد الزلزال."
+    },
+    "source": "https://www.eib.org/en/press/all/2026-062-maroc-bei-monde-signe-des-financements-records-en-2025-pour-soutenir-la-resilience-et-la-transition-durable",
+    "as_of": "2026-02"
+   },
+   {
+    "fact": {
+     "fr": "BEI et KfW, mai 2025 : 300 millions d'euros pour l'ONEE (170 de la BEI, 130 de la KfW) afin de moderniser environ 731 km de lignes et d'éviter environ 390 000 tonnes de CO₂e par an d'ici 2030.",
+     "ary": "BEI وKfW، ماي 2025: 300 مليون أورو لـ ONEE (170 من BEI، 130 من KfW) باش تتحدث حوالي 731 كلم د الخطوط وتتفادى تقريبا 390 000 طن CO₂e فالعام حتى 2030."
+    },
+    "source": "https://www.eib.org/en/press/all/2025-218-l-onee-leve-300-millions-d-euros-aupres-de-la-bei-la-kfw-et-l-ue-pour-financer-le-renforcement-de-son-reseau-electrique",
+    "as_of": "2025-05"
+   },
+   {
+    "fact": {
+     "fr": "BAD, 21 octobre 2026 : le conseil a approuvé 487 millions de dollars (environ 4,8 milliards de dirhams) pour la phase III du programme d'appui à la gouvernance économique et à la résilience climatique, incluant l'eau et l'énergie.",
+     "ary": "BAD، 21 أكتوبر 2026: المجلس صادق على 487 مليون دولار (حوالي 4,8 مليار درهم) للمرحلة التالتة ديال برنامج دعم الحكامة الاقتصادية والصمود المناخي، فيه الما والطاقة."
+    },
+    "source": "https://telquel.ma/instant-t/2026/10/22/48-milliards-de-dirhams-de-la-bad-pour-accelerer-les-reformes-economiques-du-maroc_2014344/",
+    "as_of": "2026-10"
+   }
+  ],
+  "morocco": {
+   "fr": "L'ONEE apparaît dans plusieurs financements récents (réseau, eau). L'AFD a aussi approuvé 100 millions d'euros pour des « ports verts et résilients » (décision du 21 mai 2026, signature rapportée le 3 novembre). Le programme de la Banque mondiale veut mobiliser jusqu'à 400 millions de dollars de capitaux privés pour des projets d'énergie, d'efficacité, de transport et d'eau.",
+   "ary": "ONEE كاينة فبزاف ديال التمويلات الأخيرة (الشبكة، الما). وAFD صادقات حتى هي على 100 مليون أورو لـ « موانئ خضرا وصامدة » (قرار 21 ماي 2026، والتوقيع تذكر فـ 3 نونبر). وبرنامج البنك الدولي باغي يعبئ حتى 400 مليون دولار د الرساميل الخاصة لمشاريع الطاقة، النجاعة، النقل والما."
+  },
+  "global": {
+   "fr": "Les banques multilatérales sont un canal majeur de la finance climat promise dans les COP, surtout sous forme de prêts, d'où le débat sur la dette : selon le PNUE, 59 % des flux d'adaptation sont de la dette.",
+   "ary": "البنوك متعددة الأطراف هي قناة كبيرة ديال تمويل المناخ لي كيتوعدو فالـ COP، خصوصا على شكل قروض، وهادشي علاش كاين نقاش على الدين: حسب PNUE، 59 % من تدفقات التكيف هي ديون."
+  },
+  "watch": {
+   "fr": "À suivre : la signature effective des financements approuvés (BAD, AFD) et leur décaissement, les deux prochains prêts de la série « emploi et croissance verte » de la Banque mondiale, et les nouveaux financements de la KfW, dont aucun montant 2026 n'a été confirmé dans les sources consultées.",
+   "ary": "غادي نتابعو: التوقيع الفعلي للتمويلات لي تصادق عليها (BAD، AFD) وصرفها، القرضين الجايين من سلسلة « الشغل والنمو الأخضر » ديال البنك الدولي، وتمويلات KfW الجديدة، لي ما لقينا فالمصادر حتى مبلغ مؤكد ديال 2026."
+  },
+  "angles": [
+   "Banque mondiale, BEI, BAD : combien le Maroc a-t-il obtenu en 2026 ?",
+   "Approuvé, signé, décaissé : les 3 étapes d'un prêt de bailleur",
+   "ONEE : comment l'Europe finance le réseau électrique marocain"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "World Bank approves $500 million to power Morocco's jobs and green growth agenda",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/04/10/world-bank-approves-500-million-to-power-morocco-s-jobs-and-green-growth-agenda",
+    "date": "2026-04-10"
+   },
+   {
+    "title": "Two new programs to advance Morocco's digital transformation and climate resilience",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/12/two-new-programs-to-advance-morocco-s-digital-transformation-and-climate-resilience",
+    "date": "2026-06-12"
+   },
+   {
+    "title": "Maroc : la BEI Monde signe des financements records en 2025",
+    "publisher": "BEI (EIB)",
+    "url": "https://www.eib.org/en/press/all/2026-062-maroc-bei-monde-signe-des-financements-records-en-2025-pour-soutenir-la-resilience-et-la-transition-durable",
+    "date": "2026-02-17"
+   },
+   {
+    "title": "L'ONEE lève 300 millions d'euros auprès de la BEI, de la KfW et de l'UE",
+    "publisher": "BEI (EIB)",
+    "url": "https://www.eib.org/en/press/all/2025-218-l-onee-leve-300-millions-d-euros-aupres-de-la-bei-la-kfw-et-l-ue-pour-financer-le-renforcement-de-son-reseau-electrique",
+    "date": "2025-05-23"
+   },
+   {
+    "title": "4,8 milliards de dirhams de la BAD pour accélérer les réformes économiques du Maroc",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/instant-t/2026/10/22/48-milliards-de-dirhams-de-la-bad-pour-accelerer-les-reformes-economiques-du-maroc_2014344/",
+    "date": "2026-10-22"
+   },
+   {
+    "title": "Autorisations et octrois : Maroc (ports verts et résilients)",
+    "publisher": "AFD",
+    "url": "https://www.afd.fr/sites/default/files/2026-05/autorisations-octrois-cma1365-01-maroc.pdf",
+    "date": "2026-05"
+   }
+  ],
+  "verify": "Pour chaque prêt, préciser s'il est approuvé, signé ou décaissé. BAD : un média parle d'une convention signée de 434,4 millions d'euros alors que l'approbation est de 487 millions de dollars (probablement des conversions ou des tranches) : vérifier sur afdb.org. AFD : 100 millions d'euros selon l'annonce, 117 millions dans les documents officiels (cofinancements) ; date de signature du 3 novembre 2026 reprise de la presse. Aucun financement KfW 2026 confirmé, et la BAD n'a pas pu être relue sur afdb.org."
+ },
+ {
+  "id": "t17",
+  "group": "finance_verte",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Assurance climat et sécheresse : protéger l'agriculteur marocain",
+   "ary": "التأمين المناخي والجفاف: كيفاش كيتحمى الفلاح المغربي"
+  },
+  "hook": {
+   "fr": "Quand la pluie manque, qui paie la perte de récolte ? Le Maroc a des assurances, mais leur portée reste à mesurer.",
+   "ary": "فاش الشتا كتغيب، شكون كيخلص خسارة المحصول؟ المغرب عندو تأمينات، ولاكن خاص نشوفو شحال كتغطي."
+  },
+  "explainer": {
+   "fr": "Le principal outil agricole est l'assurance multirisque climatique (MRC). Proposée par la MAMDA depuis 2011, elle couvre six aléas : sécheresse, excès d'eau, grêle, vent violent, gel et chaleur extrême. Elle suit une logique d'indice de zone : l'indemnisation se déclenche quand le rendement de la commune passe sous un seuil. L'agriculteur paie en moyenne 32 dirhams par hectare et par an, et la surface assurée est passée d'environ 68 000 hectares avant 2011 à 1,2 million fin 2023 (FNH, 2025).\n\nPour la campagne 2026-2027, l'objectif annoncé est d'environ 1 million d'hectares de céréales, légumineuses et oléagineux, plus près de 50 000 hectares d'arbres fruitiers. Pour les catastrophes (inondations, séisme), un autre outil existe : le Fonds de solidarité contre les événements catastrophiques (FSEC, loi 110-14), financé par un prélèvement de 1,5 % sur les contrats d'assurance et activé après une déclaration officielle de catastrophe.",
+   "ary": "الأداة الرئيسية فالفلاحة هي التأمين متعدد المخاطر المناخية (MRC). MAMDA كتقترحو من 2011، وكيغطي ست مخاطر: الجفاف، زيادة الما، البرد، الريح القوية، الصقيع والحرارة القصوى. خدام بمنطق مؤشر المنطقة: التعويض كيتفعل فاش المردودية ديال الجماعة كتنزل تحت عتبة. الفلاح كيخلص فالمتوسط 32 درهم للهكتار فالعام، والمساحة المؤمنة ولات من حوالي 68 000 هكتار قبل 2011 لـ 1,2 مليون هكتار آخر 2023 (FNH، 2025).\n\nللموسم الفلاحي 2026-2027، الهدف المعلن هو حوالي مليون هكتار ديال الحبوب، القطاني والزراعات الزيتية، وقريب من 50 000 هكتار ديال الأشجار المثمرة. وللكوارث (الفيضانات، الزلزال) كاينة أداة أخرى: Fonds de solidarité contre les événements catastrophiques (FSEC، قانون 110-14)، لي كيتمول بنسبة 1,5 % على عقود التأمين وكيتفعل من بعد تصريح رسمي بالكارثة."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "La MAMDA propose depuis 2011 une assurance multirisque climatique couvrant six aléas ; la surface assurée est passée d'environ 68 000 hectares avant 2011 à 1,2 million fin 2023, avec 4,5 milliards de dirhams d'indemnités versées en onze ans.",
+     "ary": "MAMDA كتقترح من 2011 تأمين متعدد المخاطر المناخية كيغطي ست مخاطر؛ المساحة المؤمنة ولات من حوالي 68 000 هكتار قبل 2011 لـ 1,2 مليون هكتار آخر 2023، مع 4,5 مليار درهم د التعويضات فـ 11 عام."
+    },
+    "source": "https://fnh.ma/article/actualite-economique/assurance-agricole-mamda",
+    "as_of": "2023-12"
+   },
+   {
+    "fact": {
+     "fr": "Prime moyenne payée par l'agriculteur : 32 dirhams par hectare et par an, pour une indemnité moyenne de 420 dirhams par hectare ; déclenchement quand le rendement communal passe sous un seuil.",
+     "ary": "التمن المتوسط لي كيخلص الفلاح: 32 درهم للهكتار فالعام، مقابل تعويض متوسط 420 درهم للهكتار؛ كيتفعل فاش المردودية الجماعية كتنزل تحت عتبة."
+    },
+    "source": "https://fnh.ma/article/actualite-economique/assurance-agricole-mamda",
+    "as_of": "2025-05"
+   },
+   {
+    "fact": {
+     "fr": "Campagne 2026-2027 (lancée le 7 novembre 2026) : objectif d'environ 1 million d'hectares assurés en multirisque climatique (céréales, légumineuses, oléagineux) et près de 50 000 hectares d'arbres fruitiers.",
+     "ary": "الموسم 2026-2027 (تطلق فـ 7 نونبر 2026): هدف حوالي مليون هكتار مؤمنة بالتأمين متعدد المخاطر (حبوب، قطاني، زراعات زيتية) وقريب من 50 000 هكتار ديال الأشجار المثمرة."
+    },
+    "source": "https://www.challenge.ma/tout-savoir-sur-le-dispositif-relatif-a-la-campagne-agricole-2026-2027-326494/",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Le FSEC, créé par la loi 110-14, est financé par un prélèvement de 1,5 % sur les contrats d'assurance ; il n'intervient qu'après déclaration de catastrophe par le chef du gouvernement, surtout pour les personnes non assurées.",
+     "ary": "FSEC، لي تأسس بقانون 110-14، كيتمول بنسبة 1,5 % على عقود التأمين؛ ما كيتدخل غير من بعد ما رئيس الحكومة يصرح بالكارثة، خصوصا للناس غير المؤمنين."
+    },
+    "source": "https://ecoactu.ma/?p=243832",
+    "as_of": "2026-04"
+   },
+   {
+    "fact": {
+     "fr": "Après les inondations de février 2026, Larache, Sidi Kacem, Sidi Slimane et Kénitra ont été déclarées zones sinistrées, ouvrant la voie à la mobilisation du FSEC.",
+     "ary": "من بعد فيضانات فبراير 2026، العرائش، سيدي قاسم، سيدي سليمان والقنيطرة تصرحو مناطق منكوبة، وهادشي كيفتح الباب لتفعيل FSEC."
+    },
+    "source": "https://telquel.ma/2026/02/12/zones-sinistrees-ce-quil-faut-savoir-sur-le-fonds-de-solidarite-contre-les-evenements-catastrophiques_1975109",
+    "as_of": "2026-02"
+   }
+  ],
+  "morocco": {
+   "fr": "La Banque mondiale a approuvé en juin 2026 un programme de 400 millions de dollars qui développe des instruments d'assurance contre les catastrophes et vise 1 milliard de dollars de financement de crise prépositionné. Les premiers résultats concrets pour les agriculteurs restent à observer.",
+   "ary": "البنك الدولي صادق فيونيو 2026 على برنامج ديال 400 مليون دولار كيطور أدوات تأمين ضد الكوارث وكيستهدف 1 مليار دولار د التمويل المسبق للأزمات. النتائج الملموسة الأولى للفلاحين باقي خاصها تبان."
+  },
+  "global": {
+   "fr": "Une assurance indicielle ou paramétrique paie selon un indice (pluie, rendement de zone) et non selon l'expertise de chaque champ : elle est plus rapide et moins chère à gérer, mais comporte un « risque de base » : l'indice peut payer ou non sans refléter la perte réelle de chaque agriculteur.",
+   "ary": "التأمين المؤشراتي ولا paramétrique كيخلص على حساب مؤشر (الشتا، مردودية المنطقة) وماشي على حساب خبرة كل حقل: أسرع وأرخص فالتدبير، ولاكن فيه « risque de base »: المؤشر ممكن يخلص ولا ما يخلصش بلا ما يعكس الخسارة الحقيقية ديال كل فلاح."
+  },
+  "watch": {
+   "fr": "À suivre : le nombre réel d'hectares assurés en 2026-2027, l'arrivée éventuelle de produits indiciels purs (pluie, satellite), l'usage du FSEC lors des prochains sinistres et la mise en œuvre du programme climat-risque de la Banque mondiale.",
+   "ary": "غادي نتابعو: عدد الهكتارات لي تأمنو فعلا فـ 2026-2027، واش غادي يوصلو منتوجات مؤشراتية صافية (الشتا، الأقمار الاصطناعية)، استعمال FSEC فالكوارث الجاية وتطبيق برنامج المناخ والمخاطر ديال البنك الدولي."
+  },
+  "angles": [
+   "MAMDA : combien coûte vraiment l'assurance contre la sécheresse pour un agriculteur ?",
+   "FSEC : à quoi sert le fonds de solidarité quand une catastrophe est déclarée ?",
+   "Assurance indicielle : comment payer un agriculteur sans expertise sur place"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Assurance agricole : la MAMDA au cœur de la résilience agricole du Maroc",
+    "publisher": "Finances News Hebdo",
+    "url": "https://fnh.ma/article/actualite-economique/assurance-agricole-mamda",
+    "date": "2025-05-01"
+   },
+   {
+    "title": "Tout savoir sur le dispositif relatif à la campagne agricole 2026-2027",
+    "publisher": "Challenge.ma",
+    "url": "https://www.challenge.ma/tout-savoir-sur-le-dispositif-relatif-a-la-campagne-agricole-2026-2027-326494/",
+    "date": "2026-11-10"
+   },
+   {
+    "title": "FSEC : dispositif clé de solidarité et de gestion des catastrophes",
+    "publisher": "Ecoactu.ma",
+    "url": "https://ecoactu.ma/?p=243832",
+    "date": "2026-04-27"
+   },
+   {
+    "title": "Zones sinistrées : ce qu'il faut savoir sur le FSEC",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/2026/02/12/zones-sinistrees-ce-quil-faut-savoir-sur-le-fonds-de-solidarite-contre-les-evenements-catastrophiques_1975109",
+    "date": "2026-02-12"
+   },
+   {
+    "title": "Two new programs to advance Morocco's digital transformation and climate resilience",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/06/12/two-new-programs-to-advance-morocco-s-digital-transformation-and-climate-resilience",
+    "date": "2026-06-12"
+   }
+  ],
+  "verify": "Aucun produit d'assurance paramétrique pure (pluie ou satellite) confirmé au Maroc dans les sources consultées : le dispositif MAMDA fonctionne sur le rendement communal. Les surfaces réellement assurées en 2025-2026 sont contradictoires selon les sources (environ 550 000 ha contre l'objectif de 1 million) : citer l'objectif comme objectif. Les chiffres MAMDA (68 000 ha, 1,2 M ha, 4,5 Md MAD, 32 DH/ha) datent de fin 2023 : demander une mise à jour. Taux de subvention de l'État non confirmé. Taux de 1,5 % du FSEC : une autre source parlait d'une hausse de 1 % à 1,5 %, à confirmer."
+ },
+ {
+  "id": "t18",
+  "group": "finance_verte",
+  "scope": [
+   "global",
+   "maroc"
+  ],
+  "title": {
+   "fr": "ESG et investissement durable : sens, performance, greenwashing et règles",
+   "ary": "ESG والاستثمار المستدام: المعنى، الأداء، greenwashing والقوانين"
+  },
+  "hook": {
+   "fr": "L'ESG vend-il encore ? En Europe les règles sont allégées, alors que les fonds durables pèsent près de 3 800 milliards de dollars.",
+   "ary": "واش ESG باقي كيجيب الكليان؟ فأوروبا القوانين تخففو، والصناديق المستدامة باقا كتوزن تقريبا 3800 مليار دولار."
+  },
+  "explainer": {
+   "fr": "ESG veut dire Environnement, Social, Gouvernance : trois familles de critères pour juger une entreprise au-delà de ses profits (émissions, conditions de travail, qualité de la gestion). L'investissement durable cherche à les intégrer ou à financer des activités utiles.\n\nSur la performance, la recherche est nuancée : une synthèse de 2015 portant sur plus de 2 000 études trouve qu'environ 90 % ne montrent pas de lien négatif avec la performance financière, ce qui ne prouve pas qu'un fonds ESG fera mieux demain. Le greenwashing, se dire vert sans l'être, est déjà sanctionné par des régulateurs.\n\nCôté règles, la directive 2026/470 limite la CSRD aux entreprises de plus de 1 000 salariés et 450 millions d'euros de chiffre d'affaires, et reporte le devoir de vigilance (CSDDD) au 26 juillet 2029. Le règlement SFDR 2.0, en accord provisoire depuis le 19 novembre 2026, créerait trois catégories de fonds avec un seuil de 70 %.",
+   "ary": "ESG معناها Environnement، Social، Gouvernance: تلات مجموعات ديال المعايير باش نحكمو على شركة من غير الأرباح ديالها (الانبعاثات، ظروف الخدمة، جودة التسيير). الاستثمار المستدام كيحاول يدمجهم ولا يمول أنشطة نافعة.\n\nفالأداء، البحث فيه تفاصيل: دراسة تجميعية ديال 2015 على أكثر من 2000 دراسة لقات بلي حوالي 90 % منها ما كتبينش علاقة سلبية مع الأداء المالي، وهادشي ما كيعنيش بلي صندوق ESG غادي يربح أكثر غدا. greenwashing، يعني تقول راك أخضر وانت ماشي، تعاقب عليه من طرف مراقبين.\n\nفالقوانين، directive 2026/470 حصرات CSRD فالشركات لي فيها أكثر من 1000 موظف و450 مليون أورو د رقم المعاملات، وأجلات devoir de vigilance (CSDDD) حتى 26 يوليوز 2029. وSFDR 2.0، لي وقع حولو اتفاق مؤقت فـ 19 نونبر 2026، غادي يخلق تلات فئات ديال الصناديق بعتبة 70 %."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "La directive (UE) 2026/470 du 24 février 2026 (Journal officiel du 26 février) restreint la CSRD aux entreprises de plus de 1 000 salariés en moyenne et de plus de 450 millions d'euros de chiffre d'affaires net.",
+     "ary": "directive (UE) 2026/470 ديال 24 فبراير 2026 (الجريدة الرسمية 26 فبراير) حصرات CSRD فالشركات لي فيها أكثر من 1000 موظف فالمتوسط وأكثر من 450 مليون أورو د رقم المعاملات الصافي."
+    },
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470",
+    "as_of": "2026-02"
+   },
+   {
+    "fact": {
+     "fr": "La même directive reporte l'application de la directive sur le devoir de vigilance (UE) 2024/1760 au 26 juillet 2029 pour toutes les entreprises.",
+     "ary": "نفس directive أجلات تطبيق directive ديال devoir de vigilance (UE) 2024/1760 حتى 26 يوليوز 2029 لجميع الشركات."
+    },
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470",
+    "as_of": "2026-02"
+   },
+   {
+    "fact": {
+     "fr": "SFDR 2.0 : accord provisoire du 19 novembre 2026 sur trois catégories de produits (durable, transition, bases ESG) avec au moins 70 % d'investissements alignés ; application attendue vers 2029 après adoption formelle.",
+     "ary": "SFDR 2.0: اتفاق مؤقت فـ 19 نونبر 2026 على تلات فئات ديال المنتوجات (مستدام، انتقال، أساسيات ESG) بـ 70 % على الأقل د الاستثمارات الموافقة؛ التطبيق متوقع حوالي 2029 من بعد المصادقة الرسمية."
+    },
+    "source": "https://www.globalfinregblog.com/2026/12/sfdr-2-0-provisional-agreement-reached-on-sfdr-revisions/",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Morningstar : les fonds durables ont collecté 6,5 milliards de dollars au 3e trimestre 2026, mais -2,8 milliards aux États-Unis ; actifs mondiaux de 3 800 milliards de dollars (-2,1 %), dont 84 % en Europe.",
+     "ary": "Morningstar: الصناديق المستدامة جمعات 6,5 مليار دولار فالثلث التالت د 2026، ولاكن -2,8 مليار فالولايات المتحدة؛ الأصول العالمية 3800 مليار دولار (-2,1 %)، منها 84 % فأوروبا."
+    },
+    "source": "https://www.esgtoday.com/?p=26839",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Une méta-étude de 2015 sur environ 2 200 études conclut qu'environ 90 % ne trouvent pas de relation négative entre ESG et performance financière de l'entreprise (comptage d'études, pas mesure de taille d'effet).",
+     "ary": "دراسة تجميعية ديال 2015 على حوالي 2200 دراسة خلصات بلي حوالي 90 % منها ما لقاتش علاقة سلبية بين ESG والأداء المالي ديال الشركة (حساب دراسات، ماشي قياس ديال حجم الأثر)."
+    },
+    "source": "https://papers.ssrn.com/abstract=2699610",
+    "as_of": "2015"
+   }
+  ],
+  "morocco": {
+   "fr": "Au Maroc, les émetteurs faisant appel public à l'épargne publient des informations ESG (circulaire AMMC 03/19, selon SNRT et LexAfrica). Les exportateurs peuvent être sollicités par leurs clients européens : la réforme de 2026 a prévu un plafond aux demandes d'information adressées aux petits fournisseurs.",
+   "ary": "فالمغرب، الشركات لي كتدير appel public à l'épargne كتنشر معلومات ESG (دورية AMMC 03/19، حسب SNRT وLexAfrica). المصدرين ممكن يطلبو منهم الكليان الأوروبيين معلومات: إصلاح 2026 دار سقف للطلبات ديال المعلومات الموجهة للموردين الصغار."
+  },
+  "global": {
+   "fr": "Les sanctions existent : DWS a été condamnée en Allemagne à 25 millions d'euros pour greenwashing, et l'ASIC australien a obtenu en 2026 une pénalité de 7,3 millions de dollars australiens contre Fiducian pour un fonds ESG. Aux États-Unis, les fonds durables ont perdu 2,8 milliards de dollars au 3e trimestre 2026.",
+   "ary": "العقوبات كاينة: DWS تحكم عليها فألمانيا بـ 25 مليون أورو على greenwashing، وASIC الأسترالية حصلات فـ 2026 على عقوبة 7,3 مليون دولار أسترالي ضد Fiducian على صندوق ESG. وفالولايات المتحدة، الصناديق المستدامة خسرات 2,8 مليار دولار فالثلث التالت د 2026."
+  },
+  "watch": {
+   "fr": "À suivre : l'adoption formelle de SFDR 2.0 et sa date d'application, la transposition de la directive CSRD d'ici mars 2027, les normes ESRS simplifiées et les flux des fonds ESG, notamment aux États-Unis.",
+   "ary": "غادي نتابعو: المصادقة الرسمية على SFDR 2.0 وتاريخ تطبيقو، ترجمة directive CSRD للقوانين الوطنية قبل مارس 2027، معايير ESRS المبسطة وحركة أموال صناديق ESG، خصوصا فالولايات المتحدة."
+  },
+  "angles": [
+   "ESG en 60 secondes : E, S, G, c'est quoi ?",
+   "Greenwashing : 4 signaux d'alerte avant d'acheter un fonds « vert »",
+   "L'Europe recule-t-elle sur la durabilité ? Ce qui a vraiment changé en 2026"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Directive (UE) 2026/470 (Omnibus I)",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L0470",
+    "date": "2026-02-26"
+   },
+   {
+    "title": "EU adopts major reforms to streamline CSRD sustainability reporting",
+    "publisher": "EY",
+    "url": "https://www.ey.com/en_gl/technical/csrd-technical-resources/eu-adopts-major-reforms-to-streamline-csrd-sustainability-report",
+    "date": "2026-03"
+   },
+   {
+    "title": "SFDR 2.0: provisional agreement reached on SFDR revisions",
+    "publisher": "Global Financial Regulation blog",
+    "url": "https://www.globalfinregblog.com/2026/12/sfdr-2-0-provisional-agreement-reached-on-sfdr-revisions/",
+    "date": "2026-12"
+   },
+   {
+    "title": "Global sustainable fund flows Q3 2026 (Morningstar)",
+    "publisher": "ESG Today",
+    "url": "https://www.esgtoday.com/?p=26839",
+    "date": "2026-11-11"
+   },
+   {
+    "title": "ESG and Financial Performance: Aggregated Evidence from More than 2000 Empirical Studies",
+    "publisher": "Journal of Sustainable Finance & Investment / SSRN",
+    "url": "https://papers.ssrn.com/abstract=2699610",
+    "date": "2015"
+   },
+   {
+    "title": "Court orders Fiducian to pay $7.3 million penalty over operation of ESG fund",
+    "publisher": "ASIC",
+    "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-191mr-court-orders-fiducian-investment-management-services-to-pay-73-million-penalty-over-operation-of-esg-fund",
+    "date": "2026"
+   },
+   {
+    "title": "Greenwashing fine on asset manager DWS: a warning for the entire financial sector",
+    "publisher": "Clean Energy Wire",
+    "url": "https://www.cleanenergywire.org/news/greenwashing-fine-asset-manager-dws-warning-entire-financial-sector-opinion",
+    "date": "2025"
+   }
+  ],
+  "verify": "Le texte SFDR 2.0 est un accord provisoire non encore publié au Journal officiel : vérifier l'adoption formelle et le taux d'alignement taxonomie. Les montants des sanctions (DWS 25 M€ ; Fiducian 7,3 M$ australiens) viennent de la presse et du régulateur australien : relire les communiqués avant citation. La circulaire AMMC 03/19 est citée via la presse : vérifier le texte et son périmètre. Morningstar révise ses chiffres chaque trimestre. Les dates d'entrée en vigueur et de transposition de la directive 2026/470 sont à confirmer sur EUR-Lex."
+ },
+ {
+  "id": "t19",
+  "group": "finance_verte",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Financer l'eau au Maroc : plan national, dessalement et milliards de dirhams",
+   "ary": "تمويل الما فالمغرب: المخطط الوطني، التحلية وملايير الدراهم"
+  },
+  "hook": {
+   "fr": "143 milliards de dirhams pour l'eau potable et l'irrigation : qui paie, et le dessalement est-il la solution ?",
+   "ary": "143 مليار درهم للما الصالح للشرب والسقي: شكون كيخلص، وواش التحلية هي الحل؟"
+  },
+  "explainer": {
+   "fr": "Le programme national d'approvisionnement en eau potable et d'irrigation 2020-2027 pèse 143 milliards de dirhams. Il combine barrages, interconnexions entre bassins, économies d'eau et dessalement. L'argent vient d'abord de l'État et des établissements publics, complété par des prêts de bailleurs internationaux, des investissements d'entreprises publiques et des partenariats public-privé (PPP).\n\nLe dessalement monte vite : de 45 millions de m³ par an en 2021 à près de 410 millions en 2026, sur 17 stations ; l'objectif 2030 se situe entre 1,5 et 1,7 milliard de m³ selon les sources. La station de Casablanca, en PPP avec Acciona Agua et Green of Africa, représente environ 6,5 milliards de dirhams et vise 300 millions de m³ par an à terme. D'autres enveloppes existent : 22,4 milliards de dirhams pour l'eau dans le plan ONEE 2025-2030, et 56 milliards pour l'assainissement 2025-2034.",
+   "ary": "البرنامج الوطني للتزود بالما الصالح للشرب والسقي 2020-2027 ديالو 143 مليار درهم. فيه السدود، الربط بين الأحواض، تقليص الضياع د الما والتحلية. الفلوس كتجي أولا من الدولة والمؤسسات العمومية، وكيكملو قروض من ممولين دوليين، استثمارات ديال شركات عمومية وشراكات بين العام والخاص (PPP).\n\nالتحلية كتطلع بسرعة: من 45 مليون م³ فالعام فـ 2021 لقريب من 410 مليون فـ 2026، على 17 محطة؛ والهدف د 2030 بين 1,5 و1,7 مليار م³ حسب المصادر. محطة الدار البيضاء، بـ PPP مع Acciona Agua وGreen of Africa، كتمثل تقريبا 6,5 مليار درهم وهدفها 300 مليون م³ فالعام فالنهاية. وكاينين غلافات أخرى: 22,4 مليار درهم للما فمخطط ONEE 2025-2030، و56 مليار للتطهير 2025-2034."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le programme national d'approvisionnement en eau potable et d'irrigation 2020-2027 est doté de 143 milliards de dirhams, financés par un mélange de fonds publics, de prêts internationaux, de PPP et d'investissements d'entreprises publiques.",
+     "ary": "البرنامج الوطني للتزود بالما الصالح للشرب والسقي 2020-2027 مرصود ليه 143 مليار درهم، ممولة بمزيج ديال أموال عمومية، قروض دولية، PPP واستثمارات ديال شركات عمومية."
+    },
+    "source": "https://www.infomagazine.ma/maroc/le-maroc-change-de-modele-pour-financer-sa-securite-hydrique-17652-2026/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Le plan d'équipement de l'ONEE 2025-2030 atteint 72,3 milliards de dirhams, dont 22,4 pour l'eau ; le programme d'assainissement 2025-2034 représente 56 milliards de dirhams.",
+     "ary": "مخطط تجهيز ONEE 2025-2030 كيوصل لـ 72,3 مليار درهم، منها 22,4 للما؛ وبرنامج التطهير 2025-2034 كيمثل 56 مليار درهم."
+    },
+    "source": "https://www.infomagazine.ma/maroc/le-maroc-change-de-modele-pour-financer-sa-securite-hydrique-17652-2026/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "La capacité nationale de dessalement est passée d'environ 45 millions de m³ par an à près de 410 millions en 2026, répartis sur 17 stations (l'ONEE avance environ 423 millions).",
+     "ary": "القدرة الوطنية ديال التحلية ولات من حوالي 45 مليون م³ فالعام لقريب من 410 مليون فـ 2026، موزعة على 17 محطة (ONEE كتقول حوالي 423 مليون)."
+    },
+    "source": "https://fr.le360.ma/economie/dessalement-le-maroc-change-dechelle-dans-un-marche-mondial-en-recomposition_ZWZJEPBTMJBEBGJUBKOESTXO7M/",
+    "as_of": "2026"
+   },
+   {
+    "fact": {
+     "fr": "Le financement de la station de dessalement de Casablanca a été clos à 6,5 milliards de dirhams (mai 2025) ; première phase d'environ 200 millions de m³ par an, mise en service annoncée entre fin 2026 et février 2027 selon les sources.",
+     "ary": "تمويل محطة تحلية الدار البيضاء تسد فـ 6,5 مليار درهم (ماي 2025)؛ مرحلة أولى حوالي 200 مليون م³ فالعام، والتشغيل معلن بين نهاية 2026 وفبراير 2027 حسب المصادر."
+    },
+    "source": "https://telquel.ma/instant-t/2025/05/07/dessalement-le-financement-de-la-future-station-de-casablanca-cloture-a-65-milliards-de-dh_1931333/",
+    "as_of": "2025-05"
+   },
+   {
+    "fact": {
+     "fr": "Exemples de financements internationaux : Banque mondiale 350 millions de dollars (2023), BEI 70 millions d'euros pour l'ONEE (2025), BAD 104,7 millions d'euros (décembre 2024) ; ces montants couvrent des programmes différents et ne s'additionnent pas.",
+     "ary": "أمثلة د التمويلات الدولية: البنك الدولي 350 مليون دولار (2023)، BEI 70 مليون أورو لـ ONEE (2025)، BAD 104,7 مليون أورو (دجنبر 2024)؛ هاد المبالغ لبرامج مختلفة وما كيتجمعوش."
+    },
+    "source": "https://www.infomagazine.ma/maroc/le-maroc-change-de-modele-pour-financer-sa-securite-hydrique-17652-2026/",
+    "as_of": "2025-12"
+   }
+  ],
+  "morocco": {
+   "fr": "La station de Casablanca doit fournir de l'eau potable et de l'eau d'irrigation, et fonctionner aux énergies renouvelables. Le Le360 décrit le dessalement comme un pilier stratégique mais coûteux pour l'irrigation : le coût de l'énergie et de l'eau produite reste le point clé.",
+   "ary": "محطة الدار البيضاء خاصها تعطي الما الصالح للشرب وما السقي، وتخدم بالطاقات المتجددة. Le360 كيوصف التحلية بأنها ركيزة استراتيجية ولاكن غالية للسقي: تكلفة الطاقة وتمن الما لي كيتنتج هما النقطة الأساسية."
+  },
+  "global": {
+   "fr": "Le dessalement progresse dans de nombreux pays arides, mais il consomme beaucoup d'énergie : l'alimenter en renouvelables est un levier pour contenir son coût et ses émissions. Les bailleurs (Banque mondiale, BEI, BAD) financent aussi l'efficacité de l'eau, pas seulement de nouvelles sources.",
+   "ary": "التحلية كتزيد فبزاف ديال البلدان الناشفة، ولاكن كتستهلك طاقة بزاف: تغذيتها بالطاقات المتجددة هي وسيلة باش يقل التمن والانبعاثات. والممولين (البنك الدولي، BEI، BAD) كيمولو حتى نجاعة استعمال الما، ماشي غير مصادر جديدة."
+  },
+  "watch": {
+   "fr": "À suivre : la mise en service de la station de Casablanca (entre fin 2026 et février 2027 selon les sources), l'avancement des barrages et des interconnexions, la suite du programme après 2027, les nouvelles stations de dessalement et la tarification de l'eau.",
+   "ary": "غادي نتابعو: تشغيل محطة الدار البيضاء (بين نهاية 2026 وفبراير 2027 حسب المصادر)، تقدم السدود والربط بين الأحواض، شنو غادي يجي من بعد برنامج 2027، محطات التحلية الجديدة وتسعيرة الما."
+  },
+  "angles": [
+   "143 milliards pour l'eau : où va l'argent ?",
+   "Dessalement : pourquoi le Maroc multiplie les stations (et ce que ça coûte)",
+   "Casablanca : une usine de dessalement en PPP, mode d'emploi"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Le Maroc change de modèle pour financer sa sécurité hydrique",
+    "publisher": "InfoMagazine",
+    "url": "https://www.infomagazine.ma/maroc/le-maroc-change-de-modele-pour-financer-sa-securite-hydrique-17652-2026/",
+    "date": "2026-09-28"
+   },
+   {
+    "title": "Dessalement : le Maroc change d'échelle dans un marché mondial en recomposition",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/dessalement-le-maroc-change-dechelle-dans-un-marche-mondial-en-recomposition_ZWZJEPBTMJBEBGJUBKOESTXO7M/",
+    "date": "2026"
+   },
+   {
+    "title": "Dessalement : le financement de la future station de Casablanca clôturé à 6,5 milliards de DH",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/instant-t/2025/05/07/dessalement-le-financement-de-la-future-station-de-casablanca-cloture-a-65-milliards-de-dh_1931333/",
+    "date": "2025-05-07"
+   },
+   {
+    "title": "Station de dessalement de Casablanca : financement bouclé, livraison fin 2026",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/business/station-de-dessalement-de-casablanca-financement-boucle-livraison-fin-2026.html",
+    "date": "2025"
+   },
+   {
+    "title": "Maroc : la BEI Monde signe des financements records en 2025",
+    "publisher": "BEI (EIB)",
+    "url": "https://www.eib.org/en/press/all/2026-062-maroc-bei-monde-signe-des-financements-records-en-2025-pour-soutenir-la-resilience-et-la-transition-durable",
+    "date": "2026-02-17"
+   }
+  ],
+  "verify": "Capacité de dessalement : 410 millions de m³ (Le360) contre 423 (ONEE) et objectif 2030 de 1,5 à 1,7 milliard de m³ selon les sources : citer la source. Date de mise en service de Casablanca (fin 2026 ou février 2027) à reconfirmer auprès du ministère de l'Équipement et de l'Eau. Les montants de bailleurs ne s'additionnent pas. Aucun chiffre officiel de répartition public/privé trouvé. Les 143 milliards ont été relevés depuis un budget initial plus bas : vérifier l'historique officiel."
+ },
+ {
+  "id": "t20",
+  "group": "finance_verte",
+  "scope": [
+   "global",
+   "maroc"
+  ],
+  "title": {
+   "fr": "Crédits carbone volontaires : promesses, scandales, qualité et Maroc",
+   "ary": "crédits carbone الطوعية: الوعود، الفضائح، الجودة والمغرب"
+  },
+  "hook": {
+   "fr": "Une tonne de CO₂ « évitée » s'est vendue en moyenne environ 5,7 dollars début 2026 : mais ces tonnes existent-elles vraiment ?",
+   "ary": "طن د CO₂ « متفادى » تباع فالمتوسط بحوالي 5,7 دولار بدية 2026: ولاكن واش هاد الأطنان كاينين بصح؟"
+  },
+  "explainer": {
+   "fr": "Un crédit carbone représente une tonne de CO₂ évitée ou retirée de l'atmosphère par un projet (forêt, cuisson propre, énergie). Dans le marché volontaire, des entreprises en achètent pour compenser une partie de leur empreinte. La promesse : financer des projets qui n'auraient pas existé sans cet argent. Le risque : crédits gonflés, doubles comptages, bénéfices non durables.\n\nCas emblématique : le projet forestier Kariba REDD+ au Zimbabwe. En septembre 2025, Verra a établi que 15,2 millions de crédits sur 26,8 millions émis étaient en excès, la déforestation réelle ayant été surestimée.\n\nPour restaurer la confiance, le label CCP (Core Carbon Principles) de l'ICVCM, fondé sur dix principes, identifie les crédits de meilleure qualité : environ 18 % des émissions au 1er trimestre 2026 selon Sylvera. Au même trimestre, 51 millions de crédits ont été retirés pour 290 millions de dollars.",
+   "ary": "crédit carbone كيمثل طن د CO₂ متفادى ولا تمتص من الجو من طرف مشروع (غابة، طبخ نقي، طاقة). فالسوق الطوعي، شركات كتشريهم باش تعوض جزء من البصمة ديالها. الوعد: تمول مشاريع ما كانتش غادي تكون بلا هاد الفلوس. الخطر: crédits منفوخين، حساب مرتين، وفوايد ما كتدومش.\n\nالحالة المعروفة: مشروع الغابة Kariba REDD+ فزيمبابوي. فشتنبر 2025، Verra حددات بلي 15,2 مليون crédit من أصل 26,8 مليون تصدرو كانو زايدين، حيت إزالة الغابات الحقيقية تقدرات بأكثر من الواقع.\n\nباش ترجع الثقة، label CCP (Core Carbon Principles) ديال ICVCM، المبني على عشر مبادئ، كيحدد crédits ديال جودة أحسن: حوالي 18 % من الإصدارات فالثلث الأول د 2026 حسب Sylvera. فنفس الثلث، تقاعدو 51 مليون crédit بقيمة 290 مليون دولار."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Au 1er trimestre 2026, 51 millions de crédits ont été retirés pour 290 millions de dollars (contre 55,3 millions et 309 millions un an plus tôt) ; le prix moyen était d'environ 5,69 dollars.",
+     "ary": "فالثلث الأول د 2026، تقاعدو 51 مليون crédit بقيمة 290 مليون دولار (مقابل 55,3 مليون و309 مليون عام قبل)؛ التمن المتوسط كان حوالي 5,69 دولار."
+    },
+    "source": "https://www.sylvera.com/blog/q1-2026-carbon-data-snapshot",
+    "as_of": "2026-03"
+   },
+   {
+    "fact": {
+     "fr": "Les émissions de crédits ont augmenté de 8 % entre 2024 et 2025 ; les prix moyens ont légèrement baissé en 2025, sauf pour les crédits éligibles à CORSIA et certains projets forestiers bien notés.",
+     "ary": "إصدارات crédits زادت بـ 8 % بين 2024 و2025؛ الأثمنة المتوسطة نقصات شوية فـ 2025، ماعدا crédits المؤهلة لـ CORSIA وبعض مشاريع الغابات لي عندها تنقيط مزيان."
+    },
+    "source": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions",
+    "as_of": "2025"
+   },
+   {
+    "fact": {
+     "fr": "La part des crédits portant le label CCP est passée de moins de 3 % des émissions en 2023 à 18 % au 1er trimestre 2026.",
+     "ary": "حصة crédits لي عندهم label CCP تزادت من أقل من 3 % من الإصدارات فـ 2023 لـ 18 % فالثلث الأول د 2026."
+    },
+    "source": "https://www.sylvera.com/blog/q1-2026-carbon-data-snapshot",
+    "as_of": "2026-03"
+   },
+   {
+    "fact": {
+     "fr": "Kariba REDD+ (Zimbabwe) : Verra a conclu en septembre 2025 que 15 220 520 des 26 822 953 crédits émis étaient en excès, car la déforestation réelle de la zone de référence était bien plus faible que prévu.",
+     "ary": "Kariba REDD+ (زيمبابوي): Verra خلصات فشتنبر 2025 بلي 15 220 520 من 26 822 953 crédit لي تصدرو كانو زايدين، حيت إزالة الغابات الحقيقية فمنطقة المرجع كانت أقل بزاف من المتوقع."
+    },
+    "source": "https://verra.org/verra-acts-on-kariba-project-cancels-excess-credits-advances-independent-review/",
+    "as_of": "2025-09"
+   },
+   {
+    "fact": {
+     "fr": "L'avant-projet de loi 62.25 prévoit un marché volontaire encadré, un registre national et la possibilité pour l'État de fixer les volumes transférables à l'étranger et d'en réserver une partie à ses engagements (article 29).",
+     "ary": "avant-projet de loi 62.25 كيتوقع سوق طوعي منظم، سجل وطني وإمكانية للدولة تحدد الكميات لي ممكن تتحول للخارج وتحبس جزء منها لالتزاماتها (المادة 29)."
+    },
+    "source": "https://leseco.ma/business/marche-du-carbone-le-maroc-fixe-les-regles-du-jeu.html",
+    "as_of": "2026-10"
+   }
+  ],
+  "morocco": {
+   "fr": "Opportunité : financer solaire, éolien et efficacité énergétique grâce à des crédits vendus à l'étranger, comme l'accord avec la Norvège (jusqu'à 8,78 millions de tonnes sur 2027-2036, hors marché volontaire, article 6.2). Risques : coût de vérification pour les PME, crédits mal notés, et confusion avec le MACF, que les crédits ne permettent pas d'éviter.",
+   "ary": "فرصة: تمويل الشمسي، الريحي والنجاعة الطاقية بفضل crédits كيتباعو للخارج، بحال الاتفاق مع النرويج (حتى 8,78 مليون طن من 2027 لـ 2036، برا السوق الطوعي، المادة 6.2). مخاطر: تكلفة التحقق للمقاولات الصغيرة، crédits ضعاف، وخلط مع MACF، لي crédits ما كيعفيوش منو."
+  },
+  "global": {
+   "fr": "Le marché valait environ 290 millions de dollars de retraits au 1er trimestre 2026, très loin des promesses des années passées. Les acheteurs exigent plus de qualité : labels (CCP), notations indépendantes et transparence sur ce que le crédit finance vraiment.",
+   "ary": "السوق كان كيسوا حوالي 290 مليون دولار د السحب فالثلث الأول د 2026، بعيد بزاف على الوعود ديال السنوات لي فاتو. المشترين كيطلبو جودة أكثر: labels (CCP)، تنقيط مستقل وشفافية على شنو كيمول crédit بصح."
+  },
+  "watch": {
+   "fr": "À suivre : l'adoption de la loi 62.25 et l'agrément des organismes de vérification, l'évolution du label CCP, les règles du marché onusien de l'article 6.4 et la demande des compagnies aériennes (CORSIA).",
+   "ary": "غادي نتابعو: المصادقة على قانون 62.25 واعتماد هيئات التحقق، تطور label CCP، قواعد السوق الأممي ديال المادة 6.4 وطلب شركات الطيران (CORSIA)."
+  },
+  "angles": [
+   "Crédits carbone : 3 scandales à connaître avant d'en acheter",
+   "Kariba : comment 15 millions de crédits se sont révélés en excès",
+   "Le Maroc peut-il vendre du carbone ? Loi 62.25 expliquée simplement"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Q1 2026 Carbon Data Snapshot",
+    "publisher": "Sylvera",
+    "url": "https://www.sylvera.com/blog/q1-2026-carbon-data-snapshot",
+    "date": "2026-04"
+   },
+   {
+    "title": "Direct carbon pricing covers nearly one-third of global emissions (State and Trends of Carbon Pricing 2026)",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions",
+    "date": "2026-05-19"
+   },
+   {
+    "title": "Verra acts on Kariba project: cancels excess credits, advances independent review",
+    "publisher": "Verra",
+    "url": "https://verra.org/verra-acts-on-kariba-project-cancels-excess-credits-advances-independent-review/",
+    "date": "2025-09-23"
+   },
+   {
+    "title": "Zimbabwe forest carbon megaproject generated millions of junk credits",
+    "publisher": "Climate Home News",
+    "url": "https://www.climatechangenews.com/2025/09/30/zimbabwe-forest-carbon-megaproject-generated-millions-of-junk-credits/",
+    "date": "2025-09-30"
+   },
+   {
+    "title": "Marché du carbone : le Maroc fixe les règles du jeu",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/business/marche-du-carbone-le-maroc-fixe-les-regles-du-jeu.html",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "Norway to purchase carbon credits from solar and wind power in Morocco",
+    "publisher": "Gouvernement norvégien",
+    "url": "https://www.regjeringen.no/en/whats-new/norway-to-purchase-carbon-credits-from-solar-and-wind-power-in-morocco/id3192555/",
+    "date": "2026-11"
+   }
+  ],
+  "verify": "Les chiffres de marché (Sylvera, Banque mondiale) varient selon la méthode : ne pas les mélanger avec d'autres fournisseurs (MSCI, Ecosystem Marketplace). L'allégation de 2023 sur les crédits de forêt tropicale (étude et enquête de presse) n'a pas pu être vérifiée ici : ne pas la citer sans la source. Le projet de loi 62.25 est un avant-projet. L'accord Norvège-Maroc relève de l'article 6.2 (accord entre États), pas du marché volontaire ; date du communiqué (12 ou 16 novembre 2026) à confirmer."
+ }
+]

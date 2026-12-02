@@ -1,0 +1,865 @@
+[
+  {
+    "id": "t01",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Noor Ouarzazate : le solaire thermique à l'épreuve des faits",
+      "ary": "نور ورزازات: الطاقة الشمسية الحرارية بين الوعود والواقع"
+    },
+    "hook": {
+      "fr": "Une centrale solaire qui produit encore la nuit : à quel prix, et avec quels ratés ?",
+      "ary": "محطة شمسية كتبقى كتنتج الكهرباء حتى فالليل: بشحال، وشنو هي المشاكل لي عرفات؟"
+    },
+    "explainer": {
+      "fr": "Le complexe Noor Ouarzazate regroupe quatre centrales, soit 582 MW : trois à concentration solaire (CSP), Noor I (160 MW), Noor II (200 MW) et Noor III (150 MW), plus une centrale photovoltaïque, Noor IV (72 MW). Le CSP chauffe un fluide ou des sels fondus avec des miroirs et stocke la chaleur : l'électricité peut donc sortir plusieurs heures après le coucher du soleil.\n\nCette flexibilité coûte cher. Selon Masen, le kWh a été fixé à 1,62 DH pour Noor I et 1,36 DH pour Noor II, contre 0,46 DH pour le photovoltaïque de Noor IV. Il y a eu aussi des ratés : Noor III a été arrêté de février 2024 à avril 2025 après une fuite dans le réservoir de sels chauds. À l'inverse, Noor I a produit 500,8 GWh en 2025 selon Le Matin, au-dessus de son objectif annuel d'environ 500 GWh.\n\nLa leçon : le CSP est un outil de stockage cher et exigeant, plus qu'une source d'électricité bon marché.",
+      "ary": "مركب نور ورزازات فيه 4 د المحطات، فالمجموع 582 ميغاواط: 3 كيخدمو بالطاقة الشمسية المركزة (CSP)، نور 1 (160 ميغاواط)، نور 2 (200) ونور 3 (150)، وزيادة محطة وحدة photovoltaïque، نور 4 (72 ميغاواط). فالـ CSP المرايات كيسخنو سائل ولا ملح مذاب، والحرارة كتتخزن، يعني الكهرباء كتبقى كتخرج ساعات من بعد ما تغيب الشمس.\n\nولاكن هاد المرونة غالية. حسب Masen، الكيلوواط ساعة تحدد فـ 1,62 درهم فنور 1 و1,36 درهم فنور 2، وفنور 4 photovoltaïque غير 0,46 درهم. وكانو شي مشاكل: نور 3 وقف من فبراير 2024 حتى أبريل 2025 حيت وقع تسرب فخزان الملح الساخن. وفالمقابل، نور 1 نتج 500,8 GWh فـ 2025 حسب لوماتان، يعني أكثر من الهدف ديالو د العام (حوالي 500).\n\nالخلاصة: الـ CSP أداة تخزين غالية وصعيبة فالتسيير، ماشي مصدر رخيص د الكهرباء."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Noor Ouarzazate I : 160 MW, environ 3 heures de stockage thermique, kWh à 1,62 DH, mise en service en février 2016, investissement d'environ 7 000 millions de DH.",
+          "ary": "نور ورزازات 1: 160 ميغاواط، تقريبا 3 ساعات د التخزين الحراري، الكيلوواط ساعة بـ 1,62 درهم، بدا الخدمة فبراير 2016، والاستثمار حوالي 7 000 مليون درهم."
+        },
+        "source": "https://www.masen.ma/en/projects/noor-ouarzazate-i",
+        "as_of": "2026-12"
+      },
+      {
+        "fact": {
+          "fr": "Noor Ouarzazate II : 200 MW, plus de 7 heures de stockage, kWh à 1,36 DH, investissement de 9 218 millions de DH, mise en service en 2018.",
+          "ary": "نور ورزازات 2: 200 ميغاواط، أكثر من 7 ساعات د التخزين، الكيلوواط ساعة بـ 1,36 درهم، الاستثمار 9 218 مليون درهم، وبدا الخدمة فـ 2018."
+        },
+        "source": "https://www.masen.ma/en/projects/noor-ouarzazate-ii",
+        "as_of": "2026-12"
+      },
+      {
+        "fact": {
+          "fr": "Noor Ouarzazate IV, photovoltaïque de 72 MW : kWh à 0,46 DH, soit environ trois fois moins que le CSP de Noor I et II.",
+          "ary": "نور ورزازات 4، photovoltaïque د 72 ميغاواط: الكيلوواط ساعة بـ 0,46 درهم، يعني تقريبا 3 مرات أرخص من CSP د نور 1 ونور 2."
+        },
+        "source": "https://www.masen.ma/en/projects/noor-ouarzazate-iv",
+        "as_of": "2026-12"
+      },
+      {
+        "fact": {
+          "fr": "Noor Ouarzazate III a été remis en service le 21 avril 2025 après un arrêt technique de février 2024 causé par une fuite dans le réservoir de sels fondus chauds ; un second réservoir est en construction.",
+          "ary": "نور ورزازات 3 رجع للخدمة فـ 21 أبريل 2025 من بعد توقف تقني فبراير 2024 بسبب تسرب فخزان الملح المذاب الساخن، وخزان تاني كيتبنى."
+        },
+        "source": "https://www.masen.ma/sites/default/files/documents_presse/VF_CP_Noor Ouarzazate III Reprise de la production de%CC%81lectricite%CC%81_21 Avril 25 Pdt.pdf",
+        "as_of": "2025-04"
+      },
+      {
+        "fact": {
+          "fr": "Évaluation de la KfW : coût final de Noor I de 633,6 M€ (16 % sous l'estimation de 750 M€), production moyenne de 424 GWh/an contre 370 prévus, mais risque de stress hydrique sur le barrage qui refroidit la centrale.",
+          "ary": "تقييم KfW: التكلفة النهائية د نور 1 كانت 633,6 مليون أورو (16 فالمية أقل من التقدير د 750)، والإنتاج المتوسط 424 GWh فالعام عوض 370 المتوقعين، ولاكن كاين خطر د نقص الماء فالسد لي كيبرد المحطة."
+        },
+        "source": "https://lematin.ma/economie/solaire-csp-ledifiante-evaluation-de-noor-ouarzazate-par-la-kfw/287008",
+        "as_of": "2025-06"
+      }
+    ],
+    "morocco": {
+      "fr": "Noor a servi de vitrine et de laboratoire : financement concessionnel de huit bailleurs, compétences locales, expérience du stockage thermique. Mais le projet Noor Midelt I, attribué en 2019, a changé de modèle : sans solaire thermique, il repart en septembre 2026 avec environ 630 MWp de photovoltaïque et 1,3 GWh de batteries, avec un constructeur chinois.",
+      "ary": "نور خدام بحال واجهة ومختبر: تمويل ميسر من 8 د الممولين، كفاءات محلية، وتجربة فالتخزين الحراري. ولاكن مشروع نور ميدلت 1، لي تعطى فـ 2019، بدل النموذج: بلا شمسي حراري، وتعاود طلق فشتنبر 2026 بحوالي 630 MWp د photovoltaïque و1,3 GWh د البطاريات، مع مقاول صيني."
+    },
+    "global": {
+      "fr": "Dans le monde, le photovoltaïque couplé à des batteries est devenu le concurrent direct du CSP : selon l'IRENA, le coût moyen mondial du solaire PV était de 44 USD/MWh en 2025, et plus de 90 % des nouveaux projets renouvelables étaient moins chers que le fossile neuf le moins cher.",
+      "ary": "فالعالم، الـ photovoltaïque مع البطاريات ولا المنافس المباشر د CSP: حسب IRENA، التكلفة المتوسطة العالمية د الشمسي PV كانت 44 دولار للميغاواط ساعة فـ 2025، وأكثر من 90 فالمية د المشاريع المتجددة الجديدة كانت أرخص من الفوسيل الجديد الأرخص."
+    },
+    "watch": {
+      "fr": "La mise en service du second réservoir de sels de Noor III, la production réelle des trois centrales CSP en 2026, la gestion de l'eau du barrage et le calendrier du chantier Noor Midelt I.",
+      "ary": "تشغيل الخزان التاني د الملح فنور 3، الإنتاج الحقيقي د 3 المحطات CSP فـ 2026، تسيير الماء د السد، وجدول أشغال نور ميدلت 1."
+    },
+    "angles": [
+      "Noor Ouarzazate : de 1,62 DH à 0,46 DH le kWh, que s'est-il passé ?",
+      "Le solaire qui produit la nuit : comment marche le stockage par sels fondus",
+      "Ce que Noor nous apprend avant de lancer Noor Midelt"
+    ],
+    "risk": "medium",
+    "sources": [
+      {"title": "Noor Ouarzazate I (fiche projet)", "publisher": "Masen", "url": "https://www.masen.ma/en/projects/noor-ouarzazate-i", "date": "2026-12"},
+      {"title": "Noor Ouarzazate II (fiche projet)", "publisher": "Masen", "url": "https://www.masen.ma/en/projects/noor-ouarzazate-ii", "date": "2026-12"},
+      {"title": "Noor Ouarzazate IV (fiche projet)", "publisher": "Masen", "url": "https://www.masen.ma/en/projects/noor-ouarzazate-iv", "date": "2026-12"},
+      {"title": "Noor Ouarzazate III : reprise de la production d'électricité (communiqué)", "publisher": "Masen", "url": "https://www.masen.ma/sites/default/files/documents_presse/VF_CP_Noor Ouarzazate III Reprise de la production de%CC%81lectricite%CC%81_21 Avril 25 Pdt.pdf", "date": "2025-04-21"},
+      {"title": "Solaire CSP : l'édifiante évaluation de Noor Ouarzazate par la KfW", "publisher": "Le Matin", "url": "https://lematin.ma/economie/solaire-csp-ledifiante-evaluation-de-noor-ouarzazate-par-la-kfw/287008", "date": "2025-06-22"},
+      {"title": "Noor Ouarzazate I bat son record historique", "publisher": "Le Matin", "url": "https://lematin.ma/economie/solaire-noor-ouarzazate-i-bat-son-record-historique/325397", "date": "2026-01-21"},
+      {"title": "Bloqué depuis sept ans, le mégaprojet solaire Noor Midelt I repart avec un constructeur chinois", "publisher": "Bladi.net", "url": "https://www.bladi.net/123758", "date": "2026-09-15"},
+      {"title": "Solar PV LCOE ticks marginally upwards in 2025, reaching US$44/MWh (rapport IRENA)", "publisher": "PV Tech", "url": "https://www.pv-tech.org/solar-pv-lcoe-ticks-marginally-upwards-2025-irena/", "date": "2026-07-02"}
+    ],
+    "verify": "Vérifier les prix par kWh (fiches Masen, historiques, pas des coûts actuels), le chiffre de 500,8 GWh (publié par Le Matin, source primaire non vue) et l'absence d'un bilan officiel Masen consolidé pour 2025. Le total de 582 MW est la somme des fiches Masen. Noor III : aucune production publiée depuis la reprise. Contrôler l'état du chantier Noor Midelt I (coût du contrat non publié)."
+  },
+  {
+    "id": "t02",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "52 % de renouvelables en 2030 : où en est le Maroc ?",
+      "ary": "52 فالمية د الطاقات المتجددة فـ 2030: فين وصل المغرب؟"
+    },
+    "hook": {
+      "fr": "Selon la source, le Maroc est à 39,6 %, 46 % ou 47 % : pourquoi les chiffres ne collent-ils pas ?",
+      "ary": "حسب شكون كيهضر، المغرب واقف على 39,6 ولا 46 ولا 47 فالمية: علاش الأرقام ماكتجمعش؟"
+    },
+    "explainer": {
+      "fr": "L'objectif officiel est d'atteindre 52 % de renouvelables dans la puissance électrique installée en 2030. Attention : il s'agit de mégawatts installés, pas de l'électricité réellement consommée.\n\nFin 2025, l'IRENA compte 4 851 MW de renouvelables, soit 39,6 % de la puissance installée. Le gouvernement parle de plus de 45 %, et l'ONEE de près de 47 % en avril 2026. L'écart vient surtout du périmètre : l'IRENA exclut les stations de transfert d'énergie par pompage (STEP, 814 MW), que les statistiques marocaines incluent car elles aident à gérer l'intermittence du solaire et de l'éolien.\n\nAutre repère, souvent oublié : la part dans la production réelle d'électricité était de 24,5 % en 2024, car une centrale solaire ou éolienne ne tourne pas en permanence. Selon l'IEA PVPS, le seuil de 52 % en capacité pourrait être atteint dès 2028. C'est une estimation, pas un engagement officiel.",
+      "ary": "الهدف الرسمي هو توصل الطاقات المتجددة لـ 52 فالمية د القدرة الكهربائية المركبة فـ 2030. انتبه: هادشي كيهضر على الميغاواط المركبين، ماشي على الكهرباء لي كتستهلك بالفعل.\n\nفآخر 2025، IRENA حاسبة 4 851 ميغاواط د المتجدد، يعني 39,6 فالمية د القدرة المركبة. الحكومة كتهضر على أكثر من 45 فالمية، وONEE على قريب 47 فالمية فأبريل 2026. الفرق جاي بالأساس من الطريقة د الحساب: IRENA كتحيد محطات STEP (814 ميغاواط)، والإحصائيات المغربية كتحسبها حيت كتعاون فتسيير الشمس والريح لي كيمشيو ويجيو.\n\nوكاين شي حاجة كيتنسا بزاف: النسبة فالإنتاج الحقيقي د الكهرباء كانت 24,5 فالمية فـ 2024، حيت المحطة الشمسية ولا الهوائية ماكتخدمش ديما. وحسب IEA PVPS، 52 فالمية فالقدرة ممكن توصل حتى لـ 2028. هادي تقدير، ماشي التزام رسمي."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Fin 2025, l'IRENA compte 4 851 MW de renouvelables au Maroc, soit 39,6 % de la puissance installée, hors 814 MW de STEP (Abdelmoumen 350 MW, Afourer 464 MW).",
+          "ary": "فآخر 2025، IRENA حاسبة 4 851 ميغاواط د المتجدد فالمغرب، يعني 39,6 فالمية د القدرة المركبة، بلا 814 ميغاواط د STEP (عبد المومن 350 وأفورار 464)."
+        },
+        "source": "https://lematin.ma/economie/energies-renouvelables-pourquoi-les-chiffres-de-lirena-different-au-maroc/339075",
+        "as_of": "2025-12"
+      },
+      {
+        "fact": {
+          "fr": "Selon la ministre de la Transition énergétique, les renouvelables pèsent 46 % du mix en 2025 contre 37 % en 2021, et près de 3 000 MW de projets ont été autorisés au premier trimestre 2026 pour environ 22 milliards de DH.",
+          "ary": "حسب وزيرة الانتقال الطاقي، المتجدد كيمثل 46 فالمية د المزيج فـ 2025 مقابل 37 فالمية فـ 2021، وتقريبا 3 000 ميغاواط د المشاريع تعطات الرخصة فالثلث الأول د 2026 بحوالي 22 مليار درهم."
+        },
+        "source": "https://www.lavieeco.com/affaires/enr-3000-mw-autorises-en-trois-mois-pour-22-mmdh/",
+        "as_of": "2026-05"
+      },
+      {
+        "fact": {
+          "fr": "Les renouvelables ont fourni 24,5 % de l'électricité produite au Maroc en 2024 (10 478 GWh), contre 18,5 % en 2023.",
+          "ary": "المتجدد عطى 24,5 فالمية د الكهرباء المنتجة فالمغرب فـ 2024 (10 478 GWh)، مقابل 18,5 فالمية فـ 2023."
+        },
+        "source": "https://lematin.ma/economie/le-maroc-accelere-dans-la-production-delectricite-renouvelable/357135",
+        "as_of": "2024-12"
+      },
+      {
+        "fact": {
+          "fr": "En avril 2026, l'ONEE annonce environ 5 730 MW de renouvelables (près de 47 % du mix), plus de 12,5 GW supplémentaires d'ici 2030 et plus de 180 milliards de DH de programme.",
+          "ary": "فأبريل 2026، ONEE كتعلن حوالي 5 730 ميغاواط د المتجدد (قريب 47 فالمية د المزيج)، وأكثر من 12,5 GW زايدين حتى 2030، وبرنامج د أكثر من 180 مليار درهم."
+        },
+        "source": "https://lematin.ma/economie/maroc-parie-sur-3500-mw-de-stockage-pour-reussir-sa-transition-energetique/343868/amp",
+        "as_of": "2026-04"
+      },
+      {
+        "fact": {
+          "fr": "Selon l'IEA PVPS, le Maroc pourrait atteindre 52 % de renouvelables en capacité dès 2028 ; le plan 2025-2030 prévoit environ 12 445 MW de nouvelles capacités, dont près de 80 % renouvelables.",
+          "ary": "حسب IEA PVPS، المغرب ممكن يوصل لـ 52 فالمية د المتجدد فالقدرة من 2028؛ والمخطط 2025-2030 فيه حوالي 12 445 ميغاواط د قدرات جديدة، قريب 80 فالمية منها متجددة."
+        },
+        "source": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html",
+        "as_of": "2026-08"
+      }
+    ],
+    "morocco": {
+      "fr": "Le chiffre dépend du périmètre : puissance installée avec ou sans STEP, électricité produite, ou consommée. Le ministère indique lui-même que son chiffre est inférieur à la part réelle selon lui, et publie peu de détail par filière. Le mix 2025 reste dominé par les énergies fossiles pour la production réelle.",
+      "ary": "الرقم كيتبدل حسب الطريقة: القدرة المركبة بالـ STEP ولا بلاها، الكهرباء المنتجة، ولا المستهلكة. الوزارة بنفسها كتقول بلي الرقم ديالها كيبقى أقل من الحصة الحقيقية، وماكتنشرش بزاف د التفاصيل على كل نوع. وفالإنتاج الحقيقي، الفوسيل باقي هو الأغلبية."
+    },
+    "global": {
+      "fr": "Dans le monde, plus de 90 % des projets renouvelables mis en service en 2025 étaient moins chers que la source fossile neuve la moins chère, selon l'IRENA (juillet 2026). Cela pousse de nombreux pays à relever leurs cibles, mais la part dans l'électricité réellement produite progresse plus lentement que la part en capacité.",
+      "ary": "فالعالم، أكثر من 90 فالمية د المشاريع المتجددة لي بدات الخدمة فـ 2025 كانت أرخص من أرخص مصدر فوسيل جديد، حسب IRENA (يوليوز 2026). هادشي كيدفع بزاف د الدول يرفعو الأهداف ديالهم، ولاكن الحصة فالكهرباء المنتجة كتزيد بشوية أبطأ من الحصة فالقدرة."
+    },
+    "watch": {
+      "fr": "Le périmètre précis (STEP incluses ou non) dans chaque communiqué officiel, la mise en service des projets autorisés en 2026, l'avancement du stockage et le prochain rapport IRENA sur les capacités 2026.",
+      "ary": "التحديد الدقيق (STEP داخلة ولا لا) فكل بلاغ رسمي، تشغيل المشاريع لي تعطات الرخصة فـ 2026، تقدم التخزين، وتقرير IRENA الجاي على قدرات 2026."
+    },
+    "angles": [
+      "52 % en 2030 : pourquoi trois chiffres différents pour la même cible ?",
+      "Capacité installée ou électricité produite : ce qui change vraiment pour votre facture",
+      "2028 au lieu de 2030 ? Ce que dit (et ne dit pas) l'IEA PVPS"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Énergies renouvelables : pourquoi les chiffres de l'IRENA diffèrent au Maroc", "publisher": "Le Matin", "url": "https://lematin.ma/economie/energies-renouvelables-pourquoi-les-chiffres-de-lirena-different-au-maroc/339075", "date": "2026-04-08"},
+      {"title": "Le Maroc accélère dans la production d'électricité renouvelable (données IRENA)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/le-maroc-accelere-dans-la-production-delectricite-renouvelable/357135", "date": "2026-07-21"},
+      {"title": "ENR : 3 000 MW autorisés en trois mois pour 22 MMDH", "publisher": "La Vie éco", "url": "https://www.lavieeco.com/affaires/enr-3000-mw-autorises-en-trois-mois-pour-22-mmdh/", "date": "2026-05-20"},
+      {"title": "Le Maroc parie sur 3 500 MW de stockage pour réussir sa transition énergétique (ONEE)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/maroc-parie-sur-3500-mw-de-stockage-pour-reussir-sa-transition-energetique/343868/amp", "date": "2026-05-05"},
+      {"title": "Le Maroc visait 52 % d'énergies renouvelables en 2030, il pourrait y arriver dès 2028 (IEA PVPS)", "publisher": "Bladi.net", "url": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html", "date": "2026-08-20"},
+      {"title": "Solar PV LCOE ticks marginally upwards in 2025 (rapport IRENA)", "publisher": "PV Tech", "url": "https://www.pv-tech.org/solar-pv-lcoe-ticks-marginally-upwards-2025-irena/", "date": "2026-07-02"},
+      {"title": "Énergie : le Maroc continue de renforcer ses capacités en renouvelables", "publisher": "Hespress FR", "url": "https://fr.hespress.com/481856-energie-le-maroc-continue-de-renforcer-ses-capacites-en-renouvelables.html", "date": "2026"}
+    ],
+    "verify": "Aucune source primaire (ministère, ONEE, IRENA) n'a été ouverte directement : les chiffres IRENA, ONEE et IEA PVPS viennent de la presse. Le 46 % de la ministre est présenté comme part du mix, son périmètre (capacité avec STEP ou production) doit être confirmé. Re-vérifier IRENA Renewable Capacity Statistics 2026 et le dernier communiqué du ministère avant publication."
+  },
+  {
+    "id": "t03",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Hydrogène vert au Maroc : l'Offre Maroc entre annonces et réalité",
+      "ary": "الهيدروجين الأخضر فالمغرب: Offre Maroc بين الإعلانات والواقع"
+    },
+    "hook": {
+      "fr": "Des milliards annoncés, des hectares réservés... mais combien de projets ont vraiment décidé d'investir ?",
+      "ary": "مليارات معلنة وهكتارات محجوزة... ولاكن شحال من مشروع قرر بصح يستثمر؟"
+    },
+    "explainer": {
+      "fr": "L'hydrogène vert est produit en séparant l'eau par électrolyse avec de l'électricité renouvelable, puis transformé en ammoniac ou en carburants de synthèse. Le Maroc a lancé l'« Offre Maroc » : Masen est le guichet unique, avec environ 1 million d'hectares de terrains publics identifiés et une première phase d'environ 300 000 hectares.\n\nIl faut distinguer quatre étapes : annoncé, retenu, étudié (pré-FEED puis FEED) et décidé (décision finale d'investissement, FID). En juin 2025, sept projets portés par six groupes ont été retenus dans les trois régions du sud, pour environ 20 GW de renouvelables et 10 GW d'électrolyseurs annoncés. En février 2026, de nouveaux projets ont signé des contrats préliminaires de réservation foncière.\n\nMais selon Le Matin (octobre 2026), aucun projet n'a atteint la FID et environ deux ans d'études sont attendus avant. Les capacités annoncées sont donc encore des projets, pas des usines.",
+      "ary": "الهيدروجين الأخضر كيتصنع من الماء بالكهرباء المتجددة (électrolyse)، ومن بعد كيتحول لأمونياك ولا وقود صناعي. المغرب طلق Offre Maroc: Masen هي الشباك الوحيد، وكاينة تقريبا 1 مليون هكتار د الأراضي العمومية محددة، وأول مرحلة فيها حوالي 300 000 هكتار.\n\nخاصنا نفرقو بين 4 مراحل: المعلن، المختار، المدروس (pré-FEED ومن بعد FEED)، والمقرر (قرار الاستثمار النهائي، FID). فيونيو 2025 تختارو 7 مشاريع د 6 مجموعات فالجهات الجنوبية الثلاثة، بحوالي 20 GW د المتجدد و10 GW د electrolyseurs معلنين. وفبراير 2026 مشاريع جداد وقعو عقود أولية ديال حجز الأرض.\n\nولاكن حسب لوماتان (أكتوبر 2026)، حتى مشروع ماوصل لـ FID، وكيتسناو تقريبا عامين د الدراسات قبل. يعني القدرات المعلنة باقي مشاريع، ماشي مصانع."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "L'Offre Maroc identifie environ 1 million d'hectares publics, dont environ 300 000 pour la première phase, par parcelles de 10 000 à 30 000 hectares, avec les étapes pré-FEED, FEED puis FID.",
+          "ary": "Offre Maroc حددات تقريبا 1 مليون هكتار عمومي، منها حوالي 300 000 للمرحلة الأولى، بقطع د 10 000 حتى 30 000 هكتار، ومراحلها pré-FEED، FEED ومن بعد FID."
+        },
+        "source": "https://masen.ma/en/green-hydrogen-moroccan-offer",
+        "as_of": "2026-12"
+      },
+      {
+        "fact": {
+          "fr": "Juin 2025 : sept projets de six groupes retenus dans trois régions du sud, pour environ 20 GW de renouvelables, 10 GW d'électrolyseurs et 8 millions de tonnes de dérivés annoncés.",
+          "ary": "يونيو 2025: 7 مشاريع د 6 مجموعات تختارو فـ 3 جهات فالجنوب، بحوالي 20 GW د المتجدد، 10 GW د electrolyseurs و8 مليون طن د المشتقات معلنين."
+        },
+        "source": "https://lematin.ma/economie/offre-maroc-hydrogene-vert-les-projets-retenus-vont-generer-20-gw/287391/amp",
+        "as_of": "2025-06"
+      },
+      {
+        "fact": {
+          "fr": "Février 2026 : cinq nouveaux projets annoncés dans les trois régions du sud, avec des contrats préliminaires de réservation foncière ; les sources diffèrent sur le nombre exact de projets (5 à 8).",
+          "ary": "فبراير 2026: 5 مشاريع جداد معلنين فالجهات الجنوبية الثلاثة، مع عقود أولية د حجز الأرض؛ والمصادر مختلفة فالعدد الدقيق د المشاريع (من 5 حتى 8)."
+        },
+        "source": "https://fr.le360.ma/economie/offre-maroc-hydrogene-vert-cinq-nouveaux-projets-retenus_YTIXGEBLSRFUHNLXT3Z5R2IF3Y/",
+        "as_of": "2026-02"
+      },
+      {
+        "fact": {
+          "fr": "Sur 47 candidatures, sept projets et six investisseurs ont été retenus, mais aucun n'a franchi la décision finale d'investissement (FID) ; environ deux ans de faisabilité sont attendus.",
+          "ary": "من 47 ترشيح، تختارو 7 مشاريع و6 مستثمرين، ولاكن حتى واحد ماوصل لقرار الاستثمار النهائي (FID)؛ وكيتسناو تقريبا عامين د دراسات الجدوى."
+        },
+        "source": "https://lematin.ma/economie/hydrogene-vert-le-maroc-et-legypte-butent-sur-le-mur-de-la-bancabilite/367994",
+        "as_of": "2026-10"
+      },
+      {
+        "fact": {
+          "fr": "Projet Sahamco à Dakhla : FID visée au troisième trimestre 2027, mise en service en 2031, environ 25 milliards de dollars au total (40 milliards de DH pour la phase 1), pour environ 1 Mt d'ammoniac par an ; ce n'est pas un investissement déjà décidé.",
+          "ary": "مشروع Sahamco فالداخلة: FID مستهدف فالثلث التالت د 2027، التشغيل فـ 2031، حوالي 25 مليار دولار فالمجموع (40 مليار درهم للمرحلة 1)، لحوالي 1 مليون طن د الأمونياك فالعام؛ وهادشي ماشي استثمار تقرر."
+        },
+        "source": "https://lematin.ma/economie/hydrogene-vert-sahamco-finalise-la-phase-pre-feed-de-son-projet-a-dakhla/374654",
+        "as_of": "2026-11"
+      }
+    ],
+    "morocco": {
+      "fr": "Le Maroc a des atouts : soleil et vent du sud, terrains publics, ports et industrie des engrais. Mais le principal obstacle cité par Le Matin est le manque d'engagements d'achat fermes (« offtake ») et de visibilité sur les revenus, qui rend les projets difficiles à financer.",
+      "ary": "المغرب عندو أوراق: الشمس والريح فالجنوب، أراضي عمومية، موانئ وصناعة د الأسمدة. ولاكن أكبر عقبة حسب لوماتان هي قلة التزامات الشراء الصحيحة (offtake) وقلة الوضوح فالمداخيل، وهادشي كيصعب التمويل د المشاريع."
+    },
+    "global": {
+      "fr": "Le défi est mondial : le même article note qu'aucun projet n'a atteint la FID non plus en Égypte, où un appel d'offres H2Global vise 397 000 tonnes d'ammoniac vert de 2027 à 2033 à 1 000 €/t, avec une subvention allemande de 900 M€.",
+      "ary": "التحدي عالمي: نفس المقال كيقول بلي حتى مشروع ماوصل لـ FID فمصر، فين مناقصة H2Global كتستهدف 397 000 طن د الأمونياك الأخضر من 2027 حتى 2033 بـ 1 000 أورو للطن، مع دعم ألماني د 900 مليون أورو."
+    },
+    "watch": {
+      "fr": "Les premières études FEED, la FID de Sahamco (3e trimestre 2027), les contrats d'achat avec des acheteurs européens, et les communiqués officiels de Masen sur la liste et le nombre de projets.",
+      "ary": "أول دراسات FEED، قرار FID د Sahamco (الثلث التالت د 2027)، عقود الشراء مع مشترين أوروبيين، وبلاغات Masen الرسمية على لائحة وعدد المشاريع."
+    },
+    "angles": [
+      "Hydrogène vert au Maroc : annoncé, retenu, décidé, construit, la différence",
+      "L'Offre Maroc en 5 questions : qui, où, combien, quand ?",
+      "Pourquoi aucun projet d'hydrogène vert n'a encore atteint la FID"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Offre Maroc pour l'hydrogène vert", "publisher": "Masen", "url": "https://masen.ma/en/green-hydrogen-moroccan-offer", "date": "2026-12"},
+      {"title": "Offre Maroc hydrogène vert : les projets retenus vont générer 20 GW", "publisher": "Le Matin", "url": "https://lematin.ma/economie/offre-maroc-hydrogene-vert-les-projets-retenus-vont-generer-20-gw/287391/amp", "date": "2025-06-24"},
+      {"title": "Offre Maroc Hydrogène Vert : cinq nouveaux projets retenus", "publisher": "Le360", "url": "https://fr.le360.ma/economie/offre-maroc-hydrogene-vert-cinq-nouveaux-projets-retenus_YTIXGEBLSRFUHNLXT3Z5R2IF3Y/", "date": "2026-02-05"},
+      {"title": "Hydrogène vert : le Maroc et l'Égypte butent sur le mur de la bancabilité", "publisher": "Le Matin", "url": "https://lematin.ma/economie/hydrogene-vert-le-maroc-et-legypte-butent-sur-le-mur-de-la-bancabilite/367994", "date": "2026-10-01"},
+      {"title": "Hydrogène vert à Dakhla : Sahamco finalise la phase pré-FEED", "publisher": "Le Matin", "url": "https://lematin.ma/economie/hydrogene-vert-sahamco-finalise-la-phase-pre-feed-de-son-projet-a-dakhla/374654", "date": "2026-11-09"}
+    ],
+    "verify": "Le nombre de projets varie selon les sources (5, 6, 7 ou 8) : demander la liste officielle à Masen. Les noms des groupes ne sont pas publics. Vérifier si Sahamco relève de l'Offre Maroc (non précisé par Le Matin). Tous les chiffres (GW, tonnes, milliards) sont des annonces, pas des investissements décidés. Contrôler si une FID a été annoncée depuis octobre 2026."
+  },
+  {
+    "id": "t04",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Dessalement et renouvelables : la grande station de Casablanca",
+      "ary": "تحلية الماء بالطاقة المتجددة: محطة الدار البيضاء الكبرى"
+    },
+    "hook": {
+      "fr": "Pour boire, le Maroc va dessaler la mer : mais d'où viendra l'électricité ?",
+      "ary": "باش نشربو، المغرب غادي يحلي ماء البحر: ولاكن منين غادي تجي الكهرباء؟"
+    },
+    "explainer": {
+      "fr": "Après des années de sécheresse, le Maroc mise sur l'eau de mer dessalée. L'objectif : 1,7 milliard de m³ par an en 2030 selon le ministre Nizar Baraka ; le projet de loi de finances 2027 évoque 1,8 milliard de m³ en 2031, pour près de 60 % de l'eau potable.\n\nLe point sensible est l'énergie : l'osmose inverse consomme environ 4 kWh par m³ selon une estimation d'expert pour Casablanca. La future station du Grand Casablanca est présentée comme alimentée à 100 % par l'éolien. Elle doit produire environ 548 000 m³ par jour en première phase, extensible à 822 000 m³ par jour d'ici mi-2028, pour 6,5 milliards de DH en partenariat public-privé.\n\nCe qui est fait : la construction a démarré en juin 2024 et le raccordement électrique 400 kV a été mis en service en juillet 2026. Ce qui reste annoncé : l'entrée en service, prévue en février 2027 selon le ministre.",
+      "ary": "من بعد سنين د الجفاف، المغرب كيراهن على ماء البحر المحلى. الهدف: 1,7 مليار م³ فالعام فـ 2030 حسب الوزير نزار بركة (ومشروع قانون المالية 2027 كيهضر على 1,8 مليار م³ فـ 2031، يعني قريب 60 فالمية د الماء الصالح للشرب).\n\nالمشكل هو الطاقة: التحلية بـ osmose inverse كتستهلك حوالي 4 kWh لكل م³ حسب تقدير خبير لمحطة الدار البيضاء. المحطة الجديدة د الدار البيضاء الكبرى كيقولو غادي تخدم 100 فالمية بالريح. غادي تنتج تقريبا 548 000 م³ فاليوم فالمرحلة الأولى، وتوصل 822 000 م³ فاليوم حتى نص 2028، بـ 6,5 مليار درهم فشراكة عمومية خاصة.\n\nشنو تنجز: البناء بدا فيونيو 2024 والربط الكهربائي 400 kV تشغل فيوليوز 2026. وشنو باقي معلن: التشغيل، المبرمج فبراير 2027 حسب الوزير."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Station de Casablanca : 548 000 m³/jour en première phase, 822 000 m³/jour d'ici mi-2028, 6,5 milliards de DH en PPP ; liaison ONEE 400 kV (plus de 486 M DH) mise en service le 19 juillet 2026 ; entrée en service annoncée pour février 2027.",
+          "ary": "محطة الدار البيضاء: 548 000 م³ فاليوم فالمرحلة الأولى، 822 000 م³ فاليوم حتى نص 2028، 6,5 مليار درهم فـ PPP؛ الخط ONEE 400 kV (أكثر من 486 مليون درهم) تشغل فـ 19 يوليوز 2026؛ والتشغيل معلن فبراير 2027."
+        },
+        "source": "https://fr.le360.ma/economie/casablanca-la-mega-station-de-dessalement-desormais-raccordee-au-reseau-electrique_RWKHRVRXNBDMPICSPFLAHWN2NU/",
+        "as_of": "2026-07"
+      },
+      {
+        "fact": {
+          "fr": "La station est alimentée par le parc éolien de Bir Anzarane (360 MW), qui lui consacre 47 % de sa production ; le consortium réunit Acciona (50 %), Green of Africa (45 %) et AfriquiaGaz (5 %), avec un financement de 613 M€.",
+          "ary": "المحطة كتشتغل بالمزرعة الهوائية د بير انزاران (360 ميغاواط)، لي كتخصص ليها 47 فالمية د الإنتاج ديالها؛ والكونسورسيوم فيه Acciona (50 فالمية)، Green of Africa (45) وAfriquiaGaz (5)، بتمويل 613 مليون أورو."
+        },
+        "source": "https://www.aquatechtrade.com/news/desalination/morocco-renewable-powered-desalination-treatment-largest-in-world",
+        "as_of": "2025-05"
+      },
+      {
+        "fact": {
+          "fr": "Un expert estimait en décembre 2023 le besoin à 4 kWh/m³, soit 800 GWh par an, un peu moins de 2 % de la demande nette d'électricité du Maroc.",
+          "ary": "خبير قدر فدجنبر 2023 الحاجة بـ 4 kWh لكل م³، يعني 800 GWh فالعام، شوية أقل من 2 فالمية د الطلب الصافي على الكهرباء فالمغرب."
+        },
+        "source": "https://fr.hespress.com/342338-quels-besoins-energetiques-pour-la-station-de-dessalement-de-casablanca.html",
+        "as_of": "2023-12"
+      },
+      {
+        "fact": {
+          "fr": "PLF 2027 : 1,8 milliard de m³ dessalés en 2031 pour près de 60 % de l'eau potable ; Dakhla et l'extension de Safi en 2027 ; nouvelles stations alimentées en renouvelables entre 2029 et 2030.",
+          "ary": "PLF 2027: 1,8 مليار م³ محلاة فـ 2031 لقريب 60 فالمية د الماء الصالح للشرب؛ الداخلة وتوسعة آسفي فـ 2027؛ ومحطات جداد بالطاقات المتجددة بين 2029 و2030."
+        },
+        "source": "https://fr.hespress.com/494317-plf-2027-le-dessalement-doit-couvrir-60-des-besoins-en-eau-potable-dici-a-2031.html",
+        "as_of": "2026-10"
+      },
+      {
+        "fact": {
+          "fr": "Fin 2024, environ 250 millions de m³ par an étaient produits par 15 stations ; l'ONEE vise 1,7 milliard de m³ en 2030 avec 9 nouvelles stations de plus de 740 millions de m³ par an.",
+          "ary": "فآخر 2024، تقريبا 250 مليون م³ فالعام كانو كيتنتجو من 15 محطة؛ وONEE كتستهدف 1,7 مليار م³ فـ 2030 بـ 9 محطات جداد د أكثر من 740 مليون م³ فالعام."
+        },
+        "source": "https://fr.le360.ma/economie/dessalement-le-maroc-entend-porter-sa-capacite-a-19-milliard-de-m-par-an-a-lhorizon-2030_LIEIUQXRMZFNZBGMRGPUBC4JLA/",
+        "as_of": "2024-11"
+      }
+    ],
+    "morocco": {
+      "fr": "Le choix de l'éolien dédié vise à ne pas faire dépendre l'eau potable d'électricité fossile. Comme le vent est variable, le réseau national joue logiquement un rôle d'appoint, d'où l'importance du raccordement ONEE 400 kV mis en service en 2026.",
+      "ary": "ختيار الريح المخصصة هدفو ما يتعلقش الماء الصالح للشرب بالكهرباء الفوسيل. وحيت الريح كتبدل، الشبكة الوطنية كتبقى منطقيا هي الدعم، وعلاش الربط ONEE 400 kV لي تشغل فـ 2026 مهم."
+    },
+    "global": {
+      "fr": "Dans les pays arides, le dessalement alimenté par des renouvelables se développe. Acciona présente la station de Casablanca comme la plus grande au monde alimentée entièrement par des énergies renouvelables, ce qui reste une affirmation du constructeur.",
+      "ary": "فالدول الناشفة، التحلية بالطاقات المتجددة كتكبر. Acciona كتقدم محطة الدار البيضاء بحال أكبر وحدة فالعالم كتخدم كاملة بالمتجدد، وهادي تصريح د الشركة، ماشي تأكيد مستقل."
+    },
+    "watch": {
+      "fr": "La mise en service de février 2027, le coût final du m³ d'eau dessalée, les stations de Dakhla et de Safi en 2027 et la part réelle d'électricité renouvelable consommée.",
+      "ary": "تشغيل فبراير 2027، التكلفة النهائية د المتر المكعب د الماء المحلى، محطات الداخلة وآسفي فـ 2027، والحصة الحقيقية د الكهرباء المتجددة المستهلكة."
+    },
+    "angles": [
+      "Casablanca va boire de l'eau de mer : combien ça coûte en électricité ?",
+      "Eau et énergie : pourquoi le dessalement ne se pense pas sans éolien",
+      "De 250 millions à 1,7 milliard de m³ : le grand saut du dessalement marocain"
+    ],
+    "risk": "medium",
+    "sources": [
+      {"title": "Casablanca : la méga-station de dessalement désormais raccordée au réseau électrique", "publisher": "Le360", "url": "https://fr.le360.ma/economie/casablanca-la-mega-station-de-dessalement-desormais-raccordee-au-reseau-electrique_RWKHRVRXNBDMPICSPFLAHWN2NU/", "date": "2026-07-20"},
+      {"title": "Morocco renewable-powered desalination treatment largest in world", "publisher": "Aquatech", "url": "https://www.aquatechtrade.com/news/desalination/morocco-renewable-powered-desalination-treatment-largest-in-world", "date": "2025-05-19"},
+      {"title": "SWRO Casablanca (fiche projet)", "publisher": "Acciona", "url": "https://www.acciona.com/projects/swro-casablanca", "date": "2026-12"},
+      {"title": "Quels besoins énergétiques pour la station de dessalement de Casablanca ?", "publisher": "Hespress FR", "url": "https://fr.hespress.com/342338-quels-besoins-energetiques-pour-la-station-de-dessalement-de-casablanca.html", "date": "2023-12-05"},
+      {"title": "PLF 2027 : le dessalement doit couvrir 60 % des besoins en eau potable d'ici 2031", "publisher": "Hespress FR", "url": "https://fr.hespress.com/494317-plf-2027-le-dessalement-doit-couvrir-60-des-besoins-en-eau-potable-dici-a-2031.html", "date": "2026-10-29"},
+      {"title": "Dessalement : le Maroc entend porter sa capacité à 1,7 milliard de m³ par an à l'horizon 2030", "publisher": "Le360", "url": "https://fr.le360.ma/economie/dessalement-le-maroc-entend-porter-sa-capacite-a-19-milliard-de-m-par-an-a-lhorizon-2030_LIEIUQXRMZFNZBGMRGPUBC4JLA/", "date": "2024-11-13"}
+    ],
+    "verify": "Les capacités diffèrent selon les sources : 548 000 m³/j en phase 1 (Le360) et 559 000 m³/j (Acciona), 838 000 ou 822 000 au total ; Le Matin donne aussi 11 milliards de DH, à clarifier. Le chiffre de 4 kWh/m³ est une estimation d'expert de 2023, pas une mesure. Le ratio de 47 % du parc éolien vient d'un média spécialisé. Confirmer la date de mise en service (février 2027) et l'état de Dakhla (stations de Nareva en construction, Hespress la dit prévue en 2027)."
+  },
+  {
+    "id": "t05",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Interconnexions électriques : le Maroc exporte-t-il vraiment son électricité verte ?",
+      "ary": "الربط الكهربائي: واش المغرب كيصدر بصح الكهرباء الخضراء؟"
+    },
+    "hook": {
+      "fr": "En 2025, l'électricité a surtout circulé de l'Espagne vers le Maroc, pas l'inverse : pourquoi ?",
+      "ary": "فـ 2025، الكهرباء مشات بزاف من إسبانيا للمغرب، ماشي العكس: علاش؟"
+    },
+    "explainer": {
+      "fr": "Le Maroc est relié à l'Espagne par deux câbles sous-marins (1997 et 2006) d'une capacité cumulée de 1 400 MW. L'idée d'exporter l'électricité verte est séduisante, mais les flux réels racontent autre chose : en 2025, le Maroc a importé environ 3 750 GWh d'Espagne, et le sens inverse reste occasionnel. Sur cette liaison, le Maroc est donc aujourd'hui importateur net.\n\nTrois projets existent à des stades très différents. Un troisième câble avec l'Espagne (700 MW) figure dans la planification espagnole 2025-2030, avec un coût réévalué à 434,6 M€, mais le document publié en novembre 2026 n'est pas une autorisation de construire. Un câble avec le Portugal a été relancé politiquement en juillet 2026, sans calendrier ni financement. Enfin, le projet Xlinks (environ 4 000 km de câbles vers le Royaume-Uni) s'est vu refuser un contrat de soutien par Londres en juin 2025.",
+      "ary": "المغرب مربوط بإسبانيا بكابلين تحت البحر (1997 و2006) بقدرة 1 400 ميغاواط فالمجموع. فكرة تصدير الكهرباء الخضراء زوينة، ولاكن الأرقام الحقيقية كتقول شي حاجة أخرى: فـ 2025 المغرب استورد حوالي 3 750 GWh من إسبانيا، والاتجاه العكسي كيوقع غير فبعض المرات. يعني دابا المغرب مستورد صافي على هاد الخط.\n\nكاينين 3 مشاريع فمراحل مختلفة بزاف. كابل ثالث مع إسبانيا (700 ميغاواط) كاين فالتخطيط الإسباني 2025-2030، بتكلفة معاد تقديرها لـ 434,6 مليون أورو، ولاكن الوثيقة لي تنشرات فنوفمبر 2026 ماشي ترخيص باش يبداو البناء. كابل مع البرتغال تعاود الإعلان عليه فيوليوز 2026 بلا جدول زمني ولا تمويل. ومشروع Xlinks (تقريبا 4 000 كلم د الكابلات نحو بريطانيا) لندن رفضات تعطيه عقد دعم فيونيو 2025."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Fin 2025, les importations marocaines d'électricité depuis l'Espagne atteignent 3 750 GWh ; environ 90 % des flux vont de l'Espagne vers le Maroc, sur 1 400 MW d'interconnexion.",
+          "ary": "فآخر 2025، واردات المغرب د الكهرباء من إسبانيا وصلات 3 750 GWh؛ تقريبا 90 فالمية د التدفقات كتمشي من إسبانيا للمغرب، على 1 400 ميغاواط د الربط."
+        },
+        "source": "https://fr.le360.ma/economie/energie-ormuz-met-sous-tension-le-commerce-bidirectionnel-entre-le-maroc-et-lespagne_3R4CG25V2VGAVODOSQ4VHI4VBI/",
+        "as_of": "2026-03"
+      },
+      {
+        "fact": {
+          "fr": "Troisième câble Maroc-Espagne : 700 MW, coût passé de 234,7 M€ à 434,6 M€, cible 2030 dans le plan espagnol (2033-2034 évoqué comme risque par la CNMC) ; ce n'est pas une autorisation de construire. Le total passerait de 1 400 à 2 100 MW.",
+          "ary": "الكابل التالت المغرب-إسبانيا: 700 ميغاواط، التكلفة تزادت من 234,7 لـ 434,6 مليون أورو، الهدف 2030 فالمخطط الإسباني (2033-2034 كيذكرو CNMC بحال خطر)؛ ماشي ترخيص د البناء. المجموع غادي يمشي من 1 400 لـ 2 100 ميغاواط."
+        },
+        "source": "https://fr.le360.ma/economie/troisieme-interconnexion-electrique-marocespagne-le-projet-reevalue-a-4346-millions-deuros_677RZVXQQZEQPMO62IEBIJYIUM/",
+        "as_of": "2026-11"
+      },
+      {
+        "fact": {
+          "fr": "Le 20 juillet 2026, le Portugal et le Maroc ont relancé le câble sous-marin (environ 220 km) : aide de l'UE (IPCEI, CEF) demandée, estimation ancienne de 650 à 800 M€, aucun calendrier.",
+          "ary": "فـ 20 يوليوز 2026، البرتغال والمغرب عاودو طلقو الكابل تحت البحر (حوالي 220 كلم): مطلوب دعم د الاتحاد الأوروبي (IPCEI وCEF)، تقدير قديم بين 650 و800 مليون أورو، وبلا جدول زمني."
+        },
+        "source": "https://fr.le360.ma/economie/pourquoi-le-maroc-et-le-portugal-relancent-leur-projet-de-cable-electrique-sous-marin_BAIXC7HFORA77FDVIVV32HA4BE/",
+        "as_of": "2026-07"
+      },
+      {
+        "fact": {
+          "fr": "Le 26-27 juin 2025, le gouvernement britannique a refusé de signer un contrat pour différence pour Xlinks : 11,5 GW, quatre câbles HVDC d'environ 4 000 km, un coût estimé à 18 milliards de livres, dans un projet jugé trop risqué.",
+          "ary": "فـ 26-27 يونيو 2025، الحكومة البريطانية رفضات توقع عقد CfD لـ Xlinks: 11,5 GW، 4 كابلات HVDC د حوالي 4 000 كلم، تكلفة مقدرة بـ 18 مليار جنيه، ومشروع اعتبروه فيه خطر كبير."
+        },
+        "source": "https://www.pv-tech.org/uk-government-will-not-sign-cfd-for-11-5gw-xlinks-morocco-uk-interconnector/",
+        "as_of": "2025-06"
+      },
+      {
+        "fact": {
+          "fr": "Xlinks avait demandé un contrat de 25 ans à prix fixe, sans aide directe de l'État, pour un projet chiffré 24 milliards de livres par la presse spécialisée ; la société dit chercher une autre voie.",
+          "ary": "Xlinks كانت طلبات عقد د 25 عام بثمن ثابت، بلا دعم مباشر من الدولة، لمشروع قدرتو الصحافة المتخصصة بـ 24 مليار جنيه؛ والشركة كتقول كتقلب على طريق أخرى."
+        },
+        "source": "https://www.sustainabletimes.co.uk/post/uk-government-refuses-support-for-24bn-morocco-uk-solar-power-project-by-xlinks",
+        "as_of": "2025-06"
+      }
+    ],
+    "morocco": {
+      "fr": "Les interconnexions servent surtout à sécuriser le réseau et à acheter ou vendre selon les prix. L'ONEE prévoit aussi plus de 6 000 km de nouvelles lignes très haute tension d'ici 2030, indispensables pour amener l'électricité renouvelable du sud vers les villes et les ports.",
+      "ary": "الربط الكهربائي كيخدم بالأساس باش الشبكة تبقى مأمنة وباش كنشريو ولا كنبيعو حسب الأثمنة. وONEE كتخطط لأكثر من 6 000 كلم د الخطوط جداد د التوتر العالي جدا حتى 2030، ضرورية باش تجي الكهرباء المتجددة من الجنوب للمدن والموانئ."
+    },
+    "global": {
+      "fr": "En Europe, le Portugal et le Maroc demandent le statut de projet d'intérêt européen commun. Le refus britannique à Xlinks montre aussi qu'importer de l'électricité de très loin se heurte à des enjeux de sécurité d'approvisionnement et de risque de projet.",
+      "ary": "فأوروبا، البرتغال والمغرب كيطلبو صفة مشروع د مصلحة أوروبية مشتركة. ورفض بريطانيا ل Xlinks كيبين بلي استيراد الكهرباء من بعيد بزاف كيصطدم بمشاكل أمن التزود وخطر المشروع."
+    },
+    "watch": {
+      "fr": "Les décisions de l'Espagne sur le troisième câble, la réponse de Bruxelles (IPCEI/CEF) pour le Portugal, le prochain mouvement de Xlinks et les chiffres annuels de Red Eléctrica sur les échanges.",
+      "ary": "قرارات إسبانيا على الكابل التالت، جواب بروكسيل (IPCEI/CEF) على البرتغال، الخطوة الجاية د Xlinks، وأرقام Red Eléctrica السنوية على التبادلات."
+    },
+    "angles": [
+      "Le Maroc exporte-t-il de l'électricité verte ? Les chiffres disent le contraire",
+      "Câble Espagne, câble Portugal, Xlinks : trois projets, trois niveaux de réalité",
+      "Pourquoi Londres a dit non à l'électricité marocaine"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Énergie : Ormuz met sous tension le commerce bidirectionnel entre le Maroc et l'Espagne", "publisher": "Le360", "url": "https://fr.le360.ma/economie/energie-ormuz-met-sous-tension-le-commerce-bidirectionnel-entre-le-maroc-et-lespagne_3R4CG25V2VGAVODOSQ4VHI4VBI/", "date": "2026-03-25"},
+      {"title": "Troisième interconnexion électrique Maroc-Espagne : le projet réévalué à 434,6 millions d'euros", "publisher": "Le360", "url": "https://fr.le360.ma/economie/troisieme-interconnexion-electrique-marocespagne-le-projet-reevalue-a-4346-millions-deuros_677RZVXQQZEQPMO62IEBIJYIUM/", "date": "2026-11-17"},
+      {"title": "Pourquoi le Maroc et le Portugal relancent leur projet de câble électrique sous-marin", "publisher": "Le360", "url": "https://fr.le360.ma/economie/pourquoi-le-maroc-et-le-portugal-relancent-leur-projet-de-cable-electrique-sous-marin_BAIXC7HFORA77FDVIVV32HA4BE/", "date": "2026-07-27"},
+      {"title": "UK government will not sign CfD for 11.5GW Xlinks Morocco-UK interconnector", "publisher": "PV Tech", "url": "https://www.pv-tech.org/uk-government-will-not-sign-cfd-for-11-5gw-xlinks-morocco-uk-interconnector/", "date": "2025-06-27"},
+      {"title": "UK government refuses support for 24bn Morocco-UK solar power project by Xlinks", "publisher": "Sustainable Times", "url": "https://www.sustainabletimes.co.uk/post/uk-government-refuses-support-for-24bn-morocco-uk-solar-power-project-by-xlinks", "date": "2025-06-27"},
+      {"title": "Le Maroc parie sur 3 500 MW de stockage pour réussir sa transition énergétique (ONEE, lignes THT)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/maroc-parie-sur-3500-mw-de-stockage-pour-reussir-sa-transition-energetique/343868/amp", "date": "2026-05-05"}
+    ],
+    "verify": "Les chiffres d'échanges viennent de la presse citant Red Eléctrica, pas du rapport REE ni de l'ONEE : distinguer flux bruts et solde net. La date de l'article Le360 de mars 2026 est affichée par le site. Le coût de Xlinks varie entre 18 et 24 milliards de livres selon la source. Vérifier l'état du dossier Xlinks (aucune annonce postérieure à 2025 trouvée) et toute décision de Bruxelles pour le Portugal."
+  },
+  {
+    "id": "t06",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Éolien marocain : capacités, programmes en cours et coût du kWh",
+      "ary": "الريح فالمغرب: القدرات والبرامج وثمن الكيلوواط ساعة"
+    },
+    "hook": {
+      "fr": "L'éolien représente environ la moitié de la puissance renouvelable marocaine : à quel coût le kWh ?",
+      "ary": "الريح كتمثل تقريبا نص القدرة المتجددة فالمغرب: بشحال الكيلوواط ساعة؟"
+    },
+    "explainer": {
+      "fr": "L'éolien est la première source renouvelable installée au Maroc : 2 452 MW fin 2025 selon l'IRENA, 2 629 MW selon le GWEC, soit environ la moitié de la puissance renouvelable. L'écart tient aux méthodes de comptage. Plusieurs grands parcs, comme Jbel Lahdid à Essaouira, viennent du programme éolien intégré de 850 MW lancé en 2016.\n\nEn 2016, les offres de cet appel d'offres tournaient autour de 30 USD/MWh en moyenne, soit environ 3 cents par kWh, un record à l'époque, aidé par le vent atlantique et des financements concessionnels. Pour comparer des kWh, il faut distinguer le prix de vente (contrat d'achat), le coût de production et le coût du réseau.\n\nLa suite : le programme Nassim (neuf projets, dont Nassim Nord de 400 MW), le renouvellement de parcs anciens comme Koudia Al Baida, et une étude de deux ans sur l'éolien en mer au large d'Essaouira.",
+      "ary": "الريح هي أول مصدر متجدد مركب فالمغرب: 2 452 ميغاواط فآخر 2025 حسب IRENA، و2 629 ميغاواط حسب GWEC، يعني تقريبا نص القدرة المتجددة. الفرق جاي من طريقة الحساب. بزاف د المحطات الكبار، بحال جبل الحديد فالصويرة، جاو من البرنامج الهوائي المدمج د 850 ميغاواط لي تطلق فـ 2016.\n\nفـ 2016، العروض فهاد المناقصة كانت فالمتوسط حوالي 30 دولار للميغاواط ساعة، يعني تقريبا 3 سنتيمات د الدولار للكيلوواط ساعة، رقم قياسي وقتها، بفضل ريح الأطلسي وتمويلات بشروط ميسرة. باش نقارنو الكيلوواط ساعة، خاصنا نفرقو بين ثمن البيع (عقد الشراء)، وتكلفة الإنتاج، وتكلفة الشبكة.\n\nوالجاي: برنامج Nassim (9 مشاريع، منهم Nassim Nord د 400 ميغاواط)، تجديد المزارع القديمة بحال Koudia Al Baida، ودراسة د عامين على الريح فالبحر قدام الصويرة."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Fin 2025, l'IRENA recense 2 452 MW d'éolien terrestre au Maroc, sur un total renouvelable de 4 851 MW (hors STEP).",
+          "ary": "فآخر 2025، IRENA حاسبة 2 452 ميغاواط د الريح فالمغرب، من مجموع متجدد د 4 851 ميغاواط (بلا STEP)."
+        },
+        "source": "https://lematin.ma/economie/le-maroc-accelere-dans-la-production-delectricite-renouvelable/357135",
+        "as_of": "2025-12"
+      },
+      {
+        "fact": {
+          "fr": "Selon le GWEC, le Maroc compte 2 629 MW éoliens fin 2025 (2 368 MW fin 2024, soit +261 MW), troisième d'Afrique derrière l'Afrique du Sud et l'Égypte.",
+          "ary": "حسب GWEC، المغرب عندو 2 629 ميغاواط د الريح فآخر 2025 (2 368 فآخر 2024، يعني +261 ميغاواط)، التالت فإفريقيا من بعد جنوب إفريقيا ومصر."
+        },
+        "source": "https://lematin.ma/economie/eolien-le-maroc-dans-le-top-4-de-la-region-afrique-moyen-orient/343399",
+        "as_of": "2025-12"
+      },
+      {
+        "fact": {
+          "fr": "Jbel Lahdid (Essaouira) : 54 éoliennes de 5 MW (environ 270 MW), 3,25 milliards de DH en partenariat public-privé avec Nareva et Enel Green Power, production attendue de 952 GWh par an.",
+          "ary": "جبل الحديد (الصويرة): 54 توربين د 5 ميغاواط (حوالي 270 ميغاواط)، 3,25 مليار درهم فشراكة عمومية خاصة مع Nareva وEnel Green Power، والإنتاج المتوقع 952 GWh فالعام."
+        },
+        "source": "https://challenge.ma/maroc-les-eoliennes-de-jbel-lahdid-augmentent-a-45-le-potentiel-des-renouvelables-288927/",
+        "as_of": "2024-10"
+      },
+      {
+        "fact": {
+          "fr": "L'appel d'offres éolien de 850 MW (janvier 2016) a donné une moyenne d'environ 30 USD/MWh et un minimum d'environ 25 USD/MWh ; cette baisse tenait au vent atlantique et à des financements concessionnels.",
+          "ary": "المناقصة الهوائية د 850 ميغاواط (يناير 2016) عطات متوسط حوالي 30 دولار للميغاواط ساعة وأقل ثمن حوالي 25 دولار؛ هاد الانخفاض كان بفضل ريح الأطلسي وتمويلات بشروط ميسرة."
+        },
+        "source": "https://reneweconomy.com.au/new-low-for-wind-energy-costs-morocco-tender-averages-us30mwh-81108/",
+        "as_of": "2016-01"
+      },
+      {
+        "fact": {
+          "fr": "Estimation d'expert (décembre 2023) : un parc éolien de 260 MW pourrait produire à environ 0,35 DH/kWh, contre environ 0,30 DH/kWh pour un parc photovoltaïque de 434 MWc.",
+          "ary": "تقدير خبير (دجنبر 2023): مزرعة هوائية د 260 ميغاواط ممكن تنتج بحوالي 0,35 درهم للكيلوواط ساعة، مقابل حوالي 0,30 درهم لمزرعة photovoltaïque د 434 ميغاواط."
+        },
+        "source": "https://fr.hespress.com/342338-quels-besoins-energetiques-pour-la-station-de-dessalement-de-casablanca.html",
+        "as_of": "2023-12"
+      }
+    ],
+    "morocco": {
+      "fr": "Le programme Nassim de Masen prévoit neuf projets, surtout dans le nord, avec des producteurs privés ; Nassim Nord (400 MW) réunit l'extension de Koudia Al Baida (150 MW) et Dar Chaoui (250 MW), en préqualification en 2025. Pour l'éolien en mer, une étude de deux ans financée par la BEI a été annoncée en septembre 2026, sans capacité ni prix définis.",
+      "ary": "برنامج Nassim د Masen فيه 9 مشاريع، بالأساس فالشمال، مع منتجين خواص؛ Nassim Nord (400 ميغاواط) كيجمع توسعة Koudia Al Baida (150 ميغاواط) وDar Chaoui (250 ميغاواط)، وكان فمرحلة التأهيل المسبق فـ 2025. وفالريح فالبحر، تعلنات فشتنبر 2026 دراسة د عامين ممولة من BEI، بلا قدرة ولا ثمن محددين."
+    },
+    "global": {
+      "fr": "Selon l'IRENA, le coût moyen mondial du solaire PV était de 44 USD/MWh en 2025 et les coûts de l'éolien terrestre et en mer ont baissé sur un an. Le GWEC voit 35 GW de nouvelle capacité éolienne en Afrique et au Moyen-Orient sur 2026-2030, dont 47 % en Afrique.",
+      "ary": "حسب IRENA، التكلفة المتوسطة العالمية د الشمسي PV كانت 44 دولار للميغاواط ساعة فـ 2025، وتكاليف الريح فالبر وفالبحر نقصات فعام. وGWEC كيتوقع 35 GW د قدرة هوائية جديدة فإفريقيا والشرق الأوسط ما بين 2026 و2030، 47 فالمية منها فإفريقيا."
+    },
+    "watch": {
+      "fr": "Le choix des producteurs pour Nassim Nord et le prix du kWh proposé, la capacité éolienne ajoutée en 2026, le cadre réglementaire de l'éolien en mer et les résultats de l'étude d'Essaouira.",
+      "ary": "ختيار المنتجين ل Nassim Nord وثمن الكيلوواط ساعة المقترح، القدرة الهوائية لي تزادت فـ 2026، الإطار القانوني د الريح فالبحر، ونتائج دراسة الصويرة."
+    },
+    "angles": [
+      "Éolien marocain : 2 452 ou 2 629 MW, pourquoi deux chiffres ?",
+      "Combien coûte vraiment un kWh éolien au Maroc ?",
+      "Nassim, Koudia, Essaouira offshore : le prochain chapitre du vent marocain"
+    ],
+    "risk": "medium",
+    "sources": [
+      {"title": "Le Maroc accélère dans la production d'électricité renouvelable (données IRENA)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/le-maroc-accelere-dans-la-production-delectricite-renouvelable/357135", "date": "2026-07-21"},
+      {"title": "Éolien : le Maroc dans le top 4 de la région Afrique-Moyen-Orient (GWEC)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/eolien-le-maroc-dans-le-top-4-de-la-region-afrique-moyen-orient/343399", "date": "2026-05-01"},
+      {"title": "Les éoliennes de Jbel Lahdid augmentent à 45 % le potentiel des renouvelables", "publisher": "Challenge", "url": "https://challenge.ma/maroc-les-eoliennes-de-jbel-lahdid-augmentent-a-45-le-potentiel-des-renouvelables-288927/", "date": "2024-10-11"},
+      {"title": "New low for wind energy costs: Morocco tender averages US$30/MWh", "publisher": "RenewEconomy", "url": "https://reneweconomy.com.au/new-low-for-wind-energy-costs-morocco-tender-averages-us30mwh-81108/", "date": "2016-01-17"},
+      {"title": "Quels besoins énergétiques pour la station de dessalement de Casablanca ?", "publisher": "Hespress FR", "url": "https://fr.hespress.com/342338-quels-besoins-energetiques-pour-la-station-de-dessalement-de-casablanca.html", "date": "2023-12-05"},
+      {"title": "Éolien : nouvelle dynamique pour le programme Nassim", "publisher": "Hespress FR", "url": "https://fr.hespress.com/423715-423715.html", "date": "2025-05-14"},
+      {"title": "Éolien offshore : le Maroc engage deux ans d'études au large d'Essaouira", "publisher": "Le360", "url": "https://fr.le360.ma/economie/eolien-offshore-le-maroc-engage-deux-ans-detudes-au-large-dessaouira_DWPEJGVLO5FWTBSADQQHLD67HI/", "date": "2026-09-04"},
+      {"title": "Solar PV LCOE ticks marginally upwards in 2025 (rapport IRENA)", "publisher": "PV Tech", "url": "https://www.pv-tech.org/solar-pv-lcoe-ticks-marginally-upwards-2025-irena/", "date": "2026-07-02"}
+    ],
+    "verify": "Les 2 452 MW (IRENA) et 2 629 MW (GWEC) diffèrent : citer la source. Aucun coût actuel du kWh éolien marocain n'a été trouvé : le prix de 2016 est un prix d'enchère historique, la fourchette de 2023 une estimation d'expert (non un tarif). Le chiffre 270 MW de Jbel Lahdid est un calcul (54 x 5 MW). Les mises en service de 2026 ne sont pas confirmées. Le 35 GW régional (GWEC) n'a pas été revérifié sur la source primaire."
+  },
+  {
+    "id": "t07",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Autoproduction solaire : loi 82-21, rentabilité et limites",
+      "ary": "الإنتاج الذاتي الشمسي: قانون 82-21، الربح والحدود"
+    },
+    "hook": {
+      "fr": "Produire son électricité est enfin légal et encadré : mais pouvez-vous vraiment en vendre le surplus ?",
+      "ary": "تنتجو الكهرباء ديالكم ولا قانوني ومنظم: ولاكن واش تقدرو بصح تبيعو الفائض؟"
+    },
+    "explainer": {
+      "fr": "La loi 82-21 permet aux ménages, aux entreprises et aux agriculteurs de produire leur électricité, surtout solaire, pour leur propre consommation. Elle est restée bloquée près de trois ans faute de décret : le décret 2-25-100 a été publié en mars 2026 et devait entrer en vigueur le 9 juin 2026.\n\nLe régime dépend de la taille. Sous 11 kW (maison, pompage agricole) : simple déclaration si l'installation n'est pas raccordée, ou accord de raccordement auprès de la société régionale multiservices (SRM) si elle l'est. De 11 kW à 5 MW : accord de raccordement avec dossier technique. Au-delà de 5 MW : autorisation préalable.\n\nLes limites : on ne vend au réseau que le surplus, dans la limite de 20 % de la production annuelle, à 0,21 DH/kWh en heure de pointe et 0,18 DH/kWh en heure creuse, pour la période du 1er mars 2026 au 28 février 2027. Ces tarifs couvrent pour l'instant la moyenne et la haute tension ; celui de la basse tension reste à fixer.",
+      "ary": "قانون 82-21 كيسمح للأسر والشركات والفلاحين ينتجو الكهرباء ديالهم، بالأساس الشمسية، لاستهلاكهم الخاص. بقى معطل تقريبا 3 سنين حيت ماكانش المرسوم: المرسوم 2-25-100 تنشر فمارس 2026 وكان مبرمج يدخل للتنفيذ فـ 9 يونيو 2026.\n\nالنظام كيتبدل حسب الحجم. تحت 11 kW (دار، سقي فلاحي): تصريح بسيط إلا ماكانتش مربوطة بالشبكة، ولا موافقة على الربط عند الشركة الجهوية متعددة الخدمات (SRM) إلا كانت مربوطة. من 11 kW حتى 5 ميغاواط: موافقة على الربط مع ملف تقني. وفوق 5 ميغاواط: ترخيص مسبق.\n\nوالحدود: كتبيع للشبكة غير الفائض، فحدود 20 فالمية د الإنتاج السنوي، بـ 0,21 درهم للكيلوواط ساعة فوقت الذروة و0,18 درهم فوقت الهبوط، من 1 مارس 2026 حتى 28 فبراير 2027. هاد الأثمنة كتغطي دابا غير التوتر المتوسط والعالي؛ وثمن التوتر الضعيف باقي ماتحددش."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Décret 2-25-100 (BO n° 7489, mars 2026) : sous 11 kW, déclaration ou accord de raccordement sans frais ; de 11 kW à 5 MW, accord de raccordement ; au-delà de 5 MW, autorisation préalable ; entrée en vigueur annoncée le 9 juin 2026.",
+          "ary": "المرسوم 2-25-100 (BO رقم 7489، مارس 2026): تحت 11 kW تصريح ولا موافقة ربط بلا مصاريف؛ من 11 kW حتى 5 ميغاواط موافقة ربط؛ وفوق 5 ميغاواط ترخيص مسبق؛ والدخول للتنفيذ معلن فـ 9 يونيو 2026."
+        },
+        "source": "https://medias24.com/2026/03/18/electricite-apres-trois-ans-dattente-le-maroc-debloque-enfin-lautoproduction-1645705/",
+        "as_of": "2026-03"
+      },
+      {
+        "fact": {
+          "fr": "Selon l'ANRE, l'excédent injecté est racheté 21 centimes/kWh en pointe et 18 centimes/kWh en creux du 1er mars 2026 au 28 février 2027 ; la basse tension sera fixée plus tard.",
+          "ary": "حسب ANRE، الفائض لي كيتحقن كيتشرا بـ 21 سنتيم للكيلوواط ساعة فالذروة و18 سنتيم فالهبوط من 1 مارس 2026 حتى 28 فبراير 2027؛ والتوتر الضعيف غادي يتحدد من بعد."
+        },
+        "source": "https://fr.le360.ma/economie/lautorite-nationale-de-regulation-de-lelectricite-fixe-de-nouveaux-tarifs-pour-lelectricite-verte_GM6XHEP43VGM5NVLVU3U3PYHXA/",
+        "as_of": "2026-02"
+      },
+      {
+        "fact": {
+          "fr": "Le rachat ne couvre que l'excédent, dans la limite de 20 % de la production annuelle de l'installation, sans indexation sur l'inflation durant la première période.",
+          "ary": "الشراء كيغطي غير الفائض، فحدود 20 فالمية د الإنتاج السنوي د التركيب، بلا ربط بالتضخم فالفترة الأولى."
+        },
+        "source": "https://www.lavieeco.com/affaires/niches/energie-electrique-lanre-fixe-le-tarif-de-lexcedent-entre-18-et-21-cts-kwh/",
+        "as_of": "2026-02"
+      },
+      {
+        "fact": {
+          "fr": "Cas réel d'une maison de 4,4 kWc (région de Marrakech) : 36 000 à 40 000 DH TTC, retour d'environ 6 ans à 1,5958 DH/kWh, autoconsommation de 55 % sans batterie ; avec une batterie LFP de 13 000 à 15 000 DH, 72 %.",
+          "ary": "حالة حقيقية د دار بـ 4,4 kWc (جهة مراكش): 36 000 حتى 40 000 درهم مع الضريبة، رجوع المصروف فحوالي 6 سنين بـ 1,5958 درهم للكيلوواط ساعة، استهلاك ذاتي 55 فالمية بلا بطارية؛ ومع بطارية LFP بـ 13 000 حتى 15 000 درهم، 72 فالمية."
+        },
+        "source": "https://ecoactu.ma/?p=254691",
+        "as_of": "2026-10"
+      },
+      {
+        "fact": {
+          "fr": "Selon l'IEA PVPS, plus de 3 GW de solaire PV seraient déjà installés chez des entreprises, pour le pompage et chez des ménages, sans suivi national exhaustif.",
+          "ary": "حسب IEA PVPS، أكثر من 3 GW د الشمسي PV راه مركبين عند الشركات، فالسقي وعند الأسر، بلا تتبع وطني شامل."
+        },
+        "source": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html",
+        "as_of": "2026-08"
+      }
+    ],
+    "morocco": {
+      "fr": "Pour un ménage, l'intérêt est surtout d'économiser sur la facture en consommant soi-même, car le rachat du surplus est plafonné à 20 % et la tranche haute coûte environ 1,6 DH/kWh. Un cas publié donne un retour d'environ 6 ans, mais c'est un exemple isolé (installation de 2019), pas une moyenne. La capacité d'accueil de la distribution est limitée à 691 MW, premier arrivé premier servi.",
+      "ary": "بالنسبة للأسرة، الفايدة بالأساس هي توفر فالفاتورة وهي كتستهلك بنفسها، حيت شراء الفائض محدود فـ 20 فالمية والشطر العالي كيكلف حوالي 1,6 درهم للكيلوواط ساعة. كاين مثال منشور فيه رجوع المصروف فحوالي 6 سنين، ولاكن هادا مثال واحد (تركيب د 2019)، ماشي المتوسط. وقدرة الاستقبال فالتوزيع محدودة فـ 691 ميغاواط، اللي جا لول كيتخدم لول."
+    },
+    "global": {
+      "fr": "Dans de nombreux pays, le rachat du surplus (net metering ou net billing) a été le moteur du solaire de toiture, puis a été réduit quand la part du solaire a grandi. Le Maroc démarre avec un plafond de 20 % et une période de régulation d'un an, qui servira de test.",
+      "ary": "فبزاف د الدول، شراء الفائض (net metering ولا net billing) كان هو المحرك د الشمسي فالسطوح، ومن بعد قلصوه ملي كبر الشمسي. المغرب كيبدا بسقف د 20 فالمية وبفترة تنظيم د عام، لي غادي تكون تجربة."
+    },
+    "watch": {
+      "fr": "Le tarif de rachat en basse tension, la révision éventuelle du plafond de 20 %, les prochains textes d'application, la publication du nombre d'installations déclarées et les tarifs après le 28 février 2027.",
+      "ary": "ثمن الشراء فالتوتر الضعيف، المراجعة المحتملة لسقف 20 فالمية، النصوص التطبيقية الجاية، نشر عدد التركيبات المصرح بها، والأثمنة من بعد 28 فبراير 2027."
+    },
+    "angles": [
+      "Autoproduction solaire : ce que dit vraiment le décret, étape par étape",
+      "Panneaux solaires à la maison au Maroc : combien ça rapporte, combien ça coûte ?",
+      "Revendre son surplus à l'ONEE : les limites que personne ne vous dit"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Après trois ans d'attente, le Maroc débloque enfin l'autoproduction", "publisher": "Médias24", "url": "https://medias24.com/2026/03/18/electricite-apres-trois-ans-dattente-le-maroc-debloque-enfin-lautoproduction-1645705/", "date": "2026-03-18"},
+      {"title": "L'Autorité nationale de régulation de l'électricité fixe de nouveaux tarifs pour l'électricité verte", "publisher": "Le360", "url": "https://fr.le360.ma/economie/lautorite-nationale-de-regulation-de-lelectricite-fixe-de-nouveaux-tarifs-pour-lelectricite-verte_GM6XHEP43VGM5NVLVU3U3PYHXA/", "date": "2026-02-23"},
+      {"title": "Énergie électrique : l'ANRE fixe le tarif de l'excédent entre 18 et 21 cts/kWh", "publisher": "La Vie éco", "url": "https://www.lavieeco.com/affaires/niches/energie-electrique-lanre-fixe-le-tarif-de-lexcedent-entre-18-et-21-cts-kwh/", "date": "2026-02"},
+      {"title": "Autoproduction d'électricité : les détails du décret qui fixe enfin les règles du jeu", "publisher": "Le Desk", "url": "https://ledesk.ma/enclair/autoproduction-delectricite-les-details-du-decret-qui-fixe-enfin-les-regles-du-jeu/", "date": "2026-03-19"},
+      {"title": "Morocco finally unlocks solar self-consumption", "publisher": "pv magazine", "url": "https://www.pv-magazine.com/2026/03/20/morocco-finally-unlocks-solar-self%E2%80%91consumption/", "date": "2026-03-20"},
+      {"title": "Cas réel d'une installation solaire domestique de 4,4 kWc", "publisher": "EcoActu", "url": "https://ecoactu.ma/?p=254691", "date": "2026-10-30"},
+      {"title": "Le Maroc visait 52 % d'énergies renouvelables en 2030 (IEA PVPS)", "publisher": "Bladi.net", "url": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html", "date": "2026-08-20"}
+    ],
+    "verify": "Source primaire (texte du décret, Bulletin officiel n° 7489, décisions ANRE) non lue directement : date de publication divergente (Médias24 : 9 mars ; Le Desk : 19 mars). La capacité d'accueil de 691 MW vient de Médias24 seul. Le cas de 4,4 kWc est un exemple unique (installé en 2019) : ne pas le présenter comme une moyenne. Contrôler l'adoption éventuelle d'un décret relevant le plafond de 20 % et le tarif basse tension."
+  },
+  {
+    "id": "t08",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Stockage d'énergie : STEP, batteries et gigafactory de Kénitra",
+      "ary": "تخزين الطاقة: STEP والبطاريات ومصنع Gotion بالقنيطرة"
+    },
+    "hook": {
+      "fr": "Quand le soleil se couche et que le vent tombe, qui fournit l'électricité ? Le stockage change la donne.",
+      "ary": "ملي كتغيب الشمس وكتوقف الريح، شكون كيعطي الكهرباء؟ التخزين هو لي كيبدل اللعبة."
+    },
+    "explainer": {
+      "fr": "Plus il y a de solaire et d'éolien, plus il faut stocker. Le plan de l'ONEE annonce plus de 3 500 MW de stockage d'ici 2030 : 814 MW de stations de transfert d'énergie par pompage (STEP) déjà en service, 700 MW de nouvelles STEP, 510 MW de stockage thermique et 1 550 MW de batteries.\n\nCôté STEP, Abdelmoumen (350 MW) et Afourer (464 MW) fonctionnent ; l'ONEE a lancé en juillet 2026 l'appel d'offres de la STEP d'El Menzel (362 MW, 48 mois de travaux prévus). Côté batteries, le Maroc ne se contente plus d'importer : Gotion a annoncé le démarrage de son usine de cellules LFP de Kénitra (20 GWh en phase 1) pour le 20 octobre 2026, une deuxième ligne devant suivre en novembre.\n\nAttention aux étapes : annoncé, en construction ou en production n'ont pas la même valeur. Un autre projet de la filière, une usine d'anodes, a d'ailleurs été abandonné en 2026.",
+      "ary": "كل ما كثرات الشمس والريح، كل ما خاصنا نخزنو. مخطط ONEE كيعلن أكثر من 3 500 ميغاواط د التخزين حتى 2030: 814 ميغاواط د STEP (محطات الضخ) خدامين، 700 ميغاواط د STEP جداد، 510 ميغاواط د التخزين الحراري و1 550 ميغاواط د البطاريات.\n\nفالـ STEP، عبد المومن (350 ميغاواط) وأفورار (464 ميغاواط) خدامين؛ وONEE طلقات فيوليوز 2026 المناقصة د STEP المنزل (362 ميغاواط، 48 شهر د الأشغال المتوقعة). وفالبطاريات، المغرب ماباقيش كيستورد غير: Gotion علنات على بداية مصنع الخلايا LFP فالقنيطرة (20 GWh فالمرحلة 1) فـ 20 أكتوبر 2026، وخط تاني غادي يتبعو فنوفمبر.\n\nانتبهو للمراحل: معلن، كيتبنى، ولا كينتج ماعندهمش نفس القيمة. ومشروع آخر فنفس السلسلة، مصنع د الأنودات، تخلاو عليه فـ 2026."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Plan ONEE : plus de 3 500 MW de stockage en 2030, soit 814 MW de STEP existantes, 700 MW de nouvelles STEP, 510 MW de stockage thermique et 1 550 MW de batteries (BESS).",
+          "ary": "مخطط ONEE: أكثر من 3 500 ميغاواط د التخزين فـ 2030، يعني 814 ميغاواط د STEP موجودين، 700 ميغاواط د STEP جداد، 510 ميغاواط تخزين حراري و1 550 ميغاواط د البطاريات (BESS)."
+        },
+        "source": "https://lematin.ma/economie/maroc-parie-sur-3500-mw-de-stockage-pour-reussir-sa-transition-energetique/343868/amp",
+        "as_of": "2026-04"
+      },
+      {
+        "fact": {
+          "fr": "Appel d'offres lancé en juillet 2026 pour la STEP d'El Menzel (362 MW, près de Séfrou, financement Banque islamique de développement, 48 mois de travaux prévus, offres attendues le 30 septembre 2026).",
+          "ary": "مناقصة تطلقات فيوليوز 2026 ل STEP المنزل (362 ميغاواط، قريب من صفرو، تمويل البنك الإسلامي للتنمية، 48 شهر د الأشغال المتوقعة، والعروض كانت متسنية فـ 30 شتنبر 2026)."
+        },
+        "source": "https://fr.le360.ma/economie/stockage-denergie-une-nouvelle-batterie-hydraulique-de-362-mw-en-projet-a-sefrou_XFGFNCUPPRERXM2DAV6GW6IUCY/",
+        "as_of": "2026-07"
+      },
+      {
+        "fact": {
+          "fr": "Le plan 2025-2030 prévoit environ 1 500 MW de batteries ; Noor Midelt II et III associent chacun 400 MW de solaire à 602 MWh de stockage.",
+          "ary": "مخطط 2025-2030 كيتوقع حوالي 1 500 ميغاواط د البطاريات؛ ونور ميدلت 2 و3 كل واحد كيجمع 400 ميغاواط د الشمسي مع 602 ميغاواط ساعة د التخزين."
+        },
+        "source": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html",
+        "as_of": "2026-08"
+      },
+      {
+        "fact": {
+          "fr": "Gotion à Kénitra : mise en service de l'usine de cellules LFP annoncée le 20 octobre 2026, première phase de 20 GWh, 12,8 milliards de DH ; 100 GWh visés à terme (65 milliards de DH) ; prêt de 100 M€ de la BAD.",
+          "ary": "Gotion فالقنيطرة: تشغيل مصنع الخلايا LFP معلن فـ 20 أكتوبر 2026، مرحلة أولى د 20 GWh، 12,8 مليار درهم؛ و100 GWh مستهدفين فالأخير (65 مليار درهم)؛ وقرض د 100 مليون أورو من BAD."
+        },
+        "source": "https://telquel.ma/instant-t/2026/10/12/batteries-gotion-lancera-sa-gigafactory-de-kenitra-le-20-octobre_2012648/",
+        "as_of": "2026-10"
+      },
+      {
+        "fact": {
+          "fr": "La filière s'étend : Cobco (Jorf Lasfar) a inauguré une ligne de précurseurs NMC en juin 2025, BTR prépare des usines à Tanger, mais Zhongke Electric a renoncé à son usine d'anodes en août 2026.",
+          "ary": "السلسلة كتكبر: Cobco (جرف الأصفر) دشنات خط د NMC فيونيو 2025، BTR كتحضر مصانع فطنجة، ولاكن Zhongke Electric تخلات على مصنع الأنودات ديالها فغشت 2026."
+        },
+        "source": "https://telquel.ma/2026/09/11/gotions-kenitra-plant-moroccos-first-battery-gigafactory-nears-launch_2006072",
+        "as_of": "2026-09"
+      }
+    ],
+    "morocco": {
+      "fr": "Le Maroc combine des STEP, des batteries et du stockage thermique, et veut produire une partie des batteries sur place. Gotion mentionne aussi un usage pour le stockage d'énergie et des ventes de batteries assemblées d'ici fin 2026. À fin 2026, je n'ai pas trouvé de confirmation que la production a effectivement commencé.",
+      "ary": "المغرب كيجمع بين STEP والبطاريات والتخزين الحراري، وباغي يصنع جزء من البطاريات فبلادو. Gotion كتذكر حتى الاستعمال فتخزين الطاقة وبيع البطاريات المركبة قبل نهاية 2026. حتى لآخر 2026، ماقدرتش نلقى تأكيد بلي الإنتاج بدا بصح."
+    },
+    "global": {
+      "fr": "Les batteries LFP sont devenues le standard du stockage stationnaire et des voitures d'entrée de gamme. L'Europe cherche des chaînes moins dépendantes de la Chine : Volkswagen (PowerCo) s'est associé à Gotion pour une coentreprise de matériaux de cathode de 100 000 tonnes à Kénitra, sans date confirmée.",
+      "ary": "بطاريات LFP ولاو هي المعيار فالتخزين الثابت والطوموبيلات الرخيصة. أوروبا كتقلب على سلاسل أقل تبعية للصين: Volkswagen (PowerCo) تشاركات مع Gotion فمقاولة مشتركة د مواد الكاثود د 100 000 طن فالقنيطرة، بلا تاريخ مؤكد."
+    },
+    "watch": {
+      "fr": "La production réelle de Gotion (cellules sorties de ligne, ventes), l'adjudication de la STEP d'El Menzel, les appels d'offres de batteries de l'ONEE et de Masen, et la coentreprise PowerCo.",
+      "ary": "الإنتاج الحقيقي د Gotion (خلايا خرجات من الخط، المبيعات)، ترسية STEP المنزل، مناقصات البطاريات د ONEE وMasen، ومقاولة PowerCo المشتركة."
+    },
+    "angles": [
+      "Stocker le soleil : STEP, batteries, sels fondus, que choisit le Maroc ?",
+      "Gigafactory de Kénitra : annoncé, construit, en production ? Le point",
+      "Batteries made in Morocco : pour qui, pour quel marché ?"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Le Maroc parie sur 3 500 MW de stockage pour réussir sa transition énergétique", "publisher": "Le Matin", "url": "https://lematin.ma/economie/maroc-parie-sur-3500-mw-de-stockage-pour-reussir-sa-transition-energetique/343868/amp", "date": "2026-05-05"},
+      {"title": "Stockage d'énergie : une nouvelle batterie hydraulique de 362 MW en projet à Séfrou", "publisher": "Le360", "url": "https://fr.le360.ma/economie/stockage-denergie-une-nouvelle-batterie-hydraulique-de-362-mw-en-projet-a-sefrou_XFGFNCUPPRERXM2DAV6GW6IUCY/", "date": "2026-07-07"},
+      {"title": "Le Maroc visait 52 % d'énergies renouvelables en 2030 (IEA PVPS, plan 2025-2030)", "publisher": "Bladi.net", "url": "https://www.bladi.net/maroc-visait-energies-renouvelables-pourrait-arriver,123242.html", "date": "2026-08-20"},
+      {"title": "Batteries : Gotion lancera sa gigafactory de Kénitra le 20 octobre", "publisher": "TelQuel", "url": "https://telquel.ma/instant-t/2026/10/12/batteries-gotion-lancera-sa-gigafactory-de-kenitra-le-20-octobre_2012648/", "date": "2026-10-12"},
+      {"title": "Gotion's Kenitra plant: Morocco's first battery gigafactory nears launch", "publisher": "TelQuel", "url": "https://telquel.ma/2026/09/11/gotions-kenitra-plant-moroccos-first-battery-gigafactory-nears-launch_2006072", "date": "2026-09-11"},
+      {"title": "Énergies renouvelables : pourquoi les chiffres de l'IRENA diffèrent au Maroc (STEP existantes)", "publisher": "Le Matin", "url": "https://lematin.ma/economie/energies-renouvelables-pourquoi-les-chiffres-de-lirena-different-au-maroc/339075", "date": "2026-04-08"}
+    ],
+    "verify": "Statut de Gotion : seules des annonces de mise en service (20 octobre 2026) ont été trouvées, aucune confirmation de cellules produites ni de ventes : vérifier avant de dire que l'usine produit. Les autres chiffres du plan ONEE sont des cibles. La capacité de la STEP d'Ifahsa (300 MW) évoquée par la presse n'est pas reprise ici. Vérifier l'attribution du marché d'El Menzel et le calendrier de Noor Midelt II-III (602 MWh vient de Bladi, source secondaire)."
+  },
+  {
+    "id": "t09",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Voiture électrique au Maroc : parc, bornes, incitations et production locale",
+      "ary": "الطوموبيل الكهربائية فالمغرب: البورك، المحطات، التحفيزات والإنتاج المحلي"
+    },
+    "hook": {
+      "fr": "Les ventes d'hybrides et d'électriques explosent, mais où recharge-t-on, et que produit vraiment le Maroc ?",
+      "ary": "مبيعات الهيبريد والكهربائي كتطلع بزاف، ولاكن فين كنشارجيو، وشنو كيصنع المغرب بصح؟"
+    },
+    "explainer": {
+      "fr": "Au premier semestre 2026, les véhicules électrifiés (hybrides, hybrides rechargeables, à prolongateur d'autonomie et 100 % électriques) ont représenté 16,8 % des ventes de voitures particulières neuves, selon l'AIVAM. Mais les voitures 100 % électriques restent rares : 1 060 ventes sur ce semestre. En 2025, l'AIE compte environ 5 500 voitures électriques vendues, le Maroc étant deuxième d'Afrique derrière l'Égypte.\n\nLe parc roulant électrique n'est pas publié de façon fiable dans les sources consultées. Côté recharge, les estimations varient fortement : un peu plus de 600 bornes publiques en août 2025 selon TelQuel, surtout limitées à 22 kW.\n\nCôté incitations, la vignette est supprimée depuis 2017 et le droit de timbre à l'immatriculation depuis 2018, mais la TVA sur l'électricité augmente. Côté industrie, le Maroc fabrique surtout des véhicules et des composants, et commence à produire des cellules de batteries.",
+      "ary": "فالنصف الأول د 2026، الطوموبيلات المكهربة (هيبريد، هيبريد قابلة للشحن، بمدّد المدى، و100 فالمية كهربائية) مثلو 16,8 فالمية د مبيعات الطوموبيلات الجديدة، حسب AIVAM. ولاكن الكهربائية 100 فالمية باقي قليلة: 1 060 د المبيعات فهاد السداسي. وفـ 2025، AIE حاسبة حوالي 5 500 طوموبيل كهربائية تباعو، والمغرب التاني فإفريقيا من بعد مصر.\n\nالبورك الكهربائي لي كيدور ماكاينش بشكل موثوق فالمصادر لي شفت. وفالشحن، التقديرات مختلفة بزاف: شوية أكثر من 600 محطة عمومية فغشت 2025 حسب TelQuel، بزاف منها محدودة فـ 22 kW.\n\nوفالتحفيزات، الفينيط ملغية من 2017 وحق الطابع فالتسجيل من 2018، ولاكن TVA على الكهرباء كتزيد. وفالصناعة، المغرب كيصنع بالأساس طوموبيلات وقطع، وبدا كيصنع خلايا د البطاريات."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "Premier semestre 2026 : 19 611 véhicules électrifiés (+97,1 %), soit 16,8 % des voitures particulières neuves ; 1 060 voitures 100 % électriques (+129,9 %) et 6 090 hybrides rechargeables.",
+          "ary": "النصف الأول د 2026: 19 611 طوموبيل مكهربة (+97,1 فالمية)، يعني 16,8 فالمية د الطوموبيلات الجديدة؛ 1 060 كهربائية 100 فالمية (+129,9) و6 090 هيبريد قابلة للشحن."
+        },
+        "source": "https://fr.hespress.com/481144-automobile-les-ventes-de-vehicules-electrifies-grimpent-de-97-au-maroc.html",
+        "as_of": "2026-06"
+      },
+      {
+        "fact": {
+          "fr": "Selon l'AIE (Global EV Outlook 2026), environ 5 500 voitures électriques ont été vendues au Maroc en 2025 contre un peu plus de 2 000 en 2024 ; le Maroc est deuxième d'Afrique derrière l'Égypte.",
+          "ary": "حسب AIE (Global EV Outlook 2026)، حوالي 5 500 طوموبيل كهربائية تباعو فالمغرب فـ 2025 مقابل شوية أكثر من 2 000 فـ 2024؛ والمغرب التاني فإفريقيا من بعد مصر."
+        },
+        "source": "https://fr.le360.ma/economie/mobilite-electrique-le-maroc-simpose-comme-un-leader-africain-selon-lagence-internationale-de_ROKVEPNE7JF7ZPHT7D2EWBQ4WU/",
+        "as_of": "2026-05"
+      },
+      {
+        "fact": {
+          "fr": "Estimation professionnelle d'août 2025 : un peu plus de 600 bornes publiques, concentrées dans cinq villes, une cinquantaine sur autoroute, majorité limitée à 22 kW ; d'autres sources donnent des chiffres très différents selon la définition.",
+          "ary": "تقدير مهنيين فغشت 2025: شوية أكثر من 600 محطة عمومية، مركزة فـ 5 مدن، حوالي 50 فالطريق السيار، والأغلبية محدودة فـ 22 kW؛ ومصادر أخرى كتعطي أرقام مختلفة بزاف حسب التعريف."
+        },
+        "source": "https://telquel.ma/2025/08/22/bornes-de-recharge-le-chainon-manquant-de-la-revolution-electrique_1947366",
+        "as_of": "2025-08"
+      },
+      {
+        "fact": {
+          "fr": "Vignette exonérée pour les véhicules électriques et hybrides depuis 2017, droit de timbre exonéré depuis 2018 ; la TVA sur l'électricité est passée de 14 % à 18 % en 2025, avec une hausse à 20 % prévue en 2026.",
+          "ary": "الفينيط معفية للكهربائية والهيبريد من 2017، وحق الطابع معفي من 2018؛ وTVA على الكهرباء مشات من 14 لـ 18 فالمية فـ 2025، مع زيادة لـ 20 فالمية مبرمجة فـ 2026."
+        },
+        "source": "https://lematin.ma/automobile/financement-la-mobilite-electrifiee-cherche-encore-son-modele-au-maroc/337160",
+        "as_of": "2026-03"
+      },
+      {
+        "fact": {
+          "fr": "Stellantis Kénitra : capacité portée de 200 000 à 535 000 véhicules par an, micromobilité électrique (Ami, Rocks-e, Topolino) de 20 000 à 70 000 unités par an, 3 000 emplois nouveaux.",
+          "ary": "Stellantis القنيطرة: القدرة تزادت من 200 000 لـ 535 000 طوموبيل فالعام، والميكرومبيليتي الكهربائية (Ami، Rocks-e، Topolino) من 20 000 لـ 70 000 وحدة فالعام، وأكثر من 3 000 منصب شغل جديد."
+        },
+        "source": "https://www.connaissancedesenergies.org/afp/stellantis-annonce-une-forte-augmentation-de-sa-production-automobile-au-maroc-250717",
+        "as_of": "2025-07"
+      }
+    ],
+    "morocco": {
+      "fr": "En 2025, environ 28 000 véhicules électrifiés ont été vendus, soit environ 12 % des immatriculations, mais les voitures 100 % électriques ont dépassé à peine 5 000. L'AIE mentionne aussi Neo Motors, premier modèle électrique national vendu début 2026, et les usines de composants de batteries (Cobco, BTR).",
+      "ary": "فـ 2025، تباعو حوالي 28 000 طوموبيل مكهربة، يعني تقريبا 12 فالمية د التسجيلات، ولاكن الكهربائية 100 فالمية تجاوزات 5 000 بصعوبة. AIE كتذكر حتى Neo Motors، أول نموذج كهربائي وطني تباع فبداية 2026، ومصانع مكونات البطاريات (Cobco وBTR)."
+    },
+    "global": {
+      "fr": "Selon l'AIE, sous son scénario de politiques déclarées, la part des ventes de véhicules électriques au Maroc pourrait dépasser 10 % en 2035 si les bornes suivent. Les marques chinoises ont pris 11,3 % des ventes au premier semestre 2026, contre 4,8 % un an plus tôt.",
+      "ary": "حسب AIE، فسيناريو السياسات المعلنة، حصة مبيعات الطوموبيلات الكهربائية فالمغرب ممكن تفوت 10 فالمية فـ 2035 إلا تبعاتها المحطات. والماركات الصينية خدات 11,3 فالمية د المبيعات فالنصف الأول د 2026، مقابل 4,8 فالمية فعام قبل."
+    },
+    "watch": {
+      "fr": "Le nombre officiel de bornes et de véhicules électriques en circulation, la hausse de la TVA sur l'électricité, une éventuelle prime à l'achat, les ventes de cellules de Gotion et le calendrier des bornes d'autoroute avant 2030.",
+      "ary": "العدد الرسمي د المحطات والطوموبيلات الكهربائية لي كيدورو، زيادة TVA على الكهرباء، دعم محتمل للشراء، مبيعات خلايا Gotion، وجدول محطات الطريق السيار قبل 2030."
+    },
+    "angles": [
+      "Voiture électrique au Maroc : 16,8 % d'électrifiés, mais seulement 1 060 100 % électriques",
+      "Où recharger au Maroc ? L'état réel des bornes",
+      "Made in Morocco : voitures, batteries, composants, ce qui se fabrique vraiment"
+    ],
+    "risk": "high",
+    "sources": [
+      {"title": "Automobile : les ventes de véhicules électrifiés grimpent de 97 % au Maroc", "publisher": "Hespress FR", "url": "https://fr.hespress.com/481144-automobile-les-ventes-de-vehicules-electrifies-grimpent-de-97-au-maroc.html", "date": "2026-07-13"},
+      {"title": "Mobilité électrique : le Maroc s'impose comme un leader africain, selon l'AIE", "publisher": "Le360", "url": "https://fr.le360.ma/economie/mobilite-electrique-le-maroc-simpose-comme-un-leader-africain-selon-lagence-internationale-de_ROKVEPNE7JF7ZPHT7D2EWBQ4WU/", "date": "2026-05-21"},
+      {"title": "Bornes de recharge : le chaînon manquant de la révolution électrique", "publisher": "TelQuel", "url": "https://telquel.ma/2025/08/22/bornes-de-recharge-le-chainon-manquant-de-la-revolution-electrique_1947366", "date": "2025-08-22"},
+      {"title": "Financement : la mobilité électrifiée cherche encore son modèle au Maroc", "publisher": "Le Matin", "url": "https://lematin.ma/automobile/financement-la-mobilite-electrifiee-cherche-encore-son-modele-au-maroc/337160", "date": "2026-03-29"},
+      {"title": "Le marché marocain de l'automobile face à la transition électrifiée", "publisher": "Le Matin", "url": "https://lematin.ma/automobile/le-marche-marocain-de-lautomobile-face-a-la-transition-electrifiee/337022", "date": "2026-03-27"},
+      {"title": "Stellantis annonce une forte augmentation de sa production automobile au Maroc", "publisher": "AFP via Connaissance des énergies", "url": "https://www.connaissancedesenergies.org/afp/stellantis-annonce-une-forte-augmentation-de-sa-production-automobile-au-maroc-250717", "date": "2025-07-17"}
+    ],
+    "verify": "Aucun chiffre officiel du parc de voitures électriques ni du nombre de bornes n'a été confirmé : les estimations varient (de quelques centaines à environ 1 600 points selon Le Matin, source non précisée). La vignette et le timbre viennent de Le Matin, à confirmer dans la loi de finances. Le régime douanier (0 % ou 2,5 %) est contradictoire entre les sources et non repris ici. Les chiffres 2025 diffèrent : AIE environ 5 500 voitures électriques, AIVAM moins de 5 000. Les capacités Stellantis datent de juillet 2025 (annonces)."
+  },
+  {
+    "id": "t10",
+    "group": "energie",
+    "scope": ["maroc", "global"],
+    "title": {
+      "fr": "Efficacité énergétique : le potentiel d'économies dans les bâtiments et l'industrie",
+      "ary": "النجاعة الطاقية: الإمكانيات د التوفير فالمباني والصناعة"
+    },
+    "hook": {
+      "fr": "Le kWh le moins cher est celui qu'on ne consomme pas : où le Maroc en est-il vraiment ?",
+      "ary": "أرخص كيلوواط ساعة هو لي ماكنستهلكوش: فين وصل المغرب بصح؟"
+    },
+    "explainer": {
+      "fr": "Le Maroc vise au moins 20 % d'économies d'énergie d'ici 2030, par rapport à un scénario sans action, et non une baisse absolue de la consommation. La ministre de la Transition énergétique l'a rappelé en janvier 2025.\n\nLes résultats restent modestes : l'intensité énergétique est passée de 14,1 à 13,2 tonnes d'équivalent pétrole par million de DH de PIB entre 2016 et 2023, soit -6,3 %. La consommation totale continue de croître avec l'économie.\n\nLe cadre se met en place : une vingtaine d'organismes d'audit énergétique, trois sociétés de services énergétiques (ESCO : CDG, Attijariwafa bank, SIE), la révision des seuils d'audit obligatoire et les plans régionaux (PREED) présentés en avril 2026. Ces plans prévoient 48,5 milliards de DH d'investissement d'ici 2030 pour économiser 2,8 millions de tep, environ 13 % de la consommation nationale, et réduire les émissions de 14 Mt de CO2.",
+      "ary": "المغرب كيستهدف على الأقل 20 فالمية د التوفير فالطاقة حتى 2030، بالمقارنة مع سيناريو بلا عمل، ماشي نقص مطلق فالاستهلاك. وزيرة الانتقال الطاقي عاودات ذكرات هادشي فيناير 2025.\n\nالنتائج باقي متواضعة: كثافة الطاقة مشات من 14,1 لـ 13,2 طن معادل بترول لكل مليون درهم د الناتج بين 2016 و2023، يعني -6,3 فالمية. والاستهلاك الإجمالي باقي كيزيد مع الاقتصاد.\n\nالإطار كيتحط: تقريبا 20 هيئة د افتحاص الطاقة، 3 شركات خدمات طاقية (ESCO: CDG، Attijariwafa bank، SIE)، مراجعة عتبات الافتحاص الإجباري، والمخططات الجهوية (PREED) لي تقدمات فأبريل 2026. هاد المخططات كتوقع 48,5 مليار درهم د الاستثمار حتى 2030 باش يتوفرو 2,8 مليون طن معادل بترول، يعني حوالي 13 فالمية د الاستهلاك الوطني، وتنقص الانبعاثات بـ 14 مليون طن د CO2."
+    },
+    "key_facts": [
+      {
+        "fact": {
+          "fr": "La ministre de la Transition énergétique a indiqué en janvier 2025 viser au moins 20 % d'économies d'énergie d'ici 2030 ; l'économie constatée était de 6,58 % en 2020 selon l'AMEE.",
+          "ary": "وزيرة الانتقال الطاقي صرحات فيناير 2025 بلي كتستهدف على الأقل 20 فالمية د التوفير فالطاقة حتى 2030؛ والتوفير المسجل كان 6,58 فالمية فـ 2020 حسب AMEE."
+        },
+        "source": "https://maroc.ma/fr/actualites/efficacite-energetique-vers-20-deconomie-denergie-dici-2030",
+        "as_of": "2025-01"
+      },
+      {
+        "fact": {
+          "fr": "L'intensité énergétique est passée de 14,1 à 13,2 tep par million de DH de PIB entre 2016 et 2023 (-6,3 %), loin du rythme nécessaire pour atteindre l'objectif de 2030.",
+          "ary": "كثافة الطاقة مشات من 14,1 لـ 13,2 طن معادل بترول لكل مليون درهم د الناتج بين 2016 و2023 (-6,3 فالمية)، بعيدة على الإيقاع المطلوب باش نوصلو لهدف 2030."
+        },
+        "source": "https://fr.le360.ma/economie/efficacite-energetique-des-progres-limites-huit-ans-apres-le-lancement-de-la-strategie-nationale_QANRZ3WL6VACFIZZDVR2L34ZOE/",
+        "as_of": "2023-12"
+      },
+      {
+        "fact": {
+          "fr": "Plans régionaux PREED (avril 2026) : 48,5 milliards de DH à investir d'ici 2030 dans 12 régions pour économiser 2,8 millions de tep (environ 13 % de la consommation nationale) et réduire de 14 Mt de CO2.",
+          "ary": "المخططات الجهوية PREED (أبريل 2026): 48,5 مليار درهم غادي يتستثمرو حتى 2030 فـ 12 جهة باش يتوفرو 2,8 مليون طن معادل بترول (حوالي 13 فالمية د الاستهلاك الوطني) وتتنقص 14 مليون طن د CO2."
+        },
+        "source": "https://lematin.ma/economie/efficacite-energetique-et-decarbonation-485-mmdh-pour-les-plans-regionaux/338321/amp",
+        "as_of": "2026-04"
+      },
+      {
+        "fact": {
+          "fr": "La facture énergétique du Maroc a atteint 107,56 milliards de DH en 2025 (-5,5 % sur un an), selon l'Office des changes.",
+          "ary": "الفاتورة الطاقية د المغرب وصلات 107,56 مليار درهم فـ 2025 (-5,5 فالمية فعام)، حسب مكتب الصرف."
+        },
+        "source": "https://www.infomediaire.net/?p=190388",
+        "as_of": "2025-12"
+      },
+      {
+        "fact": {
+          "fr": "Le dispositif repose sur environ 20 organismes d'audit énergétique et trois ESCO (CDG, Attijariwafa bank, SIE) qui financent les investissements et sont remboursées par les économies réalisées.",
+          "ary": "النظام كيعتامد على حوالي 20 هيئة د افتحاص الطاقة و3 ESCO (CDG، Attijariwafa bank، SIE) كيمولو الاستثمارات وكيتخلصو من التوفير لي تحقق."
+        },
+        "source": "https://fr.le360.ma/economie/efficacite-energetique-des-progres-limites-huit-ans-apres-le-lancement-de-la-strategie-nationale_QANRZ3WL6VACFIZZDVR2L34ZOE/",
+        "as_of": "2025-05"
+      }
+    ],
+    "morocco": {
+      "fr": "À titre d'ordre de grandeur (calcul de la rédaction, pas une prévision officielle) : chaque tranche de 10 % de la facture énergétique de 2025 représenterait environ 10,8 milliards de DH, mais les économies réelles dépendent des types d'énergie évités. Dans les bâtiments, l'éclairage public vise une baisse de 40 % de sa consommation.",
+      "ary": "كأمر د الحجم (حساب د التحرير، ماشي توقع رسمي): كل 10 فالمية د الفاتورة الطاقية د 2025 كتمثل تقريبا 10,8 مليار درهم، ولاكن التوفير الحقيقي كيتعلق بنوع الطاقة لي تتفادات. وفالمباني، الإنارة العمومية الهدف ديالها هو نقص 40 فالمية فالاستهلاك."
+    },
+    "global": {
+      "fr": "Partout, l'efficacité énergétique est vue comme la mesure la moins chère pour réduire les émissions et les importations d'énergie. Au Maroc, l'enjeu est de passer de pilotes et d'audits à des rénovations à grande échelle, avec un financement par les économies réalisées (modèle ESCO).",
+      "ary": "فكل بلاصة، النجاعة الطاقية كتعتبر أرخص إجراء باش تنقص الانبعاثات وواردات الطاقة. وفالمغرب، التحدي هو نمشيو من التجارب والافتحاصات لتجديدات على نطاق واسع، بتمويل من التوفير لي كيتحقق (نموذج ESCO)."
+    },
+    "watch": {
+      "fr": "La révision des seuils d'audit obligatoire, le projet de loi élargissant les missions de l'AMEE, la mise en oeuvre des PREED région par région et la mesure des économies réellement réalisées.",
+      "ary": "مراجعة عتبات الافتحاص الإجباري، مشروع القانون لي كيوسع مهام AMEE، تنفيذ PREED جهة بجهة، وقياس التوفير لي تحقق بصح."
+    },
+    "angles": [
+      "20 % d'économies d'énergie en 2030 : où en est-on vraiment ?",
+      "PREED : 48,5 milliards de DH pour économiser l'énergie dans les 12 régions",
+      "Entreprise : comment une ESCO finance vos économies d'énergie"
+    ],
+    "risk": "medium",
+    "sources": [
+      {"title": "Efficacité énergétique : vers 20 % d'économie d'énergie d'ici 2030 (MAP)", "publisher": "Portail national du Maroc (maroc.ma)", "url": "https://maroc.ma/fr/actualites/efficacite-energetique-vers-20-deconomie-denergie-dici-2030", "date": "2025-01-09"},
+      {"title": "Efficacité énergétique : des progrès limités huit ans après le lancement de la stratégie nationale", "publisher": "Le360", "url": "https://fr.le360.ma/economie/efficacite-energetique-des-progres-limites-huit-ans-apres-le-lancement-de-la-strategie-nationale_QANRZ3WL6VACFIZZDVR2L34ZOE/", "date": "2025-05-25"},
+      {"title": "Efficacité énergétique et décarbonation : 48,5 MMDH pour les plans régionaux", "publisher": "Le Matin", "url": "https://lematin.ma/economie/efficacite-energetique-et-decarbonation-485-mmdh-pour-les-plans-regionaux/338321/amp", "date": "2026-04-03"},
+      {"title": "Énergie : la facture recule à 107,56 MMDH en 2025", "publisher": "Infomédiaire (Office des changes)", "url": "https://www.infomediaire.net/?p=190388", "date": "2026-02-03"}
+    ],
+    "verify": "Pas de chiffre sourcé sur le potentiel d'économies spécifique aux bâtiments ou à l'industrie, ni sur des économies en dirhams : le calcul de 10,8 milliards de DH est un ordre de grandeur de la rédaction. Les textes sur les performances minimales des bâtiments et appareils n'ont pas été lus (source primaire manquante). L'objectif de 20 % est relatif à un scénario sans action. Vérifier le bilan AMEE le plus récent et le contenu exact des PREED avant publication."
+  }
+]
