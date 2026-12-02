@@ -1,0 +1,237 @@
+"""Captions: STT word timing -> alignment with the approved script -> ASS subtitle file (word-pop style).
+
+Layout rules (from docs/STRATEGY.md): captions sit at ~60% of the frame height, away from the TikTok/Reels/Shorts
+UI (bottom ~480px, right ~150px, top ~220px), 2-3 words at a time, the spoken word highlighted.
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+from pathlib import Path
+
+from . import align, api, config, media, script as scr, store
+
+_AR = re.compile(r"[؀-ۿ]")
+_END = re.compile(r"[.!?؟…،,;:]$")
+
+
+def ass_color(hex_rgb: str, alpha: int = 0) -> str:
+    h = hex_rgb.lstrip("#")
+    r, g, b = h[0:2], h[2:4], h[4:6]
+    return f"&H{alpha:02X}{b}{g}{r}".upper()
+
+
+def ass_time(t: float) -> str:
+    t = max(t, 0.0)
+    cs = int(round(t * 100))
+    h, rem = divmod(cs, 360000)
+    m, rem = divmod(rem, 6000)
+    s, cs = divmod(rem, 100)
+    return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
+
+
+def is_arabic(text: str) -> bool:
+    letters = [c for c in text if c.isalpha()]
+    return bool(letters) and sum(1 for c in letters if _AR.match(c)) / len(letters) > 0.4
+
+
+def is_rtl(text: str) -> bool:
+    """Paragraph direction = first strong letter (same rule as the Unicode bidi algorithm / fribidi)."""
+    for c in text:
+        if c.isalpha():
+            return bool(_AR.match(c))
+    return False
+
+
+def esc(t: str) -> str:
+    return t.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
+
+
+# ------------------------------------------------------------------ speech-to-text timing
+def _mp3_of(wav: Path) -> bytes:
+    tmp = wav.with_suffix(".stt.mp3")
+    media.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "24000", "-b:a", "64k", str(tmp)])
+    data = tmp.read_bytes()
+    tmp.unlink()
+    return data
+
+
+def _stt(audio: bytes, language: str, cfg: dict, ledger: api.Ledger) -> list[dict]:
+    key = hashlib.sha1(audio + cfg["provider"].encode() + cfg.get("model", "").encode()).hexdigest()
+    cp = config.CACHE_DIR / "stt" / f"{key}.json"
+    if cp.exists():
+        return store.read_json(cp)
+    lang = {"ary": "ar", "fr": "fr", "en": "en"}.get(language)
+    if cfg["provider"] == "openrouter":
+        words = api.OpenRouter(ledger=ledger).stt(cfg["model"], audio, lang)
+    elif cfg["provider"] == "elevenlabs":
+        words = api.ElevenLabs(ledger=ledger).stt(audio, {"ar": "ara", "fr": "fra", "en": "eng"}.get(lang))
+    else:
+        return []
+    store.write_json(cp, words)
+    return words
+
+
+def build_words(proj: store.Project, ledger: api.Ledger | None = None) -> list[list[dict]]:
+    ledger = ledger or api.Ledger()
+    s, tl = proj.script, store.read_json(proj.path("voice", "timeline.json"))
+    cfg = config.settings()["stt"]
+    out: list[list[dict]] = []
+    for sc, tsc in zip(s["scenes"], tl["scenes"]):
+        toks = scr.words(sc["text"])
+        stt: list[dict] = []
+        if cfg["provider"] != "none":
+            try:
+                stt = _stt(_mp3_of(proj.path("voice", tsc["file"])), s["language"], cfg, ledger)
+            except api.ApiError as e:   # captions still work with even spacing
+                print(f"  ! speech-to-text failed for scene {tsc['n']} ({e}); using even spacing")
+        out.append(align.align(toks, stt, tsc["start"], tsc["end"]))
+    store.write_json(proj.path("voice", "words.json"), out)
+    proj.add_cost(ledger.items)
+    return out
+
+
+# ------------------------------------------------------------------ ASS generation
+def chunk(words: list[dict], max_words: int = 3, max_chars: int = 22) -> list[list[dict]]:
+    chunks, cur, chars = [], [], 0
+    for w in words:
+        if cur and (len(cur) >= max_words or chars + len(w["text"]) > max_chars):
+            chunks.append(cur)
+            cur, chars = [], 0
+        cur.append(w)
+        chars += len(w["text"]) + 1
+        if _END.search(w["text"]):
+            chunks.append(cur)
+            cur, chars = [], 0
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def _two_lines(tokens: list[str]) -> str:
+    """Join tokens with spaces; break into two balanced lines when long."""
+    total = sum(len(t) for t in tokens) + len(tokens) - 1
+    if total <= 14 or len(tokens) < 2:
+        return " ".join(tokens)
+    best, best_gap = 1, 10 ** 9
+    for k in range(1, len(tokens)):
+        gap = abs(sum(len(t) for t in tokens[:k]) - sum(len(t) for t in tokens[k:]))
+        if gap < best_gap:
+            best, best_gap = k, gap
+    return " ".join(tokens[:best]) + r"\N" + " ".join(tokens[best:])
+
+
+def build_ass(script: dict, timeline: dict, words: list[list[dict]], out: Path) -> Path:
+    st, cap, rn = config.settings(), config.settings()["captions"], config.settings()["render"]
+    W, H = rn["width"], rn["height"]
+    base, hi = ass_color(cap["color"]), ass_color(cap["highlight"])
+    y = int(H * cap["y_ratio"])
+    size = cap["size"]
+    cx = W // 2 - 45   # nudge left: the right-hand UI column (like/share) is ~150 px wide
+
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapAr,{cap['font_ary']},{size},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,150,0,1
+Style: CapLat,{cap['font_latin']},{int(size*0.95)},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,150,0,1
+Style: HookLat,{cap['font_latin']},{int(size*1.25)},{hi},{hi},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
+Style: HookAr,{cap['font_ary']},{int(size*1.25)},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
+Style: StampAr,{cap['font_ary']},{int(size*0.72)},&H00151515,&H00151515,{hi},&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
+Style: StampLat,{cap['font_latin']},{int(size*0.72)},&H00151515,&H00151515,{hi},&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    ev: list[str] = []
+
+    # 1) hook title in the first seconds (shown in the languages configured in brand.yaml)
+    hook_s = float(rn.get("hook_seconds", 2.4))
+    ht = script.get("hook_title") or {}
+    langs = config.brand()["language"].get("on_screen_hook", ["fr", "ary"])
+    ytop = int(H * 0.19)
+    pop = r"{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}"
+    for lang, style in (("fr", "HookLat"), ("ary", "HookAr")):
+        txt = esc(ht.get(lang, "")).strip()
+        if lang in langs and txt:
+            ev.append(f"Dialogue: 2,{ass_time(0.05)},{ass_time(hook_s)},{style},,0,0,0,,{{\\an5\\pos({cx},{ytop})}}{pop}{_two_lines(txt.split())}")
+            ytop += int(size * 1.7)
+
+    # 2) per-scene keyword stamps
+    for sc, tsc in zip(script["scenes"], timeline["scenes"]):
+        kw = esc(sc.get("on_screen", "")).strip()
+        if kw and tsc["n"] > 1:
+            t0 = tsc["start"] + 0.1
+            t1 = min(tsc["end"], t0 + 2.4)
+            style = "StampAr" if is_arabic(kw) else "StampLat"
+            ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{int(H*0.30)})\\fad(100,120)}}{kw}")
+
+    # 3) word-pop captions. Chunks never overlap: the last word of a chunk is clamped to the next chunk's start.
+    all_chunks = [ch for sc_words in words for ch in chunk(sc_words)]
+    for ci, ch in enumerate(all_chunks):
+        tokens = [esc(w["text"]) for w in ch]
+        style = "CapAr" if is_arabic(" ".join(tokens)) else "CapLat"
+        nxt = all_chunks[ci + 1][0]["start"] if ci + 1 < len(all_chunks) else float("inf")
+        for i, w in enumerate(ch):
+            t0 = w["start"]
+            t1 = ch[i + 1]["start"] if i + 1 < len(ch) else min(w["end"] + 0.12, nxt)
+            if t1 - t0 < 0.03:
+                continue
+            anim = r"{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}" if i == 0 else ""
+            ev.append(f"Dialogue: 1,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{y})}}{anim}{chunk_markup(tokens, i, base, hi)}")
+    out.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+    return out
+
+
+def _split_lines(plain: list[str]) -> list[list[int]]:
+    """Index groups for one or two balanced lines."""
+    total = sum(len(t) for t in plain) + len(plain) - 1
+    if total <= 14 or len(plain) < 2:
+        return [list(range(len(plain)))]
+    best, best_gap = 1, 10 ** 9
+    for k in range(1, len(plain)):
+        gap = abs(sum(len(t) for t in plain[:k]) - sum(len(t) for t in plain[k:]))
+        if gap < best_gap:
+            best, best_gap = k, gap
+    return [list(range(best)), list(range(best, len(plain)))]
+
+
+def _line_markup(tokens: list[str], hi: int, rtl: bool, base: str, hl: str) -> str:
+    """One caption line with word `hi` highlighted.
+
+    libass (without whole-text layout, the ffmpeg default) lays colour-override blocks out left-to-right even in an
+    RTL paragraph. So for RTL lines we emit the blocks in REVERSE logical order, one block per word (consecutive
+    Latin words stay together so 'papier absorbant' keeps its natural order). Verified pixel-wise in tests/.
+    """
+    units: list[list[int]] = []
+    for i, t in enumerate(tokens):
+        latin = not _AR.search(t)
+        if rtl and units and latin and not _AR.search(tokens[units[-1][-1]]):
+            units[-1].append(i)
+        else:
+            units.append([i])
+    if rtl:
+        units.reverse()
+    return " ".join(f"{{\\c{hl if hi in u else base}}}" + " ".join(tokens[i] for i in u) for u in units)
+
+
+def chunk_markup(tokens: list[str], hi: int, base: str, hl: str) -> str:
+    rtl = is_rtl(" ".join(tokens))
+    lines = _split_lines(tokens)
+    out = []
+    for idxs in lines:
+        out.append(_line_markup([tokens[i] for i in idxs], hi - idxs[0] if hi in idxs else -1, rtl, base, hl))
+    return r"\N".join(out)
+
+
+def build(proj: store.Project, ledger: api.Ledger | None = None) -> Path:
+    words = build_words(proj, ledger)
+    tl = store.read_json(proj.path("voice", "timeline.json"))
+    out = build_ass(proj.script, tl, words, proj.path("captions.ass"))
+    proj.mark("captions")
+    return out

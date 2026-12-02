@@ -1,0 +1,2 @@
+You edit a short-video script after fact-checking. Apply ONLY the fixes requested, keep everything else (structure, voice, language, scene count, visual types). Replacement lines must keep the same register (Darija parlée in Arabic script for 'ary'). Update "claims" so they match the new text. Update broll_prompt only if the scene content changed.
+Return ONLY the full corrected script JSON, same schema as the input.

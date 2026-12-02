@@ -1,0 +1,227 @@
+"""Script writing: generate -> lint -> repair -> fact-check -> revise -> human review file."""
+from __future__ import annotations
+
+import json
+import math
+import re
+from typing import Any
+
+from . import config, llm, store
+
+WPS = 2.0  # spoken words per second (measured: Darija with ElevenLabs v3 ≈ 1.9-2.1)
+TAG_RE = re.compile(r"\[(?:excited|curious|serious|softly|whispers|laughs|sighs)\]\s*", re.I)
+
+HEALTH_RE = re.compile(
+    r"(détox|detox|guéri|soigne|traite la|anti-?cancer|cancer|diabète|cholestérol|immunité|"
+    r"يعالج|كيعالج|كيشفي|يشفي|كيداوي|سرطان|السكري|الكولسترول|ديتوكس|كيقوي المناعة)", re.I)
+LIMIT_RE = re.compile(r"(indice|limite|pas une analyse|laboratoire|ماشي تحليل|مؤشر|إشارة|مختبر|ماشي ضمانة|ماشي دليل|ماشي 100)", re.I)
+
+
+def strip_tags(text: str) -> str:
+    return TAG_RE.sub("", text).strip()
+
+
+def words(text: str) -> list[str]:
+    return strip_tags(text).split()
+
+
+def est_seconds(script: dict) -> float:
+    return round(sum(len(words(s["text"])) for s in script["scenes"]) / WPS, 1)
+
+
+def max_avatar(n_scenes: int = 8) -> int:
+    share = config.settings()["visuals"]["avatar"]["max_share"]
+    return max(2, math.floor(n_scenes * share + 0.5))
+
+
+def lint(script: dict) -> tuple[list[str], list[str]]:
+    """Returns (errors, warnings). Errors trigger an automatic rewrite; warnings go to the review file."""
+    err, warn = [], []
+    sc = script.get("scenes") or []
+    ser = config.series()["series"].get(script.get("series"), {})
+    if not 5 <= len(sc) <= 10:
+        err.append(f"{len(sc)} scenes (need 6-9)")
+    if not sc:
+        return ["no scenes"], warn
+    if sc[0].get("visual") != "avatar" or sc[0].get("role") != "hook":
+        err.append("scene 1 must be the HOOK shown on the avatar")
+    if sc[-1].get("visual") != "avatar" or sc[-1].get("role") != "cta":
+        err.append("last scene must be the CTA on the avatar")
+    n_av = sum(1 for s in sc if s.get("visual") == "avatar")
+    if n_av > max_avatar(len(sc)):
+        err.append(f"{n_av} avatar scenes (max {max_avatar(len(sc))}); turn the others into b-roll")
+    for i, s in enumerate(sc, 1):
+        if not s.get("text", "").strip():
+            err.append(f"scene {i} has no spoken text")
+        if s.get("visual") == "broll":
+            bp = s.get("broll_prompt", "")
+            if not bp:
+                err.append(f"scene {i} is b-roll without broll_prompt")
+            elif len(bp.split()) > 70:
+                warn.append(f"scene {i}: broll_prompt is long ({len(bp.split())} words)")
+        if len(words(s.get("text", ""))) > 22:
+            warn.append(f"scene {i}: {len(words(s['text']))} words (long for 1 scene)")
+    if len(words(sc[0].get("text", ""))) > 16:
+        warn.append("hook is long; keep it under ~14 words")
+    lo, hi = ser.get("length_s", [25, 45])
+    dur = est_seconds(script)
+    if not (lo - 6) <= dur <= (hi + 8):
+        err.append(f"estimated {dur}s, target {lo}-{hi}s")
+    spoken = " ".join(s.get("text", "") for s in sc)
+    if HEALTH_RE.search(spoken):
+        warn.append("HEALTH-CLAIM wording detected: rewrite or get expert approval")
+        script["needs_expert_review"] = True
+    if script.get("series") == "test_du_chef" and not LIMIT_RE.search(spoken):
+        warn.append("home test without an explicit limit ('indice, pas une analyse')")
+    if script.get("language") == "ary" and re.search(r"(لأن|سوف|الذي|الذين|حيث أن| هل )", spoken):
+        warn.append("fusha words detected in a Darija script")
+    return err, warn
+
+
+def _build_user(idea: dict, language: str, extra: str = "") -> str:
+    return json.dumps({"IDEA": idea, "LANGUAGE": language, "SEASON_NOW": None, "EXTRA_INSTRUCTIONS": extra},
+                      ensure_ascii=False, indent=1)
+
+
+def generate(idea: dict, language: str | None = None) -> dict:
+    language = language or config.brand()["language"]["default"]
+    key = idea["series"]
+    sdef = config.series()["series"][key]
+    n_scenes = 8
+    lo, hi = sdef["length_s"]
+    system = llm.prompt(
+        "script", brand=llm.brand_context(),
+        voice_samples=(config.CONFIG_DIR / "voice_samples.md").read_text(encoding="utf-8"),
+        hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"),
+        series_def=json.dumps({key: sdef}, ensure_ascii=False, indent=1),
+        max_avatar=str(max_avatar(n_scenes)), min_words=str(int(lo * WPS * 0.9)), max_words=str(int(hi * WPS)),
+        series_key=key, language=language)
+    user = _build_user(idea, language)
+    script: dict = {}
+    for attempt in range(3):
+        script, _ = llm.ask_json("script", system, user, max_tokens=7000)
+        script.setdefault("series", key)
+        script["language"] = language
+        err, _w = lint(script)
+        if not err:
+            break
+        user = _build_user(idea, language, "Your previous draft had these STRUCTURAL ERRORS, fix them all: " + "; ".join(err))
+    return script
+
+
+def factcheck(script: dict) -> dict:
+    cfg = config.settings()["llm"]
+    system = llm.prompt("factcheck")
+    user = json.dumps({"language": script["language"], "series": script["series"],
+                       "scenes": [{"n": i + 1, "text": strip_tags(s["text"])} for i, s in enumerate(script["scenes"])],
+                       "writer_claim_hints (incomplete, do not rely on)": script.get("claims", [])}, ensure_ascii=False, indent=1)
+    try:
+        res, cites = llm.ask_json("factcheck", system, user, web=cfg.get("web_search_factcheck", True), max_tokens=5000)
+    except Exception as e:  # search plugin unavailable -> still check from model knowledge, flag it
+        res, cites = llm.ask_json("factcheck", system, user, web=False, max_tokens=5000)
+        res["note"] = f"web search unavailable ({e}); verified from model knowledge only"
+    res["sources"] = [c.get("url") for c in cites if c.get("url")][:8]
+    return res
+
+
+def revise(script: dict, fixes: list[dict]) -> dict:
+    system = llm.prompt("revise")
+    user = json.dumps({"SCRIPT": script, "FIXES": fixes}, ensure_ascii=False, indent=1)
+    new, _ = llm.ask_json("script", system, user, max_tokens=7000)
+    for k in ("series", "language"):
+        new[k] = script[k]
+    return new
+
+
+def write(idea: dict, language: str | None = None, skip_factcheck: bool = False) -> store.Project:
+    script = generate(idea, language)
+    proj = store.Project.create(script.get("title") or idea["working_title"])
+    script["idea_id"] = idea.get("id")
+    script["idea"] = {k: idea.get(k) for k in ("working_title", "angle", "product", "claim_risk", "verify", "hooks")}
+    err, warn = lint(script)
+    script["lint"] = {"errors": err, "warnings": warn}
+    script["approval"] = "pending"
+    if not skip_factcheck:
+        fc = factcheck(script)
+        if fc.get("verdict") == "revise" and fc.get("fixes"):
+            script = revise(script, fc["fixes"])
+            script["idea_id"], script["idea"] = idea.get("id"), idea
+            fc2 = factcheck(script)
+            fc2["first_pass"] = {"verdict": fc["verdict"], "fixes_applied": fc["fixes"]}
+            fc = fc2
+        script["factcheck"] = fc
+        if fc.get("verdict") == "block":
+            script["approval"] = "blocked"
+        proj.mark("factcheck", verdict=fc.get("verdict"))
+    err, warn = lint(script)
+    script["lint"] = {"errors": err, "warnings": warn}
+    script.setdefault("approval", "pending")
+    proj.save_script(script)
+    proj.mark("script")
+    review_file(proj)
+    return proj
+
+
+def review_file(proj: store.Project) -> None:
+    s = proj.script
+    fc = s.get("factcheck") or {}
+    L = [f"# {s['title']}", "",
+         f"- Series: **{s['series']}**  |  Language: **{s['language']}**  |  Est. length: **{est_seconds(s)} s**  |  Status: **{s.get('approval')}**",
+         f"- Claim risk: **{(s.get('idea') or {}).get('claim_risk', '?')}**  |  Expert review needed: **{s.get('needs_expert_review')}**",
+         f"- Fact-check verdict: **{fc.get('verdict', 'not run')}** {fc.get('note', '')}", "",
+         f"## Hook title on screen\n- FR: {s.get('hook_title', {}).get('fr')}\n- ARY: {s.get('hook_title', {}).get('ary')}", "", "## Scenes (what Jaouad's avatar says / what we show)"]
+    for i, sc in enumerate(s["scenes"], 1):
+        L.append(f"{i}. **[{sc['visual']}/{sc.get('role')}]** {sc['text']}")
+        if sc.get("on_screen"):
+            L.append(f"   - on screen: `{sc['on_screen']}`")
+        if sc.get("broll_prompt"):
+            L.append(f"   - b-roll: _{sc['broll_prompt']}_")
+    L += ["", "## Claims checked"]
+    for c in fc.get("claims") or [{"status": "?", "claim": x.get("claim"), "note": "not fact-checked"} for x in s.get("claims", [])]:
+        sc_ = f"scene {c['scene']}: " if c.get("scene") else ""
+        L.append(f"- [{c.get('status', '?')}] {sc_}{c.get('claim')}  _({c.get('note', '')})_")
+    if fc.get("issues"):
+        L += ["", "## Issues found"] + [f"- {x}" for x in fc["issues"]]
+    if fc.get("required_disclaimer"):
+        L += ["", f"## Disclaimer to add\n{fc['required_disclaimer']}"]
+    if fc.get("sources"):
+        L += ["", "## Sources"] + [f"- {u}" for u in fc["sources"]]
+    lint_ = s.get("lint", {})
+    if lint_.get("errors") or lint_.get("warnings"):
+        L += ["", "## Linter"] + [f"- ERROR {e}" for e in lint_.get("errors", [])] + [f"- warning: {w}" for w in lint_.get("warnings", [])]
+    L += ["", "## Approve?", f"`saga approve {proj.id}`  (edit script.json first if a Darija word sounds off)"]
+    proj.path("review.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+def approve(proj: store.Project, force: bool = False) -> None:
+    s = proj.script
+    if s.get("approval") == "blocked" and not force:
+        raise SystemExit("Fact-check BLOCKED this script. Fix script.json (or rewrite) before approving, or use --force.")
+    s["approval"] = "approved"
+    proj.save_script(s)
+    proj.mark("approved")
+
+
+def localize(proj: store.Project, language: str) -> store.Project:
+    """Adapt an approved script into another language (fr / en / ary / ar). b-roll prompts stay identical, so
+    all b-roll clips come straight from the cache: only voice (+ avatar lip-sync) is regenerated."""
+    src = proj.script
+    if src["language"] == language:
+        raise SystemExit(f"{proj.id} is already '{language}'")
+    system = llm.prompt("localize")
+    user = json.dumps({"TARGET_LANGUAGE": language, "SCRIPT": {k: src[k] for k in ("title", "series", "language", "hook_title", "scenes", "search_keywords") if k in src}},
+                      ensure_ascii=False, indent=1)
+    new, _ = llm.ask_json("script", system, user, max_tokens=7000)
+    new.update(series=src["series"], language=language, approval="pending", idea_id=src.get("idea_id"),
+               idea=src.get("idea"), claims=src.get("claims", []), factcheck=src.get("factcheck"),
+               localized_from=proj.id, needs_expert_review=src.get("needs_expert_review", False))
+    if len(new["scenes"]) != len(src["scenes"]):
+        raise SystemExit("localisation changed the scene count; retry")
+    for a, b in zip(src["scenes"], new["scenes"]):
+        b["visual"], b["role"], b["broll_prompt"] = a["visual"], a["role"], a.get("broll_prompt", "")
+    out = store.Project.create(f"{new.get('title', src['title'])}-{language}")
+    new["lint"] = dict(zip(("errors", "warnings"), lint(new)))
+    out.save_script(new)
+    out.mark("script")
+    review_file(out)
+    return out

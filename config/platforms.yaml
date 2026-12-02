@@ -1,0 +1,18 @@
+tiktok:
+  max_duration_s: 600
+  caption_max: 2200
+  hashtags: [3, 5]
+  ai_label: "Réglages -> 'Contenu généré par IA' = ON"
+instagram_reels:
+  max_duration_s: 180
+  caption_max: 2200
+  hashtags: [3, 5]
+  ai_label: "Ajouter l'étiquette 'Infos IA' (AI info) dans les options avancées"
+youtube_shorts:
+  max_duration_s: 180
+  title_max: 100
+  description_max: 5000
+  hashtags: [2, 3]
+  ai_label: "Contenu modifié ou synthétique -> OUI (personne/voix réaliste générée par IA)"
+# Pixels that TikTok/Reels/Shorts cover with their own UI (1080x1920 canvas). Captions stay out of these.
+safe_zone: {top: 220, bottom: 480, left: 60, right: 150}

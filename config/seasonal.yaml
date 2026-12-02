@@ -1,0 +1,16 @@
+# Moroccan food calendar: the ideas engine boosts topics that are "in the air" this month.
+# Islamic dates are approximate (moon sighting): verify every year.
+months:
+  1:  {produce: ["huile d'olive nouvelle", "oranges", "clémentines", "soupes (harira, bissara)"], moments: ["froid", "pré-Ramadan en fin de mois : stock dattes/miel/épices"]}
+  2:  {produce: ["oranges", "fraises (début)", "miel d'oranger (début)"], moments: ["Ramadan ≈ 8 fév 2027 : courses, stockage, dattes, miel, chebakia, sellou, gaspillage"]}
+  3:  {produce: ["fraises", "fèves", "miel d'oranger"], moments: ["Ramadan jusqu'à ≈ 9 mars", "Aïd el-Fitr ≈ 9-10 mars : pâtisseries, conservation"]}
+  4:  {produce: ["fraises", "cerises (début)", "petits pois"], moments: ["printemps, pique-niques"]}
+  5:  {produce: ["cerises (Sefrou)", "abricots"], moments: ["Aïd al-Adha ≈ 16 mai 2027 : hygiène et conservation de la viande, frigo, congélation, brochettes"]}
+  6:  {produce: ["pastèque", "melon", "figues de barbarie"], moments: ["été, mariages : sécurité alimentaire par forte chaleur"]}
+  7:  {produce: ["pastèque", "melon", "raisin", "figues"], moments: ["plage/pique-nique : chaîne du froid, glacières"]}
+  8:  {produce: ["figues", "raisin", "figues de barbarie"], moments: ["MRE au pays : produits à rapporter, authenticité"]}
+  9:  {produce: ["raisin", "grenades", "dattes (début)"], moments: ["rentrée : goûters et lunch box"]}
+  10: {produce: ["dattes", "grenades", "safran de Taliouine (récolte oct-nov)"], moments: ["safran : prix, authenticité, conservation"]}
+  11: {produce: ["olives (récolte)", "safran", "agrumes (début)"], moments: ["huile d'olive : acidité, lecture d'étiquette, conservation"]}
+  12: {produce: ["olives/huile", "oranges", "clémentines", "argan"], moments: ["hiver : soupes, miel, thym, cadeaux de fin d'année"]}
+evergreen: ["miel", "safran", "huile d'olive", "huile d'argan", "chocolat", "lait et produits laitiers", "épices (cumin, curcuma, paprika)", "pain", "thé et sucre", "conserves", "viande hachée", "œufs", "frigo et congélation", "dates de péremption (DLC/DDM)"]

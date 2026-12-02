@@ -1,0 +1,5 @@
+# SAGA_PROFILE=kling  ->  use the Kling subscription (through Claude Code + the `kling-fulfil` skill).
+# Kling cannot lip-sync our voice, so the avatar becomes a "presenter" (mouth closed, the voice narrates).
+visuals:
+  avatar: {provider: external, mode: presenter, pool_max_s: 15}
+  broll:  {provider: external}

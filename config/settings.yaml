@@ -1,0 +1,73 @@
+# Engines & budget. Change a line here to swap a model; no code changes needed.
+llm:
+  provider: openrouter            # openrouter | gemini
+  models:                         # OpenRouter ids
+    ideas:     anthropic/claude-sonnet-5.5
+    script:    anthropic/claude-sonnet-5.5
+    factcheck: anthropic/claude-sonnet-5.5
+    package:   anthropic/claude-haiku-5.5
+    learn:     anthropic/claude-haiku-5.5
+  gemini_models: {ideas: gemini-3.5-flash, script: gemini-3.5-flash, factcheck: gemini-3.5-flash, package: gemini-3.5-flash, learn: gemini-3.5-flash}
+  web_search_factcheck: true      # OpenRouter 'web' plugin gives the fact-checker live sources (~$0.02/check)
+
+voice:
+  provider: openrouter            # openrouter | elevenlabs (own key, cloned voice) | gemini | mock
+  model: elevenlabs/eleven-v3     # best Darija in our tests
+  voice: eric                     # stock voices: george sarah adam alice bella bill brian callum charlie chris daniel eric harry jessica laura liam lily matilda river roger will
+  speed: 1.0
+  elevenlabs: {voice_id: "", model_id: eleven_v3}
+  gemini: {model: gemini-3.8-flash-tts, voice: Charon}
+  gap_s: 0.12                     # silence between scenes
+
+stt:                              # word timestamps for karaoke captions
+  provider: openrouter            # openrouter | elevenlabs | none (falls back to even spacing)
+  model: elevenlabs/scribe-v2
+
+visuals:
+  avatar:
+    provider: openrouter          # openrouter | local | mock
+    model: heygen/avatar-iv       # photo + audio -> lip-synced talking head
+    resolution: 1080p
+    references: [assets/avatar/jaouad_neutral.jpg, assets/avatar/jaouad_honey.jpg]   # add more stills of Jaouad here: they rotate
+    mode: lipsync                 # lipsync (HeyGen via OpenRouter) | presenter (mouth closed, voice narrates; works with Kling)
+    pool_max_s: 8                 # presenter clips are generated in groups of at most this many seconds
+    max_share: 0.40               # at most 40% of the video is the talking head (cheaper + more dynamic)
+    passthrough: {motion_prompt: "calm confident chef, natural hand gestures, slight smile", expressiveness: "medium"}
+  broll:
+    provider: openrouter          # openrouter | local (your own clips in assets/broll) | mock
+    model: google/veo-3.1-lite
+    resolution: 720p
+    generate_audio: false
+    style: "photorealistic, natural light, shallow depth of field, handheld macro, authentic Moroccan kitchen, no text, no logos, no brand names"
+  poll_every_s: 15
+  timeout_s: 900
+  parallel: 4
+
+render:
+  width: 1080
+  height: 1920
+  fps: 30
+  crf: 18
+  loudness_lufs: -14
+  music_dir: assets/music
+  music_volume: 0.14              # under the voice, auto-ducked
+  hook_seconds: 2.4
+
+captions:
+  mode: word_pop                  # 2-3 words at a time, current word highlighted
+  font_ary: "Noto Sans Arabic"
+  font_latin: "Noto Sans"
+  size: 92
+  color: "#FFFFFF"
+  highlight: "#FFD23F"
+  outline: 9
+  y_ratio: 0.60                   # vertical position (0=top, 1=bottom): above the TikTok UI
+
+budget:
+  max_usd_per_video: 3.0          # `saga make` refuses to start above this estimate (override with --force)
+
+workflow:
+  # always = a human approves EVERY script (recommended for the first ~10 videos: checks the Darija wording)
+  # risky  = auto-approve scripts whose claim_risk is low AND fact-check passed
+  # all    = auto-approve whenever the fact-check passed (fully hands-off; only once you trust the output)
+  review: always

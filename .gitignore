@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+output/
+data/cache/
+data/ideas.jsonl
+data/plan.json
+data/learnings.json
+data/review_queue.md
+data/inbox.txt
+assets/music/*
+!assets/music/README.md
+assets/broll/*
+!assets/broll/README.md

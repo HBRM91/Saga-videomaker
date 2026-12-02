@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saga-videomaker"
+version = "0.1.0"
+description = "Automated short-video pipeline for Chef Jaouad: ideas -> scripts -> avatar videos -> post-ready TikTok / Reels / Shorts"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "pyyaml>=6.0", "pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+saga = "saga.cli:main"
+
+[tool.setuptools]
+packages = ["saga"]
+
+[tool.setuptools.package-data]
+saga = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

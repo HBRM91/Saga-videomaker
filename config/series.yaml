@@ -1,0 +1,78 @@
+# Repeatable formats ("séries"). Audiences follow series, not random videos.
+# weight = share of the weekly output. claim_risk drives how strict the review is.
+series:
+  test_du_chef:
+    name_fr: "Le Test du Chef"
+    name_ary: "اختبار الشيف"
+    weight: 3
+    claim_risk: medium
+    length_s: [25, 40]
+    promise: "Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huile d'olive, argan, épices, chocolat, lait...)."
+    structure: |
+      1 HOOK avatar (peur/curiosité : 'Ton X est peut-être faux')  ->
+      2 LE TEST en 2-3 gestes très visuels (gros plans, mains) ->
+      3 LE RÉSULTAT : à quoi on reconnaît le bon / le douteux ->
+      4 LA LIMITE honnête du test + le vrai signal fiable (étiquette, origine, prix) ->
+      5 CTA avatar : question en commentaire.
+    visuals: "macro food, mains, verre d'eau, planche en bois, lumière chaude, cuisine pro"
+  reflexes_courses:
+    name_fr: "Mes réflexes courses"
+    name_ary: "ريفلاكس السوق"
+    weight: 2
+    claim_risk: low
+    length_s: [20, 35]
+    promise: "Comment lire une étiquette en 5 secondes : l'ordre des ingrédients, les pièges des mots rassurants."
+    structure: |
+      1 HOOK : phrase choc sur un chiffre/mot trompeur ('70% de cacao, je ne le regarde même plus') ->
+      2 RÈGLE 1 / RÈGLE 2 (max 3 règles, chacune = 1 plan) -> 3 CTA 'enregistre pour tes courses'.
+    visuals: "emballages SANS marque lisible, étiquettes floues, mains gantées, caddie, rayons"
+  vrai_faux:
+    name_fr: "Vrai ou Faux avec le Chef"
+    name_ary: "صحيح ولا غلط؟"
+    weight: 2
+    claim_risk: high            # health-adjacent -> fact-check must pass, human review mandatory
+    length_s: [25, 40]
+    promise: "Je tranche une croyance de cuisine ou de conservation très répandue au Maroc."
+    structure: "HOOK = la croyance ('Mettre le miel dans le thé brûlant...') -> VERDICT tout de suite -> POURQUOI (1 fait simple) -> CE QU'IL FAUT FAIRE -> CTA."
+    visuals: "split-screen vrai/faux, cuisine, ingrédients, texte à l'écran fort"
+  coulisses_chef:
+    name_fr: "Dans la cuisine d'un chef"
+    name_ary: "كواليس المطبخ"
+    weight: 1
+    claim_risk: low
+    length_s: [30, 50]
+    promise: "Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade."
+    structure: "HOOK contre-intuitif -> 3 révélations rapides -> chute personnelle -> CTA."
+    visuals: "cuisine pro, brigade, passe, thermomètre, étiquettes de traçabilité"
+  terroir:
+    name_fr: "Terroir du Maroc"
+    name_ary: "خيرات بلادنا"
+    weight: 1
+    claim_risk: medium
+    length_s: [25, 40]
+    promise: "Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment bien l'acheter."
+    structure: "HOOK fierté/curiosité -> histoire du produit -> comment bien l'acheter/conserver -> CTA 'tu es de quelle région ?'."
+    visuals: "paysages, récolte, souk, produit en gros plan"
+  recette_express:
+    name_fr: "Recette express + secret de chef"
+    name_ary: "وصفة سريعة + سر الشيف"
+    weight: 1
+    claim_risk: low
+    length_s: [25, 45]
+    promise: "Une recette de tous les jours avec UN geste de pro qui change tout."
+    structure: "HOOK résultat final appétissant -> ingrédients (3-5) -> le geste de pro -> dressage -> CTA."
+    visuals: "plats appétissants, gros plans cuisson, vapeur, dressage"
+
+# Weekly rhythm. Morocco is the main market; times are Africa/Casablanca.
+cadence:
+  videos_per_week: 5          # ramp to 7 for the first 30 days (see docs/STRATEGY.md)
+  timezone: "Africa/Casablanca"
+  slots: ["12:30", "19:30", "21:30"]
+  weekly_template:            # which series on which day (used by `saga plan`)
+    mon: test_du_chef
+    tue: reflexes_courses
+    wed: vrai_faux
+    thu: terroir
+    fri: recette_express
+    sat: test_du_chef
+    sun: coulisses_chef

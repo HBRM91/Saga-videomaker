@@ -1,0 +1,96 @@
+"""Post-ready package: cover image, per-platform copy, hashtags, AI-disclosure checklist, schedule suggestion."""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+from . import captions, config, llm, store
+
+FONT_LAT = config.ROOT / "assets" / "fonts" / "NotoSans-Bold.ttf"
+FONT_AR = config.ROOT / "assets" / "fonts" / "NotoSansArabic-Bold.ttf"
+
+
+def _font(path: Path, size: int) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(str(path), size, layout_engine=ImageFont.Layout.RAQM)
+
+
+def make_cover(proj: store.Project) -> Path:
+    base = proj.path("cover_base.jpg")
+    if not base.exists():
+        raise SystemExit("cover_base.jpg missing: run `saga render` first")
+    im = Image.open(base).convert("RGB").resize((1080, 1920))
+    # darken the top slightly so the title pops on any footage
+    shade = Image.new("RGB", im.size, (0, 0, 0))
+    mask = Image.linear_gradient("L").rotate(180).resize((1080, 760)).point(lambda v: int(v * 0.55))
+    im.paste(shade.crop((0, 0, 1080, 760)), (0, 0), mask)
+    d = ImageDraw.Draw(im)
+    ht = proj.script.get("hook_title", {})
+    y = 330
+    cfg = config.settings()["captions"]
+    for lang, path, fill, size in (("fr", FONT_LAT, cfg["highlight"], 120), ("ary", FONT_AR, "#FFFFFF", 128)):
+        text = (ht.get(lang) or "").strip()
+        if not text:
+            continue
+        f = _font(path, size)
+        words, lines, cur = text.split(), [], ""
+        for w in words:  # wrap at ~900px
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) > 900 and cur:
+                lines.append(cur); cur = w
+            else:
+                cur = t
+        lines.append(cur)
+        for ln in lines:
+            kw = {"direction": "rtl", "language": "ar"} if lang == "ary" else {}
+            d.text((540, y), ln, font=f, fill=fill, anchor="mm", stroke_width=10, stroke_fill="black", **kw)
+            y += int(size * 1.25)
+    out = proj.path("cover.jpg")
+    im.save(out, quality=92)
+    return out
+
+
+def _schedule(proj: store.Project) -> str | None:
+    plan = store.read_json(config.DATA_DIR / "plan.json", [])
+    for e in plan:
+        if e.get("project") == proj.id:
+            return f"{e['date']} {e['time']} ({config.series()['cadence']['timezone']})"
+    return None
+
+
+def build(proj: store.Project) -> dict:
+    s = proj.script
+    system = llm.prompt("package", brand=llm.brand_context(), platforms=config.platforms())
+    user = json.dumps({"script": {"title": s["title"], "series": s["series"], "language": s["language"],
+                                  "scenes": [c["text"] for c in s["scenes"]], "hook_title": s.get("hook_title"),
+                                  "search_keywords": s.get("search_keywords", []),
+                                  "disclaimer": (s.get("factcheck") or {}).get("required_disclaimer", "")}},
+                      ensure_ascii=False, indent=1)
+    copy, _ = llm.ask_json("package", system, user, max_tokens=3000)
+    plat = config.platforms()
+    ai_flag = config.brand()["guardrails"]["disclosure"]["ai_avatar"]
+    post = {"project": proj.id, "title": s["title"], "video": "final.mp4", "cover": "cover.jpg",
+            "schedule": _schedule(proj), "copy": copy, "ai_disclosure_required": ai_flag,
+            "ai_disclosure_steps": {k: plat[k]["ai_label"] for k in ("tiktok", "instagram_reels", "youtube_shorts")} if ai_flag else {}}
+    store.write_json(proj.path("post.json"), post)
+    make_cover(proj)
+    proj.path("post.md").write_text(_post_md(post), encoding="utf-8")
+    proj.mark("package")
+    return post
+
+
+def _post_md(p: dict) -> str:
+    c = p["copy"]
+    tt, ig, yt = c.get("tiktok", {}), c.get("instagram", {}), c.get("youtube", {})
+    L = [f"# POST PACK: {p['title']}", "", f"- Video: `{p['video']}`   Cover: `{p['cover']}`   Suggested time: **{p.get('schedule') or 'next free slot'}**", ""]
+    if p["ai_disclosure_required"]:
+        L += ["## 0. BEFORE POSTING: label the AI avatar (required by the platforms)"] + [f"- **{k}**: {v}" for k, v in p["ai_disclosure_steps"].items()] + [""]
+    L += ["## TikTok", tt.get("caption", ""), " ".join(tt.get("hashtags", [])), f"Pinned comment: {tt.get('pinned_comment', '')}", "",
+          "## Instagram Reels", ig.get("caption", ""), " ".join(ig.get("hashtags", [])), f"Alt text: {ig.get('alt_text', '')}", "",
+          "## YouTube Shorts", f"Title: {yt.get('title', '')}", "", yt.get("description", ""), "", "Tags: " + ", ".join(yt.get("tags", [])), "",
+          "## After posting (10 minutes that double the reach)",
+          "- Reply to the first 10 comments within the hour (a question back works best).",
+          "- Pin the comment above. Put any follower question into data/inbox.txt: it feeds the next ideas."]
+    return "\n".join(L) + "\n"

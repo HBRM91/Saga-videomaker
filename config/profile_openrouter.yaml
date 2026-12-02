@@ -1,0 +1,4 @@
+# SAGA_PROFILE=openrouter (also the default): fully automatic, pay-per-second, real lip-sync (HeyGen).
+visuals:
+  avatar: {provider: openrouter, mode: lipsync}
+  broll:  {provider: openrouter}

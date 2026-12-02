@@ -1,0 +1,224 @@
+"""`saga` command line. Typical week:  saga plan  ->  saga batch  ->  saga review  ->  saga approve --all  ->  saga batch"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import shutil
+import sys
+from pathlib import Path
+
+from . import __version__, config, ideas, learn, llm, pipeline, plan as planner, script as scr, store, visuals
+
+
+def _p(ref: str) -> store.Project:
+    return store.Project.find(ref)
+
+
+# ----------------------------------------------------------------------------------------------- commands
+def cmd_doctor(a) -> None:
+    ok = True
+
+    def line(good: bool, msg: str, fix: str = "") -> None:
+        nonlocal ok
+        ok &= good
+        print(("  OK   " if good else "  FIX  ") + msg + (f"   -> {fix}" if not good and fix else ""))
+
+    line(bool(shutil.which("ffmpeg")), "ffmpeg", "install ffmpeg (needs libass + libfribidi + libharfbuzz for Arabic captions)")
+    import subprocess
+    cfgtxt = subprocess.run(["ffmpeg", "-hide_banner", "-buildconf"], capture_output=True, text=True).stdout if shutil.which("ffmpeg") else ""
+    for lib in ("libass", "libfribidi", "libharfbuzz"):
+        line(lib in cfgtxt, f"ffmpeg built with {lib}", "use a full ffmpeg build (apt install ffmpeg / brew install ffmpeg)")
+    for f in ("NotoSansArabic-Bold.ttf", "NotoSans-Bold.ttf"):
+        line((config.ROOT / "assets" / "fonts" / f).exists(), f"font {f}")
+    st = config.settings()
+    line(bool(config.env("OPENROUTER_API_KEY")) or st["llm"]["provider"] != "openrouter", "OPENROUTER_API_KEY set", "copy .env.example to .env")
+    refs = [config.ROOT / r for r in st["visuals"]["avatar"]["references"]]
+    line(all(r.exists() for r in refs), f"avatar reference image(s): {', '.join(r.name for r in refs)}", "put Jaouad's photo in assets/avatar/")
+    music = list((config.ROOT / st["render"]["music_dir"]).glob("*.mp3")) if (config.ROOT / st["render"]["music_dir"]).exists() else []
+    print(f"  info {len(music)} music track(s) in {st['render']['music_dir']} (optional; add royalty-free tracks for a background bed)")
+    if config.env("OPENROUTER_API_KEY") and st["llm"]["provider"] == "openrouter":
+        try:
+            import requests
+            r = requests.get("https://openrouter.ai/api/v1/credits", headers={"Authorization": f"Bearer {config.env('OPENROUTER_API_KEY')}"}, timeout=20)
+            d = r.json()["data"]
+            left = d["total_credits"] - d["total_usage"]
+            line(left >= 1.0, f"OpenRouter credit left: ${left:.2f}", "top up at openrouter.ai/settings/credits (audio calls need >= $0.50)")
+        except Exception as e:
+            print(f"  info could not read OpenRouter credit ({e})")
+    print("\nAll good." if ok else "\nSome items need attention (see FIX lines).")
+
+
+def cmd_ideas(a) -> None:
+    if a.list:
+        print(ideas.format_list(ideas.load_all(), a.limit))
+        return
+    new = ideas.generate(n=a.n, theme=a.theme, series_key=a.series)
+    print(f"{len(new)} new ideas (best first):\n")
+    print(ideas.format_list(new, a.limit))
+
+
+def cmd_plan(a) -> None:
+    start = dt.date.fromisoformat(a.start) if a.start else None
+    print(planner.format_plan(planner.make_plan(start, ensure_ideas=not a.no_ideas)))
+
+
+def cmd_script(a) -> None:
+    if a.idea:
+        idea = ideas.pick(a.idea)
+    else:
+        if not a.topic:
+            raise SystemExit("give an idea id or --topic")
+        idea = {"series": a.series or "test_du_chef", "working_title": a.topic, "angle": a.topic, "claim_risk": "medium", "id": None}
+    proj = scr.write(idea, a.lang, skip_factcheck=a.skip_factcheck)
+    if idea.get("id"):
+        ideas.set_status(idea["id"], "scripted", proj.id)
+    print(f"Script ready: {proj.id}\n  read:    {proj.path('review.md')}\n  approve: saga approve {proj.id}")
+
+
+def _queue() -> list[store.Project]:
+    return [p for p in store.Project.all() if p.script.get("approval") == "pending"]
+
+
+def cmd_review(a) -> None:
+    q = _queue()
+    if not q:
+        print("Nothing waiting for review.")
+        return
+    md = ["# Review queue", ""]
+    for p in q:
+        s = p.script
+        fc = (s.get("factcheck") or {}).get("verdict", "n/a")
+        md += [f"## {p.id}", f"series {s['series']} | fact-check: {fc} | risk: {(s.get('idea') or {}).get('claim_risk')}", ""]
+        md += [f"{i}. [{sc['visual']}] {sc['text']}" for i, sc in enumerate(s["scenes"], 1)] + ["", f"-> `saga approve {p.id}`", ""]
+    out = config.DATA_DIR / "review_queue.md"
+    config.ensure_dirs()
+    out.write_text("\n".join(md), encoding="utf-8")
+    print("\n".join(md))
+    print(f"(also saved to {out})")
+
+
+def cmd_approve(a) -> None:
+    targets = _queue() if a.all else [_p(a.project)]
+    for p in targets:
+        scr.approve(p, force=a.force)
+        print(f"approved {p.id}")
+
+
+def cmd_make(a) -> None:
+    pipeline.make(_p(a.project), force=a.force, redo=a.redo)
+
+
+def cmd_clips(a) -> None:
+    p = _p(a.project)
+    pend = visuals.fulfil(p)
+    print("all clips ready" if not pend else f"waiting on external engine: {[j['id'] for j in pend]}")
+
+
+def cmd_jobs(a) -> None:
+    p = _p(a.project)
+    jobs = visuals.plan_jobs(p)
+    _done, pend = visuals.status(p, jobs)
+    print(json.dumps({"project": p.id, "dir": str(p.dir), "pending": pend}, ensure_ascii=False, indent=2))
+
+
+def cmd_cost(a) -> None:
+    p = _p(a.project)
+    est = visuals.estimate(p, visuals.plan_jobs(p))
+    print(json.dumps(est, indent=2))
+
+
+def cmd_batch(a) -> None:
+    plan = planner.load()
+    if not plan:
+        raise SystemExit("No plan. Run `saga plan` first.")
+    policy = a.auto_approve or config.settings().get("workflow", {}).get("review", "always")
+    for e in plan:
+        if e["status"] in ("done", "needs-idea"):
+            continue
+        if not e.get("project"):
+            idea = ideas.pick(e["idea_id"])
+            proj = scr.write(idea)
+            ideas.set_status(idea["id"], "scripted", proj.id)
+            e["project"], e["status"] = proj.id, "scripted"
+            planner.save(plan)
+        proj = _p(e["project"])
+        s = proj.script
+        fc = (s.get("factcheck") or {}).get("verdict")
+        lint_ok = not (s.get("lint") or {}).get("errors")
+        risk = (s.get("idea") or {}).get("claim_risk", "high")
+        if s.get("approval") == "pending":
+            if (policy == "all" and fc == "pass" and lint_ok) or (policy == "risky" and fc == "pass" and lint_ok and risk == "low"):
+                scr.approve(proj)
+        if proj.script.get("approval") != "approved":
+            print(f"  [{e['date']}] {proj.id}: waiting for your review (saga review)")
+            continue
+        print(f"  [{e['date']}] making {proj.id}")
+        res = pipeline.make(proj)
+        e["status"] = "done" if res == "done" else "waiting-clips"
+        planner.save(plan)
+
+
+def cmd_localize(a) -> None:
+    out = scr.localize(_p(a.project), a.to)
+    print(f"Localized script: {out.id}  (review, approve, make)")
+
+
+def cmd_learn(a) -> None:
+    res = learn.ingest(Path(a.csv))
+    print(json.dumps(res["analysis"], ensure_ascii=False, indent=2))
+
+
+def cmd_status(a) -> None:
+    for p in store.Project.all():
+        s, st = p.script, p.state
+        stages = ",".join(k for k, v in st["stages"].items() if v.get("status") == "done")
+        print(f"{p.id:<52} {s['series']:<16} {s['language']:<4} {s.get('approval'):<9} ${st['cost_usd']:<6} [{stages}]")
+
+
+# ----------------------------------------------------------------------------------------------- parser
+def main(argv: list[str] | None = None) -> None:
+    ap = argparse.ArgumentParser(prog="saga", description="Chef Jaouad video studio")
+    ap.add_argument("--version", action="version", version=__version__)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    def add(name, fn, help_):
+        sp = sub.add_parser(name, help=help_)
+        sp.set_defaults(fn=fn)
+        return sp
+
+    add("doctor", cmd_doctor, "check ffmpeg, fonts, keys, credit")
+    sp = add("ideas", cmd_ideas, "generate / list ranked video ideas")
+    sp.add_argument("-n", type=int, default=12); sp.add_argument("--theme"); sp.add_argument("--series")
+    sp.add_argument("--list", action="store_true"); sp.add_argument("--limit", type=int, default=30)
+    sp = add("plan", cmd_plan, "plan next week (series, idea, time)")
+    sp.add_argument("--start"); sp.add_argument("--no-ideas", action="store_true")
+    sp = add("script", cmd_script, "write + fact-check a script")
+    sp.add_argument("idea", nargs="?"); sp.add_argument("--topic"); sp.add_argument("--series"); sp.add_argument("--lang")
+    sp.add_argument("--skip-factcheck", action="store_true")
+    add("review", cmd_review, "show scripts waiting for approval")
+    sp = add("approve", cmd_approve, "approve a script (or --all)")
+    sp.add_argument("project", nargs="?"); sp.add_argument("--all", action="store_true"); sp.add_argument("--force", action="store_true")
+    sp = add("make", cmd_make, "voice -> clips -> captions -> render -> post pack")
+    sp.add_argument("project"); sp.add_argument("--force", action="store_true"); sp.add_argument("--redo", action="store_true")
+    sp = add("clips", cmd_clips, "generate pending clips only"); sp.add_argument("project")
+    sp = add("jobs", cmd_jobs, "list pending clip jobs (for the Kling fulfil skill)"); sp.add_argument("project")
+    sp = add("cost", cmd_cost, "estimate the generation cost"); sp.add_argument("project")
+    sp = add("batch", cmd_batch, "run the whole weekly plan")
+    sp.add_argument("--auto-approve", choices=["always", "risky", "all"], help="approval policy for this run")
+    sp = add("localize", cmd_localize, "adapt a script to another language")
+    sp.add_argument("project"); sp.add_argument("--to", required=True, choices=["fr", "en", "ary", "ar"])
+    sp = add("learn", cmd_learn, "ingest analytics CSV and update learnings"); sp.add_argument("csv")
+    add("status", cmd_status, "list all videos and their state")
+
+    a = ap.parse_args(argv)
+    if a.cmd == "approve" and not (a.all or a.project):
+        ap.error("approve needs a project or --all")
+    try:
+        a.fn(a)
+    except KeyboardInterrupt:
+        sys.exit(130)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,102 @@
+# Strategy: from 761 followers to a known name in Moroccan food
+
+Written 2 Dec 2026 from the TikTok profile screenshot and the three videos you sent. Where something is a
+**hypothesis**, it says so; confirm it in TikTok Studio -> Analytics before betting a month on it.
+
+## 1. What the account looks like today (evidence)
+
+| Observation (from your files) | Why it probably holds growth back |
+|---|---|
+| 9 visible videos, 6 of them at **22-251 views**; 761 followers, 272 likes | TikTok shows a new video to a small test audience first. If that audience watches to the end and saves/shares, it widens. These numbers say the test audiences are not reacting. |
+| Topics are scattered: chocolate, orange juice, honey, soup container, saffron, "my 6 jobs", personal talking-head | No repeatable promise. Nobody can answer "why should I follow this account?" |
+| "6 métiers" video is narrated in **Modern Standard Arabic (fusha)**, 56 s, slow cinematic montage ("L'ATHLÈTE 2/6") | Fusha sounds like a news bulletin to a Moroccan ear. Slow intro + long runtime = weak retention (hypothesis: check the retention graph). |
+| The chocolate video is **French voice + Arabic subtitles**; the saffron outro is French | The language of the audio, the subtitles and the target audience do not line up, so the algorithm cannot tell whom to show it to. |
+| Arabic subtitles are small and sit on the bottom edge, under TikTok's own username/description overlay | Often unreadable on a phone. Captions drive retention on muted viewing. |
+| Bio: "Chef & Expert Agro-Industrie Ma Valorisation du Terroir" | Unclear promise, broken phrase. Jargon the viewer does not search for. |
+| Following **1,141** vs followers **761** | Follow-for-follow tactics fill the account with people who never watch; hypothesis: this lowers the "completion" signal TikTok sees. Stop it. |
+| Your best hook is in the chocolate video: "70 % de cacao, je ne le regarde même plus" | **This is the formula to scale**: a pro's contrarian rule of thumb + one concrete gesture + a signature line ("c'est mes réflexes courses"). |
+
+The good news: the *raw material is strong*. A real chef with agro-industry/food-safety expertise is exactly what
+Moroccan audiences lack on short video, where food content is mostly recipes or unverified "health tips".
+
+## 2. The one idea: own "the chef who tells you what to check before you buy / eat"
+
+**الشيف اللي كيقرا ليك الإتيكيت / Le chef qui lit l'étiquette à ta place.**
+
+Why this niche wins for Jaouad specifically:
+- **Credibility moat.** Normal creators cannot credibly explain labels, HACCP, shelf-life, food cost. He can; an AI avatar makes that knowledge *presentable* without him being on camera.
+- **Built-in demand in Morocco.** Fear of fraud (saffron, honey, olive oil, argan), rising prices, and food-safety habits (e.g. washing raw chicken) are things people discuss, share in family WhatsApp groups and *search*.
+- **Naturally serial.** Each product/habit is a new episode of the same promise, so every video recruits followers for the next one.
+- **Ethical edge.** Honest tests ("this is an indicator, not a lab analysis") build trust that sensationalist "fake food" channels burn. This is hard-coded into the script prompts and the fact-check step.
+
+## 3. Content system: 6 series, 1 promise
+
+| Series (FR / Darija) | Share | Promise | Risk |
+|---|---|---|---|
+| **Le Test du Chef** / اختبار الشيف | 3 of 7 | A 10-second home test to choose better (saffron, honey, oil, chocolate...), with its honest limit. | medium |
+| **Mes réflexes courses** / ريفلاكس السوق | 2 | Read a label in 5 seconds. | low |
+| **Vrai ou Faux** / صحيح ولا غلط؟ | 2 | Verdict on a widespread kitchen belief. | **high** (human review mandatory) |
+| **Dans la cuisine d'un chef** / كواليس المطبخ | 1 | What customers never see (hygiene, food cost 30%, brigade). Your "6 métiers" idea, shortened. | low |
+| **Terroir du Maroc** / خيرات بلادنا | 1 | Origin and how to buy a regional product well. Fits his "valorisation du terroir" positioning. | medium |
+| **Recette express + secret de chef** | 1 | Everyday recipe + ONE pro gesture. Recipes are what the algorithm already understands, so it widens the audience. | low |
+
+Weekly rhythm (editable in `config/series.yaml`): Mon Test, Tue Réflexes, Wed Vrai/Faux, Thu Terroir, Fri Recette, Sat Test, Sun Coulisses.
+
+## 4. Language and voice (the most important change)
+
+1. **Primary: spoken Darija**, captions in Arabic script, 1-3 French keywords on screen (as in your best videos). Not fusha.
+2. **Same video in French** for France/Belgium/Canada via `saga localize <video> --to fr`. B-roll is reused from cache, so a translation costs only voice (+ avatar lip-sync).
+3. **Later:** English / Spanish / Arabic the same way, once a series proves itself.
+4. **Never mix the audio language with a different subtitle language** unless it is deliberate (French keyword stamps are).
+5. Keep **one signature voice** forever (consistency is brand). Voice test results (Darija round-trip through speech-to-text): ElevenLabs v3 was the most faithful, Gemini TTS second. For a *cloned/designed* signature voice use your own ElevenLabs key (`voice.provider: elevenlabs`).
+
+## 5. Format rules baked into the pipeline (retention)
+
+- **Hook in the first 2 s**, readable with the sound off (title card + first caption). Scene 1 is always the avatar speaking it.
+- **25-40 s**. One promise, one demonstration, payoff before 70 % of the runtime, ends on a **question** (comments are the strongest growth signal you control).
+- **A visual change every 3-5 s** (avatar <= 40 % of the video, the rest b-roll that literally illustrates the sentence).
+- **Captions**: 2-3 words at a time, the spoken word highlighted, at ~60 % of the frame height, outside the platform UI zones.
+- **Honest limits**: every home test states what it cannot prove, and gives the reliable signal (label, origin, lot, official label, price logic).
+- **Clean file**: 1080x1920, H.264, -14 LUFS, no watermark. (Re-uploading a TikTok-watermarked video to Reels/Shorts gets down-ranked: your three sample files had the TikTok watermark baked in.)
+
+## 6. Posting cadence and the first 30 days
+
+- **Weeks 1-4: 7 videos/week** (1/day) to give the algorithm enough samples; then settle at 5/week.
+- **Times (Africa/Casablanca)**: start with 12:30, 19:30, 21:30 and let `saga learn` tell you which wins. Treat these as hypotheses.
+- Cross-post the *same* file to TikTok, Reels and Shorts (cover + caption differ; the pack does it).
+- **Engagement routine, 10 min per post**: answer the first 10 comments within the hour with a question back; pin a comment; copy follower questions into `data/inbox.txt`, which the idea engine prioritises (this is the cheapest way to make people feel heard, and it feeds the next videos).
+- **Profile fix list (do once):**
+  - Bio (FR): `Chef pro & expert normes agro-alimentaires. Je lis l'étiquette à ta place 👨‍🍳` / (Darija): `شيف محترف · كنقرا ليك الإتيكيت قبل ما تشري`.
+  - Pin 3 videos: best Test du Chef, best Réflexes courses, best Vrai/Faux.
+  - Profile picture = the same burgundy-jacket avatar as in every video (today it is a black jacket).
+  - Stop follow-for-follow; slowly unfollow accounts that never engage. No follower/engagement purchases.
+
+## 7. Seasonal plan (food-safety expert = evergreen + calendar)
+
+- **Now to January:** new-harvest olive oil, oranges/clementines, winter honey and thyme, saffron (Taliouine harvest Oct-Nov), soups.
+- **Ramadan ~8 Feb to ~9 Mar 2027** (moon-sighting dependent): the biggest food-attention window in Morocco. **Start the queue in mid-January**: dates, honey, chebakia/sellou, stocking up, fridge/freezer rules, food waste, iftar safety. Aim for 20 videos ready before it starts.
+- **Aïd al-Adha ~16 May 2027:** meat hygiene, storage, thawing, the fridge (high-impact food-safety content only a pro can credibly do).
+- **Summer:** food safety in heat, weddings, picnics, cold chain. **August:** MRE (diaspora) bringing products home: authenticity.
+
+## 8. How to know it works: decision rules
+
+These are **starting heuristics**, not official TikTok thresholds. Export analytics weekly -> `saga learn export.csv`.
+
+| After... | Look at | Rule |
+|---|---|---|
+| 10 videos | median views per series | Keep a series if its median is >= 2x the account's previous average (~120 views); otherwise change the *hook*, not the topic, first. |
+| every video | completion rate, saves + shares per view | Saves/shares are the best predictor of reach in this niche; copy the hook pattern of the top 20 %. |
+| 4 weeks | followers gained per 1,000 views | Low = people like the video but not the promise: fix bio/pins/series naming. |
+| 8-12 weeks | share of views from "For You" vs "Search" | Rising Search share = the keyword-first captions work. |
+
+Change **one variable per week** (hook style, length, language, posting time). `saga learn` proposes the next experiments.
+
+## 9. Honest expectations
+
+Short-video growth is nonlinear and platform-controlled; nobody can promise a number. What is controllable: volume (solved by this pipeline), consistency of promise (the series), quality of the first 2 seconds (hooks + captions), and trust (accuracy). Plan a **90-day** run before judging; expect the first breakout to be a single video, after which the series pays it forward.
+
+## 10. Risks to manage
+
+- **AI-avatar disclosure** is mandatory on all three platforms and also protects the brand (see `COMPLIANCE.md`). Mitigation for audience trust: keep the avatar short, put the *real chef's expertise* in the bio, and occasionally show his real hands/kitchen footage (`assets/broll/`).
+- **Accuracy.** One wrong health claim can end the channel's credibility. The pipeline runs an independent fact-check of *every* scene and `vrai_faux` always needs human sign-off. See the poultry example in the README.
+- **Platform dependency.** Collect an email/WhatsApp channel from day 30 (link in bio) so the audience is not only rented.
