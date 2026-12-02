@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "t41",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "IA et économie : productivité, emplois et pari marocain",
+   "ary": "الذكاء الاصطناعي والاقتصاد: الإنتاجية، الخدمة وفرص المغرب"
+  },
+  "hook": {
+   "fr": "L'IA peut-elle créer plus d'emplois qu'elle n'en menace, et le Maroc a-t-il l'électricité pour la faire tourner ?",
+   "ary": "واش الذكاء الاصطناعي غادي يخلق خدمة كتر من اللي كيهدد، والمغرب عندو الضو اللازم باش يخدمو؟"
+  },
+  "explainer": {
+   "fr": "L'intelligence artificielle sait automatiser des tâches intellectuelles : rédaction, analyse, codage, service client. Le FMI estime qu'environ 40 % des emplois dans le monde sont exposés à l'IA : près de 60 % dans les pays riches, 40 % dans les émergents et 26 % dans les pays à faible revenu. « Exposé » ne veut pas dire « supprimé » : souvent, l'IA aide le salarié plutôt qu'elle ne le remplace.\n\nPour le Maroc, l'enjeu est double. D'un côté, des gains de productivité possibles et une feuille de route « Maroc IA 2030 » qui vise 100 milliards de DH de valeur ajoutée, 50 000 emplois et 200 000 talents formés ou certifiés. De l'autre, des métiers exposés comme l'offshoring (167 380 emplois en 2025) et une capacité de calcul encore faible : 14 centres de données pour 1,5 MW opérationnels mi-2026.\n\nCes chiffres sont des objectifs, pas des résultats. L'électricité, les compétences et le financement diront ce qui se réalise.",
+   "ary": "الذكاء الاصطناعي كيقدر يدير بلاصة الإنسان فمهام ديال التفكير: الكتابة، التحليل، البرمجة وخدمة الزبناء. صندوق النقد الدولي كيقول بلي تقريبا 40% د الوظائف فالعالم معرضة للذكاء الاصطناعي: قريب 60% فالدول الغنية، 40% فالدول الصاعدة و26% فالدول الفقيرة. معرضة ماشي معناها غادي تتحيد: بزاف د المرات الذكاء الاصطناعي كيعاون الموظف وماشي كيعوضو.\n\nبالنسبة للمغرب، كاين جوج د الجوانب. من جهة، ممكن تزيد الإنتاجية، وخارطة الطريق «المغرب IA 2030» كتستهدف 100 مليار درهم د القيمة المضافة، 50.000 منصب شغل و200.000 كفاءة مكوّنة أو معتمدة. ومن جهة أخرى، كاينين مهن معرضة بحال offshoring (167.380 منصب شغل فـ2025)، وقدرة الحساب مازال ضعيفة: 14 مركز بيانات بـ1,5 ميغاواط خدامين فقط حتى لمنتصف 2026.\n\nهاد الأرقام أهداف ماشي نتائج. الكهرباء، الكفاءات والتمويل هوما اللي غادي يحددو شنو غادي يتحقق."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le FMI estime qu'environ 40 % des emplois dans le monde sont exposés à l'IA : près de 60 % dans les économies avancées, 40 % dans les émergentes, 26 % dans les pays à faible revenu.",
+     "ary": "صندوق النقد الدولي كيقدر بلي تقريبا 40% د الوظائف فالعالم معرضة للذكاء الاصطناعي: قريب 60% فالاقتصادات المتقدمة، 40% فالصاعدة و26% فالدول الفقيرة."
+    },
+    "source": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+    "as_of": "2024-01"
+   },
+   {
+    "fact": {
+     "fr": "La feuille de route « Maroc IA 2030 » vise 100 milliards de DH de valeur ajoutée au PIB, 50 000 emplois directs et indirects et 200 000 talents formés ou certifiés d'ici 2030.",
+     "ary": "خارطة الطريق «المغرب IA 2030» كتستهدف 100 مليار درهم د القيمة المضافة فالناتج الداخلي الخام، 50.000 منصب شغل مباشر وغير مباشر و200.000 كفاءة مكوّنة أو معتمدة قبل 2030."
+    },
+    "source": "https://www.mmsp.gov.ma/fr/actualites/madame-amal-el-fallah-seghrouchni-pr%C3%A9sid%C3%A9-le-8-septembre-2026-%C3%A0-rabat-une-pr%C3%A9sentation-consacr%C3%A9e-%C3%A0-l%E2%80%99%C3%A9tat-actuel-de-la-feuille-de-route-%C2%AB-maroc-pour-l%E2%80%99intelligence-artificielle-2030-%C2%BB",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Le Maroc compte 14 centres de données pour 1,5 MW de capacité opérationnelle au 2e trimestre 2026, selon BMI. Le portefeuille de projets vise près de 1 GW en 2030, dont un campus à Dakhla pouvant atteindre 500 MW (cible, pas encore opérationnel).",
+     "ary": "المغرب فيه 14 مركز بيانات بقدرة 1,5 ميغاواط خدامة فالثلاثي الثاني د 2026، حسب BMI. لائحة المشاريع كتستهدف قريب 1 غيغاواط فـ2030، منها كامبوس فالداخلة يوصل حتى لـ500 ميغاواط (هدف، مازال ما خدامش)."
+    },
+    "source": "https://en.le360.ma/economy/moroccos-data-center-capacity-set-to-surge-as-ai-and-cloud-investment-accelerates-report-says_MYVV3TMHRJHN7MNV3WDYZSZERQ",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "Les exportations de services d'offshoring ont atteint 27,08 milliards de DH en 2025 et le secteur emploie 167 380 personnes ; la cible 2030 est de 40 milliards de DH et 270 000 emplois.",
+     "ary": "صادرات خدمات offshoring وصلات 27,08 مليار درهم فـ2025 والقطاع فيه 167.380 د الناس؛ الهدف د 2030 هو 40 مليار درهم و270.000 منصب شغل."
+    },
+    "source": "https://en.le360.ma/economy/moroccos-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-infrastructure-to-homegrown-ai_ZV4W54HS7FHUNETIKJMOZ6ROTE",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Le Maroc forme environ 13 000 professionnels du numérique par an et 70 % cherchent un emploi à l'étranger, selon un document de la Banque mondiale (2025).",
+     "ary": "المغرب كيكوّن تقريبا 13.000 مهني د الرقمنة فالعام و70% منهم كيقلبو على خدمة برا البلاد، حسب وثيقة د البنك الدولي (2025)."
+    },
+    "source": "https://documents1.worldbank.org/curated/en/099111425041210957/pdf/P513936-0afcbff4-3cf6-4f6e-a2bb-4f2f9abd8558.pdf",
+    "as_of": "2025-11"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc veut produire de l'IA et pas seulement l'utiliser : instituts JAZARI, cloud souverain, modèles de langue pour la darija. Mais la capacité de calcul réelle est faible (1,5 MW) face à des cibles ambitieuses, et la fuite des talents numériques reste un frein.",
+   "ary": "المغرب بغا ينتج الذكاء الاصطناعي وماشي غير يستعملو: معاهد JAZARI، cloud سيادي ونماذج لغوية للدارجة. ولكن قدرة الحساب الحقيقية ضعيفة (1,5 ميغاواط) مقارنة مع الأهداف الكبيرة، وهجرة الكفاءات الرقمية مازال كتعطل."
+  },
+  "global": {
+   "fr": "L'investissement mondial dans l'IA tire le commerce : selon l'OMC, les biens liés à l'IA ont représenté 47 % de la croissance du commerce mondial de marchandises en valeur au premier semestre 2026. Le FMI note que ce cycle technologique soutient l'activité mais que les risques restent orientés à la baisse.",
+   "ary": "الاستثمار العالمي فالذكاء الاصطناعي كيجر التجارة: حسب منظمة التجارة العالمية، السلع المرتبطة بالذكاء الاصطناعي كانت 47% د نمو التجارة العالمية د السلع بالقيمة فالنصف الأول د 2026. صندوق النقد كيقول بلي هاد الدورة التكنولوجية كتدعم النشاط، ولكن المخاطر مازال مايلة نيحية النزول."
+  },
+  "watch": {
+   "fr": "À suivre : la circulaire « Cloud First » prévue en 2027, l'avancement du campus de Dakhla, la mise en service du data center de 50 MW à Rabat et les premiers résultats d'emploi du plan IA 2030.",
+   "ary": "شنو خاص نتبعو: المنشور د «Cloud First» المبرمج فـ2027، تقدم أشغال كامبوس الداخلة، تشغيل data center د 50 ميغاواط فالرباط وأول نتائج التشغيل د مخطط IA 2030."
+  },
+  "angles": [
+   "L'IA va-t-elle prendre ton emploi ? Ce que dit le FMI",
+   "Maroc IA 2030 : 100 milliards de DH, comment y arriver ?",
+   "Pourquoi un data center a besoin de tant d'électricité"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity",
+    "publisher": "FMI (IMF)",
+    "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+    "date": "2024-01-14"
+   },
+   {
+    "title": "Présentation de la feuille de route Maroc pour l'intelligence artificielle 2030",
+    "publisher": "Ministère de la Transition numérique (MMSP)",
+    "url": "https://www.mmsp.gov.ma/fr/actualites/madame-amal-el-fallah-seghrouchni-pr%C3%A9sid%C3%A9-le-8-septembre-2026-%C3%A0-rabat-une-pr%C3%A9sentation-consacr%C3%A9e-%C3%A0-l%E2%80%99%C3%A9tat-actuel-de-la-feuille-de-route-%C2%AB-maroc-pour-l%E2%80%99intelligence-artificielle-2030-%C2%BB",
+    "date": "2026-09-08"
+   },
+   {
+    "title": "Morocco's data center capacity set to surge as AI and cloud investment accelerates (BMI)",
+    "publisher": "le360",
+    "url": "https://en.le360.ma/economy/moroccos-data-center-capacity-set-to-surge-as-ai-and-cloud-investment-accelerates-report-says_MYVV3TMHRJHN7MNV3WDYZSZERQ",
+    "date": "2026-07-10"
+   },
+   {
+    "title": "Morocco's 2027 budget sets out digital sovereignty plans",
+    "publisher": "le360 (note de présentation du PLF 2027)",
+    "url": "https://en.le360.ma/economy/moroccos-2027-budget-sets-out-digital-sovereignty-plans-from-cloud-infrastructure-to-homegrown-ai_ZV4W54HS7FHUNETIKJMOZ6ROTE",
+    "date": "2026-10-27"
+   },
+   {
+    "title": "Morocco Digital Acceleration Program (P513936)",
+    "publisher": "Banque mondiale",
+    "url": "https://documents1.worldbank.org/curated/en/099111425041210957/pdf/P513936-0afcbff4-3cf6-4f6e-a2bb-4f2f9abd8558.pdf",
+    "date": "2025-11-14"
+   },
+   {
+    "title": "Global Trade Outlook and Statistics, October 2026",
+    "publisher": "OMC (WTO)",
+    "url": "https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf",
+    "date": "2026-10-08"
+   }
+  ],
+  "verify": "Re-vérifier avant publication : les objectifs Maroc IA 2030 (100 Md DH, 50 000 emplois, 200 000 talents) sont des cibles ; la capacité des data centers (BMI : 1,5 MW) et le statut de Dakhla (études lancées en avril 2026) ; l'estimation FMI de 40 % date de janvier 2024 et mesure l'exposition, pas des suppressions d'emplois."
+ },
+ {
+  "id": "t42",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Puces électroniques et chaînes d'approvisionnement : la place du Maroc",
+   "ary": "الشرائح الإلكترونية وسلاسل التوريد: فين كيوقف المغرب"
+  },
+  "hook": {
+   "fr": "Presque toutes les puces les plus avancées viennent de Taïwan. Où se situe le Maroc sur cette carte fragile ?",
+   "ary": "تقريبا كاع الشرائح المتطورة جايين من تايوان. فين كيوقف المغرب فهاد الخريطة الهشة؟"
+  },
+  "explainer": {
+   "fr": "Les semi-conducteurs (les puces) sont dans les voitures, les téléphones et les centres de données. Leur production est très concentrée : selon la Commission européenne, Taïwan fabrique plus de 90 % des puces logiques les plus avancées, et cinq économies (Chine, Taïwan, Corée du Sud, Japon, États-Unis) détenaient 87 % de la capacité mondiale de plaquettes en 2025.\n\nCette concentration pousse États et entreprises vers le « nearshoring » : rapprocher une partie de la production des marchés finaux. Le Maroc joue une carte précise, celle de l'assemblage et du test. STMicroelectronics a investi 2,4 milliards de DH à Bouskoura depuis 2020, notamment pour une ligne de composants en carbure de silicium destinés aux voitures électriques.\n\nLe positionnement marocain reste donc celui de l'assemblage et du test, pas celui de la fabrication de puces avancées. Et les exportations de composants électroniques reculent : environ 3,4 milliards de DH sur neuf mois en 2026, soit -5 %.",
+   "ary": "أشباه الموصلات (الشرائح) كاينين فالطوموبيلات، التيليفونات ومراكز البيانات. الإنتاج ديالها متركز بزاف: حسب المفوضية الأوروبية، تايوان كتصنع أكثر من 90% د الشرائح المنطقية الأكثر تطورا، وخمس اقتصادات (الصين، تايوان، كوريا الجنوبية، اليابان وأمريكا) كانت كتملك 87% د القدرة العالمية د الصفائح فـ2025.\n\nهاد التركيز كيدفع الدول والشركات للـ«nearshoring»: يقربو جزء د الإنتاج من الأسواق النهائية. المغرب كيلعب ورقة محددة: التركيب والاختبار. STMicroelectronics استثمرات 2,4 مليار درهم فبوسكورة من 2020، خصوصا فخط د مكونات من كاربيد السيليسيوم للطوموبيلات الكهربائية.\n\nيعني موقع المغرب بقا هو التركيب والاختبار، ماشي تصنيع الشرائح المتطورة. وصادرات المكونات الإلكترونية فهبوط: تقريبا 3,4 مليار درهم فتسعة شهور د 2026، يعني -5%."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Taïwan produit plus de 90 % des puces logiques les plus avancées ; TSMC détenait 67 % du marché mondial de la fonderie au 4e trimestre 2024, selon la Commission européenne.",
+     "ary": "تايوان كتنتج أكثر من 90% د الشرائح المنطقية الأكثر تطورا؛ وTSMC كانت كتملك 67% د سوق الـfonderie العالمي فالثلاثي الرابع د 2024، حسب المفوضية الأوروبية."
+    },
+    "source": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-3/en/pdf",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Chine, Taïwan, Corée du Sud, Japon et États-Unis représentaient 87 % de la capacité mondiale de plaquettes en production en 2025 (OCDE, cité par la Commission européenne).",
+     "ary": "الصين، تايوان، كوريا الجنوبية، اليابان وأمريكا كانو كيمثلو 87% د القدرة العالمية د الصفائح اللي خدامة فـ2025 (OCDE، كيذكرها المفوضية الأوروبية)."
+    },
+    "source": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-3/en/pdf",
+    "as_of": "2025"
+   },
+   {
+    "fact": {
+     "fr": "STMicroelectronics à Bouskoura : 2,4 milliards de DH investis depuis 2020, une ligne carbure de silicium pour voitures électriques, et 3 300 employés (ministère de l'Industrie, juin 2022).",
+     "ary": "STMicroelectronics فبوسكورة: 2,4 مليار درهم مستثمرة من 2020، خط كاربيد السيليسيوم للطوموبيلات الكهربائية و3.300 مستخدم (وزارة الصناعة، يونيو 2022)."
+    },
+    "source": "https://mcinet.gov.ma/fr/actualites/vehicules-electriques-stmicroelectronics-inaugure-sa-nouvelle-ligne-de-production-de",
+    "as_of": "2022-06"
+   },
+   {
+    "fact": {
+     "fr": "En 2024, le Maroc a exporté environ 881 millions de dollars de dispositifs semi-conducteurs, soit le 18e exportateur mondial et 0,66 % du total (estimation OEC à partir de données douanières).",
+     "ary": "فـ2024، المغرب صدّر تقريبا 881 مليون دولار د أجهزة أشباه الموصلات، يعني الـ18 عالميا و0,66% د المجموع (تقدير OEC من معطيات الجمارك)."
+    },
+    "source": "https://oec.world/en/profile/bilateral-product/semiconductor-devices/reporter/mar",
+    "as_of": "2024"
+   },
+   {
+    "fact": {
+     "fr": "De janvier à septembre 2026, les exportations de composants électroniques s'élèvent à 3,444 milliards de DH (-5,0 %) ; électronique et électricité : 10,299 milliards de DH (-0,4 %).",
+     "ary": "من يناير حتى شتنبر 2026، صادرات المكونات الإلكترونية وصلات 3,444 مليار درهم (-5,0%)؛ الإلكترونيك والكهرباء: 10,299 مليار درهم (-0,4%)."
+    },
+    "source": "https://www.oc.gov.ma/sites/default/files/2026-10/IMEE_Septembre_2026_0.pdf",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc est déjà une plateforme industrielle pour l'Europe : machines et matériel de transport pèsent 50,6 % des achats européens au Maroc en 2025 (12,9 milliards d'euros). L'électronique profite de ce tissu, mais ses exportations ont reculé en 2025 et début 2026.",
+   "ary": "المغرب ولا منصة صناعية للأوروبا: الآلات ووسائل النقل كيمثلو 50,6% د مشتريات الاتحاد الأوروبي من المغرب فـ2025 (12,9 مليار أورو). الإلكترونيك كيستافد من هاد النسيج، ولكن صادراتو تراجعات فـ2025 وبداية 2026."
+  },
+  "global": {
+   "fr": "L'UE, les États-Unis, la Chine, le Japon et la Corée du Sud ont lancé des aides pour développer leur production de puces. Selon une estimation citée par la Commission, une rupture majeure autour de Taïwan pourrait coûter de l'ordre de 10 % du PIB mondial : c'est un scénario, pas une prévision.",
+   "ary": "الاتحاد الأوروبي، أمريكا، الصين، اليابان وكوريا الجنوبية طلقو مساعدات باش يطورو إنتاج الشرائح. حسب تقدير كتذكرو المفوضية، أزمة كبيرة حدا تايوان ممكن تكلف ديال 10% د الناتج العالمي: هادا سيناريو ماشي توقع."
+  },
+  "watch": {
+   "fr": "À suivre : la montée en puissance de la ligne carbure de silicium de ST à Bouskoura, les droits de douane américains sur les puces, les annonces d'investissement dans l'électronique et les exportations mensuelles de composants (Office des Changes).",
+   "ary": "شنو خاص نتبعو: تطور خط كاربيد السيليسيوم د ST فبوسكورة، الرسوم الجمركية الأمريكية على الشرائح، إعلانات الاستثمار فالإلكترونيك وصادرات المكونات الشهرية (مكتب الصرف)."
+  },
+  "angles": [
+   "Pourquoi tout le monde dépend de Taïwan pour ses puces",
+   "Le Maroc fabrique-t-il des puces ? Ce que fait vraiment STMicroelectronics",
+   "Nearshoring : promesse ou mirage pour l'industrie marocaine ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Impact assessment report (semiconductors), SWD, partie sur la concentration du marché",
+    "publisher": "Commission européenne / Conseil de l'UE",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-10094-2026-ADD-3/en/pdf",
+    "date": "2026-06-03"
+   },
+   {
+    "title": "STMicroelectronics inaugure sa nouvelle ligne de production à Bouskoura",
+    "publisher": "Ministère de l'Industrie et du Commerce (Maroc)",
+    "url": "https://mcinet.gov.ma/fr/actualites/vehicules-electriques-stmicroelectronics-inaugure-sa-nouvelle-ligne-de-production-de",
+    "date": "2022-06-07"
+   },
+   {
+    "title": "Indicateurs mensuels des échanges extérieurs, septembre 2026",
+    "publisher": "Office des Changes",
+    "url": "https://www.oc.gov.ma/sites/default/files/2026-10/IMEE_Septembre_2026_0.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "Semiconductor Devices in Morocco Trade",
+    "publisher": "Observatory of Economic Complexity",
+    "url": "https://oec.world/en/profile/bilateral-product/semiconductor-devices/reporter/mar",
+    "date": "2026-10"
+   },
+   {
+    "title": "EU trade relations with Morocco",
+    "publisher": "Commission européenne (DG Trade)",
+    "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/morocco_en",
+    "date": "2026-05"
+   },
+   {
+    "title": "Rapport annuel 2025",
+    "publisher": "CESE (Maroc)",
+    "url": "https://www.cese.ma/media/2026/10/RA-25-VF-1.pdf",
+    "date": "2026-10-13"
+   }
+  ],
+  "verify": "La page du ministère sur ST date de juin 2022 : vérifier l'effectif et la capacité actuels du site. Les chiffres OEC sont des estimations (comparer avec UN Comtrade / Office des Changes). Ne pas affirmer qu'aucun projet de fabrication de plaquettes n'existe sans source. Le coût de 10 % du PIB mondial est un scénario cité, à présenter comme tel."
+ },
+ {
+  "id": "t43",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Maroc-Union européenne : accord d'association, agriculture, pêche et tribunaux",
+   "ary": "المغرب والاتحاد الأوروبي: اتفاق الشراكة، الفلاحة، الصيد البحري والمحاكم"
+  },
+  "hook": {
+   "fr": "L'UE est de loin le premier partenaire du Maroc, mais ses tribunaux ont secoué deux accords. Où en est-on fin 2026 ?",
+   "ary": "الاتحاد الأوروبي هو الشريك الأول ديال المغرب بفارق كبير، ولكن المحاكم ديالو هزّات جوج اتفاقيات. فين وصلات الأمور فآخر 2026؟"
+  },
+  "explainer": {
+   "fr": "L'accord d'association Maroc-UE (signé en 1996, en vigueur depuis mars 2000) a créé une zone de libre-échange. L'UE est le premier partenaire du Maroc : 62,2 milliards d'euros d'échanges de biens en 2025. Les machines et le transport (50,6 %) dominent désormais les achats européens, devant l'agriculture (14,6 %).\n\nLe litige concerne le Sahara occidental, que le Maroc administre en grande partie. Le 4 octobre 2024, la Cour de justice de l'UE a jugé que les accords agricole et de pêche de 2019 ne pouvaient s'appliquer à ce territoire sans le consentement de son peuple. Un nouvel échange de lettres, appliqué provisoirement depuis le 3 octobre 2025, étend les préférences avec contrôle douanier marocain et indication de la région d'origine. La Commission et le Maroc y voient un cadre conforme aux arrêts ; le Front Polisario et des ONG le contestent devant le Tribunal de l'UE. Le protocole de pêche a expiré en juillet 2023.",
+   "ary": "اتفاق الشراكة بين المغرب والاتحاد الأوروبي (تسيني فـ1996 ودخل حيز التنفيذ فمارس 2000) دار منطقة تبادل حر. الاتحاد الأوروبي هو الشريك الأول ديال المغرب: 62,2 مليار أورو د المبادلات ديال السلع فـ2025. دابا الآلات ووسائل النقل (50,6%) هوما اللي كيهيمنو على مشتريات الأوروبيين، قدام الفلاحة (14,6%).\n\nالنزاع كيخص الصحرا الغربية، اللي المغرب كيسيّر أغلب ترابها. فـ4 أكتوبر 2024، محكمة العدل الأوروبية قالت بلي اتفاقيات الفلاحة والصيد البحري د 2019 ما يمكنش تطبق على هاد التراب بلا موافقة شعبو. تبادل جديد د الرسائل، كيتطبق مؤقتا من 3 أكتوبر 2025، كيوسّع الامتيازات مع مراقبة جمركية مغربية وذكر الجهة د المنشأ. المفوضية الأوروبية والمغرب كيشوفو فيه إطار موافق للأحكام؛ وجبهة البوليساريو وبعض المنظمات كيعارضوه قدام المحكمة العامة د الاتحاد. وبروتوكول الصيد البحري سالا فيوليوز 2023."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Les échanges de biens UE-Maroc ont atteint 62,2 milliards d'euros en 2025 : 25,5 milliards d'importations européennes depuis le Maroc, 36,7 milliards d'exportations vers le Maroc.",
+     "ary": "المبادلات د السلع بين الاتحاد الأوروبي والمغرب وصلات 62,2 مليار أورو فـ2025: 25,5 مليار د الواردات الأوروبية من المغرب و36,7 مليار د الصادرات نحو المغرب."
+    },
+    "source": "https://webgate.ec.europa.eu/isdb_results/factsheets/country/details_morocco_en.pdf",
+    "as_of": "2026-05"
+   },
+   {
+    "fact": {
+     "fr": "Le 4 octobre 2024, la Cour de justice de l'UE a rejeté les pourvois de la Commission et du Conseil : faute de consentement du peuple du Sahara occidental, les accords agricole et de pêche de 2019 ne pouvaient lui être appliqués.",
+     "ary": "فـ4 أكتوبر 2024، محكمة العدل الأوروبية رفضات الطعون د المفوضية والمجلس: بلا موافقة شعب الصحرا الغربية، اتفاقيات الفلاحة والصيد د 2019 ما يمكنش تطبق عليه."
+    },
+    "source": "https://agenceurope.eu/en/bulletin/article/13790/6/eu-council-authorises-european-commission-to-negotiate-a-new-eu-morocco-agreement",
+    "as_of": "2026-01"
+   },
+   {
+    "fact": {
+     "fr": "Le nouvel accord (échange de lettres du 3 octobre 2025) est appliqué provisoirement ; il ne contient aucune concession tarifaire nouvelle, et le consentement du Parlement européen était toujours en attente fin juin 2026.",
+     "ary": "الاتفاق الجديد (تبادل الرسائل د 3 أكتوبر 2025) كيتطبق مؤقتا؛ ما فيه حتى امتياز جمركي جديد، وموافقة البرلمان الأوروبي كانت مازال مأخرة فآخر يونيو 2026."
+    },
+    "source": "https://www.europarl.europa.eu/doceo/document/PETI-CM-790891_EN.pdf",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Le Front Polisario a saisi le Tribunal de l'UE : affaires T-907/25 et T-908/25 (décembre 2025) contre les décisions du 2 octobre 2025, toujours pendantes en mai 2026.",
+     "ary": "جبهة البوليساريو قدمات طعون قدام المحكمة العامة د الاتحاد الأوروبي: القضيتان T-907/25 وT-908/25 (دجنبر 2025) ضد قرارات 2 أكتوبر 2025، ومازال معلقين فماي 2026."
+    },
+    "source": "https://wsrw.org/en/news/the-eu-court-cases",
+    "as_of": "2026-05"
+   },
+   {
+    "fact": {
+     "fr": "Le protocole de pêche UE-Maroc a expiré le 17 juillet 2023. Le Conseil de l'UE a autorisé le 20 janvier 2026 des négociations ; en août 2026, la Commission indiquait qu'il n'y avait pas de calendrier.",
+     "ary": "بروتوكول الصيد البحري بين الاتحاد الأوروبي والمغرب سالا فـ17 يوليوز 2023. مجلس الاتحاد الأوروبي رخّص فـ20 يناير 2026 باش تبدا المفاوضات؛ وفغشت 2026 المفوضية قالت بلي ماكاينش جدول زمني."
+    },
+    "source": "https://northafricapost.com/99628-eu-says-its-ready-to-negotiate-new-fisheries-deal-with-morocco-when-rabat-is-ready.html",
+    "as_of": "2026-08"
+   }
+  ],
+  "morocco": {
+   "fr": "L'UE reste la clé du commerce marocain : l'Office des Changes indique que 59,8 % des échanges du Maroc se font avec l'Europe en 2025. Les achats européens de produits agroalimentaires marocains ont atteint 3,75 milliards d'euros en 2025 (+8,5 %), mais n'ont progressé que de 1 % sur janvier-juillet 2026.",
+   "ary": "الاتحاد الأوروبي هو مفتاح التجارة المغربية: مكتب الصرف كيقول بلي 59,8% د المبادلات د المغرب كاينة مع أوروبا فـ2025. مشتريات الأوروبيين د المنتجات الفلاحية والغذائية المغربية وصلات 3,75 مليار أورو فـ2025 (+8,5%)، ولكن غير 1% فمدة يناير-يوليوز 2026."
+  },
+  "global": {
+   "fr": "Le litige illustre une tendance : les tribunaux européens exigent que les accords commerciaux respectent le droit international, ce qui oblige Bruxelles à renégocier. La Commission affirme que les nouvelles règles d'étiquetage permettent aux consommateurs de distinguer l'origine, et des ONG estiment qu'elles ne remplacent pas le consentement exigé par la Cour.",
+   "ary": "هاد النزاع كيبين اتجاه: المحاكم الأوروبية كتطلب بلي الاتفاقيات التجارية تحترم القانون الدولي، وهادشي كيجبر بروكسيل تعاود تفاوض. المفوضية كتقول بلي قواعد الوسم الجديدة كتخلي المستهلك يفرق بين الأصول، وبعض المنظمات كتقول بلي ما كتعوضش الموافقة اللي طلبات المحكمة."
+  },
+  "watch": {
+   "fr": "À suivre : le vote de consentement du Parlement européen, les décisions du Tribunal de l'UE sur T-907/25 et T-908/25, l'ouverture effective des négociations sur la pêche, et la modernisation de l'accord proposée par l'UE.",
+   "ary": "شنو خاص نتبعو: تصويت البرلمان الأوروبي على الموافقة، قرارات المحكمة العامة فالقضيتين T-907/25 وT-908/25، البدء الفعلي د مفاوضات الصيد البحري وتحديث الاتفاق اللي اقترحو الاتحاد."
+  },
+  "angles": [
+   "Pourquoi les tribunaux européens ont bousculé l'accord Maroc-UE",
+   "Tomates, agrumes, voitures : ce que le Maroc vend vraiment à l'Europe",
+   "Pêche : que se passe-t-il depuis 2023 ?"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "European Union, Trade in goods with Morocco (factsheet)",
+    "publisher": "Commission européenne (DG Trade)",
+    "url": "https://webgate.ec.europa.eu/isdb_results/factsheets/country/details_morocco_en.pdf",
+    "date": "2026-05-20"
+   },
+   {
+    "title": "Notice to Members, Petition 2579/2025 (Commission reply)",
+    "publisher": "Parlement européen",
+    "url": "https://www.europarl.europa.eu/doceo/document/PETI-CM-790891_EN.pdf",
+    "date": "2026-06-30"
+   },
+   {
+    "title": "EU Council authorises European Commission to negotiate a new EU/Morocco Agreement",
+    "publisher": "Agence Europe",
+    "url": "https://agenceurope.eu/en/bulletin/article/13790/6/eu-council-authorises-european-commission-to-negotiate-a-new-eu-morocco-agreement",
+    "date": "2026-01-20"
+   },
+   {
+    "title": "Communiqué de presse CJUE n° 170/24 (arrêts du 4 octobre 2024)",
+    "publisher": "Cour de justice de l'UE",
+    "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-10/cp240170fr.pdf",
+    "date": "2024-10-04"
+   },
+   {
+    "title": "The CJEU Court Cases",
+    "publisher": "Western Sahara Resource Watch (suivi d'ONG, source partisane)",
+    "url": "https://wsrw.org/en/news/the-eu-court-cases",
+    "date": "2026-05-08"
+   },
+   {
+    "title": "EU says it's ready to negotiate new fisheries deal with Morocco",
+    "publisher": "The North Africa Post",
+    "url": "https://northafricapost.com/99628-eu-says-its-ready-to-negotiate-new-fisheries-deal-with-morocco-when-rabat-is-ready.html",
+    "date": "2026-08-15"
+   },
+   {
+    "title": "Commerce extérieur du Maroc : 59,8 % des échanges avec l'Europe en 2025 (Office des Changes)",
+    "publisher": "Maroc Diplomatique",
+    "url": "https://maroc-diplomatique.net/commerce-exterieur-du-maroc-598-des-echanges-effectues-avec-leurope-en-2025",
+    "date": "2026-10-16"
+   }
+  ],
+  "verify": "Sujet politique sensible : rester factuel, citer les deux lectures. Re-vérifier le statut des affaires T-907/25, T-908/25, T-181/26 sur curia.europa.eu, la date du vote du Parlement européen et l'état des négociations de pêche. Attention aux écarts de parts de commerce UE-Maroc entre la Commission (page DG Trade) et l'Office des Changes : citer la source. Le suivi des affaires vient d'une ONG : confirmer sur le registre de la Cour."
+ },
+ {
+  "id": "t44",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Maroc-États-Unis : l'accord de libre-échange face aux nouveaux droits de douane",
+   "ary": "المغرب وأمريكا: اتفاق التبادل الحر قدام الرسوم الجمركية الجديدة"
+  },
+  "hook": {
+   "fr": "Le Maroc a un accord de libre-échange avec les États-Unis depuis 2006. Pourquoi paie-t-il pourtant 12,5 % de droits supplémentaires ?",
+   "ary": "المغرب عندو اتفاق تبادل حر مع أمريكا من 2006. علاش دابا كيخلص 12,5% د الرسوم الإضافية؟"
+  },
+  "explainer": {
+   "fr": "L'accord de libre-échange Maroc-États-Unis est en vigueur depuis le 1er janvier 2006. C'est le seul que Washington ait conclu avec un pays africain. Il ouvre sans droits la quasi-totalité des lignes tarifaires américaines aux produits marocains, mais il ne protège pas contre les nouvelles taxes décidées depuis 2025.\n\nDepuis le 24 juillet 2026, les produits marocains entrant aux États-Unis paient un droit supplémentaire de 12,5 %, décidé par le représentant américain au Commerce (USTR) au titre de la Section 301. Washington reproche à 60 économies de ne pas interdire l'importation de biens fabriqués par le travail forcé. Cette taxe a remplacé une surtaxe temporaire de 10 %. Les phosphates et les engrais en sont exclus. Selon la presse spécialisée, elle s'ajoute aux droits existants et l'accord ne l'annule pas.\n\nDes importateurs contestent ces mesures devant le tribunal américain du commerce international : l'audience a eu lieu le 30 septembre 2026, sans décision connue à ce jour.",
+   "ary": "اتفاق التبادل الحر بين المغرب وأمريكا خدام من 1 يناير 2006. هو الوحيد اللي واشنطن دارت مع دولة إفريقية. كيفتح لمنتوجات المغرب أغلب الخطوط الجمركية الأمريكية بلا رسوم، ولكن ما كيحميش من الضرائب الجديدة اللي تقررات من 2025.\n\nمن 24 يوليوز 2026، المنتوجات المغربية اللي كتدخل لأمريكا كتخلص رسم إضافي د 12,5%، قرارو الممثل التجاري الأمريكي (USTR) بناء على Section 301. واشنطن كتلوم 60 اقتصاد بلي ما كيمنعوش استيراد السلع المصنوعة بالسخرة. هاد الضريبة عوضات رسم مؤقت د 10%. الفوسفاط والأسمدة مستثناين منها. حسب الصحافة المتخصصة، هي كتزاد على الرسوم اللي كاينين والاتفاق ما كيلغيهاش.\n\nمستوردين كيطعنو فهاد القرارات قدام المحكمة الأمريكية للتجارة الدولية: الجلسة وقعات فـ30 شتنبر 2026، ومازال ما عرفناش القرار."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "L'accord de libre-échange États-Unis-Maroc est entré en vigueur le 1er janvier 2006.",
+     "ary": "اتفاق التبادل الحر بين أمريكا والمغرب دخل حيز التنفيذ فـ1 يناير 2006."
+    },
+    "source": "https://ustr.gov/trade-agreements/free-trade-agreements/morocco-fta",
+    "as_of": "2006-01"
+   },
+   {
+    "fact": {
+     "fr": "L'USTR a décidé d'imposer 12,5 % de droits (Section 301) sur les produits du Maroc, avec des exceptions en annexes ; en vigueur depuis le 24 juillet 2026 (Federal Register du 28 juillet 2026).",
+     "ary": "USTR قررات تفرض 12,5% د الرسوم (Section 301) على منتوجات المغرب، مع استثناءات فالملاحق؛ خدامة من 24 يوليوز 2026 (Federal Register د 28 يوليوز 2026)."
+    },
+    "source": "https://www.federalregister.gov/documents/full_text/html/2026/07/28/2026-15181.html",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "En 2025, les échanges de biens Maroc-États-Unis ont atteint environ 7,4 milliards de dollars : 5,5 milliards de ventes américaines et 1,9 milliard d'achats. Sur sept mois de 2026, les exportations marocaines vers les États-Unis ont progressé de 14,2 %.",
+     "ary": "فـ2025، مبادلات السلع بين المغرب وأمريكا وصلات تقريبا 7,4 مليار دولار: 5,5 مليار د المبيعات الأمريكية و1,9 مليار د المشتريات. فسبعة شهور د 2026، الصادرات المغربية نحو أمريكا زادت بـ14,2%."
+    },
+    "source": "https://en.7news.ma/morocco-us-trade-cgem-tariff",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "La mesure épargne la roche phosphatée et les engrais ; elle remplace la surtaxe temporaire de 10 % en vigueur jusqu'au 24 juillet 2026.",
+     "ary": "هاد الإجراء كيستثني الفوسفاط الخام والأسمدة؛ وعوّض الرسم المؤقت د 10% اللي كان خدام حتى 24 يوليوز 2026."
+    },
+    "source": "https://ledesk.ma/encontinu/malgre-la-surtaxe-de-125-la-cgem-pousse-les-exportateurs-vers-les-etats-unis",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Le tribunal américain du commerce international (CIT) a entendu un recours contre les droits Section 301 le 30 septembre 2026 ; les importateurs doivent payer en attendant sa décision.",
+     "ary": "المحكمة الأمريكية للتجارة الدولية (CIT) سمعات طعن ضد رسوم Section 301 فـ30 شتنبر 2026؛ والمستوردين خاصهم يخلصو حتى يجي القرار."
+    },
+    "source": "https://ecovadis.com/blog/section-301-forced-labor-tariffs/",
+    "as_of": "2026-11"
+   }
+  ],
+  "morocco": {
+   "fr": "Le droit de 12,5 % réduit l'avantage de l'accord pour des produits comme le textile ou les agrumes, mais il touche aussi beaucoup de concurrents : le Vietnam ou la Turquie sont aussi à 12,5 %, alors que l'UE, l'Inde ou le Mexique sont à 10 %. L'ambassadeur du Maroc indique des discussions avec l'USTR ; la CGEM pousse les entreprises à chercher de nouveaux clients américains.",
+   "ary": "الرسم د 12,5% كيقلل من فايدة الاتفاق لمنتوجات بحال الطيكستيل والحوامض، ولكن كيمس بزاف د المنافسين: فيتنام وتركيا حتى هوما فـ12,5% وكيف الاتحاد الأوروبي والهند والمكسيك فـ10%. سفير المغرب كيقول بلي كاين نقاش مع USTR؛ والباطرونا (CGEM) كتحث المقاولات تقلب على زبناء أمريكان جداد."
+  },
+  "global": {
+   "fr": "Selon des suivis spécialisés, la Cour suprême américaine a invalidé en février 2026 les droits « réciproques » pris sous une loi d'urgence ; l'administration a ensuite utilisé la Section 122 (10 %, 150 jours), puis la Section 301. Les droits de Section 232 sur l'acier et l'aluminium (50 %) s'appliquent séparément.",
+   "ary": "حسب متابعات متخصصة، المحكمة العليا الأمريكية ألغات فبراير 2026 الرسوم «المتبادلة» اللي تاخدات بقانون الطوارئ؛ والإدارة ورا هادشي استعملات Section 122 (10%، 150 يوم) وبعدها Section 301. ورسوم Section 232 على الحديد والألمنيوم (50%) كتطبق بوحدها."
+  },
+  "watch": {
+   "fr": "À suivre : la décision du tribunal américain du commerce international, la possibilité d'un taux de 10 % pour les pays qui adoptent une interdiction d'importation de biens issus du travail forcé, les discussions Maroc-USTR et les droits Section 232.",
+   "ary": "شنو خاص نتبعو: قرار المحكمة الأمريكية للتجارة الدولية، إمكانية نسبة 10% للدول اللي كتعتمد منع استيراد السلع المصنوعة بالسخرة، المناقشات بين المغرب وUSTR ورسوم Section 232."
+  },
+  "angles": [
+   "Accord de libre-échange avec les USA : pourquoi 12,5 % quand même ?",
+   "Ce que le Maroc vend aux États-Unis, et ce qui est exonéré",
+   "Droits de douane américains : la bataille juridique expliquée simplement"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Morocco Free Trade Agreement",
+    "publisher": "USTR",
+    "url": "https://ustr.gov/trade-agreements/free-trade-agreements/morocco-fta",
+    "date": "2006-01-01"
+   },
+   {
+    "title": "Notice of Actions in Section 301 Investigations (forced labor), 91 FR 47318",
+    "publisher": "Federal Register / USTR",
+    "url": "https://www.federalregister.gov/documents/full_text/html/2026/07/28/2026-15181.html",
+    "date": "2026-07-28"
+   },
+   {
+    "title": "Fact Sheet: USTR Section 301 Action in Response to the Failure of 60 Economies to Ban Imports Produced with Forced Labor",
+    "publisher": "USTR",
+    "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor",
+    "date": "2026-07-23"
+   },
+   {
+    "title": "Morocco eyes bigger largely untapped slice of US market",
+    "publisher": "7news Morocco",
+    "url": "https://en.7news.ma/morocco-us-trade-cgem-tariff",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "Malgré la surtaxe de 12,5 %, la CGEM pousse les exportateurs vers les États-Unis",
+    "publisher": "Le Desk",
+    "url": "https://ledesk.ma/encontinu/malgre-la-surtaxe-de-125-la-cgem-pousse-les-exportateurs-vers-les-etats-unis",
+    "date": "2026-11-26"
+   },
+   {
+    "title": "Section 301 Forced Labor Tariffs: What Importers Need to Know",
+    "publisher": "EcoVadis",
+    "url": "https://ecovadis.com/blog/section-301-forced-labor-tariffs/",
+    "date": "2026-11-03"
+   },
+   {
+    "title": "Trump 2.0 tariff tracker",
+    "publisher": "Trade Compliance Resource Hub",
+    "url": "https://www.tradecomplianceresourcehub.com/2026/11/03/trump-2-0-tariff-tracker/",
+    "date": "2026-11-03"
+   }
+  ],
+  "verify": "Sujet très mouvant : re-vérifier le taux, les annexes d'exemption (Annexes I et II du 91 FR 47318), l'interaction avec l'ALE (source secondaire), les droits Section 232 et la décision du CIT. Les chiffres de commerce viennent de la presse (ambassadeur, US Census) : confirmer sur census.gov ou l'Office des Changes. Le récit sur la Cour suprême et la Section 122 vient de suivis spécialisés : à confirmer sur une source primaire avant de le citer."
+ },
+ {
+  "id": "t45",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Chine au Maroc : batteries, automobile et parcs industriels, où en sont les projets ?",
+   "ary": "الصين فالمغرب: البطاريات، السيارات والمناطق الصناعية، فين وصلو المشاريع؟"
+  },
+  "hook": {
+   "fr": "Des milliards annoncés, une première gigafactory qui démarre : que valent vraiment les projets chinois au Maroc ?",
+   "ary": "ملايير معلنة وأول gigafactory كتبدا: شحال كيسوا بصح المشاريع الصينية فالمغرب؟"
+  },
+  "explainer": {
+   "fr": "Depuis le partenariat stratégique de 2016, des industriels chinois s'installent au Maroc, surtout dans l'automobile et les batteries. Le pays offre des accords de libre-échange avec l'UE et les États-Unis, des phosphates et de l'énergie de plus en plus renouvelable.\n\nStatut fin novembre 2026 : COBCO (Al Mada et CNGR), à Jorf Lasfar, produit déjà des précurseurs de cathodes (20 milliards de DH visés). Gotion, à Kénitra, a lancé le 20 octobre 2026 la mise en service des équipements de sa première gigafactory (20 GWh, 12,8 milliards de DH pour la première phase), sans tourner à plein régime. BTR vise janvier 2027 pour une usine d'anodes de 60 000 tonnes à Tanger Tech. Une coentreprise de cathodes Gotion-Volkswagen est en examen par le Conseil de la concurrence.\n\nSelon une analyse de presse, sur environ 8 milliards de dollars annoncés en dix ans, 4,7 milliards étaient réalisés mi-2026. L'écart entre annonces et usines est réel.",
+   "ary": "من الشراكة الاستراتيجية د 2016، صناعيين صينيين كيتزادو فالمغرب، خصوصا فالسيارات والبطاريات. البلاد كتقدم اتفاقيات تبادل حر مع الاتحاد الأوروبي وأمريكا، الفوسفاط وطاقة متجددة كل مرة كتزيد.\n\nالوضع فآخر نونبر 2026: COBCO (المدى والصينية CNGR) فالجرف الأصفر كتنتج ديجا precursors د الكاثود (20 مليار درهم مستهدفة). Gotion فالقنيطرة بدات فـ20 أكتوبر 2026 تشغيل المعدات د أول gigafactory ديالها (20 GWh، 12,8 مليار درهم للمرحلة الأولى)، ولكن ما بدات تخدم بكامل الطاقة. BTR كتستهدف يناير 2027 لمصنع د anodes د 60.000 طن فطنجة تيك. ومقاولة مشتركة د الكاثود بين Gotion وفولكسفاغن كيدرسها مجلس المنافسة.\n\nحسب تحليل صحفي، من حوالي 8 مليار دولار معلنة فعشر سنين، 4,7 مليار كانت منجزة فمنتصف 2026. الفرق بين الإعلانات والمعامل الحقيقية كاين."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "COBCO (Al Mada et CNGR) à Jorf Lasfar : 20 milliards de DH d'investissement, cibles de 120 000 t/an de précurseurs NMC et 60 000 t/an de cathodes LFP ; premières lignes NMC mises en service.",
+     "ary": "COBCO (المدى وCNGR) فالجرف الأصفر: 20 مليار درهم د الاستثمار، أهداف 120.000 طن/العام د precursors NMC و60.000 طن/العام د كاثود LFP؛ أول الخطوط د NMC بدات."
+    },
+    "source": "https://www.mcinet.gov.ma/fr/actualites/lunite-industrielle-de-production-de-materiaux-pour-batteries-electriques-de-cobco-une",
+    "as_of": "2025"
+   },
+   {
+    "fact": {
+     "fr": "Gotion à Kénitra : première phase de 12,8 milliards de DH (environ 1,3 milliard de dollars), 20 GWh par an, environ 2 300 emplois directs ; mise en service des équipements lancée le 20 octobre 2026, hors plein régime.",
+     "ary": "Gotion فالقنيطرة: المرحلة الأولى 12,8 مليار درهم (تقريبا 1,3 مليار دولار)، 20 GWh فالعام، قريب 2.300 منصب مباشر؛ تشغيل المعدات بدا فـ20 أكتوبر 2026، وما كتخدمش بكامل الطاقة."
+    },
+    "source": "https://telquel.ma/2026/11/25/voiture-electrique-le-maroc-assemble-sa-filiere-industrielle_2019709",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Une coentreprise de cathodes Gotion (51 %) - PowerCo, filiale de Volkswagen (49 %), à Kénitra, représente 480 millions d'euros ; le Conseil de la concurrence a reçu la notification le 12 novembre 2026.",
+     "ary": "مقاولة مشتركة د الكاثود بين Gotion (51%) وPowerCo، فرع فولكسفاغن (49%)، فالقنيطرة، قيمتها 480 مليون أورو؛ مجلس المنافسة توصل بالإخطار فـ12 نونبر 2026."
+    },
+    "source": "https://en.7news.ma/chinese-firms-pour-2-8bn-into-morocco-in-just-18-months/",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "BTR à Tanger Tech : usine d'anodes de 60 000 t/an, coût estimé 363 millions de dollars ; un prêt de la BAII est en préparation et le démarrage est visé en janvier 2027 (prévisionnel).",
+     "ary": "BTR فطنجة تيك: مصنع anodes د 60.000 طن/العام، التكلفة المقدرة 363 مليون دولار؛ قرض من AIIB قيد الإعداد والانطلاق مستهدف فيناير 2027 (توقع)."
+    },
+    "source": "https://www.aiib.org/en/projects/details/2026/_download/Morocco/Oct-28-PSI-P000983-BTR-Anode-Battery-Materials_Oct-26-2026_Clean.pdf",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Sur près de 8 milliards de dollars de projets chinois annoncés en dix ans, 4,7 milliards étaient réalisés à mi-2026 ; environ 3,3 milliards restent en construction ou en attente.",
+     "ary": "من قريب 8 مليار دولار د المشاريع الصينية المعلنة فعشر سنين، 4,7 مليار كانت منجزة فمنتصف 2026؛ وتقريبا 3,3 مليار مازالين قيد البناء ولا فالانتظار."
+    },
+    "source": "https://en.7news.ma/chinese-firms-pour-2-8bn-into-morocco-in-just-18-months/",
+    "as_of": "2026-11"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc veut remonter la chaîne de valeur de l'automobile, son premier secteur exportateur (132 milliards de DH à fin septembre 2026, +14,3 %). Mais certains projets avancent lentement : selon Noria Research, le projet d'anodes de Shinzoom semble abandonné et la ligne de cuivre de Hailiang était encore en conception en août 2026.",
+   "ary": "المغرب بغا يطلع فسلسلة القيمة د السيارات، أول قطاع مصدر (132 مليار درهم حتى آخر شتنبر 2026، +14,3%). ولكن شي مشاريع كتمشي بالبطيء: حسب Noria Research، مشروع anodes ديال Shinzoom بان بلي تخلى عليه وخط النحاس د Hailiang كان مازال قيد التصميم فغشت 2026."
+  },
+  "global": {
+   "fr": "Ces batteries visent surtout l'Europe et l'Amérique du Nord. Depuis fin 2024, l'UE applique des droits compensateurs allant jusqu'à 35,3 % (en plus de 10 %) aux voitures électriques importées de Chine ; produire au Maroc est une autre route. À vérifier : les règles d'origine de l'UE et des États-Unis diront ce qui compte comme produit marocain.",
+   "ary": "هاد البطاريات كتستهدف أساسا أوروبا وأمريكا الشمالية. من نهاية 2024، الاتحاد الأوروبي كيطبق رسوم تعويضية توصل لـ35,3% (زيادة على 10%) على السيارات الكهربائية المستوردة من الصين؛ والإنتاج فالمغرب هو طريق آخر. خاص نتأكدو: قواعد المنشأ د الاتحاد الأوروبي وأمريكا هي اللي غادي تحدد شنو كيتحسب منتوج مغربي."
+  },
+  "watch": {
+   "fr": "À suivre : la décision du Conseil de la concurrence sur la coentreprise Gotion-Volkswagen, la montée en cadence de Kénitra, le démarrage de BTR (janvier 2027 visé), la décision de la BAII et les règles d'origine américaines et européennes.",
+   "ary": "شنو خاص نتبعو: قرار مجلس المنافسة على المقاولة المشتركة Gotion-فولكسفاغن، تسريع الإنتاج فالقنيطرة، انطلاق BTR (يناير 2027 مستهدف)، قرار AIIB وقواعد المنشأ الأمريكية والأوروبية."
+  },
+  "angles": [
+   "Gotion à Kénitra : la première gigafactory d'Afrique, vraiment ?",
+   "Chinois au Maroc : annonces contre usines réelles",
+   "Batteries : pourquoi le Maroc attire Pékin, Berlin et Washington"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "L'unité industrielle de production de matériaux pour batteries électriques de COBCO",
+    "publisher": "Ministère de l'Industrie et du Commerce (Maroc)",
+    "url": "https://www.mcinet.gov.ma/fr/actualites/lunite-industrielle-de-production-de-materiaux-pour-batteries-electriques-de-cobco-une",
+    "date": "2025-06"
+   },
+   {
+    "title": "BTR Anode Battery Materials, Project Summary Information P000983",
+    "publisher": "AIIB",
+    "url": "https://www.aiib.org/en/projects/details/2026/_download/Morocco/Oct-28-PSI-P000983-BTR-Anode-Battery-Materials_Oct-26-2026_Clean.pdf",
+    "date": "2026-10-26"
+   },
+   {
+    "title": "Voiture électrique : le Maroc assemble sa filière industrielle",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/2026/11/25/voiture-electrique-le-maroc-assemble-sa-filiere-industrielle_2019709",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Chinese firms pour $2.8bn into Morocco in just 18 months",
+    "publisher": "7news Morocco",
+    "url": "https://en.7news.ma/chinese-firms-pour-2-8bn-into-morocco-in-just-18-months/",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Morocco: China's Trojan Horse at the Gates of Europe and the United States?",
+    "publisher": "Noria Research",
+    "url": "https://noria-research.com/mena/morocco-chinas-trojan-horse-at-the-gates-of-europe-and-the-united-states/",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "En Couv'. Écosystème des batteries : où en est le Maroc ?",
+    "publisher": "La Vie éco",
+    "url": "https://www.lavieeco.com/affaires/en-couv-ecosysteme-des-batteries-ou-en-est-le-maroc",
+    "date": "2026-06-29"
+   }
+  ],
+  "verify": "Les statuts changent vite : re-vérifier Gotion (démarrage réel et cadence), COBCO (production cumulée), BTR (calendrier janvier 2027 et prêt AIIB non approuvé) et la décision du Conseil de la concurrence. Les montants viennent de sources de presse et diffèrent selon les médias (ex. 1,3 Md USD première phase vs 6,5 Md USD pour 100 GWh). Le constat sur Shinzoom/Hailiang vient d'un seul think tank : le présenter comme son analyse. La date exacte d'inauguration de COBCO est à confirmer."
+ },
+ {
+  "id": "t46",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Afrique : croissance, gazoduc Nigeria-Maroc, Initiative Atlantique et ports",
+   "ary": "إفريقيا: النمو، أنبوب الغاز نيجيريا-المغرب، المبادرة الأطلسية والموانئ"
+  },
+  "hook": {
+   "fr": "Un gazoduc de 6 800 km, deux ports géants, une initiative pour ouvrir le Sahel à l'Atlantique : qu'est-ce qui est réel fin 2026 ?",
+   "ary": "أنبوب غاز د 6.800 كلم، جوج موانئ كبار ومبادرة باش تفتح الساحل على الأطلسي: شنو الحقيقي فآخر 2026؟"
+  },
+  "explainer": {
+   "fr": "Le FMI prévoit une croissance de 4,5 % en 2026 et en 2027 pour l'Afrique subsaharienne, avec des risques orientés à la baisse. Le Maroc cherche à relier ce marché à sa façade atlantique.\n\nLe gazoduc Afrique Atlantique (Nigeria-Maroc) a franchi une étape : les États de la CEDEAO ont signé l'accord intergouvernemental le 19 juillet 2026. Il couvrirait environ 6 800 km et 13 pays, avec 30 milliards de m³ par an et un coût d'environ 25 milliards de dollars. Il reste à créer la société de projet et l'autorité de gouvernance, puis à boucler le financement : aucune décision finale d'investissement n'est annoncée à ce jour.\n\nCôté ports, Nador West Med a lancé les opérations de son premier terminal à conteneurs le 31 octobre 2026. Dakhla Atlantique est réalisé à environ 75 % (fin octobre 2026), pour une exploitation prévue en 2029. L'Initiative Atlantique, destinée à ouvrir l'accès à l'océan aux États du Sahel, reste un cadre politique en discussion.",
+   "ary": "صندوق النقد الدولي كيتوقع نمو د 4,5% فـ2026 وفـ2027 لإفريقيا جنوب الصحرا، مع مخاطر مايلة نيحية النزول. المغرب كيقلب يربط هاد السوق بالواجهة الأطلسية ديالو.\n\nأنبوب الغاز إفريقيا الأطلسي (نيجيريا-المغرب) دا خطوة: دول السيدياو وقعات على الاتفاق الحكومي الدولي فـ19 يوليوز 2026. غادي يغطي تقريبا 6.800 كلم و13 دولة، بـ30 مليار متر مكعب فالعام وتكلفة تقريبا 25 مليار دولار. باقي خاص تتأسس شركة المشروع وهيئة الحكامة، وبعدها يتسد التمويل: ماكاينش حتى قرار نهائي للاستثمار معلن حتى لدابا.\n\nفالموانئ، ناظور ويست ميد بدا العمليات د أول محطة ديال الحاويات فـ31 أكتوبر 2026. والداخلة الأطلسي منجز بنحو 75% (آخر أكتوبر 2026)، والاستغلال مبرمج فـ2029. المبادرة الأطلسية، اللي هدفها تفتح للدول د الساحل الوصول للمحيط، مازال إطار سياسي كيتناقش."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le FMI prévoit une croissance de 4,5 % en 2026 et 2027 en Afrique subsaharienne, avec des risques « nettement orientés à la baisse » (octobre 2026).",
+     "ary": "صندوق النقد الدولي كيتوقع نمو د 4,5% فـ2026 و2027 فإفريقيا جنوب الصحرا، مع مخاطر «مايلة بوضوح نيحية النزول» (أكتوبر 2026)."
+    },
+    "source": "https://www.imf.org/en/publications/reo/ssa/issues/2026/10/15/regional-economic-outlook-for-sub-saharan-africa-october-2026",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Gazoduc Afrique Atlantique : accord intergouvernemental signé à Freetown le 19 juillet 2026 ; environ 6 800 km, 13 pays, 30 Md m³/an (jusqu'à 15 pour le Maroc et l'Europe), environ 25 Md USD. Prochaines étapes : société de projet (Casablanca), autorité (Abuja), investisseurs, décision finale d'investissement.",
+     "ary": "أنبوب إفريقيا الأطلسي: الاتفاق الحكومي الدولي وقع فـfreetown فـ19 يوليوز 2026؛ تقريبا 6.800 كلم، 13 دولة، 30 مليار م³/العام (حتى 15 للمغرب وأوروبا)، تقريبا 25 مليار دولار. المراحل الجاية: شركة المشروع (الدار البيضاء)، الهيئة (أبوجا)، المستثمرين، القرار النهائي للاستثمار."
+    },
+    "source": "https://www.onhym.com/en/african-atlantic-gas-pipeline-project-reaches-major-milestone-ecowas-member-states-sign",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "En novembre 2026, la NNPC a dit chercher des investisseurs (dont ADNOC) pour un projet estimé à 25-26 milliards de dollars ; aucun financement bouclé ni décision finale d'investissement, et aucun engagement ferme d'ADNOC n'est annoncé.",
+     "ary": "فنونبر 2026، NNPC قالت بلي كتقلب على مستثمرين (منهم ADNOC) لمشروع مقدر بـ25-26 مليار دولار؛ ماكاين لا تمويل مسدود لا قرار نهائي للاستثمار، وماكاينش التزام قاطع من ADNOC."
+    },
+    "source": "https://ledesk.ma/2026/11/08/gazoduc-vers-le-maroc-le-nigeria-veut-dabord-atteindre-la-sierra-leone",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Nador West Med : opérations du terminal à conteneurs Est lancées le 31 octobre 2026 ; complexe de 54 milliards de DH ; terminal Ouest prévu en avril 2027 ; capacité cumulée visée de 5,3 millions de conteneurs.",
+     "ary": "ناظور ويست ميد: عمليات محطة الحاويات الشرقية بدات فـ31 أكتوبر 2026؛ مركب د 54 مليار درهم؛ المحطة الغربية مبرمجة فأبريل 2027؛ القدرة المجموعة المستهدفة 5,3 مليون حاوية."
+    },
+    "source": "https://www.mapnews.ma/fr/activites-princieres/sur-hautes-instructions-de-sm-le-roi-sar-le-prince-h%C3%A9ritier-moulay-el-hassan-2",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Dakhla Atlantique : avancement de plus de 75 % fin octobre 2026, achèvement fin 2028, exploitation en 2029 ; le projet de loi de finances 2027 chiffre le coût à environ 15,06 milliards de DH.",
+     "ary": "الداخلة الأطلسي: التقدم فاق 75% فآخر أكتوبر 2026، الانتهاء فآخر 2028، الاستغلال فـ2029؛ مشروع قانون المالية 2027 كيقدر التكلفة بحوالي 15,06 مليار درهم."
+    },
+    "source": "https://lnt.ma/dakhla-atlantique-notre-ambition-nest-pas-simplement-de-remplir-les-capacites-du-port-mais-de-construire-un-trafic-durable",
+    "as_of": "2026-10"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc présente ces chantiers comme un axe atlantique : gaz, ports et accès au marché pour le Sahel. Le gazoduc doit fournir jusqu'à 15 milliards de m³ par an au Maroc et à l'Europe, avec des premiers tronçons visés vers 2031 selon l'ONHYM. L'Initiative Atlantique n'a, pour l'instant, ni traité ni financement annoncé dans les sources consultées.",
+   "ary": "المغرب كيقدم هاد الأوراش كمحور أطلسي: الغاز، الموانئ وولوج السوق لدول الساحل. الأنبوب خاصو يزود المغرب وأوروبا بحتى 15 مليار م³ فالعام، وأول المقاطع مستهدفة حوالي 2031 حسب ONHYM. المبادرة الأطلسية حتى لدابا ماكاين لا معاهدة لا تمويل معلن فالمصادر اللي شفت."
+  },
+  "global": {
+   "fr": "Les avis divergent : les promoteurs soulignent que les études d'ingénierie sont terminées, alors que les critiques insistent sur le coût (25 à 27 milliards de dollars selon les sources), le financement et la complexité d'un tracé traversant 13 pays. Le Nigeria étudie aussi une autre ligne, le gazoduc transsaharien.",
+   "ary": "الآراء مختلفة: المروجين كيقولو بلي دراسات الهندسة سالات، والمنتقدين كيركزو على التكلفة (25 حتى 27 مليار دولار حسب المصادر)، التمويل وصعوبة مسار كيدوز على 13 دولة. ونيجيريا كتدرس حتى خط آخر، هو أنبوب الغاز العابر للصحرا."
+  },
+  "watch": {
+   "fr": "À suivre : la cérémonie de signature Maroc-Mauritanie, la création de la société de projet, d'éventuels engagements de financement (ADNOC, institutions), le démarrage du terminal Ouest de Nador (avril 2027) et l'avancement de Dakhla Atlantique.",
+   "ary": "شنو خاص نتبعو: حفل التوقيع بين المغرب وموريتانيا، تأسيس شركة المشروع، التزامات التمويل المحتملة (ADNOC، مؤسسات)، انطلاق المحطة الغربية د ناظور (أبريل 2027) وتقدم الداخلة الأطلسي."
+  },
+  "angles": [
+   "Gazoduc Nigeria-Maroc : où en est vraiment le projet à 25 milliards de dollars ?",
+   "Nador West Med et Dakhla Atlantique : deux ports, deux paris",
+   "Initiative Atlantique : que change-t-elle pour le Sahel ?"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Regional Economic Outlook Update: Sub-Saharan Africa, October 2026",
+    "publisher": "FMI (IMF)",
+    "url": "https://www.imf.org/en/publications/reo/ssa/issues/2026/10/15/regional-economic-outlook-for-sub-saharan-africa-october-2026",
+    "date": "2026-10-15"
+   },
+   {
+    "title": "African Atlantic Gas Pipeline project reaches major milestone",
+    "publisher": "ONHYM",
+    "url": "https://www.onhym.com/en/african-atlantic-gas-pipeline-project-reaches-major-milestone-ecowas-member-states-sign",
+    "date": "2026-07-19"
+   },
+   {
+    "title": "Gazoduc vers le Maroc : le Nigeria veut d'abord atteindre la Sierra Leone",
+    "publisher": "Le Desk",
+    "url": "https://ledesk.ma/2026/11/08/gazoduc-vers-le-maroc-le-nigeria-veut-dabord-atteindre-la-sierra-leone",
+    "date": "2026-11-08"
+   },
+   {
+    "title": "NNPC pitches investors on Nigeria-Morocco gas pipeline",
+    "publisher": "Zawya",
+    "url": "https://www.zawya.com/en/projects/oil-gas/nnpc-pitches-investors-on-nigeriamorocco-gas-pipeline-eyes-trans-saharan-fid-talks-in-2027-2126344",
+    "date": "2026-11-08"
+   },
+   {
+    "title": "SAR le Prince Héritier lance les opérations du premier terminal à conteneurs de Nador West Med",
+    "publisher": "MAP",
+    "url": "https://www.mapnews.ma/fr/activites-princieres/sur-hautes-instructions-de-sm-le-roi-sar-le-prince-h%C3%A9ritier-moulay-el-hassan-2",
+    "date": "2026-10-31"
+   },
+   {
+    "title": "Note de présentation du projet de loi de finances 2027",
+    "publisher": "Ministère de l'Économie et des Finances",
+    "url": "https://www.finances.gov.ma/Publication/db/2027/Note-presentation_Fr.pdf",
+    "date": "2026-10-20"
+   },
+   {
+    "title": "Dakhla Atlantique : entretien avec la responsable de la réalisation du port",
+    "publisher": "La Nouvelle Tribune",
+    "url": "https://lnt.ma/dakhla-atlantique-notre-ambition-nest-pas-simplement-de-remplir-les-capacites-du-port-mais-de-construire-un-trafic-durable",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Initiative Royale pour l'Atlantique (MEDays 2026)",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/nation/initiative-royale-pour-latlantique-faire-de-lafrique-un-axe-strategique/378062",
+    "date": "2026-11-27"
+   }
+  ],
+  "verify": "Re-vérifier : l'état de la signature Maroc-Mauritanie, toute FID annoncée (certaines sources évoquent un objectif fin 2026, d'autres 2027+), les coûts (25 vs 27 Md USD) et les longueurs (6 800 vs 6 900 km). Le coût de Dakhla Atlantique varie selon les sources (12,5 Md DH cité en séance, 15,06 Md DH au PLF 2027) : citer le PLF. Le taux d'avancement évolue chaque mois."
+ },
+ {
+  "id": "t47",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Guerre commerciale : comment les droits de douane atteignent une petite économie ouverte comme le Maroc",
+   "ary": "الحرب التجارية: كيفاش الرسوم الجمركية كتوصل لاقتصاد صغير ومنفتح بحال المغرب"
+  },
+  "hook": {
+   "fr": "Quand les grandes puissances se taxent, pourquoi le Maroc en ressent-il l'effet sans être la cible ?",
+   "ary": "ملي الدول الكبار كيفرضو الرسوم على بعضياتهم، علاش المغرب كيحس بالتأثير وهو ماشي هو المستهدف؟"
+  },
+  "explainer": {
+   "fr": "Une petite économie ouverte vit de ses échanges. Le Maroc exporte surtout vers l'Europe (69,7 % de ses exportations en 2025, selon l'Office des Changes) et importe son énergie. Une guerre commerciale l'atteint par quatre canaux : la demande de ses clients, les prix de l'énergie, la réorganisation des chaînes de production et les conditions de financement.\n\nEn octobre 2026, le FMI prévoit une croissance mondiale de 3,1 % en 2026 et une inflation de 4,7 %, avec un commerce freiné par les droits de douane mais soutenu par l'investissement dans l'IA. L'OMC a relevé à 3,9 % sa prévision de croissance du commerce de marchandises.\n\nLe Maroc encaisse un double choc : 12,5 % de droits américains depuis juillet et, selon la Banque mondiale, une guerre au Moyen-Orient qui lui retire 0,8 point de croissance en 2026. Ses exportations ont pourtant progressé de 10,7 % sur neuf mois, mais la facture énergétique grimpe.",
+   "ary": "الاقتصاد الصغير والمنفتح كيعيش من المبادلات ديالو. المغرب كيصدر أساسا لأوروبا (69,7% د الصادرات ديالو فـ2025، حسب مكتب الصرف) وكيستورد الطاقة. الحرب التجارية كتوصلو من أربع طرق: الطلب د الزبناء ديالو، أثمنة الطاقة، إعادة تنظيم سلاسل الإنتاج وشروط التمويل.\n\nفأكتوبر 2026، صندوق النقد الدولي كيتوقع نمو عالمي د 3,1% فـ2026 وتضخم د 4,7%، مع تجارة كتبطّأها الرسوم الجمركية ولكن كيدعمها الاستثمار فالذكاء الاصطناعي. ومنظمة التجارة العالمية رفعات توقع نمو تجارة السلع حتى لـ3,9%.\n\nالمغرب كيتحمل صدمة مزدوجة: 12,5% د الرسوم الأمريكية من يوليوز، وحسب البنك الدولي، حرب فالشرق الأوسط كتنقص ليه 0,8 نقطة من النمو د 2026. ورغم هادشي الصادرات ديالو زادت بـ10,7% فتسعة شهور، ولكن فاتورة الطاقة كتطلع."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le FMI projette une croissance mondiale de 3,1 % en 2026 et 3,4 % en 2027, et une inflation de 4,7 % en 2026 ; la croissance du commerce mondial ralentit de 5,0 % (2025) à 4,6 % (2026), avec les droits de douane comme frein.",
+     "ary": "صندوق النقد الدولي كيتوقع نمو عالمي د 3,1% فـ2026 و3,4% فـ2027، وتضخم د 4,7% فـ2026؛ ونمو التجارة العالمية كيتباطأ من 5,0% (2025) لـ4,6% (2026)، والرسوم الجمركية هي الفرامل."
+    },
+    "source": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch1.pdf",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "L'OMC prévoit une hausse de 3,9 % du volume du commerce mondial de marchandises en 2026 (contre 1,9 % en mars), portée par l'investissement dans l'IA ; le commerce de services est revu à 3,3 %.",
+     "ary": "منظمة التجارة العالمية كتتوقع زيادة د 3,9% فحجم التجارة العالمية د السلع فـ2026 (مقابل 1,9% فمارس)، بدفع من الاستثمار فالذكاء الاصطناعي؛ وتجارة الخدمات تراجعات لـ3,3%."
+    },
+    "source": "https://www.wto.org/english/news_e/news26_e/stat_08oct26_510_e.htm",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "La Banque mondiale prévoyait en juillet 2026 une croissance marocaine de 4,2 % pour 2026, soit 0,8 point de moins qu'avant la guerre au Moyen-Orient, avec un Brent central autour de 94 dollars.",
+     "ary": "البنك الدولي توقع فيوليوز 2026 نمو مغربي د 4,2% لـ2026، يعني 0,8 نقطة أقل من قبل الحرب فالشرق الأوسط، مع برنت فحدود 94 دولار."
+    },
+    "source": "https://documents1.worldbank.org/curated/en/099250107202635777/pdf/IDU-016f28a8-d4b9-4bdd-b13d-cca0a2f42ab4.pdf",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "Bank Al-Maghrib (22 septembre 2026) retient 4,4 % de croissance en 2026 puis 2,9 % en 2027, un taux directeur de 2,25 %, une facture énergétique en hausse de 28,4 % à 138,1 milliards de DH et un déficit courant de 4,6 % du PIB en 2026.",
+     "ary": "بنك المغرب (22 شتنبر 2026) كيعتمد نمو د 4,4% فـ2026 وبعدها 2,9% فـ2027، سعر فائدة رئيسي د 2,25%، فاتورة الطاقة كتزيد بـ28,4% لـ138,1 مليار درهم وعجز جاري د 4,6% د الناتج فـ2026."
+    },
+    "source": "https://en.assahifa.com/economy/morocco-outpaces-regional-peers-as-world-bank-raises-2026-growth-forecast",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les exportations marocaines de biens ont atteint 384,054 milliards de DH à fin septembre 2026 (+10,7 %), mais le textile et cuir recule de 5,0 % et l'électronique et électricité de 0,4 %.",
+     "ary": "صادرات المغرب د السلع وصلات 384,054 مليار درهم حتى آخر شتنبر 2026 (+10,7%)، ولكن الطيكستيل والجلد تراجع بـ5,0% والإلكترونيك والكهرباء بـ0,4%."
+    },
+    "source": "https://www.oc.gov.ma/sites/default/files/2026-10/IMEE_Septembre_2026_0.pdf",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Quatre canaux, selon notre lecture : (1) la demande européenne, car l'UE absorbe l'essentiel des exportations ; (2) l'énergie, car un pétrole plus cher creuse le déficit courant ; (3) les chaînes de production, où l'automobile et les batteries gagnent ou perdent selon les règles d'origine ; (4) le financement et le change. C'est une analyse éditoriale, pas une prévision officielle.",
+   "ary": "أربع طرق، حسب قراءتنا: (1) الطلب الأوروبي، حيت الاتحاد الأوروبي كيشري أغلب الصادرات؛ (2) الطاقة، حيت البترول الغالي كيوسع العجز الجاري؛ (3) سلاسل الإنتاج، فين السيارات والبطاريات كيربحو ولا كيخسرو حسب قواعد المنشأ؛ (4) التمويل والصرف. هادي قراءة تحريرية ماشي توقع رسمي."
+  },
+  "global": {
+   "fr": "Le FMI décrit une économie mondiale « divisée » : les pays liés à la technologie ou exportateurs d'énergie résistent mieux, alors que les importateurs d'énergie hors chaîne technologique sont les plus fragiles. Les droits américains de Section 301 touchent 60 économies, à 10 % ou 12,5 %.",
+   "ary": "صندوق النقد كيوصف اقتصاد عالمي «منقسم»: الدول المرتبطة بالتكنولوجيا ولا المصدرة د الطاقة كتصمد أحسن، والمستوردة د الطاقة اللي برا سلسلة التكنولوجيا هي الأضعف. الرسوم الأمريكية د Section 301 كتمس 60 اقتصاد، بـ10% ولا 12,5%."
+  },
+  "watch": {
+   "fr": "À suivre : la décision du tribunal américain sur la Section 301, le prix du pétrole et l'évolution de la guerre au Moyen-Orient, la prochaine réunion de Bank Al-Maghrib (taux à 2,25 % en septembre 2026) et les exportations mensuelles de l'Office des Changes.",
+   "ary": "شنو خاص نتبعو: قرار المحكمة الأمريكية على Section 301، ثمن البترول وتطور الحرب فالشرق الأوسط، الاجتماع الجاي د بنك المغرب (النسبة 2,25% فشتنبر 2026) والصادرات الشهرية د مكتب الصرف."
+  },
+  "angles": [
+   "Guerre commerciale : pourquoi le Maroc est concerné sans être visé",
+   "Pétrole, droits de douane, Europe : les chocs qui pèsent sur l'économie marocaine",
+   "12,5 %, 10 %, 0 % : comprendre un tarif douanier sans se tromper"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "World Economic Outlook, October 2026, Chapter 1",
+    "publisher": "FMI (IMF)",
+    "url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/ch1.pdf",
+    "date": "2026-10-13"
+   },
+   {
+    "title": "Global Trade Outlook and Statistics, October 2026",
+    "publisher": "OMC (WTO)",
+    "url": "https://www.wto.org/english/news_e/news26_e/stat_08oct26_510_e.htm",
+    "date": "2026-10-08"
+   },
+   {
+    "title": "Morocco Economic Update, juillet 2026",
+    "publisher": "Banque mondiale",
+    "url": "https://documents1.worldbank.org/curated/en/099250107202635777/pdf/IDU-016f28a8-d4b9-4bdd-b13d-cca0a2f42ab4.pdf",
+    "date": "2026-07-15"
+   },
+   {
+    "title": "Morocco outpaces regional peers as World Bank raises 2026 growth forecast (incl. Bank Al-Maghrib 22 septembre)",
+    "publisher": "Assahifa",
+    "url": "https://en.assahifa.com/economy/morocco-outpaces-regional-peers-as-world-bank-raises-2026-growth-forecast",
+    "date": "2026-10-08"
+   },
+   {
+    "title": "Indicateurs mensuels des échanges extérieurs, septembre 2026",
+    "publisher": "Office des Changes",
+    "url": "https://www.oc.gov.ma/sites/default/files/2026-10/IMEE_Septembre_2026_0.pdf",
+    "date": "2026-10"
+   },
+   {
+    "title": "Notice of Actions in Section 301 Investigations (forced labor), 91 FR 47318",
+    "publisher": "Federal Register / USTR",
+    "url": "https://www.federalregister.gov/documents/full_text/html/2026/07/28/2026-15181.html",
+    "date": "2026-07-28"
+   },
+   {
+    "title": "Commerce extérieur du Maroc : 59,8 % des échanges avec l'Europe en 2025",
+    "publisher": "Maroc Diplomatique (Office des Changes)",
+    "url": "https://maroc-diplomatique.net/commerce-exterieur-du-maroc-598-des-echanges-effectues-avec-leurope-en-2025",
+    "date": "2026-10-16"
+   }
+  ],
+  "verify": "Chiffres mouvants (prévisions FMI, OMC, BAM, Banque mondiale révisées plusieurs fois en 2026). Les définitions diffèrent : FMI = volume biens et services (4,6 %), OMC = volume des marchandises (3,9 %). Vérifier le communiqué BAM du 22 septembre sur bkam.ma (ici repris via la presse). Les quatre canaux sont une grille d'analyse éditoriale. La part de 69,7 % concerne l'Europe (pas seulement l'UE)."
+ },
+ {
+  "id": "t48",
+  "group": "monde_tech",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Finance participative au Maroc : produits, poids du marché et évolution",
+   "ary": "التمويل التشاركي فالمغرب: المنتوجات، الحجم والتطور"
+  },
+  "hook": {
+   "fr": "Des banques sans intérêt classique, ça existe : au Maroc, la Mourabaha finance déjà plus de 31 milliards de DH de logements.",
+   "ary": "بنوك بلا فائدة كلاسيكية كاينين: فالمغرب، المرابحة ديجا كتمول أكثر من 31 مليار درهم د السكن."
+  },
+  "explainer": {
+   "fr": "La finance participative est le nom marocain de la finance islamique : la banque ne prête pas à intérêt, elle vend ou loue un bien avec une marge convenue d'avance. Le produit dominant est la Mourabaha : la banque achète un bien (logement, véhicule, équipement) et le revend au client avec une marge, payable en échéances. La Salam, proche d'un financement de trésorerie, reste marginale.\n\nÀ fin 2025, selon Bank Al-Maghrib, banques et fenêtres participatives totalisent 48,6 milliards de DH de bilan et 43 milliards de DH de financements, dont 99 % en Mourabaha et environ 76 % pour l'immobilier. C'est de l'ordre de 3 % du crédit bancaire (calcul éditorial). Le réseau compte 210 agences et près de 297 000 comptes, et le résultat net a doublé à 199 millions de DH.\n\nLe point faible : les dépôts (18,7 milliards) couvrent mal les financements, d'où le recours aux maisons-mères.",
+   "ary": "التمويل التشاركي هو الاسم المغربي د التمويل الإسلامي: البنك ما كيسلفش بالفائدة، كيبيع ولا كيكري شي حاجة بهامش متفق عليه من قبل. المنتوج الرئيسي هو المرابحة: البنك كيشري الحاجة (دار، طوموبيل، معدات) وكيعاود يبيعها للزبون بهامش، كتخلص بالأقساط. السلم، اللي قريب من تمويل الخزينة، مازال هامشي.\n\nفآخر 2025، حسب بنك المغرب، البنوك والنوافذ التشاركية مجموع الميزانية ديالها 48,6 مليار درهم و43 مليار درهم د التمويلات، منها 99% مرابحة وتقريبا 76% للعقار. هادشي قريب 3% د القرض البنكي (حساب تحريري). الشبكة فيها 210 وكالة وقريب 297.000 حساب، والنتيجة الصافية تضاعفات لـ199 مليون درهم.\n\nنقطة الضعف: الودائع (18,7 مليار) ما كتغطيش مزيان التمويلات، وهادشي علاش كيلجؤو للشركات الأم."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "À fin 2025, le bilan cumulé des banques et fenêtres participatives atteint 48,6 milliards de DH (38,9 un an plus tôt) ; les financements progressent de 27,1 % à 43 milliards de DH, marges comprises.",
+     "ary": "فآخر 2025، الميزانية المجمعة د البنوك والنوافذ التشاركية وصلات 48,6 مليار درهم (38,9 قبل عام)؛ والتمويلات زادت بـ27,1% لـ43 مليار درهم، بالهوامش."
+    },
+    "source": "https://leseco.ma/business/banques-participatives-un-secteur-en-forte-croissance-mais-encore-dependant-des-maisons-meres.html",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "La Mourabaha représente 99 % des financements participatifs (42,5 milliards de DH marges comprises) ; l'immobilier en fait 75,8 % (32,2 milliards), l'équipement 18 %, la consommation 6,2 % ; la Salam reste à 468 millions de DH.",
+     "ary": "المرابحة كتمثل 99% د التمويلات التشاركية (42,5 مليار درهم بالهوامش)؛ العقار 75,8% منها (32,2 مليار)، التجهيز 18%، الاستهلاك 6,2%؛ والسلم باقي فـ468 مليون درهم."
+    },
+    "source": "https://aujourdhui.ma/economie/concentrant-99-des-financements-participatifs-la-mourabaha-consolide-sa-position-dominante",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Le secteur compte cinq banques participatives parmi 24 banques, 210 agences et près de 297 000 comptes ; le résultat net agrégé est passé de 97 à 199 millions de DH en 2025.",
+     "ary": "القطاع فيه خمس بنوك تشاركية من بين 24 بنك، 210 وكالة وقريب 297.000 حساب؛ والنتيجة الصافية المجمعة انتقلات من 97 لـ199 مليون درهم فـ2025."
+    },
+    "source": "https://medias24.com/2026/07/21/secteur-bancaire-ce-quil-faut-retenir-du-bilan-2025-presente-par-bank-al-maghrib-1727065",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Les financements (32,8 milliards de DH hors marges) dépassent les dépôts (18,7 milliards) : l'écart de refinancement est de 14,1 milliards de DH (9,7 en 2024), pour un coefficient d'emploi de 175 %.",
+     "ary": "التمويلات (32,8 مليار درهم بلا هوامش) كتفوق الودائع (18,7 مليار): الفرق فإعادة التمويل 14,1 مليار درهم (9,7 فـ2024)، بمعامل توظيف د 175%."
+    },
+    "source": "https://www.bkam.ma/content/download/847887/9165409/Rapport%20DSB%202025.pdf",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "La Mourabaha immobilière atteint 31,5 milliards de DH à fin juin 2026, en hausse de 16,7 % sur un an, contre environ 3 % de croissance pour les prêts à l'habitat traditionnels.",
+     "ary": "المرابحة العقارية وصلات 31,5 مليار درهم حتى آخر يونيو 2026، بزيادة د 16,7% فعام، مقابل حوالي 3% د النمو فالقروض السكنية التقليدية."
+    },
+    "source": "https://leseco.ma/business/mourabaha-immobiliere-en-deux-ans-et-demi-lencours-a-quasiment-double.html",
+    "as_of": "2026-06"
+   }
+  ],
+  "morocco": {
+   "fr": "Le segment grandit vite grâce au logement, après l'ouverture des aides publiques à ces produits. Trois banques (Umnia, Bank Al Yousr, Bank Assafa) réalisent environ deux tiers du produit net bancaire du secteur en 2025. Sur la part de marché : 32,8 milliards de DH de financements hors marges sur 1 238 milliards de crédit bancaire donnent environ 2,6 % (calcul éditorial).",
+   "ary": "هاد القطاع كيكبر بسرعة بفضل السكن، من بعد ما تفتحات المساعدات العمومية ليه. ثلاث بنوك (أمنية، البنك اليسر، بنك الصفاء) كيحققو تقريبا جوج د التلاتة د الناتج الصافي البنكي د القطاع فـ2025. على الحصة د السوق: 32,8 مليار درهم د التمويلات بلا هوامش على 1.238 مليار د القرض البنكي كيعطيو تقريبا 2,6% (حساب تحريري)."
+  },
+  "global": {
+   "fr": "Le développement des sukuk (certificats financiers conformes à la charia) est vu comme un moyen d'attirer des capitaux du Golfe et de renforcer la place financière de Casablanca, selon Médias24. Le Maroc n'a réalisé qu'une émission souveraine, de 1 milliard de DH en 2018 ; celle annoncée dans le projet de loi de finances 2026 ne s'était pas encore produite mi-novembre 2026.",
+   "ary": "تطوير الصكوك (شهادات مالية مطابقة للشريعة) كيتشاف كوسيلة باش يجلبو رساميل من الخليج وتقوية القطب المالي د الدار البيضاء، حسب Médias24. المغرب دار غير إصدار سيادي واحد، د مليار درهم فـ2018؛ والإصدار اللي تعلن فمشروع قانون المالية 2026 مازال ما وقعش حتى منتصف نونبر 2026."
+  },
+  "watch": {
+   "fr": "À suivre : une éventuelle émission de sukuk souverain, la création d'un marché interbancaire participatif, la part des financements aux entreprises (encore faible) et le prochain rapport de supervision bancaire de Bank Al-Maghrib.",
+   "ary": "شنو خاص نتبعو: إصدار محتمل د صكوك سيادية، إنشاء سوق بين البنوك تشاركي، حصة التمويلات للمقاولات (مازال ضعيفة) والتقرير الجاي د بنك المغرب على المراقبة البنكية."
+  },
+  "angles": [
+   "Mourabaha : comment ça marche, pas à pas ?",
+   "Finance participative au Maroc : bilan en 5 chiffres",
+   "Pourquoi les banques participatives dépendent encore de leurs maisons-mères"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Rapport annuel sur la supervision bancaire, exercice 2025 (22e édition)",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/content/download/847887/9165409/Rapport%20DSB%202025.pdf",
+    "date": "2026-07-21"
+   },
+   {
+    "title": "Secteur bancaire : ce qu'il faut retenir du bilan 2025 présenté par Bank Al-Maghrib",
+    "publisher": "Médias24",
+    "url": "https://medias24.com/2026/07/21/secteur-bancaire-ce-quil-faut-retenir-du-bilan-2025-presente-par-bank-al-maghrib-1727065",
+    "date": "2026-07-21"
+   },
+   {
+    "title": "Banques participatives : une forte croissance, mais une dépendance accrue aux maisons mères",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/business/banques-participatives-un-secteur-en-forte-croissance-mais-encore-dependant-des-maisons-meres.html",
+    "date": "2026-07-23"
+   },
+   {
+    "title": "Concentrant 99 % des financements participatifs : la Mourabaha consolide sa position dominante",
+    "publisher": "Aujourd'hui le Maroc",
+    "url": "https://aujourdhui.ma/economie/concentrant-99-des-financements-participatifs-la-mourabaha-consolide-sa-position-dominante",
+    "date": "2026-08-07"
+   },
+   {
+    "title": "Mourabaha immobilière : en deux ans et demi, l'encours a quasiment doublé",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/business/mourabaha-immobiliere-en-deux-ans-et-demi-lencours-a-quasiment-double.html",
+    "date": "2026-08-13"
+   },
+   {
+    "title": "2025 : année de consolidation pour les participatives",
+    "publisher": "La Vie éco",
+    "url": "https://www.lavieeco.com/argent/banques/2025-annee-de-consolidation-pour-les-participatives",
+    "date": "2026-05-28"
+   },
+   {
+    "title": "Sukuk au Maroc : les raisons d'un marché qui tarde à décoller",
+    "publisher": "Médias24",
+    "url": "https://medias24.com/2026/11/18/sukuk-au-maroc-les-raisons-dun-marche-qui-tarde-a-decoller-1791961",
+    "date": "2026-11-18"
+   }
+  ],
+  "verify": "Les chiffres varient selon le périmètre (financements 43 Md DH avec marges, 32,8 hors marges ; dépôts 18,7 ou 18,8 selon les médias ; La Vie éco cite 15,4 Md pour les seules banques). La part de marché de 2,6 % à 3 % est un calcul éditorial (financements participatifs / crédit bancaire de 1 238 Md DH) : le dire clairement. Éviter tout jugement religieux sur la conformité des produits. Confirmer dans le rapport BAM (bkam.ma) avant publication."
+ },
+ {
+  "id": "t49",
+  "group": "monde_tech",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Startups et capital-risque au Maroc : levées, objectifs Digital Morocco 2030 et obstacles",
+   "ary": "الستارتابس ورأس المال المخاطر فالمغرب: التمويلات، أهداف المغرب الرقمي 2030 والعراقيل"
+  },
+  "hook": {
+   "fr": "Un record de levées en 2025, puis presque rien au troisième trimestre 2026 : où en sont vraiment les startups marocaines ?",
+   "ary": "رقم قياسي د التمويلات فـ2025، وبعدها تقريبا والو فالثلاثي الثالث د 2026: فين وصلو بصح الستارتابس المغربية؟"
+  },
+  "explainer": {
+   "fr": "Les startups marocaines ont levé un montant record d'environ 108 millions de dollars en 2025 (48 opérations, selon le rapport UM6P), mais seulement 2,1 millions de dollars au troisième trimestre 2026 (2 opérations, selon Wamda), soit 0,13 % des levées de la région MENA. Africa The Big Deal compte 296 millions de dollars entre juillet 2022 et octobre 2026.\n\nL'État a bâti des outils : le Fonds Innov Invest, l'Offre Startup lancée en décembre 2025 (plus de 700 millions de DH pour plus de 800 startups sur trois ans) et une présélection de neuf gestionnaires de fonds pour environ 2,5 milliards de DH visés. Digital Morocco 2030 vise 3 000 startups et 7 milliards de DH de levées en 2030.\n\nLe goulot se situe au passage à l'échelle : capital de croissance rare, marché local étroit, commande publique limitée, délais de paiement et concentration à Casablanca et Rabat.",
+   "ary": "الستارتابس المغربية جمعات رقم قياسي تقريبا 108 مليون دولار فـ2025 (48 عملية، حسب تقرير UM6P)، ولكن غير 2,1 مليون دولار فالثلاثي الثالث د 2026 (عمليتين، حسب Wamda)، يعني 0,13% د تمويلات منطقة MENA. وAfrica The Big Deal حسبات 296 مليون دولار بين يوليوز 2022 وأكتوبر 2026.\n\nالدولة بناتو أدوات: صندوق Innov Invest، عرض Startup اللي تطلق فدجنبر 2025 (أكثر من 700 مليون درهم لأكثر من 800 ستارتاب فثلاث سنين) وتحديد مسبق د تسع شركات تسيير صناديق لحوالي 2,5 مليار درهم مستهدفة. المغرب الرقمي 2030 كيستهدف 3.000 ستارتاب و7 مليار درهم د التمويلات فـ2030.\n\nالمشكل كاين فالانتقال لحجم أكبر: رأس مال النمو نادر، السوق المحلي ضيق، الطلبيات العمومية قليلة، تأخر الأداء وتركيز فالدار البيضاء والرباط."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "En 2025, les startups marocaines ont mobilisé environ 108 millions de dollars en 48 opérations, un record (Morocco Startup Ecosystem Report 2025).",
+     "ary": "فـ2025، الستارتابس المغربية جمعات تقريبا 108 مليون دولار فـ48 عملية، رقم قياسي (Morocco Startup Ecosystem Report 2025)."
+    },
+    "source": "https://www.lebrief.ma/comment-le-maroc-peut-il-accelerer-lexpansion-de-ses-startups-en-afrique-100172575",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Au troisième trimestre 2026, le Maroc a enregistré 2 opérations pour 2,1 millions de dollars, contre 145 opérations et 1,65 milliard de dollars dans la région MENA (Wamda), soit 0,13 %.",
+     "ary": "فالثلاثي الثالث د 2026، المغرب سجل عمليتين بـ2,1 مليون دولار، مقابل 145 عملية و1,65 مليار دولار فمنطقة MENA (Wamda)، يعني 0,13%."
+    },
+    "source": "https://aujourdhui.ma/economie/startups-pourquoi-les-milliards-de-la-tech-regionale-contournent-ils-le-maroc",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "De juillet 2022 à octobre 2026, 73 startups marocaines ont levé au moins 100 000 dollars, pour 296 millions de dollars au total ; 33 ont dépassé 1 million et 6 ont dépassé 10 millions (Africa The Big Deal).",
+     "ary": "من يوليوز 2022 حتى أكتوبر 2026، 73 ستارتاب مغربية جمعات على الأقل 100.000 دولار، بمجموع 296 مليون دولار؛ 33 فاتو مليون دولار و6 فاتو 10 ملايين (Africa The Big Deal)."
+    },
+    "source": "https://www.lebrief.ma/startups-le-maroc-totalise-296-millions-de-dollars-de-financements-100174197",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Digital Morocco 2030 vise 3 000 startups labellisées (environ 380 en 2022) et 7 milliards de DH de levées en 2030, après un palier de 2 milliards en 2026 ; les données publiques ne permettent pas de vérifier si le palier 2026 est atteint.",
+     "ary": "المغرب الرقمي 2030 كيستهدف 3.000 ستارتاب معتمدة (حوالي 380 فـ2022) و7 مليار درهم د التمويلات فـ2030، من بعد مرحلة د 2 مليار فـ2026؛ المعطيات العمومية ما كتخليش نتأكدو واش مرحلة 2026 تحققات."
+    },
+    "source": "https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre",
+    "as_of": "2026-11"
+   },
+   {
+    "fact": {
+     "fr": "Avec 50 millions de dollars de la Banque mondiale, Innov Invest a mobilisé plus de 70 millions de dollars de capital privé (2,4 fois la cible), créé quatre fonds de capital-risque et accompagné près de 1 000 entrepreneurs.",
+     "ary": "بـ50 مليون دولار من البنك الدولي، Innov Invest جمع أكثر من 70 مليون دولار د رأس المال الخاص (2,4 مرة الهدف)، أسس أربع صناديق رأس مال مخاطر وواكب قريب 1.000 مقاول."
+    },
+    "source": "https://www.worldbank.org/en/news/feature/2026/10/12/how-morocco-unlocked-private-capital-for-startups",
+    "as_of": "2026-10"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc a structuré une chaîne d'appui (incubateurs, prêts d'honneur, fonds de fonds) avec des investisseurs locaux comme la CDG, Azur ou UM6P Ventures. Des exemples de réussite : Nuitée (série A de 48 millions de dollars menée par Accel, décembre 2024) et l'introduction en Bourse de Cash Plus (750 millions de DH, décembre 2025). Selon Finances News Hebdo, aucune startup n'avait pourtant franchi le cap de la série B en 2025.",
+   "ary": "المغرب نظم سلسلة د الدعم (حاضنات، قروض شرف، صناديق الصناديق) مع مستثمرين محليين بحال CDG، Azur وUM6P Ventures. أمثلة نجاح: Nuitée (سلسلة A د 48 مليون دولار قادتها Accel، دجنبر 2024) ودخول Cash Plus للبورصة (750 مليون درهم، دجنبر 2025). ولكن حسب Finances News Hebdo، حتى ستارتاب ما فاتت مرحلة السلسلة B فـ2025."
+  },
+  "global": {
+   "fr": "Au troisième trimestre 2026, la région MENA a levé 1,65 milliard de dollars : 62 opérations en Arabie saoudite, 41 aux Émirats, 15 en Égypte et 2 au Maroc (Wamda). Le Maroc concurrence donc des marchés beaucoup plus profonds pour attirer les fonds.",
+   "ary": "فالثلاثي الثالث د 2026، منطقة MENA جمعات 1,65 مليار دولار: 62 عملية فالسعودية، 41 فالإمارات، 15 فمصر وعمليتين فالمغرب (Wamda). يعني المغرب كيتنافس مع أسواق أعمق بزاف باش يجلب الصناديق."
+  },
+  "watch": {
+   "fr": "À suivre : le premier tour de collecte des fonds présélectionnés (cible d'environ 2,5 milliards de DH), les résultats de l'Offre Startup, un bilan consolidé des levées 2026 et les sorties (introductions en Bourse, rachats).",
+   "ary": "شنو خاص نتبعو: أول جولة د جمع الأموال للصناديق المحددة مسبقا (هدف حوالي 2,5 مليار درهم)، نتائج عرض Startup، حصيلة مجمعة د تمويلات 2026 والخروجات (الإدراج فالبورصة، الشراء)."
+  },
+  "angles": [
+   "Startups marocaines : record en 2025, creux en 2026, que s'est-il passé ?",
+   "Série A, série B : pourquoi le passage à l'échelle bloque",
+   "Digital Morocco 2030 : 3 000 startups, est-ce réaliste ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "How Morocco Unlocked Private Capital for Startups",
+    "publisher": "Banque mondiale",
+    "url": "https://www.worldbank.org/en/news/feature/2026/10/12/how-morocco-unlocked-private-capital-for-startups",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Startups : pourquoi les milliards de la tech régionale contournent-ils le Maroc ?",
+    "publisher": "Aujourd'hui le Maroc (données Wamda)",
+    "url": "https://aujourdhui.ma/economie/startups-pourquoi-les-milliards-de-la-tech-regionale-contournent-ils-le-maroc",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "Startups : le Maroc totalise 296 millions de dollars de financements (Africa The Big Deal)",
+    "publisher": "Le Brief",
+    "url": "https://www.lebrief.ma/startups-le-maroc-totalise-296-millions-de-dollars-de-financements-100174197",
+    "date": "2026-11-23"
+   },
+   {
+    "title": "Le Maroc peut-il devenir un hub incontournable des startups africaines ?",
+    "publisher": "Le Brief",
+    "url": "https://www.lebrief.ma/comment-le-maroc-peut-il-accelerer-lexpansion-de-ses-startups-en-afrique-100172575",
+    "date": "2026-11-09"
+   },
+   {
+    "title": "Digital Morocco 2030 : acquis et lacunes après deux années de mise en œuvre",
+    "publisher": "Médias24 (chronique)",
+    "url": "https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre",
+    "date": "2026-11-23"
+   },
+   {
+    "title": "De la startup à la PME : le cap difficile à franchir",
+    "publisher": "Finances News Hebdo",
+    "url": "https://fnh.ma/articles/de-startup-a-pme-le-cap-difficile-a-franchir",
+    "date": "2026-11-03"
+   },
+   {
+    "title": "Le bilan du soutien aux startups marocaines par le Fonds Innov Invest",
+    "publisher": "Silicon Valley Maroc (chiffres Tamwilcom)",
+    "url": "https://www.siliconvalley.ma/fonds-innov-invest-sngfe-evaluation-startups",
+    "date": "2026-11-15"
+   }
+  ],
+  "verify": "Les statistiques de levées dépendent de la méthode (Wamda, Africa The Big Deal, UM6P/Morocco Startup Ecosystem Report) : ne pas les additionner ni les comparer sans le dire. Le rapport UM6P 2025 n'a pas été consulté directement (chiffre repris via la presse). Les objectifs Digital Morocco 2030 (3 000 startups, 7 Md DH) sont des cibles ; la réalisation du palier 2026 n'est pas vérifiable publiquement."
+ },
+ {
+  "id": "t50",
+  "group": "monde_tech",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Coupe du monde 2030 : infrastructures, retombées attendues et financement",
+   "ary": "كأس العالم 2030: البنيات التحتية، الفوائد المنتظرة والتمويل"
+  },
+  "hook": {
+   "fr": "Environ 190 milliards de DH sur 2024-2030 : qui paie la Coupe du monde 2030 et qu'en attendre ?",
+   "ary": "تقريبا 190 مليار درهم بين 2024 و2030: شكون غادي يخلص كأس العالم 2030 وشنو نستناو منو؟"
+  },
+  "explainer": {
+   "fr": "Le Maroc co-organisera la Coupe du monde 2030 avec l'Espagne et le Portugal. Le CESE estime les dépenses engagées et programmées à près de 190 milliards de DH sur 2024-2030, soit 11,9 % du PIB de 2024. Le périmètre varie selon les sources : un recensement de Médias24 en 2025 dépassait 322 milliards de DH avec des projets plus larges.\n\nLes gros postes : le rail (programme ONCF de 96 milliards de DH, dont la ligne à grande vitesse Kénitra-Marrakech de 430 km), les aéroports (ONDA, 38 milliards de DH), les autoroutes (ADM, 14,5 milliards) et les stades, dont le Grand Stade Hassan II de Benslimane (environ 5 milliards de DH).\n\nPour ne pas peser sur le budget de l'État, l'agence ANGSPE a monté des financements par titrisation, emprunts bancaires et obligations. Côté retombées, le ministère de l'Économie simule 26 millions d'arrivées touristiques en 2030 ; le CESE rappelle que le gain durable dépendra de la productivité.",
+   "ary": "المغرب غادي يشارك فتنظيم كأس العالم 2030 مع إسبانيا والبرتغال. المجلس الاقتصادي والاجتماعي والبيئي (CESE) كيقدر النفقات الملتزم بها والمبرمجة بقريب 190 مليار درهم بين 2024 و2030، يعني 11,9% د الناتج الداخلي د 2024. النطاق كيختلف حسب المصادر: إحصاء د Médias24 فـ2025 فات 322 مليار درهم بمشاريع أوسع.\n\nالمصاريف الكبار: القطار (برنامج ONCF د 96 مليار درهم، فيه الخط فائق السرعة القنيطرة-مراكش 430 كلم)، المطارات (ONDA، 38 مليار درهم)، الطرق السيارة (ADM، 14,5 مليار) والملاعب، منها الملعب الكبير الحسن الثاني فبنسليمان (حوالي 5 مليار درهم).\n\nباش ما يتقلش ميزانية الدولة، الوكالة ANGSPE ركبات تمويلات بالتسنيد، قروض بنكية وسندات. وفالفوائد، وزارة الاقتصاد كتحاكي 26 مليون وافد سياحي فـ2030؛ والـCESE كيفكر بلي الربح الدائم غادي يتعلق بالإنتاجية."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Selon le CESE, les dépenses engagées et programmées pour le Mondial 2030 atteignent près de 190 milliards de DH sur 2024-2030 (11,9 % du PIB de 2024), portées surtout par les établissements et entreprises publics.",
+     "ary": "حسب CESE، النفقات الملتزم بها والمبرمجة د مونديال 2030 كتوصل لقريب 190 مليار درهم بين 2024 و2030 (11,9% د الناتج د 2024)، كيتحملها أساسا المؤسسات والمقاولات العمومية."
+    },
+    "source": "https://www.cese.ma/media/2026/08/Rapport-Annuel-2025.pdf",
+    "as_of": "2026-07"
+   },
+   {
+    "fact": {
+     "fr": "L'ONCF a un programme de 96 milliards de DH à l'horizon 2030 : ligne à grande vitesse Kénitra-Marrakech d'environ 430 km (lancée le 24 avril 2025), RER et 168 trains ; fin de la ligne visée fin 2029.",
+     "ary": "ONCF عندو برنامج د 96 مليار درهم حتى 2030: خط فائق السرعة القنيطرة-مراكش حوالي 430 كلم (تطلق فـ24 أبريل 2025)، RER و168 قطار؛ ونهاية الخط مستهدفة فآخر 2029."
+    },
+    "source": "https://www.oncf.ma/fr/content/download/131264/3066662/file/RFA%202025-VF.pdf",
+    "as_of": "2026-04"
+   },
+   {
+    "fact": {
+     "fr": "Les montages de financement de l'ANGSPE atteignent 105,5 milliards de DH : ONCF 53, ONDA 38 et ADM 14,5 ; l'agence estime qu'ils allègent le budget de l'État d'environ 100 milliards de DH.",
+     "ary": "تركيبات التمويل د ANGSPE كتوصل لـ105,5 مليار درهم: ONCF 53، ONDA 38 وADM 14,5؛ والوكالة كتقدر بلي كتخفف على ميزانية الدولة بحوالي 100 مليار درهم."
+    },
+    "source": "https://en.le360.ma/economy/high-speed-rail-motorways-and-airports-how-morocco-plans-to-fund-its-world-cup-infrastructure_F6KEWEGY5ZC47M52OQELRTGKUQ/",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Le Grand Stade Hassan II de Benslimane était estimé à environ 5 milliards de DH en 2025 ; le projet de budget 2027 prévoit 3,106 milliards de DH de crédits sportifs, dont 889 millions pour Benslimane.",
+     "ary": "الملعب الكبير الحسن الثاني فبنسليمان كان مقدر بحوالي 5 مليار درهم فـ2025؛ ومشروع ميزانية 2027 كيبرمج 3,106 مليار درهم د الاعتمادات الرياضية، منها 889 مليون لبنسليمان."
+    },
+    "source": "https://leseco.ma/maroc/mondial-2030-ou-en-est-la-preparation-de-fes.html",
+    "as_of": "2026-12"
+   },
+   {
+    "fact": {
+     "fr": "Une simulation du ministère de l'Économie envisage 26 millions d'arrivées touristiques en 2030, une croissance du PIB touristique de 4,3 % par an en moyenne sur 2024-2030 et plus de 22 500 emplois créés par an.",
+     "ary": "محاكاة د وزارة الاقتصاد كتفترض 26 مليون وافد سياحي فـ2030، نمو د 4,3% فالسنة فمتوسط الناتج السياحي بين 2024 و2030 وأكثر من 22.500 منصب شغل فالعام."
+    },
+    "source": "https://www.finances.gov.ma/Publication/db/2026/Rapport-economique-financier_Fr.pdf",
+    "as_of": "2025-10"
+   }
+  ],
+  "morocco": {
+   "fr": "Selon le CESE, l'essentiel du programme est porté par les établissements et entreprises publics (7,4 % du PIB), devant les collectivités (3,2 %) et le budget de l'État (1,4 %). Points à surveiller : les retards (le chantier du stade Hassan II de Fès est signalé en ralentissement), les coûts et l'usage des équipements après 2030.",
+   "ary": "حسب CESE، أغلب البرنامج كيتحملو المؤسسات والمقاولات العمومية (7,4% د الناتج)، قدام الجماعات الترابية (3,2%) وميزانية الدولة (1,4%). نقط خاص نتبعوها: التأخرات (ورش ملعب الحسن الثاني بفاس كيتقال بلي تبطأ)، التكاليف واستعمال التجهيزات من بعد 2030."
+  },
+  "global": {
+   "fr": "L'édition 2030 sera co-organisée par le Maroc, l'Espagne et le Portugal. Pour la mobilité, l'ONCF s'est engagé auprès de la FIFA à desservir par le rail les stades de Rabat, de Benslimane et de Marrakech.",
+   "ary": "نسخة 2030 غادي تتنظم مشتركة بين المغرب، إسبانيا والبرتغال. وفالتنقل، ONCF التزم مع الفيفا باش يخدم بالقطار ملاعب الرباط، بنسليمان ومراكش."
+  },
+  "watch": {
+   "fr": "À suivre : l'avancement de la LGV (fin visée en 2029), la livraison du stade de Benslimane, les crédits sportifs de la loi de finances 2027, les émissions des entreprises publiques et un chiffrage officiel unique des dépenses.",
+   "ary": "شنو خاص نتبعو: تقدم الخط فائق السرعة (النهاية مستهدفة فـ2029)، تسليم ملعب بنسليمان، الاعتمادات الرياضية د قانون المالية 2027، إصدارات المقاولات العمومية وتقدير رسمي واحد للنفقات."
+  },
+  "angles": [
+   "Coupe du monde 2030 : combien ça coûte, qui paie ?",
+   "LGV Kénitra-Marrakech en 5 chiffres",
+   "Mondial 2030 : dépense ou investissement ? Ce que dit le CESE"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Rapport annuel 2025",
+    "publisher": "CESE (Conseil économique, social et environnemental)",
+    "url": "https://www.cese.ma/media/2026/08/Rapport-Annuel-2025.pdf",
+    "date": "2026-07-28"
+   },
+   {
+    "title": "Rapport financier annuel 2025",
+    "publisher": "ONCF",
+    "url": "https://www.oncf.ma/fr/content/download/131264/3066662/file/RFA%202025-VF.pdf",
+    "date": "2026-04-29"
+   },
+   {
+    "title": "Rapport économique et financier, projet de loi de finances 2026",
+    "publisher": "Ministère de l'Économie et des Finances",
+    "url": "https://www.finances.gov.ma/Publication/db/2026/Rapport-economique-financier_Fr.pdf",
+    "date": "2025-10-19"
+   },
+   {
+    "title": "High-speed rail, motorways and airports: how Morocco plans to fund its World Cup infrastructure",
+    "publisher": "le360 (rapport de l'ANGSPE)",
+    "url": "https://en.le360.ma/economy/high-speed-rail-motorways-and-airports-how-morocco-plans-to-fund-its-world-cup-infrastructure_F6KEWEGY5ZC47M52OQELRTGKUQ/",
+    "date": "2026-10-23"
+   },
+   {
+    "title": "Mondial 2030 : où en est la préparation de Fès ?",
+    "publisher": "LesEco.ma",
+    "url": "https://leseco.ma/maroc/mondial-2030-ou-en-est-la-preparation-de-fes.html",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Coupe du Monde 2030 : plus de 322 MMDH d'investissements recensés à ce jour",
+    "publisher": "Médias24",
+    "url": "https://medias24.com/2025/05/28/coupe-du-monde-2030-plus-de-322-mmdh-dinvestissements-recenses-a-ce-jour",
+    "date": "2025-05-28"
+   },
+   {
+    "title": "Railway Infrastructure Development Support Project (PADIF), appraisal report",
+    "publisher": "Banque africaine de développement",
+    "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/morocco_-_railway_infrastructure_development_support_project.pdf",
+    "date": "2026-06-26"
+   }
+  ],
+  "verify": "Les estimations de dépenses diffèrent selon le périmètre (CESE ~190 Md DH, Médias24 322 Md DH en 2025) : citer la source et le périmètre. Le coût du stade de Benslimane date de 2025 : vérifier la dernière estimation officielle et la date de livraison. Les retombées touristiques sont une simulation du ministère, pas une prévision garantie. Le montage ANGSPE est cité d'après la presse (rapport de l'actionnaire État) : consulter le rapport."
+ }
+]
