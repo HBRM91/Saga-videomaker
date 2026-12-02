@@ -32,3 +32,13 @@ Your job: turn each pending job into an mp4 using the Kling MCP tools, then resu
 - Look at 3-4 extracted frames of every clip (ffmpeg -ss ... -frames:v 1). Reject only obvious failures
   (distorted hands/faces, text or logos in the shot, wrong subject) and ask before re-spending credits.
 - Captions must sit above the bottom 480 px and left of the right 150 px (the renderer already does this).
+
+## Lip-sync jobs (`mode: lipsync`, Jaouad's real recording)
+Kling cannot do these (it ignores supplied audio, and its own speech turns Darija into English). Use the **ElevenLabs creative connector**
+(not verified end to end yet; the first generation was blocked until the user approves spending ElevenLabs credits, so ASK FIRST and quote the estimate):
+1. `creative_create_flow`; put `job.reference` (image) and `job.audio` (his scene audio) on the flow
+   (`creative_attach_reference_file` for a URL, or the upload tools; read `creative_get_guide('use-a-local-file')`).
+2. `creative_generate_video` with `model_id: heygen-avatar6-turbo` (or `bytedance-omnihuman-v1.5`), `connect_from: [image_node, audio_node]`,
+   `estimate_only: true` first (about $0.06 per second of audio), prompt = short performance direction only (tone, nods, smile).
+3. Poll `creative_get_flow_run_status`, download the video to `<dir>/<job.out>`, then `saga make <project>`.
+Alternative without any connector: `visuals.avatar.provider: openrouter` (HeyGen Avatar IV) once OpenRouter has credit.

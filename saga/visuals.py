@@ -65,7 +65,7 @@ def plan_jobs(proj: store.Project) -> list[dict]:
         if sc["visual"] == "avatar":
             ref = _avatar_reference(av_i)
             av_i += 1
-            if av_cfg["provider"] in ("openrouter", "mock", "local") and av_cfg.get("mode", "lipsync") == "lipsync":
+            if av_cfg.get("mode", "lipsync") == "lipsync":
                 audio = proj.path("voice", tsc["file"])
                 jobs.append({"id": jid, "scene": tsc["n"], "kind": "avatar", "mode": "lipsync", "need": need,
                              "prompt": f"{av_cfg['passthrough'].get('motion_prompt', '')}", "reference": str(ref),

@@ -34,23 +34,52 @@ Each video ends up in `output/<date>_<slug>/` with `final.mp4`, `cover.jpg`, `po
 | Need | Default (one OpenRouter key) | Alternatives |
 |---|---|---|
 | Ideas, scripts, fact-check (web search), post copy | `anthropic/claude-sonnet-5.5` | any OpenRouter model, or Gemini direct (`llm.provider: gemini`) |
-| Voice (Darija/FR) | `elevenlabs/eleven-v3` (stock voice `eric`) | your own ElevenLabs key + **cloned/designed voice** (`voice.provider: elevenlabs`), Gemini TTS |
+| Voice | **Jaouad's own recording** (`voice.provider: human`, the default): `saga record` -> phone -> `saga voice-import` | synthetic: `elevenlabs/eleven-v3` stock voices, your own ElevenLabs key (cloned voice), Gemini TTS. They were judged not good enough for the main audience |
 | Word timing for captions | `elevenlabs/scribe-v2` | ElevenLabs direct, or none (even spacing) |
-| Talking avatar **lip-synced to the voice** | `heygen/avatar-iv` (photo + audio, ~$0.05/s) | `presenter` mode (below) |
+| Talking avatar **lip-synced to his recording** | `heygen/avatar-iv` via OpenRouter (~$0.05/s, automatic) **or** ElevenLabs connector via Claude Code (`heygen-avatar6-turbo`, ~$0.06/s, priced at $0.39 for 6 s; not yet run, needs your OK) | `presenter` mode (below) |
 | B-roll | `google/veo-3.1-lite` (~$0.03/s) | **Kling subscription** (`SAGA_PROFILE=kling`), your own footage (`local`) |
 
 A typical 35 s video: **~$1-2** on the default engines (`saga cost <video>` prints the estimate; `budget.max_usd_per_video` blocks overspend).
 **With Kling** it costs ~340 credits (8 credits per second at 720p, turbo) and no OpenRouter media spend.
 
-### Kling and lip-sync (tested, important)
-Kling's Omni-Ref accepts an audio file but **ignores it as lip-sync source** (we tested: it invented English speech
-instead of speaking our Darija). So with Kling the avatar is a **presenter**: Jaouad on screen with his mouth closed
-reacting while the voice narrates, mixed with b-roll. For a true talking head use `visuals.avatar.provider: openrouter` (HeyGen).
-Use Kling through Claude Code: `SAGA_PROFILE=kling saga make <video>` stops with the list of clip jobs, then ask Claude Code to run the
-**`kling-fulfil`** skill (`.claude/skills/kling-fulfil/SKILL.md`), then `saga make <video>` again.
+### Voice-over workflow (Jaouad records, we do the rest)
+```bash
+saga approve <video>                    # script approved (read review.md first)
+saga record <video>                     # -> output/<video>/recording/teleprompter.html: open it on the phone, read, record (m4a/wav/WhatsApp voice note)
+saga voice-import <video> jaouad.m4a    # ONE file with the whole script (the app finds the scenes) or one file per scene
+saga make <video>                       # clips -> lip-sync -> captions -> render -> subtitles -> post pack
+```
+- He may **say it in his own words**: cuts and captions follow what he actually said (approved spelling is used where it matches). If less than 70 % of the
+  script is matched the importer warns you, because the fact-check covers the script, not improvisation.
+- A recording that misses a whole scene is rejected with the scene number, so you re-record only that line.
+- Audio is cleaned (rumble filter, light denoise, silence trimmed) and mixed to -14 LUFS with optional ducked music.
+
+### Lip-sync options (tested)
+| Engine | Result |
+|---|---|
+| **Kling** (Omni-Ref with audio) | Ignores our audio as lip-sync source and invents its own speech (tested). |
+| **Kling native speech** (`enable_audio`, speaking a given line) | **French: faithful** (near word-for-word, lip-synced). **Darija: it translated the line into English and spoke English** (tested). Voice is Kling's, not Jaouad's, and not guaranteed identical between clips. Fine for quick French drafts, not for the brand. |
+| **HeyGen Avatar** (OpenRouter `heygen/avatar-iv`, or ElevenLabs connector `heygen-avatar6-turbo`) | Purpose-built: photo + audio -> talking head. ElevenLabs connector price: ~$0.39 for 6 s. **Not run yet** (needs a go-ahead to spend ElevenLabs credits / OpenRouter top-up). Other models on the connector: OmniHuman 1.5, Aurora, MiniMax lip-sync, Sync/Veed lip-sync (re-sync an existing Kling video to new audio). |
+| **Presenter mode** | Kling shows Jaouad reacting (mouth closed) while his voice narrates, mixed with b-roll. Works today with zero lip-sync risk. |
+
+Kling for b-roll stays excellent: `SAGA_PROFILE=kling` (Kling does b-roll + presenter) or `SAGA_PROFILE=human` (his voice + external lip-sync + Kling b-roll).
+Use it through Claude Code: `saga make` stops with the list of clip jobs, then ask Claude Code to run the **`kling-fulfil`** skill
+(`.claude/skills/kling-fulfil/SKILL.md`), then `saga make` again.
+
+### Subtitles: one clean master, many languages
+The caption data is language-neutral. Every video produces:
+
+| File | Use |
+|---|---|
+| `final.mp4` | captions burned in (speech language): **TikTok / Reels**, where most people watch muted and burned-in styling drives retention |
+| `final_clean.mp4` + `subtitles/<lang>.srt` | **YouTube Shorts**: upload the clean video and one SRT per language; viewers pick their language and you can translate title/description natively |
+| `subtitles/<lang>.vtt`, `.ass` | other players / re-burning |
+| `final_<lang>.mp4` (`saga subtitles <video> --burn fr`) | same footage and voice with burned captions in another language (~40 s, no re-render of the footage), ideally for a language-specific account |
+
+`saga subtitles <video> --langs fr,en,ar,es` translates with the same timing (translation is subtitle-style and keeps numbers and safety wording).
 
 ## Commands
-`doctor` · `ideas [-n --series --theme --list]` · `plan` · `script <idea>|--topic` · `review` · `approve [--all]` · `make <video>` ·
+`doctor` · `ideas [-n --series --theme --list]` · `plan` · `script <idea>|--topic` · `review` · `approve [--all]` · `record` · `voice-import` · `make <video>` · `subtitles` · `render` ·
 `clips` · `jobs` · `cost` · `music` (original background beds via Google Lyria, optional `GEMINI_API_KEY`) · `batch` · `localize <video> --to fr|en|ary|ar` · `learn <analytics.csv>` · `status`.
 Everything is cached (`data/cache`), so re-runs and translations never pay twice for the same clip, voice line or transcription.
 
@@ -79,9 +108,10 @@ Verified in this repository's build session (real services, real media):
 - **Arabic RTL captions**: libass quirk found and fixed; proven with a pixel test (`tests/test_captions_render.py`).
 - 1080x1920 H.264 render with mix/loudness, cover with Arabic title, post pack.
 - **Kling**: file upload, image edit (neutral avatar still), image-to-video, text-to-video via the skill flow; the lip-sync limitation above.
-- 20 automated tests (offline, mock media, fake LLM): `pytest -q`.
+- Human-voice import (single file and per scene), scene finding, subtitle export and caption-language variants: tested offline and on the real poultry video (French/English subtitles from Gemini, French burned variant).
+- 31 automated tests (offline, mock media, fake LLM): `pytest -q`.
 
-**Not verified live** (implemented from OpenRouter's published OpenAPI spec and covered by mocked tests only, because the OpenRouter
+**Not verified live:** Jaouad's recording on the real lip-sync engines (no real recording yet; the ElevenLabs lip-sync run was blocked pending your approval to spend its credits); and (implemented from OpenRouter's published OpenAPI spec and covered by mocked tests only, because the OpenRouter
 account connected during the build had < $0.50 credit): OpenRouter chat/TTS/STT calls, **HeyGen lip-sync** and **Veo b-roll** jobs,
 including passing the photo/audio as `data:` URIs (if OpenRouter requires public URLs, host the files and adjust `_run_openrouter`). Run one
 test video after topping up and check `saga doctor` first. The default Claude model vs Gemini quality for Darija was not compared;

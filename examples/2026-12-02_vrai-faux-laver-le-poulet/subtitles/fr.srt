@@ -1,0 +1,68 @@
+1
+00:00:00,100 --> 00:00:04,110
+Est-ce que laver le poulet sous le
+robinet élimine vraiment les bactéries ?
+
+2
+00:00:04,207 --> 00:00:05,194
+Non. Au contraire,
+
+3
+00:00:05,214 --> 00:00:08,197
+c'est l'une des plus
+grosses erreurs en cuisine.
+
+4
+00:00:08,658 --> 00:00:13,546
+L'eau éclabousse partout et projette
+les bactéries sur le plan de travail,
+
+5
+00:00:13,566 --> 00:00:15,988
+la vaisselle et même les légumes.
+
+6
+00:00:16,021 --> 00:00:17,439
+Le lavage ne tue rien.
+
+7
+00:00:17,459 --> 00:00:19,132
+Ce qui tue les bactéries,
+
+8
+00:00:19,152 --> 00:00:20,739
+c'est une bonne cuisson,
+
+9
+00:00:20,759 --> 00:00:21,771
+bien à cœur.
+
+10
+00:00:21,833 --> 00:00:22,549
+La solution ?
+
+11
+00:00:22,569 --> 00:00:25,157
+Éponge-le simplement
+avec du papier absorbant,
+
+12
+00:00:25,177 --> 00:00:28,078
+puis lave tes mains et le
+plan de travail au savon.
+
+13
+00:00:28,098 --> 00:00:30,568
+Et assure-toi de bien le cuire :
+
+14
+00:00:30,588 --> 00:00:33,228
+74 degrés à cœur, pas au hasard.
+
+15
+00:00:33,322 --> 00:00:35,541
+Et toi, tu laves ton poulet ou pas ?
+
+16
+00:00:35,561 --> 00:00:37,552
+Dis-le-moi en commentaire.

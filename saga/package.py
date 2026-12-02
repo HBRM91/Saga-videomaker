@@ -77,7 +77,8 @@ def build(proj: store.Project) -> dict:
     plat = config.platforms()
     ai_flag = config.brand()["guardrails"]["disclosure"]["ai_avatar"]
     post = {"project": proj.id, "title": s["title"], "video": "final.mp4", "cover": "cover.jpg",
-            "schedule": _schedule(proj), "copy": copy, "ai_disclosure_required": ai_flag,
+            "schedule": _schedule(proj), "copy": copy,
+            "subtitles": sorted(x.stem for x in proj.path("subtitles").glob("*.srt")) if proj.path("subtitles").exists() else [], "ai_disclosure_required": ai_flag,
             "ai_disclosure_steps": {k: plat[k]["ai_label"] for k in ("tiktok", "instagram_reels", "youtube_shorts")} if ai_flag else {}}
     store.write_json(proj.path("post.json"), post)
     make_cover(proj)
@@ -92,6 +93,12 @@ def _post_md(p: dict) -> str:
     L = [f"# POST PACK: {p['title']}", "", f"- Video: `{p['video']}`   Cover: `{p['cover']}`   Suggested time: **{p.get('schedule') or 'next free slot'}**", ""]
     if p["ai_disclosure_required"]:
         L += ["## 0. BEFORE POSTING: label the AI avatar (required by the platforms)"] + [f"- **{k}**: {v}" for k, v in p["ai_disclosure_steps"].items()] + [""]
+    subs = p.get("subtitles") or []
+    L += ["## Which file where",
+          "- **TikTok / Instagram Reels**: `final.mp4` (captions burned in, primary language). Other languages: `final_<lang>.mp4` if present, ideally on a language-specific account.",
+          "- **YouTube Shorts**: `final_clean.mp4` (NO burned captions) + upload the subtitle files in YouTube Studio -> Subtitles -> Add language -> Upload file: "
+          + (", ".join(f"`subtitles/{x}.srt`" for x in subs) or "(run `saga subtitles`)")
+          + ". Viewers then pick their language; you can also translate the title/description there.", ""]
     L += ["## TikTok", tt.get("caption", ""), " ".join(tt.get("hashtags", [])), f"Pinned comment: {tt.get('pinned_comment', '')}", "",
           "## Instagram Reels", ig.get("caption", ""), " ".join(ig.get("hashtags", [])), f"Alt text: {ig.get('alt_text', '')}", "",
           "## YouTube Shorts", f"Title: {yt.get('title', '')}", "", yt.get("description", ""), "", "Tags: " + ", ".join(yt.get("tags", [])), "",

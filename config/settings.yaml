@@ -11,7 +11,7 @@ llm:
   web_search_factcheck: true      # OpenRouter 'web' plugin gives the fact-checker live sources (~$0.02/check)
 
 voice:
-  provider: openrouter            # openrouter | elevenlabs (own key, cloned voice) | gemini | mock
+  provider: human                 # human (Jaouad records: `saga record` + `saga voice-import`) | openrouter | elevenlabs | gemini | mock
   model: elevenlabs/eleven-v3     # best Darija in our tests
   voice: eric                     # stock voices: george sarah adam alice bella bill brian callum charlie chris daniel eric harry jessica laura liam lily matilda river roger will
   speed: 1.0
@@ -66,6 +66,10 @@ captions:
 
 budget:
   max_usd_per_video: 3.0          # `saga make` refuses to start above this estimate (override with --force)
+
+subtitles:
+  langs: [fr, en]                 # SRT/VTT/ASS are written for the speech language + these (translated, same timing)
+  burn: []                        # also render final_<lang>.mp4 with captions burned in (e.g. [fr] for a French TikTok account)
 
 workflow:
   # always = a human approves EVERY script (recommended for the first ~10 videos: checks the Darija wording)

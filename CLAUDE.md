@@ -12,12 +12,14 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.
 - Captions: Arabic needs libass + RTL handling. `captions.chunk_markup` emits RTL words in REVERSE block order on purpose
   (libass lays override blocks out left-to-right). `tests/test_captions_render.py` verifies it pixel-wise. Don't "simplify" it.
-- Kling cannot lip-sync external audio. Lip-sync = `visuals.avatar.provider: openrouter` (HeyGen). With Kling use `mode: presenter`.
+- Voice is Jaouad's own recording (`voice.provider: human`): `saga record` -> `saga voice-import` -> `saga make`. Synthetic voices were rejected.
+- Kling cannot lip-sync external audio and cannot speak Darija (it translates to English). Lip-sync = HeyGen via OpenRouter, or the ElevenLabs connector (`heygen-avatar6-turbo`, OmniHuman). Spending ElevenLabs/Kling credits needs the user's explicit OK (the auto-mode classifier blocked an unapproved ElevenLabs generation).
+- Captions are language-neutral data (`subtitles/`); burned captions are a render variant (`render.variant`). Don't bake a language into the base render.
 - Do not spend generation credits without telling the user the estimate (`saga cost <project>`).
 - No secrets in the repo; keys live in `.env` (gitignored).
 
 ## Commands
-`saga doctor | ideas | plan | script | review | approve | make | clips | jobs | cost | batch | localize | learn | status`
+`saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status`
 Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.
 
 ## Kling subscription

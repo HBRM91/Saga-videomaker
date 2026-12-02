@@ -5,11 +5,12 @@ UI (bottom ~480px, right ~150px, top ~220px), 2-3 words at a time, the spoken wo
 """
 from __future__ import annotations
 
-import hashlib
+import copy
+import json
 import re
 from pathlib import Path
 
-from . import align, api, config, media, script as scr, store
+from . import align, api, config, media, script as scr, store, stt
 
 _AR = re.compile(r"[؀-ۿ]")
 _END = re.compile(r"[.!?؟…،,;:]$")
@@ -56,37 +57,24 @@ def _mp3_of(wav: Path) -> bytes:
     return data
 
 
-def _stt(audio: bytes, language: str, cfg: dict, ledger: api.Ledger) -> list[dict]:
-    key = hashlib.sha1(audio + cfg["provider"].encode() + cfg.get("model", "").encode()).hexdigest()
-    cp = config.CACHE_DIR / "stt" / f"{key}.json"
-    if cp.exists():
-        return store.read_json(cp)
-    lang = {"ary": "ar", "fr": "fr", "en": "en"}.get(language)
-    if cfg["provider"] == "openrouter":
-        words = api.OpenRouter(ledger=ledger).stt(cfg["model"], audio, lang)
-    elif cfg["provider"] == "elevenlabs":
-        words = api.ElevenLabs(ledger=ledger).stt(audio, {"ar": "ara", "fr": "fra", "en": "eng"}.get(lang))
-    else:
-        return []
-    store.write_json(cp, words)
-    return words
-
-
 def build_words(proj: store.Project, ledger: api.Ledger | None = None) -> list[list[dict]]:
+    """Word timings per scene (approved script spelling, speech timing).
+    Human recordings imported with `saga voice-import` already carry their own words.json."""
     ledger = ledger or api.Ledger()
     s, tl = proj.script, store.read_json(proj.path("voice", "timeline.json"))
-    cfg = config.settings()["stt"]
+    wj = proj.path("voice", "words.json")
+    if tl.get("source") == "human-single" and wj.exists():
+        return store.read_json(wj)
     out: list[list[dict]] = []
     for sc, tsc in zip(s["scenes"], tl["scenes"]):
         toks = scr.words(sc["text"])
-        stt: list[dict] = []
-        if cfg["provider"] != "none":
-            try:
-                stt = _stt(_mp3_of(proj.path("voice", tsc["file"])), s["language"], cfg, ledger)
-            except api.ApiError as e:   # captions still work with even spacing
-                print(f"  ! speech-to-text failed for scene {tsc['n']} ({e}); using even spacing")
-        out.append(align.align(toks, stt, tsc["start"], tsc["end"]))
-    store.write_json(proj.path("voice", "words.json"), out)
+        words: list[dict] = []
+        try:
+            words = stt.transcribe(_mp3_of(proj.path("voice", tsc["file"])), s["language"], ledger)
+        except api.ApiError as e:   # captions still work with even spacing
+            print(f"  ! speech-to-text failed for scene {tsc['n']} ({e}); using even spacing")
+        out.append(align.align(toks, words, tsc["start"], tsc["end"]))
+    store.write_json(wj, out)
     proj.add_cost(ledger.items)
     return out
 
@@ -121,7 +109,7 @@ def _two_lines(tokens: list[str]) -> str:
     return " ".join(tokens[:best]) + r"\N" + " ".join(tokens[best:])
 
 
-def build_ass(script: dict, timeline: dict, words: list[list[dict]], out: Path) -> Path:
+def build_ass(script: dict, timeline: dict, words: list[list[dict]], out: Path, hook_langs: list[str] | None = None) -> Path:
     st, cap, rn = config.settings(), config.settings()["captions"], config.settings()["render"]
     W, H = rn["width"], rn["height"]
     base, hi = ass_color(cap["color"]), ass_color(cap["highlight"])
@@ -155,13 +143,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     #    stills is at ~43%), one compact line per language, never over the face.
     hook_s = float(rn.get("hook_seconds", 2.4))
     ht = script.get("hook_title") or {}
-    langs = config.brand()["language"].get("on_screen_hook", ["fr", "ary"])
+    langs = hook_langs or config.brand()["language"].get("on_screen_hook", ["fr", "ary"])
     first_is_avatar = script["scenes"][0].get("visual") == "avatar"
     top = int(H * (cap.get("face_safe_top", 0.47) if first_is_avatar else 0.19))
     pop = r"{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}"
-    for lang, style, per_char in (("fr", "HookLat", 0.56), ("ary", "HookAr", 0.46)):
+    for lang in [x for x in ("fr", "en", "es", "ary", "ar") if x in langs]:
+        style, per_char = _hook_style(lang), (0.46 if lang in ("ary", "ar") else 0.56)
         txt = esc(ht.get(lang, "")).strip()
-        if lang not in langs or not txt:
+        if not txt:
             continue
         base_fs = int(size * 1.05)
         fs = int(min(base_fs, 880 / (max(len(txt), 1) * per_char)))
@@ -239,6 +228,112 @@ def chunk_markup(tokens: list[str], hi: int, base: str, hl: str) -> str:
     for idxs in lines:
         out.append(_line_markup([tokens[i] for i in idxs], hi - idxs[0] if hi in idxs else -1, rtl, base, hl))
     return r"\N".join(out)
+
+
+# ------------------------------------------------------------------ subtitles: translations, cues, SRT / VTT
+def _hook_style(lang: str) -> str:
+    return "HookAr" if lang in ("ary", "ar") else "HookLat"
+
+
+def translate(proj: store.Project, langs: list[str], ledger: api.Ledger | None = None) -> dict:
+    """Subtitle translations (cached in subtitles/translations.json). Primary-language text is never translated."""
+    from . import llm
+    s = proj.script
+    sub = proj.path("subtitles")
+    sub.mkdir(exist_ok=True)
+    cache = store.read_json(sub / "translations.json", {})
+    todo = [x for x in langs if x != s["language"] and x not in cache]
+    if todo:
+        system = llm.prompt("subs")
+        user = json.dumps({"source_language": s["language"], "target_languages": todo, "hook_title": s.get("hook_title", {}),
+                           "scenes": [{"text": scr.strip_tags(c["text"]), "on_screen": c.get("on_screen", "")} for c in s["scenes"]]},
+                          ensure_ascii=False, indent=1)
+        res, _ = llm.ask_json("package", system, user, max_tokens=5000)
+        for lang in todo:
+            r = res.get(lang)
+            if not r or len(r.get("scenes", [])) != len(s["scenes"]):
+                raise SystemExit(f"translation to '{lang}' failed (scene count mismatch); run again")
+            cache[lang] = r
+        store.write_json(sub / "translations.json", cache)
+    return cache
+
+
+def words_for(proj: store.Project, lang: str, translations: dict) -> list[list[dict]]:
+    """Per-scene word timings for `lang`. Primary language = the real speech timing; other languages are spread evenly
+    inside the time window the speaker occupied in each scene (accurate to about a word)."""
+    primary = store.read_json(proj.path("voice", "words.json"))
+    if lang == proj.script["language"]:
+        return primary
+    out = []
+    for sc_words, tr in zip(primary, translations[lang]["scenes"]):
+        if not sc_words:
+            out.append([])
+            continue
+        out.append(align.even(tr["text"].split(), sc_words[0]["start"], sc_words[-1]["end"]))
+    return out
+
+
+def cues(words: list[list[dict]], max_chars: int = 38, max_lines: int = 2) -> list[dict]:
+    """Group words into subtitle cues (<= 2 lines), breaking at punctuation and scene ends."""
+    out = []
+    for sc in words:
+        cur: list[dict] = []
+        for w in sc:
+            width = sum(len(x["text"]) + 1 for x in cur) + len(w["text"])
+            if cur and (width > max_chars * max_lines or (_END.search(cur[-1]["text"]) and width > max_chars * 0.5)):
+                out.append(cur); cur = []
+            cur.append(w)
+        if cur:
+            out.append(cur)
+    res = []
+    for i, c in enumerate(out):
+        nxt = out[i + 1][0]["start"] if i + 1 < len(out) else float("inf")
+        text = " ".join(w["text"] for w in c)
+        if len(text) > max_chars and " " in text:   # two balanced lines
+            toks = text.split()
+            k = min(range(1, len(toks)), key=lambda j: abs(len(" ".join(toks[:j])) - len(" ".join(toks[j:]))))
+            text = " ".join(toks[:k]) + "\n" + " ".join(toks[k:])
+        res.append({"start": c[0]["start"], "end": min(c[-1]["end"] + 0.25, nxt - 0.02), "text": text})
+    return res
+
+
+def _ts(t: float, comma: bool) -> str:
+    ms = int(round(max(t, 0) * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s_, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s_:02d}{',' if comma else '.'}{ms:03d}"
+
+
+def to_srt(cs: list[dict]) -> str:
+    return "\n".join(f"{i}\n{_ts(c['start'], True)} --> {_ts(c['end'], True)}\n{c['text']}\n" for i, c in enumerate(cs, 1))
+
+
+def to_vtt(cs: list[dict]) -> str:
+    return "WEBVTT\n\n" + "\n".join(f"{_ts(c['start'], False)} --> {_ts(c['end'], False)}\n{c['text']}\n" for c in cs)
+
+
+def export_subtitles(proj: store.Project, langs: list[str], ledger: api.Ledger | None = None) -> list[str]:
+    """Writes subtitles/<lang>.srt, .vtt and .ass for the primary language and every requested language."""
+    s = proj.script
+    tl = store.read_json(proj.path("voice", "timeline.json"))
+    tr = translate(proj, langs, ledger)
+    sub = proj.path("subtitles")
+    sub.mkdir(exist_ok=True)
+    done = []
+    for lang in dict.fromkeys([s["language"], *langs]):
+        words = words_for(proj, lang, tr)
+        cs = cues(words, 32 if lang in ("ary", "ar") else 42)
+        (sub / f"{lang}.srt").write_text(to_srt(cs), encoding="utf-8")
+        (sub / f"{lang}.vtt").write_text(to_vtt(cs), encoding="utf-8")
+        loc = copy.deepcopy(s)
+        if lang != s["language"]:
+            loc["hook_title"] = {lang: tr[lang].get("hook_title", "")}
+            for sc, t in zip(loc["scenes"], tr[lang]["scenes"]):
+                sc["on_screen"] = t.get("on_screen", "")
+        build_ass(loc, tl, words, sub / f"{lang}.ass", hook_langs=[lang] if lang != s["language"] else None)
+        done.append(lang)
+    return done
 
 
 def build(proj: store.Project, ledger: api.Ledger | None = None) -> Path:

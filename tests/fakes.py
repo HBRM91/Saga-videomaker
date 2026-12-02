@@ -18,6 +18,11 @@ class FakeLLM:
         if "fact-checker" in system:
             return json.dumps({"verdict": "pass", "claims": [{"scene": 2, "claim": "c", "status": "supported", "note": "ok"}],
                                "issues": [], "fixes": [], "required_disclaimer": ""}), [{"url": "https://example.org/src"}]
+        if "translate the spoken lines" in system:
+            req = json.loads(user)
+            return json.dumps({lang: {"hook_title": f"[{lang}] hook",
+                                      "scenes": [{"text": f"[{lang}] " + sc["text"], "on_screen": ""} for sc in req["scenes"]]}
+                               for lang in req["target_languages"]}), []
         if "posting copy" in system:
             return json.dumps({"tiktok": {"caption": "c", "hashtags": ["#a"], "pinned_comment": "p"},
                                "instagram": {"caption": "c", "hashtags": ["#a"], "alt_text": "alt"},

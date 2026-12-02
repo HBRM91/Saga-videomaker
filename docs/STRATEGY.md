@@ -42,13 +42,13 @@ Why this niche wins for Jaouad specifically:
 
 Weekly rhythm (editable in `config/series.yaml`): Mon Test, Tue Réflexes, Wed Vrai/Faux, Thu Terroir, Fri Recette, Sat Test, Sun Coulisses.
 
-## 4. Language and voice (the most important change)
+## 4. Language, voice and subtitles
 
 1. **Primary: spoken Darija**, captions in Arabic script, 1-3 French keywords on screen (as in your best videos). Not fusha.
-2. **Same video in French** for France/Belgium/Canada via `saga localize <video> --to fr`. B-roll is reused from cache, so a translation costs only voice (+ avatar lip-sync).
-3. **Later:** English / Spanish / Arabic the same way, once a series proves itself.
-4. **Never mix the audio language with a different subtitle language** unless it is deliberate (French keyword stamps are).
-5. Keep **one signature voice** forever (consistency is brand). Voice test results (Darija round-trip through speech-to-text): ElevenLabs v3 was the most faithful, Gemini TTS second. For a *cloned/designed* signature voice use your own ElevenLabs key (`voice.provider: elevenlabs`).
+2. **Voice: Jaouad's own.** Synthetic voices were tested (ElevenLabs v3, Gemini TTS) and judged not good enough; Kling's native voice cannot speak Darija (it answers in English) and is never the same person. A real voice carries credibility, accent and humour, and it is the one thing that cannot be copied. He does not need to be on camera: ~2 minutes per script with the teleprompter page; the avatar is lip-synced to his audio.
+3. **French for the diaspora:** best is Jaouad recording the French version too (he already speaks it in your videos). Otherwise ship the Darija video with French subtitles (see below). AI dubbing of his voice into other languages is a later option and needs his written consent.
+4. **Subtitles: one clean master, languages on top.** Burned-in captions are right for TikTok/Reels (muted viewing, styling controls retention) but a burned-in language locks the file to one audience. So the pipeline keeps the caption data language-neutral: `final.mp4` (burned, speech language), `final_clean.mp4` + `subtitles/<lang>.srt` for **YouTube**, which has native multi-language subtitle tracks and title/description translation (best place for "one video, many languages"), and `final_<lang>.mp4` when you want a burned-in version for a language-specific account. My view on TikTok/Instagram: do not depend on their auto-captions for Darija (quality is unreliable and styling is not controllable) and keep each language on its own account so the algorithm learns one audience per account. Verify current in-app caption/translation features before relying on them; they change often.
+5. Keep **one signature voice** forever (consistency is brand).
 
 ## 5. Format rules baked into the pipeline (retention)
 

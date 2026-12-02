@@ -4,24 +4,23 @@
 1. `cp .env.example .env`, paste `OPENROUTER_API_KEY` (add ~$20 credit at openrouter.ai). `pip install -e .` then `saga doctor`.
 2. Drop 3-6 royalty-free background tracks into `assets/music/` (optional but lifts perceived quality).
 3. Add 2-4 more stills of Jaouad (different pose/set) to `assets/avatar/` and list them in `config/settings.yaml` (`visuals.avatar.references`); they rotate so videos do not all look identical.
-4. Decide the engine (`SAGA_PROFILE`):
+4. Decide the engine (`SAGA_PROFILE`; `human` = his voice + external lip-sync + Kling b-roll, see README):
    - **openrouter** (default, fully automatic): real lip-sync (HeyGen) + AI b-roll, about **$1-2 per video**.
    - **kling**: uses your Kling subscription via Claude Code, about **340 credits per video**; avatar is a "presenter" (no lip-sync, the voice narrates).
 
-## Every Sunday
+## Every Sunday (and Monday) 
 | Step | Command | Time |
 |---|---|---|
-| 1. Plan the week (picks series, ideas, times) | `saga plan` | 1 min |
+| 1. Plan the week | `saga plan` | 1 min |
 | 2. Write + fact-check all scripts | `saga batch` | 5 min (runs alone) |
-| 3. Read the review queue: fix any odd Darija word in `output/<id>/script.json` | `saga review` | 10 min |
+| 3. Read the queue, fix odd wording in `output/<id>/script.json` | `saga review` | 10 min |
 | 4. Approve | `saga approve --all` | 10 s |
-| 5. Produce the videos | `saga batch` (or, with Kling: ask Claude Code "fulfil the Kling jobs for this week") | 10-30 min, runs alone |
-| 6. Look at each `final.mp4` once (skip nothing: you are the last quality gate) | | 10 min |
-| 7. Schedule posts using the pack in `output/<id>/post.md` (see below) | | 15 min |
-
-**Scheduling without any API approval:** TikTok (web upload -> "Schedule", up to 30 days ahead), Instagram/Facebook (Meta Business Suite -> Schedule), YouTube Studio (Schedule). Upload `final.mp4` + paste caption/hashtags from `post.md`. **Switch the AI-label toggle on each platform** (listed at the top of every post pack).
-
-Direct auto-posting through the platform APIs is possible but impractical for a new account: TikTok's Content Posting API only publishes privately until your app passes an audit, YouTube locks uploads from unverified API projects to private, and Instagram needs a Business account + a public URL. Native schedulers do the same job with zero setup.
+| 5. Teleprompter pages are generated for every approved script | `saga batch` (stops with "waiting for Jaouad's recording") | automatic |
+| **6. Jaouad records the week's scripts** (phone, teleprompter page, one take per video, ~2 min each) | | **~15 min for 5 videos** |
+| 7. Import each recording | `saga voice-import <video> file.m4a` | 1 min |
+| 8. Produce the videos (b-roll, lip-sync, captions, render, subtitles, post pack) | `saga batch`, then the Claude Code fulfil skill for Kling/lip-sync jobs | 20-40 min, runs alone |
+| 9. Look at each `final.mp4` once: you are the last quality gate | | 10 min |
+| 10. Schedule from `post.md` (TikTok/Reels: `final.mp4`; YouTube: `final_clean.mp4` + SRT files) | | 15 min |
 
 ## Every day (10 minutes per post)
 - Reply to the first 10 comments with a question back. Pin one comment.

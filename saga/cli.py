@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, config, ideas, learn, llm, pipeline, plan as planner, script as scr, store, visuals
+from . import __version__, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -109,6 +109,35 @@ def cmd_make(a) -> None:
     pipeline.make(_p(a.project), force=a.force, redo=a.redo)
 
 
+def cmd_record(a) -> None:
+    p = _p(a.project)
+    sheet = voice.teleprompter(p)
+    print(f"Teleprompter page (open it on the phone): {sheet}\nPlain text: {p.path('recording', 'script.txt')}")
+
+
+def cmd_voice_import(a) -> None:
+    p = _p(a.project)
+    tl = voice.import_recording(p, [Path(f) for f in a.audio])
+    print(f"Imported {tl['total']}s of recording ({tl['source']}); scene cuts at "
+          + ", ".join(f"{sc['start']:.1f}s" for sc in tl["scenes"]) + (f"; {tl['match_ratio']:.0%} of the script words matched" if "match_ratio" in tl else ""))
+    print(f"Next: saga make {p.id}")
+
+
+def cmd_subtitles(a) -> None:
+    p = _p(a.project)
+    langs = [x for x in a.langs.split(",") if x]
+    done = captions.export_subtitles(p, langs)
+    print("subtitles written for:", ", ".join(done), f"-> {p.path('subtitles')}")
+    for lang in [x for x in (a.burn or "").split(",") if x]:
+        print("burned:", rnd.variant(p, lang))
+
+
+def cmd_render(a) -> None:
+    p = _p(a.project)
+    captions.build(p)
+    print(rnd.render(p))
+
+
 def cmd_clips(a) -> None:
     p = _p(a.project)
     pend = visuals.fulfil(p)
@@ -155,7 +184,7 @@ def cmd_batch(a) -> None:
             continue
         print(f"  [{e['date']}] making {proj.id}")
         res = pipeline.make(proj)
-        e["status"] = "done" if res == "done" else "waiting-clips"
+        e["status"] = {"done": "done", "waiting-voice": "waiting-voice"}.get(res, "waiting-clips")
         planner.save(plan)
 
 
@@ -223,6 +252,12 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("project", nargs="?"); sp.add_argument("--all", action="store_true"); sp.add_argument("--force", action="store_true")
     sp = add("make", cmd_make, "voice -> clips -> captions -> render -> post pack")
     sp.add_argument("project"); sp.add_argument("--force", action="store_true"); sp.add_argument("--redo", action="store_true")
+    sp = add("record", cmd_record, "teleprompter page for Jaouad's voice-over"); sp.add_argument("project")
+    sp = add("voice-import", cmd_voice_import, "import Jaouad's recording (1 file = whole script, or 1 file per scene)")
+    sp.add_argument("project"); sp.add_argument("audio", nargs="+")
+    sp = add("subtitles", cmd_subtitles, "write SRT/VTT/ASS per language (+ optional burned-in versions)")
+    sp.add_argument("project"); sp.add_argument("--langs", default="fr,en"); sp.add_argument("--burn", help="comma list, e.g. fr,en")
+    sp = add("render", cmd_render, "re-render final.mp4 / final_clean.mp4"); sp.add_argument("project")
     sp = add("clips", cmd_clips, "generate pending clips only"); sp.add_argument("project")
     sp = add("jobs", cmd_jobs, "list pending clip jobs (for the Kling fulfil skill)"); sp.add_argument("project")
     sp = add("cost", cmd_cost, "estimate the generation cost"); sp.add_argument("project")

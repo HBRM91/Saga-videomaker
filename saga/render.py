@@ -51,7 +51,9 @@ def _mix_audio(master: Path, total: float, out: Path) -> None:
     media.run(cmd + ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)])
 
 
-def render(proj: store.Project) -> Path:
+def base(proj: store.Project) -> tuple[Path, Path]:
+    """Caption-free master: base/video.mp4 (1080x1920 cut to the voice timeline) + base/audio.m4a (voice + music, -14 LUFS).
+    Every caption language is a quick final pass on top of this, so a translation never re-renders the footage."""
     media.need_ffmpeg()
     rn = config.settings()["render"]
     W, H, FPS, CRF = rn["width"], rn["height"], rn["fps"], rn["crf"]
@@ -60,11 +62,10 @@ def render(proj: store.Project) -> Path:
     _done, pending = visuals.status(proj, jobs)
     if pending:
         raise SystemExit("Clips still missing: " + ", ".join(j["id"] for j in pending) +
-                         "\n  -> run `saga clips` (autonomous engines) or the Kling fulfil skill for 'external' jobs.")
+                         "\n  -> run `saga clips` (automatic engines) or the fulfil skill for 'external' jobs.")
     work = proj.path("work")
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir()
-
     # which source clip (and offset) feeds each scene
     src: dict[int, tuple[Path, float]] = {}
     for j in jobs:
@@ -73,7 +74,6 @@ def render(proj: store.Project) -> Path:
                 src[sl["scene"]] = (proj.path(j["out"]), sl["off"])
         else:
             src[j["scene"]] = (proj.path(j["out"]), 0.0)
-
     segs = []
     for tsc in tl["scenes"]:
         n, length = tsc["n"], tsc["dur"] + tl["gap"]
@@ -81,29 +81,57 @@ def render(proj: store.Project) -> Path:
         p, off = src[n]
         _segment(p, off, length, out, FPS, W, H, CRF)
         segs.append(out)
-    (work / "list.txt").write_text("".join(f"file '{s.name}'\n" for s in segs))
-    media.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy", str(work / "video.mp4")])
-
+    (work / "list.txt").write_text("".join(f"file '{x.name}'\n" for x in segs))
+    out_dir = proj.path("base")
+    out_dir.mkdir(exist_ok=True)
+    video, audio = out_dir / "video.mp4", out_dir / "audio.m4a"
+    media.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy", str(video)])
     # caption-free frame for the cover (package.py adds the hook title)
-    media.run(["ffmpeg", "-y", "-v", "error", "-ss", "1.0", "-i", str(work / "video.mp4"), "-frames:v", "1", "-q:v", "2", str(proj.path("cover_base.jpg"))])
-    total = media.duration(work / "video.mp4")
-    _mix_audio(proj.path("voice", "master.wav"), total, work / "audio.m4a")
+    media.run(["ffmpeg", "-y", "-v", "error", "-ss", "1.0", "-i", str(video), "-frames:v", "1", "-q:v", "2", str(proj.path("cover_base.jpg"))])
+    _mix_audio(proj.path("voice", "master.wav"), media.duration(video), audio)
+    shutil.rmtree(work, ignore_errors=True)
+    return video, audio
 
+
+def burn(proj: store.Project, ass: Path | None, out: Path) -> Path:
+    """Final pass: burn `ass` captions onto the base video (or just mux when ass is None -> caption-free file)."""
+    rn = config.settings()["render"]
+    video, audio = proj.path("base", "video.mp4"), proj.path("base", "audio.m4a")
+    if not video.exists():
+        base(proj)
+    if ass is None:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(audio), "-c:v", "copy", "-c:a", "copy",
+               "-movflags", "+faststart", "-shortest", str(out)]
+        media.run(cmd, cwd=proj.dir)
+        return out
+    vf = f"ass={ass.relative_to(proj.dir).as_posix()}:fontsdir={_fonts_arg()}"
+    media.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(audio), "-vf", vf, "-c:v", "libx264", "-preset", "medium",
+               "-crf", str(rn["crf"]), "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", str(rn["fps"]), "-c:a", "copy",
+               "-movflags", "+faststart", "-shortest", str(out)], cwd=proj.dir)
+    return out
+
+
+def render(proj: store.Project) -> Path:
+    """final.mp4 = primary-language captions burned in (TikTok / Reels).  final_clean.mp4 = no captions (YouTube + SRT files)."""
+    base(proj)
     ass = proj.path("captions.ass")
     if not ass.exists():
         captions.build(proj)
-    final = proj.path("final.mp4")
-    vf = f"ass={ass.name}:fontsdir={_fonts_arg()}"
-    media.run(["ffmpeg", "-y", "-v", "error", "-i", str(work / "video.mp4"), "-i", str(work / "audio.m4a"),
-               "-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", str(CRF), "-profile:v", "high",
-               "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-shortest", str(final)],
-              cwd=proj.dir)
-    shutil.rmtree(work, ignore_errors=True)
+    final = burn(proj, ass, proj.path("final.mp4"))
+    burn(proj, None, proj.path("final_clean.mp4"))
     problems = verify(final)
     proj.mark("render", seconds=round(media.duration(final), 1), problems=problems)
     if problems:
         print("  ! render check:", "; ".join(problems))
     return final
+
+
+def variant(proj: store.Project, lang: str) -> Path:
+    """final_<lang>.mp4: same footage and voice, captions burned in `lang` (needs `saga subtitles` first)."""
+    ass = proj.path("subtitles", f"{lang}.ass")
+    if not ass.exists():
+        raise SystemExit(f"No subtitles for '{lang}'. Run: saga subtitles {proj.id} --langs {lang}")
+    return burn(proj, ass, proj.path(f"final_{lang}.mp4"))
 
 
 def verify(path: Path) -> list[str]:
