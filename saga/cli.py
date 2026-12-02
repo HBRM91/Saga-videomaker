@@ -117,7 +117,12 @@ def cmd_record(a) -> None:
 
 def cmd_voice_import(a) -> None:
     p = _p(a.project)
-    tl = voice.import_recording(p, [Path(f) for f in a.audio])
+    if a.native:
+        tl = voice.import_native(p, [Path(f) for f in a.native])
+    elif not a.audio:
+        raise SystemExit("give the audio file(s), or --native <talking clips> for a guide cut")
+    else:
+        tl = voice.import_recording(p, [Path(f) for f in a.audio])
     print(f"Imported {tl['total']}s of recording ({tl['source']}); scene cuts at "
           + ", ".join(f"{sc['start']:.1f}s" for sc in tl["scenes"]) + (f"; {tl['match_ratio']:.0%} of the script words matched" if "match_ratio" in tl else ""))
     print(f"Next: saga make {p.id}")
@@ -254,7 +259,8 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("project"); sp.add_argument("--force", action="store_true"); sp.add_argument("--redo", action="store_true")
     sp = add("record", cmd_record, "teleprompter page for Jaouad's voice-over"); sp.add_argument("project")
     sp = add("voice-import", cmd_voice_import, "import Jaouad's recording (1 file = whole script, or 1 file per scene)")
-    sp.add_argument("project"); sp.add_argument("audio", nargs="+")
+    sp.add_argument("project"); sp.add_argument("audio", nargs="*")
+    sp.add_argument("--native", nargs="+", help="guide cut: talking clips generated with their own speech (e.g. Kling), in script order")
     sp = add("subtitles", cmd_subtitles, "write SRT/VTT/ASS per language (+ optional burned-in versions)")
     sp.add_argument("project"); sp.add_argument("--langs", default="fr,en"); sp.add_argument("--burn", help="comma list, e.g. fr,en")
     sp = add("render", cmd_render, "re-render final.mp4 / final_clean.mp4"); sp.add_argument("project")

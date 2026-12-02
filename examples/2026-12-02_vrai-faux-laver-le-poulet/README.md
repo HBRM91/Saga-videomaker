@@ -15,3 +15,8 @@ Production notes
 - The first draft script told viewers rinsing with salt/lemon/vinegar "is fine" and to wash chicken in a basin. The first fact-check
   pass missed it; the strengthened checker flags it (status `risky`) and the lines were rewritten before approval.
 - Presenter mode: Kling cannot lip-sync our voice, so Jaouad is shown reacting (mouth closed) while the voice narrates.
+
+## `pour_jaouad/` (tout en français)
+- `video_guide.mp4`  version guide en français avec une voix IA provisoire de Kling (bandeau rouge, ne pas publier ; la voix se trompe, p. ex. « 60-80 degrés »)
+- `teleprompter.html`  page téléprompteur (darija + repère français) pour enregistrer la voix
+- `script.txt`, `LISEZ_MOI.md`  le script et les consignes

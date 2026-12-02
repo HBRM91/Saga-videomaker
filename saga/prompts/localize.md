@@ -7,4 +7,4 @@ Rules
 - Re-localise cultural references (e.g. Moroccan products) only if the audience would not understand them; keep numbers and facts identical.
 - Translate hook_title (fr, ary) and on_screen keywords too.
 
-Return ONLY the full script JSON with the same schema as the input, language set to the target language code.
+Return ONLY the script object itself (title, series, language, hook_title, scenes, search_keywords). Do NOT wrap it in TARGET_LANGUAGE/SCRIPT keys and do not echo the request. Set "language" to the target language code.

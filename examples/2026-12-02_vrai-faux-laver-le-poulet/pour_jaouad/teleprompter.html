@@ -1,0 +1,19 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Vrai Faux : Laver le poulet</title>
+<style>
+body{margin:0;background:#111;color:#fff;font-family:'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;}
+header{position:sticky;top:0;background:#000d;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;direction:ltr}
+button{font-size:18px;padding:6px 12px;border-radius:8px;border:0} #t{font-size:34px;line-height:1.7}
+section{padding:18px 18px 8px;border-bottom:1px solid #333} .meta{color:#ffd23f;font-size:13px;margin-bottom:6px;direction:ltr;text-align:left}
+.ref{color:#9aa;font-size:15px;line-height:1.4;direction:ltr;text-align:left;margin:0 0 10px}
+p{margin:0 0 10px} .tips{padding:14px;color:#bbb;font-size:15px;direction:ltr;text-align:left;line-height:1.5}
+</style></head><body>
+<header><b>Vrai Faux : Laver le poulet</b><button onclick="z(-4)">A−</button><button onclick="z(4)">A+</button>
+<label>Défilement <input id="sp" type="range" min="0" max="6" value="0"></label></header>
+<div class="tips"><b>Avant d'enregistrer :</b> lis tout le script. Si un fait est faux ou si une phrase sonne mal, <b>dis-le à ta façon : l'expert, c'est toi</b>.<br>
+<b>Enregistrement :</b> endroit calme, téléphone à ~20 cm de la bouche, darija mélangé de français comme d'habitude, ton naturel (comme à un ami).
+Une seule prise pour toute la vidéo, avec 1 seconde de pause entre les scènes. Si une scène rate, enregistre juste celle-là à part.
+Les températures sont en degrés Celsius.</div>
+<div id="t"><section><div class="meta">Scène 1 · environ 4 s · accroche</div><p>واش بصح غسيل الدجاج تحت الروبيني كيحيد البكتيريا؟</p><div class="ref">Repère (français) : Laver le poulet sous l&#x27;eau enlève les bactéries, vrai ou faux ?</div></section><section><div class="meta">Scène 2 · environ 4 s · résultat · ton sérieux</div><p>لا. بالعكس، هادي من أكبر الغلطات فالكوزينة.</p><div class="ref">Repère (français) : Faux. C&#x27;est l&#x27;une des plus grosses erreurs en cuisine.</div></section><section><div class="meta">Scène 3 · environ 6 s · étape</div><p>الما كيطيح على الدجاج وكيطير بالرشاش، وكتوصل البكتيريا للبلاطة، للصحون، حتى للخضرة.</p><div class="ref">Repère (français) : L&#x27;eau éclabousse et projette des bactéries sur ton plan de travail.</div></section><section><div class="meta">Scène 4 · environ 6 s · limite du test</div><p>الغسيل ما كيقتل والو. اللي كيقتل البكتيريا هو الطياب مزيان، حتى لقلب الدجاج.</p><div class="ref">Repère (français) : Le lavage ne tue rien. Seule la cuisson élimine les bactéries.</div></section><section><div class="meta">Scène 5 · environ 6 s · étape</div><p>الحل؟ نشفو غير بـ papier absorbant، وغسل يديك والبلاطة مزيان بالصابون.</p><div class="ref">Repère (français) : Sèche-le plutôt avec de l&#x27;essuie-tout, puis lave tes mains et le plan de travail.</div></section><section><div class="meta">Scène 6 · environ 4 s · étape</div><p>وتأكد بلي تطيب مزيان: 74 درجة فالقلب، ماشي بالتخمين.</p><div class="ref">Repère (français) : Cuis-le à 74 °C à cœur, sans deviner.</div></section><section><div class="meta">Scène 7 · environ 4 s · question finale</div><p>وانتا، كتغسل الدجاج ولا لا؟ كتب ليا فالكومونتير.</p><div class="ref">Repère (français) : Et toi, tu laves ton poulet ? Dis-le-moi en commentaire.</div></section></div>
+<script>let f=34;function z(d){f+=d;document.getElementById('t').style.fontSize=f+'px'}
+setInterval(()=>{const v=+document.getElementById('sp').value;if(v)window.scrollBy(0,v)},60);</script></body></html>

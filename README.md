@@ -54,6 +54,13 @@ saga make <video>                       # clips -> lip-sync -> captions -> rende
 - A recording that misses a whole scene is rejected with the scene number, so you re-record only that line.
 - Audio is cleaned (rumble filter, light denoise, silence trimmed) and mixed to -14 LUFS with optional ducked music.
 
+### Guide cut (a video to show Jaouad before he records)
+`SAGA_PROFILE=guide`: Kling generates talking clips WITH its own French speech, `saga voice-import <video> --native A.mp4 B.mp4 C.mp4` uses their audio as a
+scratch voice, locates the scenes with speech-to-text and cuts the avatar scenes from those clips (lips match). Captions always show the **approved script**, and a
+permanent banner marks the file "VIDÉO GUIDE · voix IA provisoire, ne pas publier". Measured limits: Kling paraphrased/garbled several lines and said "60-80 degrés" for 74 °C,
+and its pitch differed between clips (128 / 129 / 172 Hz), so it is a scratch track only. Cost of the 35 s example: 306 Kling credits (+ reused b-roll).
+Everything addressed to Jaouad (`docs/FOR_JAOUAD.md`, the teleprompter page) is in **French only**.
+
 ### Lip-sync options (tested)
 | Engine | Result |
 |---|---|

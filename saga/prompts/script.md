@@ -25,6 +25,7 @@ STRUCTURE (strict)
 - Total spoken length: {{min_words}}-{{max_words}} words (about 2 words/second).
 - Each scene = 1 sentence or 2 short ones, 2-6 seconds spoken.
 - Every home test MUST state its limit ("c'est un indice, pas une analyse de laboratoire") and give the reliable signal (label, origin, lot, official label, price logic).
+- UNITS: Morocco = metric. Temperatures in °C ONLY (say 74 °C, never Fahrenheit; convert US sources: 165 °F = 74 °C), grams/kilos, ml/litres, prices in dirhams (DH). Never oz, lb, cups.
 - Obey guardrails. No brand names. No medical promise. No invented statistics: if unsure, speak without a number and list the claim in "claims".
 
 B-ROLL PROMPTS (English, for an AI video model, one single shot, <= 45 words): subject + action + camera move + light. Vertical, photorealistic, natural light, authentic Moroccan kitchen/market. NO text, NO logos, NO brand names, NO recognisable faces (hands only are fine), NO unrealistic physics. Make each shot a literal illustration of the sentence spoken in that scene.

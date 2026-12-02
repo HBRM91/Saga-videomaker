@@ -43,5 +43,6 @@ guardrails:
     - "Dire la limite d'un test maison (c'est un indice, pas une analyse de laboratoire) quand on parle d'authenticité."
     - "Préférer les signaux vérifiables : étiquette, lot, date, origine, prix cohérent, labels officiels (ONSSA, IGP/AOP, Label bio) ."
     - "Un seul message principal par vidéo, une action concrète pour le spectateur."
+    - "Unités marocaines/métriques UNIQUEMENT : températures en °C (jamais °F), poids en g/kg, volumes en ml/L, prix en dirhams (DH). Convertir toute source américaine (ex. 165 °F = 74 °C)."
   disclosure:
     ai_avatar: true   # The avatar is AI-generated -> always flag it on the platforms (see docs/COMPLIANCE.md)

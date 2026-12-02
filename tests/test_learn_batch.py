@@ -55,7 +55,7 @@ def test_localize_keeps_structure_and_requires_new_approval(fake_llm):
                 s = copy.deepcopy(SCRIPT)
                 for sc in s["scenes"]:
                     sc["text"] = "Texte en français."
-                return json.dumps(s), []
+                return json.dumps({"TARGET_LANGUAGE": "fr", "SCRIPT": s}), []     # models sometimes echo the request wrapper
             return super().chat(model, system, user, **kw)
 
     llm.set_client(Loc())

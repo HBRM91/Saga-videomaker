@@ -50,6 +50,7 @@ def test_make_waits_for_the_recording_and_writes_a_teleprompter(human):
     assert pipeline.make(proj) == "waiting-voice"
     html = proj.path("recording", "teleprompter.html").read_text(encoding="utf-8")
     assert 'dir="rtl"' in html and "Scène 1" in html and "[serious]" not in html
+    assert "Before recording" not in html and "Tips" not in html and "Avant d'enregistrer" in html   # Jaouad only gets French
     assert proj.path("recording", "script.txt").exists()
 
 
@@ -127,3 +128,39 @@ def test_srt_cues_never_overlap_and_translations_keep_timing():
     assert all(a["end"] <= b["start"] for a, b in zip(cs, cs[1:])) and len(cs) > 1
     srt = captions.to_srt(cs)
     assert srt.startswith("1\n00:00:00,000 --> ")
+
+
+def talking_clip(path, speech_s, total_s, color):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c={color}:s=720x1280:r=24:d={total_s}",
+                    "-f", "lavfi", "-i", f"sine=frequency=220:duration={speech_s}", "-af", f"apad=whole_dur={total_s}",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-shortest", str(path)], check=True)
+
+
+def test_guide_cut_uses_engine_speech_and_cuts_avatar_scenes_from_the_clips(human, monkeypatch, tmp_path):
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    scr.approve(proj)
+    c1, c2 = tmp_path / "a.mp4", tmp_path / "b.mp4"
+    talking_clip(c1, 5.0, 8.0, "red")      # scenes 1-4 spoken in the first 5 s, then 3 s of silence (must be trimmed)
+    talking_clip(c2, 4.0, 7.0, "green")    # scenes 5-7
+
+    def run(audio, language, ledger=None, fmt="mp3"):
+        words = []
+        for lo, hi, idxs in ((0.2, 4.9, range(0, 4)), (5.6, 9.2, range(4, 7))):
+            toks = [w for i in idxs for w in scr.words(SCRIPT["scenes"][i]["text"])]
+            step = (hi - lo) / len(toks)
+            words += [{"text": w, "start": round(lo + k * step, 3), "end": round(lo + k * step + step * 0.8, 3)} for k, w in enumerate(toks)]
+        return words
+    monkeypatch.setattr(stt, "transcribe", run)
+    tl = voice.import_native(proj, [c1, c2], log=lambda *_: None)
+    assert tl["source"] == "native" and 8.5 < tl["total"] < 10.0          # silence between/after the clips was trimmed
+    for n in (1, 5, 7):                                                    # the avatar scenes
+        f = proj.path("clips", f"s{n:02d}.mp4")
+        assert f.exists() and media.duration(f) > 0.8
+    assert not proj.path("clips", "s02.mp4").exists()                      # b-roll scenes are not cut from the talking clips
+    cfg = config.settings()
+    cfg["visuals"]["avatar"].update(provider="external", mode="native")
+    try:
+        assert pipeline.make(proj) == "done"                               # b-roll comes from the (mock) engine
+    finally:
+        cfg["visuals"]["avatar"].update(provider="mock", mode="lipsync")
+    assert proj.path("final.mp4").exists()

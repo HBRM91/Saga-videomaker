@@ -58,3 +58,14 @@ def test_lint_flags_structure_and_health_claims():
 def test_next_monday():
     assert plan.next_monday(dt.date(2026, 12, 2)) == dt.date(2026, 12, 7)
     assert plan.next_monday(dt.date(2026, 12, 7)) == dt.date(2026, 12, 14)
+
+
+def test_lint_rejects_fahrenheit_and_us_units_but_accepts_celsius():
+    from fakes import SCRIPT
+    import copy
+    s = copy.deepcopy(SCRIPT)
+    s["scenes"][2]["text"] = "Cuis jusqu'à 165 °F au cœur."
+    err, _ = scr.lint(s)
+    assert any("non-metric" in e for e in err)
+    s["scenes"][2]["text"] = "Cuis jusqu'à 74 °C au cœur."
+    assert not any("non-metric" in e for e in scr.lint(s)[0])

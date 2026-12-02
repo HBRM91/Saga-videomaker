@@ -14,6 +14,7 @@ TAG_RE = re.compile(r"\[(?:excited|curious|serious|softly|whispers|laughs|sighs)
 HEALTH_RE = re.compile(
     r"(détox|detox|guéri|soigne|traite la|anti-?cancer|cancer|diabète|cholestérol|immunité|"
     r"يعالج|كيعالج|كيشفي|يشفي|كيداوي|سرطان|السكري|الكولسترول|ديتوكس|كيقوي المناعة)", re.I)
+UNITS_RE = re.compile(r"(°\s?F\b|fahrenheit|فهرنهايت|فارنهايت|\b\d+\s?(?:oz|lbs?|pounds?|ounces?|cups?)\b)", re.I)
 LIMIT_RE = re.compile(r"(indice|limite|pas une analyse|laboratoire|ماشي تحليل|مؤشر|إشارة|مختبر|ماشي ضمانة|ماشي دليل|ماشي 100)", re.I)
 
 
@@ -68,6 +69,8 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
     if not (lo - 6) <= dur <= (hi + 8):
         err.append(f"estimated {dur}s, target {lo}-{hi}s")
     spoken = " ".join(s.get("text", "") for s in sc)
+    if UNITS_RE.search(spoken):
+        err.append("non-metric unit (Fahrenheit/oz/lb/cups): use °C, g/kg, ml/L and dirhams for Morocco")
     if HEALTH_RE.search(spoken):
         warn.append("HEALTH-CLAIM wording detected: rewrite or get expert approval")
         script["needs_expert_review"] = True
@@ -212,6 +215,10 @@ def localize(proj: store.Project, language: str) -> store.Project:
     user = json.dumps({"TARGET_LANGUAGE": language, "SCRIPT": {k: src[k] for k in ("title", "series", "language", "hook_title", "scenes", "search_keywords") if k in src}},
                       ensure_ascii=False, indent=1)
     new, _ = llm.ask_json("script", system, user, max_tokens=7000)
+    while "scenes" not in new and isinstance(new.get("SCRIPT") or new.get("script"), dict):   # model echoed the request wrapper
+        new = new.get("SCRIPT") or new.get("script")
+    if "scenes" not in new:
+        raise SystemExit("localisation reply had no scenes; run again")
     new.update(series=src["series"], language=language, approval="pending", idea_id=src.get("idea_id"),
                idea=src.get("idea"), claims=src.get("claims", []), factcheck=src.get("factcheck"),
                localized_from=proj.id, needs_expert_review=src.get("needs_expert_review", False))

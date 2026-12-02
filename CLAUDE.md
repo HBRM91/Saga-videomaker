@@ -18,6 +18,9 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 - Do not spend generation credits without telling the user the estimate (`saga cost <project>`).
 - No secrets in the repo; keys live in `.env` (gitignored).
 
+- Anything addressed to Jaouad (notes, teleprompter, banners) is FRENCH ONLY. Units are Moroccan/metric: °C, g/kg, ml/L, dirhams (the linter rejects °F/oz/lb).
+- Guide cuts (Kling speech) carry a permanent banner; captions show the approved script, never the engine's speech (it misspeaks numbers).
+
 ## Commands
 `saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status`
 Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.

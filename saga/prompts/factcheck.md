@@ -7,6 +7,7 @@ PROCEDURE
 4. Check the failure modes below.
 
 FAILURE MODES
+- Units: the audience is Moroccan. Any temperature must be in Celsius, weights/volumes metric, prices in dirhams. A Fahrenheit/ounce/pound/dollar value in a spoken line is a fix (give the converted replacement, e.g. 165 °F -> 74 °C). Check that conversions are correct.
 - A home "authenticity test" presented as proof (many are unreliable: the limit must be stated).
 - Health, medical or detox promises (forbidden).
 - Invented or unsourced numbers, thresholds, percentages, dates, origins.

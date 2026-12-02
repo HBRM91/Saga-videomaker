@@ -63,7 +63,7 @@ def build_words(proj: store.Project, ledger: api.Ledger | None = None) -> list[l
     ledger = ledger or api.Ledger()
     s, tl = proj.script, store.read_json(proj.path("voice", "timeline.json"))
     wj = proj.path("voice", "words.json")
-    if tl.get("source") == "human-single" and wj.exists():
+    if tl.get("source") in ("human-single", "native") and wj.exists():
         return store.read_json(wj)
     out: list[list[dict]] = []
     for sc, tsc in zip(s["scenes"], tl["scenes"]):
@@ -131,6 +131,7 @@ Style: CapLat,{cap['font_latin']},{int(size*0.95)},{base},{base},&H00000000,&H96
 Style: HookLat,{cap['font_latin']},{int(size*1.25)},{hi},{hi},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
 Style: HookAr,{cap['font_ary']},{int(size*1.25)},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
 Style: StampAr,{cap['font_ary']},{int(size*0.72)},&H00151515,&H00151515,{hi},&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
+Style: Guide,{cap['font_latin']},{int(size*0.42)},&H002020E0,&H002020E0,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,10,0,5,40,40,0,1
 Style: StampLat,{cap['font_latin']},{int(size*0.72)},&H00151515,&H00151515,{hi},&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
 
 [Events]
@@ -171,6 +172,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             style = "StampAr" if is_arabic(kw) else "StampLat"
             ys = int(H * (cap.get("face_safe_top", 0.47) + 0.035 if sc.get("visual") == "avatar" else 0.30))
             ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{ys})\\fad(100,120)}}{kw}")
+
+    banner = rn.get("guide_banner")
+    if banner:   # guide cut: a permanent label so this file is never mistaken for a publishable video
+        ev.append(f"Dialogue: 3,{ass_time(0)},{ass_time(timeline['total'] + 1)},Guide,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * 0.055)})}}{esc(banner)}")
 
     # 3) word-pop captions. Chunks never overlap: the last word of a chunk is clamped to the next chunk's start.
     all_chunks = [ch for sc_words in words for ch in chunk(sc_words)]

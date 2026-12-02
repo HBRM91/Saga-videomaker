@@ -65,7 +65,10 @@ def plan_jobs(proj: store.Project) -> list[dict]:
         if sc["visual"] == "avatar":
             ref = _avatar_reference(av_i)
             av_i += 1
-            if av_cfg.get("mode", "lipsync") == "lipsync":
+            if av_cfg.get("mode") == "native":      # cut from the engine's own talking clips by `voice.import_native`
+                jobs.append({"id": jid, "scene": tsc["n"], "kind": "avatar", "mode": "native", "need": need, "prompt": "",
+                             "out": f"clips/{jid}.mp4", "key": _hash("native", proj.id, jid)})
+            elif av_cfg.get("mode", "lipsync") == "lipsync":
                 audio = proj.path("voice", tsc["file"])
                 jobs.append({"id": jid, "scene": tsc["n"], "kind": "avatar", "mode": "lipsync", "need": need,
                              "prompt": f"{av_cfg['passthrough'].get('motion_prompt', '')}", "reference": str(ref),

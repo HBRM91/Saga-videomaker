@@ -14,7 +14,7 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
 
     tlp = proj.path("voice", "timeline.json")
     if st["voice"]["provider"] == "human":
-        if not tlp.exists() or not str(store.read_json(tlp).get("source", "")).startswith("human"):
+        if not tlp.exists() or not str(store.read_json(tlp).get("source", "")).startswith(("human", "native")):
             sheet = voice.teleprompter(proj)
             log("1/6 voice: waiting for Jaouad's recording")
             log(f"    teleprompter for his phone: {sheet}")
