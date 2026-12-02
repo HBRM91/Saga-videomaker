@@ -150,26 +150,38 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev: list[str] = []
 
-    # 1) hook title in the first seconds (shown in the languages configured in brand.yaml)
+    # 1) hook title in the first seconds (languages configured in brand.yaml).
+    #    On an avatar shot the title starts BELOW THE COLLAR (face_safe_top = 47% of the height; the chin of the reference
+    #    stills is at ~43%), one compact line per language, never over the face.
     hook_s = float(rn.get("hook_seconds", 2.4))
     ht = script.get("hook_title") or {}
     langs = config.brand()["language"].get("on_screen_hook", ["fr", "ary"])
-    ytop = int(H * 0.19)
+    first_is_avatar = script["scenes"][0].get("visual") == "avatar"
+    top = int(H * (cap.get("face_safe_top", 0.47) if first_is_avatar else 0.19))
     pop = r"{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}"
-    for lang, style in (("fr", "HookLat"), ("ary", "HookAr")):
+    for lang, style, per_char in (("fr", "HookLat", 0.56), ("ary", "HookAr", 0.46)):
         txt = esc(ht.get(lang, "")).strip()
-        if lang in langs and txt:
-            ev.append(f"Dialogue: 2,{ass_time(0.05)},{ass_time(hook_s)},{style},,0,0,0,,{{\\an5\\pos({cx},{ytop})}}{pop}{_two_lines(txt.split())}")
-            ytop += int(size * 1.7)
+        if lang not in langs or not txt:
+            continue
+        base_fs = int(size * 1.05)
+        fs = int(min(base_fs, 880 / (max(len(txt), 1) * per_char)))
+        lines = 1
+        if fs < 62:                      # too long for one line: two lines at a readable size
+            txt, lines = _two_lines(txt.split()), 2
+            fs = int(min(base_fs, 880 / (max(len(txt) / 2 + 1, 1) * per_char)))
+        lh = int(fs * 1.3)
+        ev.append(f"Dialogue: 2,{ass_time(0.05)},{ass_time(hook_s)},{style},,0,0,0,,{{\\an5\\pos({cx},{top + lines * lh // 2})\\fs{fs}}}{pop}{txt}")
+        top += lines * lh + 10
 
-    # 2) per-scene keyword stamps
+    # 2) per-scene keyword stamps (below the chin on avatar scenes, upper third on b-roll)
     for sc, tsc in zip(script["scenes"], timeline["scenes"]):
         kw = esc(sc.get("on_screen", "")).strip()
         if kw and tsc["n"] > 1:
             t0 = tsc["start"] + 0.1
             t1 = min(tsc["end"], t0 + 2.4)
             style = "StampAr" if is_arabic(kw) else "StampLat"
-            ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{int(H*0.30)})\\fad(100,120)}}{kw}")
+            ys = int(H * (cap.get("face_safe_top", 0.47) + 0.035 if sc.get("visual") == "avatar" else 0.30))
+            ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{ys})\\fad(100,120)}}{kw}")
 
     # 3) word-pop captions. Chunks never overlap: the last word of a chunk is clamped to the next chunk's start.
     all_chunks = [ch for sc_words in words for ch in chunk(sc_words)]

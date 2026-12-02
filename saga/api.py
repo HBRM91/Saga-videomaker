@@ -196,6 +196,16 @@ class Gemini:
         self.ledger.add("llm", None, model)
         return text, cites
 
+    def music(self, prompt: str, model: str = "lyria-3-clip-preview") -> bytes:
+        """~30 s instrumental clip (mp3 bytes) from Google Lyria: original music, no licence to track."""
+        body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"]}}
+        r = _request(self.s, "POST", f"{GEMINI}/models/{model}:generateContent", headers=self._h, json=body, timeout=300)
+        for part in r.json()["candidates"][0]["content"]["parts"]:
+            if "inlineData" in part:
+                self.ledger.add("music", None, model)
+                return base64.b64decode(part["inlineData"]["data"])
+        raise ApiError(0, "Lyria returned no audio")
+
     def tts(self, model: str, voice: str, text: str) -> bytes:
         """Returns a WAV (24 kHz mono PCM16) as bytes."""
         import io

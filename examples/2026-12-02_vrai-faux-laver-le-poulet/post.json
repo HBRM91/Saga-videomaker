@@ -1,0 +1,49 @@
+{
+  "project": "2026-12-02_vrai-faux-laver-le-poulet",
+  "title": "Vrai Faux : Laver le poulet",
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "schedule": null,
+  "copy": {
+    "tiktok": {
+      "caption": "غسيل الدجاج بالما تحت الروبيني: أكبر غلطة؟ Laver le poulet 🛑\nالرشاش كينشر البكتيريا فالكوزينة. الحل هو التنشيف والطياب مزيان (74°C).\nوانتا، باقي كتغسل الدجاج ولا لا؟ 👇",
+      "hashtags": [
+        "#chefjaouad",
+        "#غسيل_الدجاج",
+        "#hygienecuisine",
+        "#نصائح_المطبخ"
+      ],
+      "pinned_comment": "وانتا، كتغسل الدجاج ولا حابستيها؟ كتب ليا فالكومونتير ولا اقترح موضوع الفيديو الجاي 👇"
+    },
+    "instagram": {
+      "caption": "غسيل الدجاج بالما: خطر ولا فائدة؟ Laver le poulet risque 🛑\nالما كيطير البكتيريا فالكوزينة كاملة. الحل: نشفو بـ papier absorbant وطيب مزيان حتى لقلبو.\nوانتا، كتغسلو ولا لا؟ كتبها ليا فالكومونتير 👇",
+      "hashtags": [
+        "#chefjaouad",
+        "#غسيل_الدجاج",
+        "#laverlepoulet",
+        "#hygienecuisine"
+      ],
+      "alt_text": "Chef Jaouad explique en Darija pourquoi laver le poulet sous le robinet propage les bactéries en cuisine."
+    },
+    "youtube": {
+      "title": "غسيل الدجاج فالمطبخ: أكبر غلطة؟ Laver le poulet",
+      "description": "واش غسيل الدجاج بالما كيحيد البكتيريا؟ Chef Jaouad يوضح خطورة نشر البكتيريا فالكوزينة وأهمية الطهي الجيد حتى لـ 74 درجة.\n\n#Shorts",
+      "tags": [
+        "غسيل الدجاج",
+        "laver le poulet",
+        "Chef Jaouad",
+        "hygiene cuisine"
+      ]
+    },
+    "cover_text": {
+      "fr": "Faut-il laver le poulet ?",
+      "ary": "غسيل الدجاج: خطأ كبير؟"
+    }
+  },
+  "ai_disclosure_required": true,
+  "ai_disclosure_steps": {
+    "tiktok": "Réglages -> 'Contenu généré par IA' = ON",
+    "instagram_reels": "Ajouter l'étiquette 'Infos IA' (AI info) dans les options avancées",
+    "youtube_shorts": "Contenu modifié ou synthétique -> OUI (personne/voix réaliste générée par IA)"
+  }
+}

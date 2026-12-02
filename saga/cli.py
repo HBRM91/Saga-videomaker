@@ -169,6 +169,28 @@ def cmd_learn(a) -> None:
     print(json.dumps(res["analysis"], ensure_ascii=False, indent=2))
 
 
+MUSIC_MOODS = [
+    "warm light acoustic guitar with soft percussion, gentle groove",
+    "calm kitchen-table lo-fi with soft keys and brushed drums, relaxed",
+    "upbeat but discreet pizzicato strings and light claps, curious, investigative",
+    "soft oud and light hand percussion, warm Mediterranean feel, subtle",
+]
+
+
+def cmd_music(a) -> None:
+    from . import api
+    out = config.ROOT / config.settings()["render"]["music_dir"]
+    out.mkdir(parents=True, exist_ok=True)
+    g = api.Gemini()
+    for i in range(a.n):
+        mood = MUSIC_MOODS[i % len(MUSIC_MOODS)]
+        data = g.music(f"Instrumental background music for a 35-second food-expert short video: {mood}; no vocals, "
+                       "unobtrusive under a speaking voice, no sharp transients, clean ending.")
+        f = out / f"bed_{dt.date.today():%Y%m%d}_{i + 1}.mp3"
+        f.write_bytes(data)
+        print("created", f)
+
+
 def cmd_status(a) -> None:
     for p in store.Project.all():
         s, st = p.script, p.state
@@ -209,6 +231,7 @@ def main(argv: list[str] | None = None) -> None:
     sp = add("localize", cmd_localize, "adapt a script to another language")
     sp.add_argument("project"); sp.add_argument("--to", required=True, choices=["fr", "en", "ary", "ar"])
     sp = add("learn", cmd_learn, "ingest analytics CSV and update learnings"); sp.add_argument("csv")
+    sp = add("music", cmd_music, "generate original background music beds (needs GEMINI_API_KEY)"); sp.add_argument("-n", type=int, default=4)
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)

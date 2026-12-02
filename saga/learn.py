@@ -55,22 +55,35 @@ def read_csv(path: Path) -> list[dict]:
         return rows
 
 
+def _tokens(t: str) -> set[str]:
+    return {w for w in "".join(c if c.isalnum() else " " for c in t.lower()).split() if len(w) > 2}
+
+
+def _score(row_title: str, part: str) -> float:
+    """Best of: character similarity and share of the row's words found in the part."""
+    a, b = _tokens(row_title), _tokens(part)
+    overlap = len(a & b) / len(a) if a else 0.0
+    return max(difflib.SequenceMatcher(None, row_title.lower()[:120], part.lower()[:120]).ratio(), overlap)
+
+
 def match(rows: list[dict]) -> list[dict]:
-    projs = store.Project.all()
+    """Join each analytics row to the project it came from (by title / caption / hook text)."""
     cands = []
-    for p in projs:
+    for p in store.Project.all():
         s = p.script
         post = store.read_json(p.path("post.json"), {})
-        tt = (post.get("copy") or {}).get("tiktok", {}).get("caption", "")
-        cands.append((p, " ".join([s.get("title", ""), tt, s["scenes"][0]["text"]]).lower()))
+        copy = post.get("copy") or {}
+        parts = [s.get("title", ""), (copy.get("tiktok") or {}).get("caption", ""), (copy.get("youtube") or {}).get("title", ""),
+                 s["scenes"][0]["text"]]
+        cands.append((p, [x for x in parts if x]))
     for r in rows:
-        t = (r.get("title") or "").lower()
+        t = (r.get("title") or "").strip()
         best, score = None, 0.0
-        for p, blob in cands:
-            sc = difflib.SequenceMatcher(None, t[:120], blob[:240]).ratio()
+        for p, parts in cands:
+            sc = max((_score(t, x) for x in parts), default=0.0) if t else 0.0
             if sc > score:
                 best, score = p, sc
-        if best and score > 0.35:
+        if best and score >= 0.5:
             s = best.script
             r.update(project=best.id, series=s["series"], hook=s["scenes"][0]["text"], language=s["language"],
                      est_len=round(sum(len(x["text"].split()) for x in s["scenes"]) / 2.0))

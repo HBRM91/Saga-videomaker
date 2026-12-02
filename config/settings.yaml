@@ -61,7 +61,8 @@ captions:
   color: "#FFFFFF"
   highlight: "#FFD23F"
   outline: 9
-  y_ratio: 0.60                   # vertical position (0=top, 1=bottom): above the TikTok UI
+  y_ratio: 0.65                   # vertical position (0=top, 1=bottom): above the TikTok UI
+  face_safe_top: 0.47             # on avatar shots, titles/stamps start here (below the collar; chin of the stills is ~43%)
 
 budget:
   max_usd_per_video: 3.0          # `saga make` refuses to start above this estimate (override with --force)

@@ -19,7 +19,7 @@ Read **`docs/STRATEGY.md`** first (why the account is stuck and the plan), then 
 pip install -e .                 # Python 3.10+, ffmpeg with libass/fribidi/harfbuzz
 cp .env.example .env             # add OPENROUTER_API_KEY  (one key runs everything)
 saga doctor                      # checks ffmpeg, fonts, key, credit
-SAGA_MOCK=1 saga ideas -n 3      # try the whole flow for free with fake media (needs no key for media, only the LLM)
+SAGA_MOCK=1 saga make <video>    # rehearse voice/clips/render for free with placeholder media (scripts still need the LLM key)
 
 saga ideas                       # ranked idea bank (seasonal, on-niche)
 saga plan                        # next week: series + idea + time slot
@@ -51,7 +51,7 @@ Use Kling through Claude Code: `SAGA_PROFILE=kling saga make <video>` stops with
 
 ## Commands
 `doctor` · `ideas [-n --series --theme --list]` · `plan` · `script <idea>|--topic` · `review` · `approve [--all]` · `make <video>` ·
-`clips` · `jobs` · `cost` · `batch` · `localize <video> --to fr|en|ary|ar` · `learn <analytics.csv>` · `status`.
+`clips` · `jobs` · `cost` · `music` (original background beds via Google Lyria, optional `GEMINI_API_KEY`) · `batch` · `localize <video> --to fr|en|ary|ar` · `learn <analytics.csv>` · `status`.
 Everything is cached (`data/cache`), so re-runs and translations never pay twice for the same clip, voice line or transcription.
 
 ## Where to change things (no code)

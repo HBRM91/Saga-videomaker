@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapAr,Noto Sans Arabic,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,9,3,5,60,150,0,1
+Style: CapLat,Noto Sans,87,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,9,3,5,60,150,0,1
+Style: HookLat,Noto Sans,115,&H003FD2FF,&H003FD2FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,12,4,5,70,150,0,1
+Style: HookAr,Noto Sans Arabic,115,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,12,4,5,70,150,0,1
+Style: StampAr,Noto Sans Arabic,66,&H00151515,&H00151515,&H003FD2FF,&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
+Style: StampLat,Noto Sans,66,&H00151515,&H00151515,&H003FD2FF,&H00000000,-1,0,0,0,100,100,0,0,3,16,0,5,60,150,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.05,0:00:02.40,HookLat,,0,0,0,,{\an5\pos(495,961)\fs92}{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}LAVER LE POULET ?
+Dialogue: 2,0:00:00.05,0:00:02.40,HookAr,,0,0,0,,{\an5\pos(495,1093)\fs96}{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}غسيل الدجاج؟
+Dialogue: 2,0:00:04.15,0:00:06.55,StampAr,,0,0,0,,{\an5\pos(495,576)\fad(100,120)}أكبر غلطة
+Dialogue: 2,0:00:16.02,0:00:18.42,StampAr,,0,0,0,,{\an5\pos(495,969)\fad(100,120)}الطياب مزيان
+Dialogue: 2,0:00:28.12,0:00:30.52,StampLat,,0,0,0,,{\an5\pos(495,576)\fad(100,120)}74°C
+Dialogue: 1,0:00:00.10,0:00:00.26,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}غسيل {\c&H00FFFFFF}بصح {\c&H003FD2FF}واش
+Dialogue: 1,0:00:00.26,0:00:00.64,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}غسيل {\c&H003FD2FF}بصح {\c&H00FFFFFF}واش
+Dialogue: 1,0:00:00.64,0:00:01.08,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}غسيل {\c&H00FFFFFF}بصح {\c&H00FFFFFF}واش
+Dialogue: 1,0:00:01.08,0:00:01.58,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}تحت {\c&H003FD2FF}الدجاج\N{\c&H00FFFFFF}الروبيني
+Dialogue: 1,0:00:01.58,0:00:01.82,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}تحت {\c&H00FFFFFF}الدجاج\N{\c&H00FFFFFF}الروبيني
+Dialogue: 1,0:00:01.82,0:00:02.54,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}تحت {\c&H00FFFFFF}الدجاج\N{\c&H003FD2FF}الروبيني
+Dialogue: 1,0:00:02.94,0:00:03.24,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}كيحيد\N{\c&H00FFFFFF}البكتيريا؟
+Dialogue: 1,0:00:03.24,0:00:03.98,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}كيحيد\N{\c&H003FD2FF}البكتيريا؟
+Dialogue: 1,0:00:04.21,0:00:04.55,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}لا.
+Dialogue: 1,0:00:04.89,0:00:05.41,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}بالعكس،
+Dialogue: 1,0:00:05.41,0:00:06.23,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}أكبر {\c&H00FFFFFF}من {\c&H003FD2FF}هادي
+Dialogue: 1,0:00:06.23,0:00:06.39,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}أكبر {\c&H003FD2FF}من {\c&H00FFFFFF}هادي
+Dialogue: 1,0:00:06.39,0:00:06.79,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}أكبر {\c&H00FFFFFF}من {\c&H00FFFFFF}هادي
+Dialogue: 1,0:00:06.79,0:00:07.41,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}الغلطات\N{\c&H00FFFFFF}فالكوزينة.
+Dialogue: 1,0:00:07.41,0:00:08.07,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}الغلطات\N{\c&H003FD2FF}فالكوزينة.
+Dialogue: 1,0:00:08.66,0:00:09.06,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}على {\c&H00FFFFFF}كيطيح {\c&H003FD2FF}الما
+Dialogue: 1,0:00:09.06,0:00:09.30,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}على {\c&H003FD2FF}كيطيح {\c&H00FFFFFF}الما
+Dialogue: 1,0:00:09.30,0:00:09.46,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}على {\c&H00FFFFFF}كيطيح {\c&H00FFFFFF}الما
+Dialogue: 1,0:00:09.46,0:00:10.18,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}وكيطير {\c&H003FD2FF}الدجاج\N{\c&H00FFFFFF}بالرشاش،
+Dialogue: 1,0:00:10.18,0:00:10.76,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}وكيطير {\c&H00FFFFFF}الدجاج\N{\c&H00FFFFFF}بالرشاش،
+Dialogue: 1,0:00:10.76,0:00:11.50,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}وكيطير {\c&H00FFFFFF}الدجاج\N{\c&H003FD2FF}بالرشاش،
+Dialogue: 1,0:00:12.08,0:00:12.64,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}وكتوصل\N{\c&H00FFFFFF}البكتيريا
+Dialogue: 1,0:00:12.64,0:00:13.18,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}وكتوصل\N{\c&H003FD2FF}البكتيريا
+Dialogue: 1,0:00:13.18,0:00:13.82,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}للبلاطة،
+Dialogue: 1,0:00:14.02,0:00:14.68,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}للصحون،
+Dialogue: 1,0:00:15.02,0:00:15.26,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}للخضرة. {\c&H003FD2FF}حتى
+Dialogue: 1,0:00:15.26,0:00:15.86,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}للخضرة. {\c&H00FFFFFF}حتى
+Dialogue: 1,0:00:16.02,0:00:16.46,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}الغسيل\N{\c&H00FFFFFF}كيقتل {\c&H00FFFFFF}ما
+Dialogue: 1,0:00:16.46,0:00:16.56,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}الغسيل\N{\c&H00FFFFFF}كيقتل {\c&H003FD2FF}ما
+Dialogue: 1,0:00:16.56,0:00:16.98,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}الغسيل\N{\c&H003FD2FF}كيقتل {\c&H00FFFFFF}ما
+Dialogue: 1,0:00:16.98,0:00:17.40,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}والو.
+Dialogue: 1,0:00:17.58,0:00:17.72,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}كيقتل {\c&H003FD2FF}اللي\N{\c&H00FFFFFF}البكتيريا
+Dialogue: 1,0:00:17.72,0:00:18.06,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}كيقتل {\c&H00FFFFFF}اللي\N{\c&H00FFFFFF}البكتيريا
+Dialogue: 1,0:00:18.06,0:00:19.06,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}كيقتل {\c&H00FFFFFF}اللي\N{\c&H003FD2FF}البكتيريا
+Dialogue: 1,0:00:19.06,0:00:19.22,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}الطياب {\c&H003FD2FF}هو\N{\c&H00FFFFFF}مزيان،
+Dialogue: 1,0:00:19.22,0:00:19.66,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}الطياب {\c&H00FFFFFF}هو\N{\c&H00FFFFFF}مزيان،
+Dialogue: 1,0:00:19.66,0:00:20.18,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}الطياب {\c&H00FFFFFF}هو\N{\c&H003FD2FF}مزيان،
+Dialogue: 1,0:00:20.50,0:00:20.76,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}لقلب {\c&H003FD2FF}حتى\N{\c&H00FFFFFF}الدجاج.
+Dialogue: 1,0:00:20.76,0:00:21.08,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}لقلب {\c&H00FFFFFF}حتى\N{\c&H00FFFFFF}الدجاج.
+Dialogue: 1,0:00:21.08,0:00:21.64,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}لقلب {\c&H00FFFFFF}حتى\N{\c&H003FD2FF}الدجاج.
+Dialogue: 1,0:00:21.83,0:00:22.35,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}الحل؟
+Dialogue: 1,0:00:22.95,0:00:23.39,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}بـ {\c&H00FFFFFF}غير {\c&H003FD2FF}نشفو
+Dialogue: 1,0:00:23.39,0:00:23.55,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}بـ {\c&H003FD2FF}غير {\c&H00FFFFFF}نشفو
+Dialogue: 1,0:00:23.55,0:00:23.75,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}بـ {\c&H00FFFFFF}غير {\c&H00FFFFFF}نشفو
+Dialogue: 1,0:00:23.75,0:00:24.11,CapLat,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}papier\N{\c&H00FFFFFF}absorbant،
+Dialogue: 1,0:00:24.11,0:00:24.77,CapLat,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}papier\N{\c&H003FD2FF}absorbant،
+Dialogue: 1,0:00:25.15,0:00:25.61,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}يديك {\c&H003FD2FF}وغسل\N{\c&H00FFFFFF}والبلاطة
+Dialogue: 1,0:00:25.61,0:00:25.97,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}يديك {\c&H00FFFFFF}وغسل\N{\c&H00FFFFFF}والبلاطة
+Dialogue: 1,0:00:25.97,0:00:26.45,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}يديك {\c&H00FFFFFF}وغسل\N{\c&H003FD2FF}والبلاطة
+Dialogue: 1,0:00:26.45,0:00:27.29,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}مزيان\N{\c&H00FFFFFF}بالصابون.
+Dialogue: 1,0:00:27.29,0:00:27.97,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}مزيان\N{\c&H003FD2FF}بالصابون.
+Dialogue: 1,0:00:28.10,0:00:28.62,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}تطيب {\c&H00FFFFFF}بلي {\c&H003FD2FF}وتأكد
+Dialogue: 1,0:00:28.62,0:00:28.78,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}تطيب {\c&H003FD2FF}بلي {\c&H00FFFFFF}وتأكد
+Dialogue: 1,0:00:28.78,0:00:29.16,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}تطيب {\c&H00FFFFFF}بلي {\c&H00FFFFFF}وتأكد
+Dialogue: 1,0:00:29.16,0:00:29.60,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}مزيان:
+Dialogue: 1,0:00:29.60,0:00:30.90,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}درجة {\c&H003FD2FF}74\N{\c&H00FFFFFF}فالقلب،
+Dialogue: 1,0:00:30.90,0:00:31.30,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}درجة {\c&H00FFFFFF}74\N{\c&H00FFFFFF}فالقلب،
+Dialogue: 1,0:00:31.30,0:00:31.82,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}درجة {\c&H00FFFFFF}74\N{\c&H003FD2FF}فالقلب،
+Dialogue: 1,0:00:32.00,0:00:32.38,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}بالتخمين. {\c&H003FD2FF}ماشي
+Dialogue: 1,0:00:32.38,0:00:33.10,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}بالتخمين. {\c&H00FFFFFF}ماشي
+Dialogue: 1,0:00:33.32,0:00:33.68,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}وانتا،
+Dialogue: 1,0:00:33.84,0:00:34.32,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}كتغسل\N{\c&H00FFFFFF}ولا {\c&H00FFFFFF}الدجاج
+Dialogue: 1,0:00:34.32,0:00:34.92,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}كتغسل\N{\c&H00FFFFFF}ولا {\c&H003FD2FF}الدجاج
+Dialogue: 1,0:00:34.92,0:00:35.18,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}كتغسل\N{\c&H003FD2FF}ولا {\c&H00FFFFFF}الدجاج
+Dialogue: 1,0:00:35.18,0:00:35.50,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H003FD2FF}لا؟
+Dialogue: 1,0:00:35.88,0:00:36.16,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}{\c&H00FFFFFF}ليا {\c&H003FD2FF}كتب\N{\c&H00FFFFFF}فالكومونتير.
+Dialogue: 1,0:00:36.16,0:00:36.34,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H003FD2FF}ليا {\c&H00FFFFFF}كتب\N{\c&H00FFFFFF}فالكومونتير.
+Dialogue: 1,0:00:36.34,0:00:37.42,CapAr,,0,0,0,,{\an5\pos(495,1248)}{\c&H00FFFFFF}ليا {\c&H00FFFFFF}كتب\N{\c&H003FD2FF}فالكومونتير.

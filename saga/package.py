@@ -28,15 +28,16 @@ def make_cover(proj: store.Project) -> Path:
     im.paste(shade.crop((0, 0, 1080, 760)), (0, 0), mask)
     d = ImageDraw.Draw(im)
     ht = proj.script.get("hook_title", {})
-    y = 330
     cfg = config.settings()["captions"]
+    # wrap each title language into lines, then centre the whole block on the chest line (never over the face)
+    blocks: list[tuple[str, ImageFont.FreeTypeFont, str, str, int]] = []
     for lang, path, fill, size in (("fr", FONT_LAT, cfg["highlight"], 120), ("ary", FONT_AR, "#FFFFFF", 128)):
         text = (ht.get(lang) or "").strip()
         if not text:
             continue
         f = _font(path, size)
-        words, lines, cur = text.split(), [], ""
-        for w in words:  # wrap at ~900px
+        lines, cur = [], ""
+        for w in text.split():  # wrap at ~900px
             t = (cur + " " + w).strip()
             if d.textlength(t, font=f) > 900 and cur:
                 lines.append(cur); cur = w
@@ -44,9 +45,13 @@ def make_cover(proj: store.Project) -> Path:
                 cur = t
         lines.append(cur)
         for ln in lines:
-            kw = {"direction": "rtl", "language": "ar"} if lang == "ary" else {}
-            d.text((540, y), ln, font=f, fill=fill, anchor="mm", stroke_width=10, stroke_fill="black", **kw)
-            y += int(size * 1.25)
+            blocks.append((ln, f, fill, lang, int(size * 1.25)))
+    avatar_first = proj.script["scenes"][0].get("visual") == "avatar"
+    y = int(1920 * (cfg.get("face_safe_top", 0.47) if avatar_first else 0.19))   # starts below the collar
+    for ln, f, fill, lang, lh in blocks:
+        kw = {"direction": "rtl", "language": "ar"} if lang == "ary" else {}
+        d.text((540, y + lh // 2), ln, font=f, fill=fill, anchor="mm", stroke_width=10, stroke_fill="black", **kw)
+        y += lh
     out = proj.path("cover.jpg")
     im.save(out, quality=92)
     return out

@@ -1,0 +1,116 @@
+{
+  "title": "Vrai Faux : Laver le poulet",
+  "series": "vrai_faux",
+  "language": "ary",
+  "hook_title": {
+    "fr": "LAVER LE POULET ?",
+    "ary": "غسيل الدجاج؟"
+  },
+  "scenes": [
+    {
+      "role": "hook",
+      "visual": "avatar",
+      "text": "واش بصح غسيل الدجاج تحت الروبيني كيحيد البكتيريا؟",
+      "on_screen": "",
+      "broll_prompt": ""
+    },
+    {
+      "role": "result",
+      "visual": "broll",
+      "text": "[serious] لا. بالعكس، هادي من أكبر الغلطات فالكوزينة.",
+      "on_screen": "أكبر غلطة",
+      "broll_prompt": "Raw whole chicken under a strong running kitchen tap, water splashing in all directions in slow motion, bright natural daylight, close-up, no faces."
+    },
+    {
+      "role": "step",
+      "visual": "broll",
+      "text": "الما كيطيح على الدجاج وكيطير بالرشاش، وكتوصل البكتيريا للبلاطة، للصحون، حتى للخضرة.",
+      "on_screen": "",
+      "broll_prompt": "Macro slow motion of water droplets splashing off raw chicken onto a clean kitchen counter, a sponge and a bowl of green vegetables nearby, natural light."
+    },
+    {
+      "role": "limit",
+      "visual": "avatar",
+      "text": "الغسيل ما كيقتل والو. اللي كيقتل البكتيريا هو الطياب مزيان، حتى لقلب الدجاج.",
+      "on_screen": "الطياب مزيان",
+      "broll_prompt": ""
+    },
+    {
+      "role": "step",
+      "visual": "broll",
+      "text": "الحل؟ نشفو غير بـ papier absorbant، وغسل يديك والبلاطة مزيان بالصابون.",
+      "on_screen": "",
+      "broll_prompt": "Hands patting raw chicken dry with a white paper towel on a wooden cutting board, then washing hands with soap under a tap, natural kitchen light, no faces."
+    },
+    {
+      "role": "step",
+      "visual": "broll",
+      "text": "وتأكد بلي تطيب مزيان: 74 درجة فالقلب، ماشي بالتخمين.",
+      "on_screen": "74°C",
+      "broll_prompt": "Digital kitchen thermometer inserted into the thickest part of a golden roast chicken, steam rising, warm light, close-up."
+    },
+    {
+      "role": "cta",
+      "visual": "avatar",
+      "text": "وانتا، كتغسل الدجاج ولا لا؟ كتب ليا فالكومونتير.",
+      "on_screen": "",
+      "broll_prompt": ""
+    }
+  ],
+  "claims": [],
+  "needs_expert_review": false,
+  "search_keywords": [
+    "laver le poulet risque",
+    "غسيل الدجاج",
+    "hygiene cuisine",
+    "bacterie poulet",
+    "HACCP"
+  ],
+  "idea_id": "i-3fc11f",
+  "idea": {
+    "working_title": "Laver le poulet à l'eau avant la cuisson : une bonne idée ?",
+    "angle": "Expliquer le risque de contamination croisée liée au lavage du poulet sous le robinet et donner la bonne méthode d'hygiène.",
+    "product": "Volaille / Poulet",
+    "claim_risk": "high",
+    "verify": "S'appuyer sur les recommandations officielles de sécurité sanitaire (éviter la projection d'aérosols bactéries / cuisson complète à cœur). Ne pas choquer brusquement la culture du vinaigre/citron (dire que le trempage vinaigre/sel est pour le goût/odeur, mais pas sous un jet d'eau fort).",
+    "hooks": [
+      {
+        "fr": "Tu laves encore ton poulet sous l'eau du robinet ? Voilà ce qui se passe.",
+        "ary": "ما زال تغسل الدجاج تحت الروبيني؟ ها شنو كيطرى فالكوزينة."
+      },
+      {
+        "fr": "Vrai ou Faux : Laver le poulet élimine les bactéries.",
+        "ary": "واش بصح غسيل الدجاج بالماء كيحيد البكتيريا؟"
+      },
+      {
+        "fr": "Ce que les cuisiniers pro font à la place de laver le poulet à grande eau.",
+        "ary": "شنو كيديرو الشيفان فالبلاصة ما يغسلو الدجاج بالماء غريزي."
+      }
+    ]
+  },
+  "lint": {
+    "errors": [],
+    "warnings": []
+  },
+  "approval": "approved",
+  "factcheck": {
+    "verdict": "pass",
+    "claims": [
+      {
+        "claim": "Laver le poulet cru sous l'eau courante projette des bactéries sur le plan de travail via les éclaboussures.",
+        "status": "supported",
+        "note": "Supported by USDA, FDA, and CDC: washing raw poultry under running water spreads Campylobacter and Salmonella via splashing up to 3 feet."
+      },
+      {
+        "claim": "La cuisson complète à cœur est ce qui détruit réellement les bactéries du poulet.",
+        "status": "supported",
+        "note": "Supported by global food safety standards (Codex/WHO/USDA); cooking to an internal temperature of 74°C (165°F) is the only way to kill pathogens."
+      }
+    ],
+    "issues": [],
+    "fixes": [],
+    "required_disclaimer": "تأكدوا من غسل اليدين مزيان وتعقيم البانيو والأسطح بعد ما تساليو من غسيل الدجاج النيئ.",
+    "sources": []
+  },
+  "reviewed_by": "claude (demo review): removed 'salt/lemon is fine' + 'wash in basin' lines that contradicted official guidance"
+}
