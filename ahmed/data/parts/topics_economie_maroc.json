@@ -1,0 +1,1147 @@
+[
+ {
+  "id": "t21",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Croissance du Maroc : moteurs, chiffres récents et perspectives 2027",
+   "ary": "النمو ديال المغرب: شنو كيحركو، آخر الأرقام و آفاق 2027"
+  },
+  "hook": {
+   "fr": "Trois institutions, trois prévisions différentes pour 2027 : pourquoi la croissance marocaine dépend-elle encore autant de la pluie ?",
+   "ary": "تلات د المؤسسات، تلات توقعات مختلفين ل 2027: علاش النمو عندنا باقي مرتبط بزاف بالشتا؟"
+  },
+  "explainer": {
+   "fr": "La croissance mesure l'augmentation de la richesse produite dans le pays en un an (le PIB, corrigé de l'inflation). Au Maroc, elle repose sur deux jambes : l'agriculture, très sensible à la pluie, et les activités non agricoles (services, industrie, BTP, tourisme).\n\nEn 2026, la campagne agricole est exceptionnelle : le HCP estime que la valeur ajoutée agricole a progressé d'environ 20 % au troisième trimestre, ce qui tire l'ensemble. À l'inverse, l'industrie a reculé sous l'effet du choc énergétique lié au conflit au Moyen-Orient, et le commerce extérieur freine la croissance parce que les importations coûtent plus cher.\n\nPour 2027, les prévisions divergent : Bank Al-Maghrib table sur 2,9 %, car elle anticipe un retour à une récolte normale, le FMI sur 4,2 % et le gouvernement sur environ 4,1 % dans ses orientations de juillet. L'écart dit surtout une chose : la météo pèse encore lourd.",
+   "ary": "النمو كيقيس الزيادة ف الثروة اللي كتنتجها البلاد ف عام (الناتج الداخلي الخام، بعد ما نحيدو التضخم). ف المغرب النمو كيتحرك بجوج رجلين: الفلاحة اللي كتتأثر بزاف بالشتا، و الأنشطة غير الفلاحية (الخدمات، الصناعة، البناء، السياحة).\n\nف 2026 الموسم الفلاحي كان مزيان بزاف: المندوبية السامية للتخطيط (HCP) كتقدر بلي القيمة المضافة الفلاحية زادت بحوالي 20 % ف التريمستر التالت، و هادشي جر الاقتصاد كامل. ف المقابل، الصناعة تراجعات بسبب صدمة الطاقة د النزاع ف الشرق الأوسط، و التجارة الخارجية كتنقص من النمو حيت الواردات ولات غالية.\n\nل 2027 التوقعات مختلفة: بنك المغرب كيتوقع 2,9 % حيت كيتسنى رجوع المحصول لمستوى عادي، صندوق النقد الدولي 4,2 %، و الحكومة تقريبا 4,1 % ف توجهات يوليوز. هاد الفرق كيبين بلي الطقس باقي ثقيل ف الميزان."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Selon la note de conjoncture du HCP, la croissance du troisième trimestre 2026 serait de 4,1 % sur un an : agriculture +19,9 %, services +3,9 %, industrie -1,9 %.",
+     "ary": "حسب مذكرة الظرفية د HCP، النمو ف التريمستر التالت د 2026 غادي يكون 4,1 % ف عام: الفلاحة +19,9 %، الخدمات +3,9 %، الصناعة -1,9 %."
+    },
+    "source": "https://fnh.ma/articles/hcp-economie-nationale-t3-2026",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Le HCP projette 4,7 % de croissance au quatrième trimestre 2026 (scénario central), environ 5,3 % si les tensions énergétiques au Moyen-Orient s'apaisent.",
+     "ary": "HCP كيتوقع نمو 4,7 % ف التريمستر الرابع د 2026 (السيناريو الأساسي)، و حوالي 5,3 % إلا هدات التوترات د الطاقة ف الشرق الأوسط."
+    },
+    "source": "https://lematin.ma/economie/le-hcp-prevoit-une-acceleration-a-47-de-la-croissance-au-t4-2026/370362",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Bank Al-Maghrib prévoit 4,4 % de croissance en 2026 (4,9 % en 2025) puis 2,9 % en 2027 ; la valeur ajoutée agricole : +16 % en 2026, -7,6 % en 2027.",
+     "ary": "بنك المغرب كيتوقع نمو 4,4 % ف 2026 (4,9 % ف 2025) و بعدها 2,9 % ف 2027؛ القيمة المضافة الفلاحية: +16 % ف 2026، -7,6 % ف 2027."
+    },
+    "source": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Dans ses Perspectives de l'économie mondiale d'octobre 2026, le FMI table sur 4,5 % en 2026 et 4,2 % en 2027 pour le Maroc.",
+     "ary": "ف تقرير آفاق الاقتصاد العالمي د أكتوبر 2026، صندوق النقد الدولي كيتوقع 4,5 % ف 2026 و 4,2 % ف 2027 للمغرب."
+    },
+    "source": "https://telquel.ma/instant-t/2026/10/13/maroc-le-fmi-table-sur-une-croissance-de-45-en-2026-et-de-42-en-2027_2012817/",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Le rapport préparatoire du PLF 2027 retient 5,3 % de croissance en 2026 et 4,1 % en 2027, puis environ 4,2 % par an en 2028-2029.",
+     "ary": "التقرير التحضيري د مشروع قانون المالية 2027 كيعتمد نمو 5,3 % ف 2026 و 4,1 % ف 2027، و بعدها حوالي 4,2 % ف العام ف 2028-2029."
+    },
+    "source": "https://fr.hespress.com/488091-deficit-dette-croissance-ce-que-revele-le-rapport-preparatoire-du-plf-2027.html",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Le Maroc dépend encore beaucoup de la pluie : l'écart entre 2026 (agriculture en forte hausse) et 2027 (retour à une récolte moyenne selon Bank Al-Maghrib) l'illustre. Le défi est de renforcer les moteurs non agricoles, notamment l'industrie, aujourd'hui pénalisée par le coût de l'énergie importée.",
+   "ary": "المغرب باقي كيتعاون بزاف مع الشتا: الفرق بين 2026 (الفلاحة طلعات بزاف) و 2027 (رجوع لمحصول عادي حسب بنك المغرب) كيبين هادشي. التحدي هو نقويو المحركات غير الفلاحية، خصوصا الصناعة اللي دابا كتعاني من غلاء الطاقة المستوردة."
+  },
+  "global": {
+   "fr": "L'économie mondiale ralentit sous l'effet des tensions au Moyen-Orient et d'une énergie plus chère. Dans ses hypothèses budgétaires, le gouvernement marocain évoque une croissance mondiale de 3,4 % en 2027 contre 3,1 % en 2026. L'Europe reste le principal facteur externe pour le Maroc.",
+   "ary": "الاقتصاد العالمي كيبطأ بسبب التوترات ف الشرق الأوسط و غلاء الطاقة. الحكومة المغربية ف فرضيات الميزانية كتتوقع نمو عالمي ب 3,4 % ف 2027 مقابل 3,1 % ف 2026. أوروبا كتبقى العامل الخارجي الأهم بالنسبة للمغرب."
+  },
+  "watch": {
+   "fr": "Les comptes nationaux du HCP, la note de conjoncture de janvier 2027 sur le quatrième trimestre, le vote de la loi de finances 2027 et la réunion de Bank Al-Maghrib du 15 décembre 2026 (nouvelles prévisions).",
+   "ary": "الحسابات الوطنية د HCP، مذكرة الظرفية د يناير 2027 على التريمستر الرابع، التصويت على قانون المالية 2027، و اجتماع بنك المغرب ف 15 دجنبر 2026 (توقعات جداد)."
+  },
+  "angles": [
+   "Pourquoi l'économie marocaine monte et descend avec la pluie",
+   "2027 : trois prévisions, trois histoires (BAM, FMI, gouvernement)",
+   "Croissance de 4 % : pourquoi elle ne se voit pas toujours dans l'emploi"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Note de conjoncture et perspectives du HCP (octobre 2026)",
+    "publisher": "HCP",
+    "url": "https://www.hcp.ma/file/249247/",
+    "date": "2026-10"
+   },
+   {
+    "title": "Communiqué du Conseil de Bank Al-Maghrib, 22 septembre 2026",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/content/download/851045/9186656/CdP_ConseilBAM_T3_2026_fr.pdf",
+    "date": "2026-09"
+   },
+   {
+    "title": "IMF Staff Completes 2026 Article IV Consultation Mission with Morocco",
+    "publisher": "FMI",
+    "url": "https://www.imf.org/en/news/articles/2026/02/11/pr-26044-morocco-imf-staff-completes-2026-article-iv-consultation-mission",
+    "date": "2026-02"
+   },
+   {
+    "title": "Le HCP prévoit une accélération à 4,7 % au T4 2026",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/le-hcp-prevoit-une-acceleration-a-47-de-la-croissance-au-t4-2026/370362",
+    "date": "2026-10"
+   },
+   {
+    "title": "PLF 2027 : ce que révèle le rapport préparatoire",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/488091-deficit-dette-croissance-ce-que-revele-le-rapport-preparatoire-du-plf-2027.html",
+    "date": "2026-09"
+   },
+   {
+    "title": "PLF 2027 : projections et coût des priorités",
+    "publisher": "Challenge",
+    "url": "https://www.challenge.ma/lekjaa-detaille-les-projections-du-plf-et-le-cout-des-priorites-325911/",
+    "date": "2026-10"
+   }
+  ],
+  "verify": "Les prévisions changent à chaque publication : revérifier le dernier chiffre HCP (T3 estimé à 4,1 %, T2 révisé à 4,0 % contre 4,8 % annoncé en juillet), BAM (réunion du 15 décembre 2026) et FMI. L'hypothèse de croissance 2027 du PLF est rapportée différemment par la presse (3,7 %, 4,1 %, 4,3 %) : la confirmer dans le texte déposé au Parlement. Le chiffre FMI vient d'un article TelQuel (page FMI non lue)."
+ },
+ {
+  "id": "t22",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Inflation et pouvoir d'achat : comment on la mesure et ce qui pèse sur les prix",
+   "ary": "التضخم و القدرة الشرائية: كيفاش كيتقاس و شنو اللي كيغلي الأسعار"
+  },
+  "hook": {
+   "fr": "Une inflation de 1,9 % sur un an : pourquoi le plein d'essence et le panier de légumes ne racontent-ils pas la même histoire ?",
+   "ary": "التضخم 1,9 % ف عام: علاش البنزين و الخضرة ما كيحكيوش نفس الحكاية؟"
+  },
+  "explainer": {
+   "fr": "L'indice des prix à la consommation (IPC) suit chaque mois le prix d'un panier de produits et de services représentatif de ce que consomment les ménages. L'inflation, c'est la variation de cet indice sur un an. Le HCP publie aussi un indicateur d'inflation sous-jacente, qui met de côté les produits aux prix très volatils et les tarifs réglementés.\n\nEn octobre 2026, les prix ont augmenté de 1,9 % sur un an, mais la photo est contrastée : les produits non alimentaires montent de 3,1 % (le transport de 11,6 %, surtout à cause des carburants), alors que l'alimentaire ne bouge que de 0,3 %. L'inflation sous-jacente reste à 1,0 %.\n\nLa moyenne cache donc des vécus différents : un ménage qui dépend de la voiture ou qui achète beaucoup de légumes (+6,8 % en un mois) ne ressent pas la même inflation que l'indice global.",
+   "ary": "مؤشر أسعار الاستهلاك (IPC) كيتبع كل شهر تمن سلة د المنتجات و الخدمات اللي كتمثل اللي كيستهلكو العائلات. التضخم هو تغير هاد المؤشر ف عام. HCP كيصدر حتى مؤشر التضخم الأساسي، اللي كيحيد المنتجات اللي أثمنتها كتبدل بزاف و التعريفات المقننة.\n\nف أكتوبر 2026 الأسعار زادت ب 1,9 % ف عام، ولاكن الصورة مختلطة: المنتجات غير الغذائية طلعات ب 3,1 % (النقل ب 11,6 %، بالخصوص بسبب الكربورون)، و الغذائية غير 0,3 %. التضخم الأساسي بقا ف 1,0 %.\n\nيعني المعدل كيخبي تجارب مختلفة: عائلة كتعتامد على الطوموبيل ولا كتشري بزاف د الخضرة (+6,8 % ف شهر) ما كتحسش بنفس التضخم د المؤشر العام."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "En octobre 2026, l'IPC a augmenté de 0,8 % sur un mois et de 1,9 % sur un an (HCP).",
+     "ary": "ف أكتوبر 2026، IPC زاد ب 0,8 % ف شهر و ب 1,9 % ف عام (HCP)."
+    },
+    "source": "https://www.hcp.ma/L-ndice-des-prix-a-la-consommation-IPC-du-mois-d-octobre-2026_a4369.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Sur un an, les produits non alimentaires progressent de 3,1 % (transport +11,6 %) et l'alimentaire de 0,3 %.",
+     "ary": "ف عام، المنتجات غير الغذائية طلعات ب 3,1 % (النقل +11,6 %) و الغذائية ب 0,3 %."
+    },
+    "source": "https://www.hcp.ma/L-ndice-des-prix-a-la-consommation-IPC-du-mois-d-octobre-2026_a4369.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Sur un mois, les carburants ont augmenté de 5,0 % et les légumes de 6,8 % en octobre 2026.",
+     "ary": "ف شهر، الكربورون زاد ب 5,0 % و الخضرة ب 6,8 % ف أكتوبر 2026."
+    },
+    "source": "https://www.hcp.ma/L-ndice-des-prix-a-la-consommation-IPC-du-mois-d-octobre-2026_a4369.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "L'inflation sous-jacente s'établit à +1,0 % sur un an et +0,2 % sur un mois en octobre 2026.",
+     "ary": "التضخم الأساسي ف +1,0 % ف عام و +0,2 % ف شهر ف أكتوبر 2026."
+    },
+    "source": "https://www.hcp.ma/L-ndice-des-prix-a-la-consommation-IPC-du-mois-d-octobre-2026_a4369.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Bank Al-Maghrib chiffre l'inflation moyenne à 0,3 % sur les huit premiers mois de 2026 et la prévoit à 0,7 % en 2026 puis 1,5 % en 2027.",
+     "ary": "بنك المغرب كيحسب التضخم المتوسط ف 0,3 % ف أول 8 شهور د 2026 و كيتوقعو 0,7 % ف 2026 و بعدها 1,5 % ف 2027."
+    },
+    "source": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "En octobre 2026, ce sont surtout les carburants et les légumes qui ont fait monter l'indice sur un mois, alors que l'alimentaire reste presque stable sur un an. Les ménages qui dépendent de la voiture ou du transport ressentent donc davantage la hausse que la moyenne ne le montre.",
+   "ary": "ف أكتوبر 2026، الكربورون و الخضرة هوما اللي طلعو المؤشر ف شهر، و الغذائية تقريبا مستقرة ف عام. العائلات اللي كتعتامد على الطوموبيل ولا النقل كتحس بالغلاء أكثر من اللي كيبين المعدل."
+  },
+  "global": {
+   "fr": "Le choc énergétique lié au conflit au Moyen-Orient a poussé les prix de l'énergie et de certaines matières vers leurs sommets de 2022, selon la note de conjoncture du HCP. C'est un mouvement mondial, que le Maroc subit surtout par ses importations de carburants.",
+   "ary": "صدمة الطاقة د النزاع ف الشرق الأوسط طلعات أثمنة الطاقة و بعض المواد حتى قاربات القمم د 2022، حسب مذكرة الظرفية د HCP. هادشي حركة عالمية، و المغرب كيتحملها بالخصوص عن طريق استيراد الكربورون."
+  },
+  "watch": {
+   "fr": "L'IPC de novembre 2026 (publication du HCP mi-décembre), les prix des carburants, les prix des légumes et de la viande, et le passage de Bank Al-Maghrib au ciblage d'inflation visé pour janvier 2027.",
+   "ary": "IPC د نونبر 2026 (كيصدرو HCP ف نص دجنبر)، أثمنة الكربورون، أثمنة الخضرة و اللحم، و دخول بنك المغرب لاستهداف التضخم اللي مبرمج ل يناير 2027."
+  },
+  "angles": [
+   "Pourquoi l'inflation officielle ne reflète pas toujours ce que vous ressentez",
+   "Carburants, légumes, loyers : le vrai panier du pouvoir d'achat",
+   "IPC, inflation sous-jacente : lire le chiffre du HCP en 3 minutes"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "L'indice des prix à la consommation (IPC) du mois d'octobre 2026",
+    "publisher": "HCP",
+    "url": "https://www.hcp.ma/L-ndice-des-prix-a-la-consommation-IPC-du-mois-d-octobre-2026_a4369.html",
+    "date": "2026-10"
+   },
+   {
+    "title": "Communiqué du Conseil de Bank Al-Maghrib, 22 septembre 2026",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/content/download/851045/9186656/CdP_ConseilBAM_T3_2026_fr.pdf",
+    "date": "2026-09"
+   },
+   {
+    "title": "Bank Al-Maghrib maintient son taux directeur à 2,25 %",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "date": "2026-09"
+   },
+   {
+    "title": "Le HCP prévoit une accélération à 4,7 % au T4 2026",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/le-hcp-prevoit-une-acceleration-a-47-de-la-croissance-au-t4-2026/370362",
+    "date": "2026-10"
+   },
+   {
+    "title": "Inflation au Maroc : pourquoi la cherté ressentie ne se reflète pas dans le taux officiel",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/inflation-au-maroc-pourquoi-la-cherte-ressentie-par-les-menages-ne-se-reflete-pas-dans-le-taux_4PLYW63UONCC5F4GAEGGB6WLF4/",
+    "date": "2026"
+   }
+  ],
+  "verify": "Revérifier l'IPC de novembre 2026 (publié mi-décembre) et la prévision BAM du 15 décembre. Les médias donnent parfois des chiffres mensuels différents : toujours lire la note du HCP. Le détail du panier (pondérations, année de base) n'a pas été vérifié ici : à ajouter depuis le HCP si besoin."
+ },
+ {
+  "id": "t23",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Taux directeur de Bank Al-Maghrib : à quoi il sert et ce qu'il change pour vous",
+   "ary": "الفائدة الرئيسية د بنك المغرب: لاش كتصلح و شنو كتبدل ليك"
+  },
+  "hook": {
+   "fr": "Le taux directeur est à 2,25 % depuis plus d'un an : qu'est-ce que cela change pour votre crédit et votre épargne ?",
+   "ary": "taux directeur ف 2,25 % من أكثر من عام: شنو كيبدل هادشي ف القرض و الادخار ديالك؟"
+  },
+  "explainer": {
+   "fr": "Le taux directeur est le prix auquel Bank Al-Maghrib prête de l'argent aux banques, à court terme. C'est son principal levier pour garder une inflation faible et stable. Quand elle le baisse, le crédit tend à devenir moins cher pour les ménages et les entreprises, mais l'épargne rapporte un peu moins ; quand elle le monte, c'est l'inverse. L'effet n'est pas immédiat : les banques ajustent leurs propres taux avec du retard.\n\nLe Conseil se réunit chaque trimestre. Le 22 septembre 2026, il a maintenu le taux à 2,25 %, en jugeant que l'incertitude reste très élevée (conflits, énergie, alimentation, climat). La banque prévoit une inflation de 0,7 % en 2026 puis 1,5 % en 2027 : peu de pression pour bouger vite.\n\nProchaine réunion annoncée : le 15 décembre 2026. La banque prépare aussi un nouveau cadre, le ciblage d'inflation, visé pour janvier 2027.",
+   "ary": "taux directeur هو التمن اللي كيسلف بيه بنك المغرب الفلوس للبنوك، ف المدى القصير. هو الوسيلة الرئيسية ديالو باش يخلي التضخم ضعيف و مستقر. ملي كيهبطو، القرض كيميل يولي أرخص للعائلات و الشركات، ولاكن الادخار كيعطي شوية أقل؛ ملي كيطلعو، العكس. التأثير ما كيكونش فوري: البنوك كتعدل التاوكس ديالها من بعد.\n\nالمجلس كيجتمع كل تريمستر. ف 22 شتنبر 2026 بقى على taux directeur ف 2,25 %، و قال بلي عدم اليقين باقي عالي بزاف (النزاعات، الطاقة، الغذاء، المناخ). البنك كيتوقع تضخم 0,7 % ف 2026 و بعدها 1,5 % ف 2027: يعني ما كاينش ضغط باش يتحرك بسرعة.\n\nالاجتماع الجاي معلن ف 15 دجنبر 2026. البنك كيحضر حتى إطار جديد، استهداف التضخم، اللي مبرمج ل يناير 2027."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le 22 septembre 2026, le Conseil de Bank Al-Maghrib a maintenu le taux directeur à 2,25 %, un statu quo qui dure depuis juin 2025.",
+     "ary": "ف 22 شتنبر 2026، مجلس بنك المغرب بقى على taux directeur ف 2,25 %، و هاد الستاتيكو ديال من يونيو 2025."
+    },
+    "source": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "La banque prévoit une inflation de 0,7 % en 2026 et 1,5 % en 2027, et une croissance du crédit bancaire de 8,1 % en 2026 puis 6,1 % en 2027.",
+     "ary": "البنك كيتوقع تضخم 0,7 % ف 2026 و 1,5 % ف 2027، و نمو القروض البنكية 8,1 % ف 2026 و بعدها 6,1 % ف 2027."
+    },
+    "source": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Le 16 décembre 2025, le taux avait déjà été maintenu à 2,25 %, jugé « approprié » par le Conseil.",
+     "ary": "ف 16 دجنبر 2025، taux directeur كان بقا ف 2,25 %، و المجلس شافو «مناسب»."
+    },
+    "source": "https://fr.le360.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225_KGH24H5V5RFWNEZGAHX75KUDAM/",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Du 8 au 14 octobre 2026, le taux interbancaire moyen était de 2,25 % ; le 14 octobre, la banque a injecté 51,8 milliards de dirhams via des avances à 7 jours.",
+     "ary": "من 8 حتى 14 أكتوبر 2026، المعدل المتوسط بين البنوك كان 2,25 %؛ و ف 14 أكتوبر البنك ضخ 51,8 مليار درهم عن طريق تسبيقات ل 7 أيام."
+    },
+    "source": "https://fr.hespress.com/492911-change-le-dirham-sapprecie-face-au-dollar-et-a-leuro-9.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Le prochain Conseil de Bank Al-Maghrib figure à l'agenda de la banque pour le 15 décembre 2026.",
+     "ary": "المجلس الجاي د بنك المغرب مبرمج ف أجندة البنك ل 15 دجنبر 2026."
+    },
+    "source": "https://www.bkam.ma/Agenda?offset=20",
+    "as_of": "2026-12"
+   }
+  ],
+  "morocco": {
+   "fr": "Avec un taux à 2,25 % et une inflation basse, Bank Al-Maghrib peut rester patiente. Le crédit bancaire devrait accélérer en 2026 (+8,1 % prévu), ce qui compte pour les ménages qui empruntent et pour les PME. Pour l'épargnant, un taux bas pèse sur le rendement des placements les plus prudents.",
+   "ary": "مع taux ف 2,25 % و تضخم ضعيف، بنك المغرب تقدر يصبر. القروض البنكية غادي تتسرع ف 2026 (+8,1 % متوقع)، و هادشي مهم للعائلات اللي كتسلف و للمقاولات الصغيرة. بالنسبة للي كيدخر، taux ضعيف كيقلل من مردودية التوظيفات الأكثر حذر."
+  },
+  "global": {
+   "fr": "Les banques centrales du monde arbitrent entre soutenir la croissance et contenir des prix de l'énergie volatils. Bank Al-Maghrib dit elle-même que l'incertitude reste à un niveau très élevé (conflits, énergie, alimentation, climat), ce qui explique sa prudence.",
+   "ary": "البنوك المركزية ف العالم كتوازن بين دعم النمو و التحكم ف أثمنة الطاقة اللي كتبدل بزاف. بنك المغرب نفسو كيقول بلي عدم اليقين باقي ف مستوى عالي بزاف (النزاعات، الطاقة، الغذاء، المناخ)، و هادشي كيفسر الحذر ديالو."
+  },
+  "watch": {
+   "fr": "La réunion du Conseil du 15 décembre 2026, l'enquête trimestrielle sur les anticipations d'inflation des experts, le calendrier du ciblage d'inflation (janvier 2027 visé) et les taux débiteurs publiés par la banque.",
+   "ary": "اجتماع المجلس ف 15 دجنبر 2026، الاستطلاع د الخبراء على توقعات التضخم، جدول استهداف التضخم (يناير 2027 مستهدف)، و أسعار الفائدة د القروض اللي كينشرها البنك."
+  },
+  "angles": [
+   "Taux directeur : le bouton qui change le prix de votre crédit",
+   "Pourquoi Bank Al-Maghrib ne baisse pas (encore) son taux",
+   "Crédit ou épargne : à qui profite un taux à 2,25 % ?"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Communiqué du Conseil de Bank Al-Maghrib, 22 septembre 2026",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/content/download/851045/9186656/CdP_ConseilBAM_T3_2026_fr.pdf",
+    "date": "2026-09"
+   },
+   {
+    "title": "Bank Al-Maghrib maintient son taux directeur à 2,25 %",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "date": "2026-09"
+   },
+   {
+    "title": "Taux directeurs : Bank Al-Maghrib maintient le cap avant 2026",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/taux-directeurs-bank-al-maghrib-maintient-le-cap-avant-2026_HW4ZQH7UDVGNNFV35P5WJP2V6A/",
+    "date": "2025-12"
+   },
+   {
+    "title": "Bulletin hebdomadaire : le dirham s'apprécie face au dollar et à l'euro",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/492911-change-le-dirham-sapprecie-face-au-dollar-et-a-leuro-9.html",
+    "date": "2026-10"
+   },
+   {
+    "title": "Réforme du régime de change : BAM temporise, ciblage d'inflation prévu pour 2027",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/reforme-du-regime-de-change-bank-al-maghrib-temporise-le-ciblage-dinflation-prevu-pour-2027_DYGM57W3ONGYJO2US4T6KN2L6E/",
+    "date": "2025-09"
+   }
+  ],
+  "verify": "Sujet à risque : la décision du Conseil du 15 décembre 2026 peut changer le taux ; revérifier sur bkam.ma avant toute publication. Le texte du communiqué BAM n'a pu être ouvert directement (403) : les chiffres de septembre viennent de la presse (Le Matin). Date de la prochaine réunion lue sur l'agenda BAM via une recherche."
+ },
+ {
+  "id": "t24",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Le dirham : régime de change, réserves et effet sur les prix",
+   "ary": "الدرهم: نظام الصرف، احتياطي العملة و تأثيرو على الأسعار"
+  },
+  "hook": {
+   "fr": "Le dirham n'est pas librement coté : qui fixe son cours, et pourquoi cela compte pour le prix du blé et de l'essence ?",
+   "ary": "الدرهم ماشي حر ف التسعيرة: شكون اللي كيحدد الكور ديالو، و علاش هادشي مهم ف تمن القمح و البنزين؟"
+  },
+  "explainer": {
+   "fr": "Le dirham n'est pas librement coté : sa valeur est ancrée à un panier de deux monnaies, 60 % euro et 40 % dollar. Chaque jour, Bank Al-Maghrib calcule un cours central, et le dirham peut fluctuer de ±5 % autour de ce cours (bande élargie en mars 2020). Cela limite les à-coups tout en laissant un peu de flexibilité.\n\nCe régime protège les prix à l'importation : le Maroc achète en devises son pétrole, son blé et ses équipements, donc un dirham stable évite que les prix ne s'envolent. Les réserves de change, qui servent d'amortisseur, atteignaient 515,4 milliards de dirhams début octobre 2026.\n\nLa réforme vers plus de flexibilité avance par étapes : la banque centrale a parlé d'une année 2026 d'observation et vise le ciblage d'inflation en janvier 2027, avant toute nouvelle libéralisation du change.",
+   "ary": "الدرهم ماشي حر ف التسعيرة: القيمة ديالو مربوطة بسلة د جوج د العملات، 60 % أورو و 40 % دولار. كل نهار بنك المغرب كيحسب كور مركزي، و الدرهم تقدر يتحرك ب ±5 % حوالين هاد الكور (الحزام تسع ف مارس 2020). هادشي كيحد من الصدمات و كيخلي شوية د المرونة.\n\nهاد النظام كيحمي أثمنة الاستيراد: المغرب كيشري بالعملة الصعبة البترول و القمح و المعدات ديالو، فدرهم مستقر كيمنع الأسعار تطير. احتياطي العملة، اللي كيخدم بحال أمورتيسور، وصل 515,4 مليار درهم ف بداية أكتوبر 2026.\n\nالإصلاح نحو مرونة أكثر كيتم بالمراحل: البنك المركزي تكلم على 2026 بحال عام د المراقبة و كيستهدف استهداف التضخم ف يناير 2027، قبل أي تحرير جديد د الصرف."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "La bande de fluctuation du dirham a été portée de ±2,5 % à ±5 % à compter du 9 mars 2020.",
+     "ary": "حزام تقلب الدرهم تعدا من ±2,5 % ل ±5 % من 9 مارس 2020."
+    },
+    "source": "https://www.finances.gov.ma/Fr/Pages/detail-actualite.aspx?fiche=4949",
+    "as_of": "2020-03"
+   },
+   {
+    "fact": {
+     "fr": "Le cours central repose sur un panier de 60 % euro et 40 % dollar, pondération en vigueur depuis avril 2015.",
+     "ary": "الكور المركزي كيعتامد على سلة د 60 % أورو و 40 % دولار، و هاد الترجيح معمول بيه من أبريل 2015."
+    },
+    "source": "https://www.bkam.ma/fr/Trouvez-l-information-concernant/Reforme-du-regime-de-change",
+    "as_of": "2015-04"
+   },
+   {
+    "fact": {
+     "fr": "Les avoirs officiels de réserve atteignaient 515,4 milliards de dirhams au 9 octobre 2026, soit +22,6 % sur un an.",
+     "ary": "الاحتياطيات الرسمية وصلات 515,4 مليار درهم ف 9 أكتوبر 2026، يعني +22,6 % ف عام."
+    },
+    "source": "https://fr.hespress.com/492911-change-le-dirham-sapprecie-face-au-dollar-et-a-leuro-9.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Du 8 au 14 octobre 2026, le dirham s'est apprécié de 1,26 % face au dollar et de 1,39 % face à l'euro, sans opération d.adjudication de devises de la banque.",
+     "ary": "من 8 حتى 14 أكتوبر 2026، الدرهم طلع ب 1,26 % قدام الدولار و ب 1,39 % قدام الأورو، بلا عمليات د المزايدة د العملات د البنك."
+    },
+    "source": "https://fr.hespress.com/492911-change-le-dirham-sapprecie-face-au-dollar-et-a-leuro-9.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Les importations d'énergie ont augmenté de 37 %, à 111,59 milliards de dirhams, sur les neuf premiers mois de 2026.",
+     "ary": "واردات الطاقة زادت ب 37 %، ل 111,59 مليار درهم، ف أول 9 شهور د 2026."
+    },
+    "source": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Un dirham ancré à l'euro et au dollar rend les prix importés plus prévisibles. Mais un euro plus fort renchérit par exemple le blé importé, comme l'a relevé la presse en octobre 2026, et la facture énergétique a bondi de 37 % en neuf mois.",
+   "ary": "درهم مربوط بالأورو و الدولار كيخلي أثمنة المواد المستوردة أكثر توقعا. ولاكن أورو أقوى كيغلي مثلا القمح المستورد، بحال ما لاحظات الصحافة ف أكتوبر 2026، و فاتورة الطاقة طارت ب 37 % ف 9 شهور."
+  },
+  "global": {
+   "fr": "Le FMI recommande depuis des années plus de flexibilité du change. La banque centrale a choisi d'avancer par étapes, en commençant par le ciblage d'inflation, car le tissu économique n'est pas encore tout à fait prêt, selon son gouverneur en septembre 2025.",
+   "ary": "صندوق النقد الدولي كيوصي من سنين بمرونة أكثر ف الصرف. البنك المركزي ختار يمشي بالمراحل، و يبدا باستهداف التضخم، حيت النسيج الاقتصادي ماشي باقي واجد مزيان، حسب الوالي ديالو ف شتنبر 2025."
+  },
+  "watch": {
+   "fr": "Le lancement du ciblage d'inflation (janvier 2027 visé), toute annonce sur la 2e étape de la réforme du change, l'évolution des réserves hebdomadaires de Bank Al-Maghrib et les cours EUR/USD.",
+   "ary": "بداية استهداف التضخم (يناير 2027 مستهدف)، أي إعلان على المرحلة التانية د إصلاح الصرف، تطور الاحتياطيات الأسبوعية د بنك المغرب، و كور EUR/USD."
+  },
+  "angles": [
+   "Le dirham expliqué : panier, bande et cours central",
+   "Réserves de change : à quoi servent-elles vraiment ?",
+   "Euro fort, dollar fort : ce que cela change dans votre facture"
+  ],
+  "risk": "high",
+  "sources": [
+   {
+    "title": "Élargissement de la bande de fluctuation du dirham (9 mars 2020)",
+    "publisher": "Ministère de l'Économie et des Finances",
+    "url": "https://www.finances.gov.ma/Fr/Pages/detail-actualite.aspx?fiche=4949",
+    "date": "2020-03"
+   },
+   {
+    "title": "Historique du régime de change",
+    "publisher": "Bank Al-Maghrib",
+    "url": "https://www.bkam.ma/fr/Trouvez-l-information-concernant/Reforme-du-regime-de-change",
+    "date": "2026"
+   },
+   {
+    "title": "Bulletin hebdomadaire de Bank Al-Maghrib, 8-14 octobre 2026",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/492911-change-le-dirham-sapprecie-face-au-dollar-et-a-leuro-9.html",
+    "date": "2026-10"
+   },
+   {
+    "title": "Réforme du régime de change : BAM temporise, ciblage d'inflation prévu pour 2027",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/reforme-du-regime-de-change-bank-al-maghrib-temporise-le-ciblage-dinflation-prevu-pour-2027_DYGM57W3ONGYJO2US4T6KN2L6E/",
+    "date": "2025-09"
+   },
+   {
+    "title": "Blé : le Maroc double sa prime forfaitaire à l'importation",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/491235-ble-le-maroc-double-sa-prime-forfaitaire-a-limportation-face-a-la-hausse-des-cours-mondiaux.html",
+    "date": "2026-10"
+   }
+  ],
+  "verify": "Les pondérations du panier (60/40) et la bande (±5 %) viennent de pages officielles datées (2015, 2020) lues via recherche : confirmer sur bkam.ma qu'aucune modification n'a eu lieu en 2026. Les 515,4 Mds d'octobre dépassent la projection BAM de fin 2026 (502,8 Mds) : citer la date. Aucune décision 2026 sur l'étape 2 du régime n'a été trouvée."
+ },
+ {
+  "id": "t25",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Dette publique et déficit : loi de finances 2027, trajectoire et financeurs",
+   "ary": "الدين العمومي و العجز: قانون المالية 2027، المسار و شكون كيموّل الدولة"
+  },
+  "hook": {
+   "fr": "L'État vise un déficit de 3 % du PIB : de combien emprunte-t-il, à qui, et à quel coût ?",
+   "ary": "الدولة كتستهدف عجز ب 3 % د الناتج الداخلي: شحال كتسلف، من عند شكون، و بشحال؟"
+  },
+  "explainer": {
+   "fr": "Le déficit budgétaire est l'écart entre les dépenses de l'État et ses recettes sur un an. Pour le financer, l'État emprunte : l'addition de ces emprunts forme la dette. Le Maroc suit surtout la dette du Trésor, exprimée en pourcentage du PIB.\n\nFin 2025, elle représentait 66,6 % du PIB, et le déficit a été ramené à 3,5 %. L'État vise 3 % de déficit chaque année de 2027 à 2029 et une dette de 63 % du PIB en 2029. Le poids des intérêts compte : plus de 45 milliards de dirhams en 2025.\n\nQui prête ? Surtout des investisseurs locaux (banques, assureurs, caisses de retraite) via les bons du Trésor, complétés par des financements extérieurs. Le projet de loi de finances 2027, présenté le 23 octobre 2026, prévoit 400 milliards de dirhams d'investissement public.",
+   "ary": "العجز د الميزانية هو الفرق بين مصاريف الدولة و مداخيلها ف عام. باش تموّلو، الدولة كتسلف: مجموع هاد القروض هو الدين. المغرب كيتبع بالخصوص دين الخزينة، معبر عليه ب نسبة د الناتج الداخلي الخام.\n\nف آخر 2025 كان 66,6 % د الناتج، و العجز تنزل ل 3,5 %. الدولة كتستهدف عجز 3 % كل عام من 2027 حتى 2029 و دين 63 % د الناتج ف 2029. وزن الفوائد مهم: أكثر من 45 مليار درهم ف 2025.\n\nشكون كيسلف؟ بالخصوص مستثمرين محليين (البنوك، شركات التأمين، صناديق التقاعد) عن طريق سندات الخزينة، و كيتكملو بتمويلات خارجية. مشروع قانون المالية 2027، اللي تقدم ف 23 أكتوبر 2026، فيه 400 مليار درهم د الاستثمار العمومي."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "La dette du Trésor représentait 66,6 % du PIB fin 2025 ; l'objectif est de 63 % en 2029.",
+     "ary": "دين الخزينة كان 66,6 % د الناتج ف آخر 2025؛ و الهدف هو 63 % ف 2029."
+    },
+    "source": "https://fr.hespress.com/488091-deficit-dette-croissance-ce-que-revele-le-rapport-preparatoire-du-plf-2027.html",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Le déficit budgétaire a été ramené à 3,5 % du PIB en 2025 ; la cible est de 3 % par an de 2027 à 2029.",
+     "ary": "العجز د الميزانية تنزل ل 3,5 % د الناتج ف 2025؛ و الهدف 3 % ف العام من 2027 حتى 2029."
+    },
+    "source": "https://www.lavieeco.com/argent/finances-publiques-le-deficit-budgetaire-ramene-a-35-du-pib-en-2025/",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "Les charges d'intérêts de la dette du Trésor ont dépassé 45 milliards de dirhams en 2025.",
+     "ary": "فوائد دين الخزينة تجاوزات 45 مليار درهم ف 2025."
+    },
+    "source": "https://fnh.ma/articles/finances-publiques-la-facture-des-interets-atteint-plus-de-45-milliards-de-dh",
+    "as_of": "2025"
+   },
+   {
+    "fact": {
+     "fr": "Présenté le 23 octobre 2026 devant le Parlement, le PLF 2027 prévoit un déficit de 3 % du PIB et 400 milliards de dirhams d'investissement public.",
+     "ary": "مشروع قانون المالية 2027، المقدم ف 23 أكتوبر 2026 قدام البرلمان، فيه عجز 3 % د الناتج و 400 مليار درهم د الاستثمار العمومي."
+    },
+    "source": "https://lematin.ma/economie/plf-2027-fouzi-lekjaa-detaille-les-priorites-du-nouveau-gouvernement/372002",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Hypothèses du rapport préparatoire : Brent à 75 dollars le baril, dollar à 9,465 dirhams, inflation à 1,6 %.",
+     "ary": "فرضيات التقرير التحضيري: برنت ب 75 دولار للبرميل، الدولار ب 9,465 درهم، التضخم 1,6 %."
+    },
+    "source": "https://fr.hespress.com/488091-deficit-dette-croissance-ce-que-revele-le-rapport-preparatoire-du-plf-2027.html",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "La loi de finances 2027 doit financer les chantiers sociaux, la Coupe du monde 2030 (avec des garanties fiscales accordées à la FIFA) et l'investissement, tout en tenant le déficit à 3 %. La presse rapporte des hypothèses de croissance différentes pour 2027 : à vérifier dans le texte final.",
+   "ary": "قانون المالية 2027 خاصو يموّل الأوراش الاجتماعية، كأس العالم 2030 (مع ضمانات جبائية للفيفا) و الاستثمار، و ف نفس الوقت يبقي العجز ف 3 %. الصحافة كتنقل فرضيات نمو مختلفة ل 2027: خاص تتأكد ف النص النهائي."
+  },
+  "global": {
+   "fr": "Le coût de la dette est devenu un enjeu partout depuis la remontée des taux. Au Maroc, les intérêts ont augmenté en 2025 et le choc énergétique de 2026 complique la trajectoire budgétaire.",
+   "ary": "تمن الدين ولا موضوع ف كلشي بلاد من ملي طلعات الفوائد. ف المغرب، الفوائد زادو ف 2025 و صدمة الطاقة د 2026 كتعقد المسار د الميزانية."
+  },
+  "watch": {
+   "fr": "Le vote de la loi de finances 2027, les hypothèses finales (croissance, Brent, change), l'exécution budgétaire mensuelle du ministère de l'Économie et des Finances et le prochain rapport sur la dette publique.",
+   "ary": "التصويت على قانون المالية 2027، الفرضيات النهائية (النمو، برنت، الصرف)، تنفيذ الميزانية الشهري د وزارة الاقتصاد و المالية، و التقرير الجاي على الدين العمومي."
+  },
+  "angles": [
+   "Dette publique : faut-il s'inquiéter à 66,6 % du PIB ?",
+   "Loi de finances 2027 en 5 chiffres",
+   "Qui prête à l'État marocain, et à quel prix ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "PLF 2027 : le rapport préparatoire",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/488091-deficit-dette-croissance-ce-que-revele-le-rapport-preparatoire-du-plf-2027.html",
+    "date": "2026-09"
+   },
+   {
+    "title": "PLF 2027 : Fouzi Lekjaa détaille les priorités",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/plf-2027-fouzi-lekjaa-detaille-les-priorites-du-nouveau-gouvernement/372002",
+    "date": "2026-10"
+   },
+   {
+    "title": "Finances publiques : le déficit budgétaire ramené à 3,5 % du PIB en 2025",
+    "publisher": "La Vie éco",
+    "url": "https://www.lavieeco.com/argent/finances-publiques-le-deficit-budgetaire-ramene-a-35-du-pib-en-2025/",
+    "date": "2025-12"
+   },
+   {
+    "title": "La facture des intérêts atteint plus de 45 milliards de DH",
+    "publisher": "Finances News Hebdo",
+    "url": "https://fnh.ma/articles/finances-publiques-la-facture-des-interets-atteint-plus-de-45-milliards-de-dh",
+    "date": "2026"
+   },
+   {
+    "title": "Situation de la dette et conjoncture (DTFE)",
+    "publisher": "Ministère de l'Économie et des Finances",
+    "url": "https://www.finances.gov.ma/Publication/dtfe/2026/conjonctureDTFE2025.pdf",
+    "date": "2026"
+   }
+  ],
+  "verify": "Le texte du PLF 2027 n'a pas été lu : la presse donne des hypothèses de croissance 2027 contradictoires (3,7 %, 4,1 %, 4,3 %) et des montants de dette différents (1 145 ou 1 163 Mds de DH). Le chiffre 66,6 % du PIB (fin 2025) vient du rapport préparatoire via Hespress : confirmer avec le rapport sur la dette publique du ministère. La répartition intérieur/extérieur du financement n'est pas chiffrée ici."
+ },
+ {
+  "id": "t26",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc"
+  ],
+  "title": {
+   "fr": "Emploi et chômage des jeunes : chiffres du HCP et secteurs qui recrutent",
+   "ary": "الشغل و بطالة الشباب: أرقام HCP و القطاعات اللي كتوظف"
+  },
+  "hook": {
+   "fr": "Près d'un jeune urbain sur trois est au chômage : que disent vraiment les chiffres du HCP ?",
+   "ary": "تقريبا واحد من تلاتة د الشباب ف المدينة بطال: شنو كيقولو بصح أرقام HCP؟"
+  },
+  "explainer": {
+   "fr": "Le HCP mesure le chômage par une enquête trimestrielle sur l'emploi. Est chômeur, au sens strict, celui qui n'a pas de travail, en cherche activement et est disponible. Le HCP suit aussi le sous-emploi et la main-d'œuvre potentielle, qui révèlent des difficultés que le taux strict ne voit pas.\n\nAu troisième trimestre 2026, le chômage strict est monté à 10,5 % (+0,9 point). Chez les 15-24 ans, il atteint 30,5 %. En ajoutant le sous-emploi et ceux qui voudraient travailler sans chercher, le taux composite de sous-utilisation de la main-d'œuvre monte à 19,6 %, et 44,5 % chez les jeunes.\n\nSeule l'industrie a créé des emplois (+69 000) ; l'agriculture (-145 000) et les services (-96 000) en ont perdu. Le HCP précise que cette enquête n'est pas directement comparable avec l'ancienne.",
+   "ary": "HCP كيقيس البطالة بواسطة بحث تريمسترالي على الشغل. البطال، بالمعنى الضيق، هو اللي ما عندوش خدمة، كيقلب عليها بجدية و واجد يخدم. HCP كيتبع حتى ناقص التشغيل و اليد العاملة المحتملة، اللي كيبينو صعوبات ما كيشوفهاش المعدل الضيق.\n\nف التريمستر التالت د 2026 البطالة الضيقة طلعات ل 10,5 % (+0,9 نقطة). عند الشباب د 15-24 عام وصلات 30,5 %. ملي كنزيدو ناقص التشغيل و اللي بغاو يخدمو بلا ما يقلبو، المعدل المركب د ضعف استعمال اليد العاملة كيوصل 19,6 %، و 44,5 % عند الشباب.\n\nالصناعة بوحدها اللي خلقات مناصب شغل (+69 000)؛ الفلاحة (-145 000) و الخدمات (-96 000) نقصو. HCP كيوضح بلي هاد البحث ماشي قابل للمقارنة المباشرة مع القديم."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Au T3 2026, le taux de chômage strict atteint 10,5 % (+0,9 point) : 1,224 million de chômeurs et 10,47 millions d'actifs occupés.",
+     "ary": "ف التريمستر 3 د 2026، معدل البطالة الضيقة وصل 10,5 % (+0,9 نقطة): 1,224 مليون بطال و 10,47 مليون مشتغل."
+    },
+    "source": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Chez les 15-24 ans, le chômage atteint 30,5 % (+3,3 points) ; chez les 25-34 ans, 16,0 %.",
+     "ary": "عند 15-24 عام، البطالة 30,5 % (+3,3 نقطة)؛ و عند 25-34 عام، 16,0 %."
+    },
+    "source": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Le chômage est de 12,5 % en ville et 6,9 % en milieu rural ; 16,7 % chez les femmes et 8,7 % chez les hommes.",
+     "ary": "البطالة 12,5 % ف المدينة و 6,9 % ف البادية؛ 16,7 % عند النساء و 8,7 % عند الرجال."
+    },
+    "source": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les diplômés ne sont pas épargnés : 18,1 % de chômage pour les diplômes moyens comme pour les diplômes supérieurs, contre 4,7 % sans diplôme.",
+     "ary": "الدبلومات ما سالمينش: 18,1 % د البطالة عند الدبلومات المتوسطة و كذلك العليا، مقابل 4,7 % عند اللي بلا دبلوم."
+    },
+    "source": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Par rapport au trimestre précédent : industrie +69 000 emplois, agriculture -145 000, services -96 000, construction -3 000.",
+     "ary": "بالمقارنة مع التريمستر اللي فات: الصناعة +69 000 منصب، الفلاحة -145 000، الخدمات -96 000، البناء -3 000."
+    },
+    "source": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Le chômage touche surtout les jeunes, les femmes et les diplômés urbains. Le PLF 2027 prévoit un programme national pour l'emploi des jeunes d'environ 6 milliards de dirhams en 2027, avec 100 000 jeunes formés par an.",
+   "ary": "البطالة كتمس بالخصوص الشباب، النساء، و حاملي الدبلومات ف المدن. مشروع قانون المالية 2027 فيه برنامج وطني لتشغيل الشباب ب حوالي 6 مليار درهم ف 2027، مع تكوين 100 000 شاب ف العام."
+  },
+  "global": {
+   "fr": "Le chômage des jeunes est un enjeu mondial. Avant toute comparaison internationale, il faut vérifier la définition utilisée (âge, enquête, norme du BIT) : un taux n'a de sens qu'avec sa méthode.",
+   "ary": "بطالة الشباب موضوع عالمي. قبل أي مقارنة دولية، خاص نتأكدو من التعريف المستعمل (السن، البحث، معيار BIT): المعدل ما عندو معنى بلا المنهجية ديالو."
+  },
+  "watch": {
+   "fr": "L'enquête emploi du quatrième trimestre 2026 (début 2027), la mise en œuvre du programme emploi des jeunes du PLF 2027, les créations d'emplois industriels (automobile, aéronautique, batteries) et l'effet de la saison agricole.",
+   "ary": "بحث الشغل د التريمستر الرابع د 2026 (بداية 2027)، تنفيذ برنامج تشغيل الشباب د قانون المالية 2027، خلق مناصب الشغل الصناعية (السيارات، الطيران، البطاريات)، و تأثير الموسم الفلاحي."
+  },
+  "angles": [
+   "Chômage des jeunes : lire les chiffres du HCP sans se tromper",
+   "Quels secteurs recrutent vraiment au Maroc en 2026 ?",
+   "Diplômés au chômage : le paradoxe expliqué"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Le taux de chômage grimpe à 10,5 % au troisième trimestre 2026",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/le-taux-de-chomage-grimpe-a-105-en-hausse-de-09-point-au-troisieme-trimestre-2026_S3UAYT5ZNVDKFCJGT7BB7ZMM64/",
+    "date": "2026-11-03"
+   },
+   {
+    "title": "Le taux de chômage strict passe à 10,5 % au 3e trimestre 2026",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/instant-t/2026/11/03/le-taux-de-chomage-strict-passe-a-105-au-3e-trimestre-2026_2016348/",
+    "date": "2026-11-03"
+   },
+   {
+    "title": "Portail du Haut-Commissariat au Plan (note sur le marché du travail, T3 2026)",
+    "publisher": "HCP",
+    "url": "https://www.hcp.ma/",
+    "date": "2026-11"
+   },
+   {
+    "title": "PLF 2027 : Fouzi Lekjaa détaille les priorités",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/plf-2027-fouzi-lekjaa-detaille-les-priorites-du-nouveau-gouvernement/372002",
+    "date": "2026-10"
+   }
+  ],
+  "verify": "Les chiffres viennent de la synthèse Le360/TelQuel de la note HCP du 3 novembre 2026 : ouvrir la note HCP elle-même pour confirmer la base de comparaison des variations d'emplois (trimestre précédent ou an) et le taux des 15-24 ans (30,5 %). Le HCP signale que l'enquête EMO n'est pas comparable avec l'ancienne ENE."
+ },
+ {
+  "id": "t27",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "OCP et phosphates : engrais, transition verte et marchés mondiaux",
+   "ary": "OCP و الفوسفاط: الأسمدة، التحول الأخضر و الأسواق العالمية"
+  },
+  "hook": {
+   "fr": "Le soufre a presque triplé de prix en 2026 : comment OCP garde-t-il une marge de 28 % et verdit-il son industrie ?",
+   "ary": "الكبريت تقريبا تضاعف تمنو 3 مرات ف 2026: كيفاش OCP حافظ على هامش 28 % و كيخضّر الصناعة ديالو؟"
+  },
+  "explainer": {
+   "fr": "OCP est l'un des premiers exportateurs mondiaux de phosphates et d'engrais. Les engrais phosphatés apportent du phosphore aux cultures ; leur fabrication exige beaucoup de soufre et d'ammoniac, que le groupe doit en grande partie acheter, ainsi que de l'énergie et de l'eau.\n\nEn 2026, ce modèle a été mis à l'épreuve : au premier semestre, le chiffre d'affaires a reculé à 48,4 milliards de dirhams (52,2 en 2025) et l'EBITDA à 13,3 milliards, car le prix du soufre a à peu près triplé alors que les engrais n'ont augmenté que d'environ 20 %. OCP garde pourtant une marge d'EBITDA de 28 %.\n\nSa transition verte avance : une première phase solaire de 202 MWc mise en service fin 2025, l'objectif de couvrir 100 % de ses besoins en électricité par du renouvelable d'ici 2027, et le dessalement d'eau de mer pour l'industrie, avec un pipeline Jorf Lasfar–Khouribga en service depuis juillet 2025.",
+   "ary": "OCP هي وحدة من أكبر المصدرين د الفوسفاط و الأسمدة ف العالم. الأسمدة الفوسفاطية كتعطي الفوسفور للزرعات؛ و تصنيعها كيتطلب بزاف د الكبريت و الأمونياك، اللي المجموعة خاصها تشري جزء كبير منهم، و كذلك الطاقة و الما.\n\nف 2026 هاد النموذج دازت عليه محنة: ف السداسي الأول رقم المعاملات تراجع ل 48,4 مليار درهم (52,2 ف 2025) و EBITDA ل 13,3 مليار، حيت تمن الكبريت تقريبا تضاعف 3 مرات و الأسمدة غير زادت ب حوالي 20 %. ولاكن OCP حافظات على هامش EBITDA ب 28 %.\n\nالتحول الأخضر ديالها كيتقدم: مرحلة أولى شمسية ب 202 MWc بدات الخدمة ف آخر 2025، هدف تغطية 100 % د حاجياتها د الكهرباء بالطاقة المتجددة قبل 2027، و تحلية ماء البحر للصناعة، مع أنبوب Jorf Lasfar–Khouribga خدام من يوليوز 2025."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Au S1 2026, le chiffre d'affaires d'OCP est de 48,37 milliards de dirhams (52,17 au S1 2025) et l'EBITDA de 13,3 milliards (18,6), soit une marge de 28 %.",
+     "ary": "ف S1 2026 رقم معاملات OCP هو 48,37 مليار درهم (52,17 ف S1 2025) و EBITDA 13,3 مليار (18,6)، يعني هامش 28 %."
+    },
+    "source": "https://fr.hespress.com/490430-ocp-resiste-au-choc-du-soufre-et-maintient-sa-marge-operationnelle.html",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Le prix du soufre a à peu près triplé, les engrais n'ont augmenté que d'environ 20 % et le commerce mondial de phosphates a reculé d'environ 22 %.",
+     "ary": "تمن الكبريت تقريبا تضاعف 3 مرات، الأسمدة زادت غير ب حوالي 20 %، و التجارة العالمية د الفوسفاط تراجعات ب حوالي 22 %."
+    },
+    "source": "https://fr.hespress.com/490430-ocp-resiste-au-choc-du-soufre-et-maintient-sa-marge-operationnelle.html",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Les investissements (capex) du S1 2026 atteignent 16,07 milliards de dirhams, et la dette nette représente 3,05 fois l'EBITDA.",
+     "ary": "الاستثمارات (capex) د S1 2026 وصلات 16,07 مليار درهم، و الدين الصافي كيمثل 3,05 مرة EBITDA."
+    },
+    "source": "https://fr.hespress.com/490430-ocp-resiste-au-choc-du-soufre-et-maintient-sa-marge-operationnelle.html",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Les exportations de phosphates et dérivés ont atteint 74,65 milliards de dirhams à fin septembre 2026 (+0,2 %).",
+     "ary": "صادرات الفوسفاط و مشتقاتو وصلات 74,65 مليار درهم ف آخر شتنبر 2026 (+0,2 %)."
+    },
+    "source": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "OCP Green Energy a mis en service la première phase de son programme solaire (202 MWc) début décembre 2025, avec une cible de 100 % d'électricité renouvelable en 2027.",
+     "ary": "OCP Green Energy دارت الخدمة المرحلة الأولى د البرنامج الشمسي (202 MWc) ف بداية دجنبر 2025، بهدف 100 % د الكهرباء المتجددة ف 2027."
+    },
+    "source": "https://telquel.ma/instant-t/2025/12/02/energie-ocp-green-energy-met-en-service-la-premiere-phase-de-son-programme-solaire-de-202-mwc_1963336/",
+    "as_of": "2025-12"
+   }
+  ],
+  "morocco": {
+   "fr": "OCP pèse lourd dans les exportations du pays : les phosphates et dérivés ont rapporté 74,65 milliards de dirhams à fin septembre 2026. Quand les prix des intrants montent plus vite que ceux des engrais, les marges se compriment, ce qui touche les recettes en devises et l'investissement du groupe.",
+   "ary": "OCP ثقيلة ف صادرات البلاد: الفوسفاط و مشتقاتو جابو 74,65 مليار درهم ف آخر شتنبر 2026. ملي أثمنة المواد الأولية كتطلع بسرعة أكثر من أثمنة الأسمدة، الهوامش كتضغط، و هادشي كيأثر على مداخيل العملة الصعبة و استثمار المجموعة."
+  },
+  "global": {
+   "fr": "Selon la presse, la part d'OCP dans le commerce mondial des engrais phosphatés serait passée d'environ 28 % à 30 % alors que ce commerce reculait. La concurrence (PhosAgro, Ma'aden, Mosaic) et la sécurité alimentaire mondiale restent au cœur du marché.",
+   "ary": "حسب الصحافة، حصة OCP ف التجارة العالمية د الأسمدة الفوسفاطية ولات تقريبا من 28 % ل 30 % ف وقت التجارة كانت كتنقص. المنافسة (PhosAgro، Ma'aden، Mosaic) و الأمن الغذائي العالمي كيبقاو ف قلب السوق."
+  },
+  "watch": {
+   "fr": "Les résultats du troisième trimestre 2026, les prix du soufre et de l'ammoniac, la mise en service du stockage par batteries et des nouvelles lignes de TSP, et l'avancement du dessalement et des énergies renouvelables vers l'objectif 2027.",
+   "ary": "نتائج التريمستر التالت د 2026، أثمنة الكبريت و الأمونياك، تشغيل التخزين بالبطاريات و خطوط TSP الجداد، و تقدم التحلية و الطاقات المتجددة نحو هدف 2027."
+  },
+  "angles": [
+   "OCP : pourquoi le soufre fait trembler le roi des engrais",
+   "Phosphate et sécurité alimentaire : le Maroc au cœur du jeu",
+   "Dessaler l'eau pour extraire du phosphate : le pari vert d'OCP"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "OCP résiste au choc du soufre et maintient sa marge opérationnelle",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/490430-ocp-resiste-au-choc-du-soufre-et-maintient-sa-marge-operationnelle.html",
+    "date": "2026-09-29"
+   },
+   {
+    "title": "Communiqué financier OCP, résultats du T2/S1 2026",
+    "publisher": "AMMC (dépôt OCP)",
+    "url": "https://www.ammc.ma/sites/default/files/CP_OCP_T2_26.pdf",
+    "date": "2026-09"
+   },
+   {
+    "title": "OCP Green Energy met en service la première phase de son programme solaire de 202 MWc",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/instant-t/2025/12/02/energie-ocp-green-energy-met-en-service-la-premiere-phase-de-son-programme-solaire-de-202-mwc_1963336/",
+    "date": "2025-12-02"
+   },
+   {
+    "title": "OCP Green Water annonce la mise en service du pipeline Jorf Lasfar-Khouribga",
+    "publisher": "AllAfrica",
+    "url": "https://fr.allafrica.com/stories/202507230374.html",
+    "date": "2025-07"
+   },
+   {
+    "title": "Export : croissance à deux chiffres de l'aéronautique, de l'automobile et de l'agriculture",
+    "publisher": "Challenge",
+    "url": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "date": "2026-11-01"
+   }
+  ],
+  "verify": "Le communiqué AMMC (PDF) n'a pas pu être lu : chiffres du S1 2026 pris dans Hespress. TelQuel titre sur une perte nette de 2,84 Mds de DH au S1 (non confirmée ailleurs) : à vérifier avant de citer un résultat net. L'objectif de dessalement 2026 (560 Mm3) et l'objectif 2040 de neutralité carbone n'ont pas été confirmés. Résultats T3 attendus fin 2026."
+ },
+ {
+  "id": "t28",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Automobile et aéronautique : le Maroc comme plateforme industrielle, des batteries aux avions",
+   "ary": "السيارات و الطيران: المغرب كمنصة صناعية، من البطاريات حتى الطيارات"
+  },
+  "hook": {
+   "fr": "Plus de 132 milliards de dirhams d'exportations automobiles en neuf mois : le Maroc peut-il passer de l'assemblage à la batterie ?",
+   "ary": "أكثر من 132 مليار درهم د صادرات السيارات ف 9 شهور: واش المغرب يقدر يمشي من التركيب للبطارية؟"
+  },
+  "explainer": {
+   "fr": "Le Maroc s'est construit une plateforme d'exportation pour l'automobile et l'aéronautique : usines d'assemblage, câblage, équipementiers, avec un accès préférentiel au marché européen. Les exportations automobiles ont atteint 132,1 milliards de dirhams sur les neuf premiers mois de 2026 (+14,3 %), et l'aéronautique 26,2 milliards (+22,3 %).\n\nLa nouvelle étape est la batterie, au cœur du véhicule électrique. À Kénitra, l'usine de cellules de Gotion, présentée comme la première gigafactory de batteries du continent, a démarré sa mise en service à partir du 20 octobre 2026. À Jorf Lasfar, des matériaux de batteries (précurseurs, futures cathodes) sont déjà produits ou annoncés.\n\nL'idée est de fabriquer localement une plus grande part de la valeur d'un véhicule électrique. Mais une mise en service n'est pas encore une production à pleine capacité : le calendrier a déjà glissé depuis la date annoncée au printemps.",
+   "ary": "المغرب بنى منصة د التصدير للسيارات و الطيران: مصانع التركيب، الكابلاج، الموردين، مع ولوج تفضيلي للسوق الأوروبي. صادرات السيارات وصلات 132,1 مليار درهم ف أول 9 شهور د 2026 (+14,3 %)، و الطيران 26,2 مليار (+22,3 %).\n\nالمرحلة الجديدة هي البطارية، قلب السيارة الكهربائية. ف القنيطرة، مصنع الخلايا د Gotion، اللي كيتقدم بحال أول gigafactory د البطاريات ف القارة، بدا التشغيل التجريبي من 20 أكتوبر 2026. ف الجرف الأصفر، مواد د البطاريات (precursors، و cathodes ف المستقبل) كاينين ولا معلنين.\n\nالفكرة هي نصنعو محليا جزء أكبر من قيمة السيارة الكهربائية. ولاكن التشغيل التجريبي ماشي هو الإنتاج بالطاقة الكاملة: الجدول الزمني تأخر من التاريخ اللي تعلن ف الربيع."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Les exportations automobiles dépassent 132,11 milliards de dirhams à fin septembre 2026 (+14,3 % sur un an).",
+     "ary": "صادرات السيارات تجاوزات 132,11 مليار درهم ف آخر شتنبر 2026 (+14,3 % ف عام)."
+    },
+    "source": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les exportations aéronautiques atteignent 26,21 milliards de dirhams à fin septembre 2026 (+22,3 %).",
+     "ary": "صادرات الطيران وصلات 26,21 مليار درهم ف آخر شتنبر 2026 (+22,3 %)."
+    },
+    "source": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Gotion a annoncé le lancement de sa gigafactory de Kénitra pour le 20 octobre 2026 ; une note de courtage visait d'abord août 2026.",
+     "ary": "Gotion أعلنات انطلاق gigafactory ديالها ف القنيطرة ف 20 أكتوبر 2026؛ و مذكرة د وساطة كانت كتستهدف أول شي غشت 2026."
+    },
+    "source": "https://telquel.ma/instant-t/2026/10/12/batteries-gotion-lancera-sa-gigafactory-de-kenitra-le-20-octobre_2012648/",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Gotion et PowerCo (Volkswagen) ont annoncé le 28 septembre 2026 une coentreprise au Maroc pour des matériaux de cathode.",
+     "ary": "Gotion و PowerCo (Volkswagen) أعلنو ف 28 شتنبر 2026 عن شراكة ف المغرب لمواد الكاتود."
+    },
+    "source": "https://fr.le360.ma/economie/batteries-gotion-et-volkswagen-lancent-une-nouvelle-coentreprise-a-kenitra_JQ62LMDPGBHLRMPZHFWPNPVLZM/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les importations de biens d'équipement finis ont augmenté de 22 %, à 173,38 milliards de dirhams, sur neuf mois en 2026.",
+     "ary": "واردات السلع التجهيزية الجاهزة زادت ب 22 %، ل 173,38 مليار درهم، ف 9 شهور د 2026."
+    },
+    "source": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Ces secteurs soutiennent l'emploi industriel (l'industrie est le seul secteur à avoir créé des emplois au troisième trimestre 2026) et les recettes en devises. Mais les importations d'équipements montent aussi, et la dépendance aux marchés européens reste un point de vigilance.",
+   "ary": "هاد القطاعات كتدعم الشغل الصناعي (الصناعة هي القطاع الوحيد اللي خلق مناصب شغل ف التريمستر التالت د 2026) و مداخيل العملة الصعبة. ولاكن واردات المعدات كتزيد حتى هي، و التبعية للأسواق الأوروبية كتبقى نقطة يقظة."
+  },
+  "global": {
+   "fr": "La concurrence mondiale sur le véhicule électrique pousse les constructeurs à localiser batteries et matériaux près de leurs usines. Le partenariat Gotion–PowerCo (Volkswagen), annoncé en septembre 2026, s'inscrit dans cette logique.",
+   "ary": "المنافسة العالمية ف السيارة الكهربائية كتدفع الصانعين يوطنو البطاريات و المواد حدا المصانع ديالهم. الشراكة بين Gotion و PowerCo (Volkswagen)، المعلنة ف شتنبر 2026، داخلة ف هاد المنطق."
+  },
+  "watch": {
+   "fr": "Le début effectif de la production de Gotion et ses volumes, de nouvelles annonces à Jorf Lasfar, l'évolution de la demande européenne de véhicules et les exportations mensuelles publiées par l'Office des Changes.",
+   "ary": "البداية الفعلية د إنتاج Gotion و الكميات ديالو، إعلانات جداد ف الجرف الأصفر، تطور الطلب الأوروبي على السيارات، و الصادرات الشهرية اللي كينشر مكتب الصرف."
+  },
+  "angles": [
+   "De Tanger à Kénitra : comment le Maroc est devenu une usine à voitures",
+   "Gigafactory de batteries : promesse industrielle ou pari risqué ?",
+   "Aéronautique marocaine : +22 % d'exportations, qui produit quoi ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Export : croissance à deux chiffres de l'aéronautique, de l'automobile et de l'agriculture",
+    "publisher": "Challenge",
+    "url": "https://www.challenge.ma/export-croissance-a-deux-chiffres-de-laeronautique-lautomobile-et-lagriculture-326212/",
+    "date": "2026-11-01"
+   },
+   {
+    "title": "Indicateurs mensuels des échanges extérieurs, juin 2026",
+    "publisher": "Office des Changes",
+    "url": "https://www.oc.gov.ma/sites/default/files/2026-07/Indicateurs_mensuels_JUIN_2026.pdf",
+    "date": "2026-07"
+   },
+   {
+    "title": "Batteries : Gotion lancera sa gigafactory de Kénitra le 20 octobre",
+    "publisher": "TelQuel",
+    "url": "https://telquel.ma/instant-t/2026/10/12/batteries-gotion-lancera-sa-gigafactory-de-kenitra-le-20-octobre_2012648/",
+    "date": "2026-10-12"
+   },
+   {
+    "title": "Batteries : Gotion et Volkswagen lancent une nouvelle coentreprise à Kénitra",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/batteries-gotion-et-volkswagen-lancent-une-nouvelle-coentreprise-a-kenitra_JQ62LMDPGBHLRMPZHFWPNPVLZM/",
+    "date": "2026-09"
+   },
+   {
+    "title": "Batteries : le pari industriel du Maroc aux portes de l'Europe",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/batteries-le-pari-industriel-du-maroc-aux-portes-de-leurope_ZOL5CQPXORGQHF3MKF2UOWDBMI/",
+    "date": "2026"
+   }
+  ],
+  "verify": "Les chiffres d'export à fin septembre 2026 viennent de Challenge (citant l'Office des Changes) : relire le bulletin Office des Changes (fin octobre publié début décembre). Capacité de Gotion à Kénitra : presse contradictoire (10 ou 20 GWh en phase 1), montant d'investissement variable selon le périmètre : non cité. Confirmer que la mise en service du 20 octobre a bien eu lieu. Midelt/COBCO non revérifiés."
+ },
+ {
+  "id": "t29",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Tourisme et MRE : devises, records d'arrivées, effet CAN 2025 et Coupe du monde 2030",
+   "ary": "السياحة و مغاربة العالم: العملة الصعبة، أرقام قياسية، تأثير CAN 2025 و كأس العالم 2030"
+  },
+  "hook": {
+   "fr": "19,8 millions de touristes en 2025, mais une croissance qui ralentit en 2026 : le Maroc peut-il atteindre 26 millions en 2030 ?",
+   "ary": "19,8 مليون سائح ف 2025، ولاكن النمو كيبطأ ف 2026: واش المغرب يقدر يوصل 26 مليون ف 2030؟"
+  },
+  "explainer": {
+   "fr": "Le tourisme et les Marocains résidant à l'étranger (MRE) sont deux grandes sources de devises, avec les exportations. Le tourisme se mesure par les arrivées (ministère du Tourisme) et par les recettes de voyages (Office des Changes).\n\n2025 a été une année record : 19,8 millions d'arrivées (+14 %). En 2026, la dynamique continue mais ralentit : 15,7 millions à fin septembre (+5 %) et des recettes de 115,3 milliards de dirhams (+12,1 %). Les transferts des MRE ont atteint 89,2 milliards de dirhams à fin août 2026 (+9 %), après 122 milliards en 2025.\n\nDeux rendez-vous sportifs servent de vitrine : la CAN 2025, dont les retombées chiffrées sont surtout des estimations d'experts (4,5 à 12 milliards de dirhams, non officielles), et la Coupe du monde 2030, avec un objectif de 26 millions de touristes.",
+   "ary": "السياحة و مغاربة العالم (MRE) هوما جوج مصادر كبار د العملة الصعبة، مع الصادرات. السياحة كتقاس بالوافدين (وزارة السياحة) و بمداخيل الأسفار (مكتب الصرف).\n\n2025 كانت سنة قياسية: 19,8 مليون وافد (+14 %). ف 2026 الدينامية كتكمل ولاكن كتبطأ: 15,7 مليون ف آخر شتنبر (+5 %) و مداخيل 115,3 مليار درهم (+12,1 %). تحويلات MRE وصلات 89,2 مليار درهم ف آخر غشت 2026 (+9 %)، من بعد 122 مليار ف 2025.\n\nجوج مواعيد رياضية كتخدم كواجهة: CAN 2025، اللي الأرقام ديال تأثيرها غالبا تقديرات د خبراء (من 4,5 ل 12 مليار درهم، ماشي رسمية)، و كأس العالم 2030، بهدف 26 مليون سائح."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "Le Maroc a reçu 19,8 millions de touristes en 2025, en hausse d'environ 14 % sur un an.",
+     "ary": "المغرب استقبل 19,8 مليون سائح ف 2025، بزيادة حوالي 14 % ف عام."
+    },
+    "source": "https://fr.le360.ma/economie/une-annee-record-pour-le-tourisme-marocain-pres-de-20-millions-de-visiteurs-en-2025_I2KJAKHVRJBYPBLNJZYKB6CZ3M/",
+    "as_of": "2025-12"
+   },
+   {
+    "fact": {
+     "fr": "À fin septembre 2026, 15,7 millions d'arrivées (+5 % sur un an) ; le seul mois de septembre est en hausse de 8 %.",
+     "ary": "ف آخر شتنبر 2026، 15,7 مليون وافد (+5 % ف عام)؛ و شهر شتنبر بوحدو زاد ب 8 %."
+    },
+    "source": "https://fr.hespress.com/491761-tourisme-le-maroc-poursuit-sa-progression-les-recettes-augmentent-plus-vite-que-les-arrivees.html",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les recettes de voyages atteignent 115,257 milliards de dirhams à fin septembre 2026, en hausse de 12,1 %.",
+     "ary": "مداخيل الأسفار وصلات 115,257 مليار درهم ف آخر شتنبر 2026، بزيادة 12,1 %."
+    },
+    "source": "https://fr.le360.ma/economie/tourisme-les-recettes-toujours-en-hausse-a-115-milliards-de-dirhams-fin-septembre_NSABVJ4APNHQZEMRKAIQXXJIKU/",
+    "as_of": "2026-09"
+   },
+   {
+    "fact": {
+     "fr": "Les transferts des MRE ont atteint 89,215 milliards de dirhams à fin août 2026 (+9 %), après 122,02 milliards en 2025.",
+     "ary": "تحويلات MRE وصلات 89,215 مليار درهم ف آخر غشت 2026 (+9 %)، من بعد 122,02 مليار ف 2025."
+    },
+    "source": "https://fr.hespress.com/490872-transferts-des-mre-une-hausse-de-9-a-fin-aout-a-892-milliards-de-dirhams.html",
+    "as_of": "2026-08"
+   },
+   {
+    "fact": {
+     "fr": "À fin août 2026, le solde des voyages couvrait environ 26 % du déficit commercial des biens, contre environ 30 % un an plus tôt.",
+     "ary": "ف آخر غشت 2026، رصيد الأسفار كان كيغطي حوالي 26 % د عجز التجارة د السلع، مقابل حوالي 30 % قبل عام."
+    },
+    "source": "https://fr.hespress.com/491761-tourisme-le-maroc-poursuit-sa-progression-les-recettes-augmentent-plus-vite-que-les-arrivees.html",
+    "as_of": "2026-08"
+   }
+  ],
+  "morocco": {
+   "fr": "Les recettes touristiques et les transferts MRE comblent une partie du déficit commercial, mais cette couverture baisse, car les importations augmentent plus vite. L'objectif officiel est de 26 millions de touristes en 2030 ; le PLF 2027 prévoit aussi des garanties fiscales liées à la Coupe du monde.",
+   "ary": "مداخيل السياحة و تحويلات MRE كتغطي جزء من عجز التجارة، ولاكن هاد التغطية كتنقص حيت الواردات كتزيد بسرعة أكثر. الهدف الرسمي هو 26 مليون سائح ف 2030؛ و مشروع قانون المالية 2027 فيه حتى ضمانات جبائية مرتبطة بكأس العالم."
+  },
+  "global": {
+   "fr": "Le tourisme mondial est sensible aux tensions géopolitiques et au prix du transport aérien. La France reste le premier marché émetteur du Maroc : 4,28 millions d'arrivées, soit environ 30 % du total, de janvier à août 2026.",
+   "ary": "السياحة العالمية حساسة للتوترات الجيوسياسية و لتمن النقل الجوي. فرنسا كتبقى أول سوق كيصدر السياح للمغرب: 4,28 مليون وافد، يعني حوالي 30 % د المجموع، من يناير حتى غشت 2026."
+  },
+  "watch": {
+   "fr": "Les arrivées et recettes à fin octobre et fin novembre 2026, le bilan annuel 2026 attendu début janvier, les transferts MRE publiés par l'Office des Changes et l'avancement des capacités hôtelières avant 2030.",
+   "ary": "الوافدين و المداخيل ف آخر أكتوبر و نونبر 2026، الحصيلة السنوية 2026 المنتظرة ف بداية يناير، تحويلات MRE اللي كينشر مكتب الصرف، و تقدم الطاقة الفندقية قبل 2030."
+  },
+  "angles": [
+   "Tourisme record : pourquoi la croissance ralentit en 2026",
+   "MRE : 122 milliards de dirhams, l'autre pilier des devises",
+   "CAN 2025 : que valent vraiment les chiffres de retombées ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Une année record pour le tourisme marocain : près de 20 millions de visiteurs en 2025",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/une-annee-record-pour-le-tourisme-marocain-pres-de-20-millions-de-visiteurs-en-2025_I2KJAKHVRJBYPBLNJZYKB6CZ3M/",
+    "date": "2026-01"
+   },
+   {
+    "title": "Tourisme : le Maroc poursuit sa progression, les recettes augmentent plus vite que les arrivées",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/491761-tourisme-le-maroc-poursuit-sa-progression-les-recettes-augmentent-plus-vite-que-les-arrivees.html",
+    "date": "2026-10-10"
+   },
+   {
+    "title": "Tourisme : les recettes à 115 milliards de dirhams fin septembre",
+    "publisher": "Le360",
+    "url": "https://fr.le360.ma/economie/tourisme-les-recettes-toujours-en-hausse-a-115-milliards-de-dirhams-fin-septembre_NSABVJ4APNHQZEMRKAIQXXJIKU/",
+    "date": "2026-10-31"
+   },
+   {
+    "title": "Transferts des MRE : +9 % à fin août, à 89,2 milliards de dirhams",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/490872-transferts-des-mre-une-hausse-de-9-a-fin-aout-a-892-milliards-de-dirhams.html",
+    "date": "2026-10-02"
+   },
+   {
+    "title": "Transferts MRE : 122 MMDH à fin décembre 2025",
+    "publisher": "Médias24",
+    "url": "https://medias24.com/2026/01/31/transferts-mre-122-mmdh-a-fin-decembre-2025-1619983/",
+    "date": "2026-01-31"
+   },
+   {
+    "title": "Office des Changes : résultats des échanges extérieurs (publications mensuelles)",
+    "publisher": "Office des Changes",
+    "url": "https://www.oc.gov.ma/sites/default/files/2026-07/Indicateurs_mensuels_JUIN_2026.pdf",
+    "date": "2026-07"
+   },
+   {
+    "title": "CAN Maroc-2025 : plus d'un million de supporters et des retombées économiques record (tribune d'expert)",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/454324-can-maroc-2025-plus-dun-million-de-supporters-et-des-retombees-economiques-record.html",
+    "date": "2025-12-17"
+   }
+  ],
+  "verify": "Les arrivées à fin octobre 2026 et les recettes/transferts à fin octobre n'ont pas été trouvés : mettre à jour. Recettes 2025 : 124 Mds (fin novembre) ou 138 Mds (année) selon la source : préciser la période. Retombées CAN : seules des estimations d'expert (4,5 à 12 Mds de DH) existent, aucun bilan officiel chiffré n'a été trouvé : ne pas les présenter comme un résultat. La part de la France (30 %) vient d'un résumé de presse (Hespress)."
+ },
+ {
+  "id": "t30",
+  "group": "economie_maroc",
+  "scope": [
+   "maroc",
+   "global"
+  ],
+  "title": {
+   "fr": "Agriculture, sécheresse et prix alimentaires : récolte, barrages et Génération Green",
+   "ary": "الفلاحة، الجفاف و أثمنة المواد الغذائية: الحصاد، السدود و Génération Green"
+  },
+  "hook": {
+   "fr": "Les barrages sont remplis à 66 % contre 31 % il y a un an : la sécheresse est-elle finie ?",
+   "ary": "السدود مملية ب 66 % مقابل 31 % قبل عام: واش الجفاف سالا؟"
+  },
+  "explainer": {
+   "fr": "L'agriculture pèse sur la croissance, l'emploi rural et les prix alimentaires. Après plusieurs années de sécheresse, la campagne 2025-2026 est très bonne : environ 90 millions de quintaux de céréales sont attendus (44 de blé tendre, 21 de blé dur, 25 d'orge), grâce à 571 mm de pluie cumulée au 12 juin 2026 (+94 %). Les barrages suivent : 66,3 % de remplissage le 26 octobre 2026, contre 31,5 % un an plus tôt.\n\nMais tout n'est pas réglé. Les bassins du Sud restent bas (Drâa-Oued Noun 38 %, Souss-Massa 46,8 %), et le Maroc reste importateur de blé : l'État a plus que doublé sa prime à l'importation en octobre 2026 face à la hausse des cours mondiaux, pour protéger le prix du pain.\n\nGénération Green 2020-2030, la stratégie agricole, fait l'objet d'un bilan à mi-parcours lancé en juillet 2026.",
+   "ary": "الفلاحة كتأثر ف النمو، الشغل القروي و أثمنة المواد الغذائية. من بعد سنين د الجفاف، الموسم 2025-2026 مزيان بزاف: منتظر حوالي 90 مليون قنطار د الحبوب (44 د القمح اللين، 21 د القمح الصلب، 25 د الشعير)، بفضل 571 مم د الشتا المتراكمة حتى 12 يونيو 2026 (+94 %). السدود تبعات: 66,3 % د الملء ف 26 أكتوبر 2026، مقابل 31,5 % قبل عام.\n\nولاكن ماشي كلشي تحل. أحواض الجنوب باقية ناقصة (درعة-واد نون 38 %، سوس-ماسة 46,8 %)، و المغرب باقي كيستورد القمح: الدولة ضاعفات أكثر من جوج مرات المنحة د الاستيراد ف أكتوبر 2026 حيت الأسعار العالمية طلعات، باش تحمي تمن الخبز.\n\nGénération Green 2020-2030، الاستراتيجية الفلاحية، دار ليها تقييم ف نص الطريق بدا ف يوليوز 2026."
+  },
+  "key_facts": [
+   {
+    "fact": {
+     "fr": "La récolte céréalière 2025-2026 est attendue à environ 90 millions de quintaux (44 blé tendre, 21 blé dur, 25 orge) ; pluie cumulée de 571 mm au 12 juin 2026 (+94 %).",
+     "ary": "الحصاد د الحبوب 2025-2026 منتظر ف حوالي 90 مليون قنطار (44 قمح لين، 21 قمح صلب، 25 شعير)؛ الشتا المتراكمة 571 مم ف 12 يونيو 2026 (+94 %)."
+    },
+    "source": "https://fr.hespress.com/477811-la-campagne-agricole-2025-2026-marque-le-retour-en-force-de-la-production-cerealiere.html",
+    "as_of": "2026-06"
+   },
+   {
+    "fact": {
+     "fr": "Le taux de remplissage national des barrages est de 66,3 % au 26 octobre 2026 (31,5 % un an plus tôt), soit 11,2 milliards de m3.",
+     "ary": "نسبة الملء الوطنية د السدود هي 66,3 % ف 26 أكتوبر 2026 (31,5 % قبل عام)، يعني 11,2 مليار م3."
+    },
+    "source": "https://lematin.ma/nation/les-reserves-des-barrages-sameliorent-apres-les-dernieres-pluies/372254/amp",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Les disparités persistent : Drâa-Oued Noun à 38 % et Souss-Massa à 46,8 % au 26 octobre 2026.",
+     "ary": "الفوارق باقية: درعة-واد نون 38 % و سوس-ماسة 46,8 % ف 26 أكتوبر 2026."
+    },
+    "source": "https://lematin.ma/nation/les-reserves-des-barrages-sameliorent-apres-les-dernieres-pluies/372254/amp",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "La prime forfaitaire à l'importation de blé tendre est passée de 20,80 à 44,48 dirhams le quintal pour octobre 2026.",
+     "ary": "المنحة الجزافية د استيراد القمح اللين تعدات من 20,80 ل 44,48 درهم للقنطار ف أكتوبر 2026."
+    },
+    "source": "https://fr.hespress.com/491235-ble-le-maroc-double-sa-prime-forfaitaire-a-limportation-face-a-la-hausse-des-cours-mondiaux.html",
+    "as_of": "2026-10"
+   },
+   {
+    "fact": {
+     "fr": "Bank Al-Maghrib prévoit +16 % de valeur ajoutée agricole en 2026, puis -7,6 % en 2027.",
+     "ary": "بنك المغرب كيتوقع +16 % د القيمة المضافة الفلاحية ف 2026، و بعدها -7,6 % ف 2027."
+    },
+    "source": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "as_of": "2026-09"
+   }
+  ],
+  "morocco": {
+   "fr": "Une bonne récolte fait baisser les prix alimentaires moyens (-3,6 % au troisième trimestre selon le HCP), mais les légumes ont encore bondi de 6,8 % en octobre sur un mois. Bank Al-Maghrib prévoit un recul de la valeur ajoutée agricole en 2027 : le cycle de la pluie reste décisif.",
+   "ary": "محصول مزيان كينقص أثمنة الغذاء ف المتوسط (-3,6 % ف التريمستر التالت حسب HCP)، ولاكن الخضرة زادت من جديد ب 6,8 % ف أكتوبر ف شهر. بنك المغرب كيتوقع تراجع القيمة المضافة الفلاحية ف 2027: دورة الشتا كتبقى حاسمة."
+  },
+  "global": {
+   "fr": "Le blé est un marché mondial : les perturbations en mer Noire et la hausse des cours internationaux (autour de 320 dirhams le quintal en octobre 2026, selon Hespress) pèsent sur les pays importateurs comme le Maroc.",
+   "ary": "القمح سوق عالمي: الاضطرابات ف البحر الأسود و طلوع الأسعار الدولية (حوالي 320 درهم للقنطار ف أكتوبر 2026، حسب Hespress) كتضغط على البلدان المستوردة بحال المغرب."
+  },
+  "watch": {
+   "fr": "Les pluies de l'hiver 2026-2027 et les bulletins du ministère de l'Équipement et de l'Eau, la prime à l'importation de blé après le 31 décembre 2026, les conclusions de l'étude de mi-parcours de Génération Green et les prix des légumes et de la viande.",
+   "ary": "شتا الشتا 2026-2027 و نشرات وزارة التجهيز و الماء، منحة استيراد القمح من بعد 31 دجنبر 2026، خلاصات دراسة نص الطريق د Génération Green، و أثمنة الخضرة و اللحم."
+  },
+  "angles": [
+   "Barrages à 66 % : peut-on dire que la sécheresse est finie ?",
+   "Pourquoi le Maroc importe encore du blé après une grosse récolte",
+   "Génération Green : bilan à mi-parcours, que faut-il en attendre ?"
+  ],
+  "risk": "medium",
+  "sources": [
+   {
+    "title": "Campagne agricole 2025-2026 : retour en force de la production céréalière",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/477811-la-campagne-agricole-2025-2026-marque-le-retour-en-force-de-la-production-cerealiere.html",
+    "date": "2026-06-17"
+   },
+   {
+    "title": "Agriculture : la campagne 2025-2026 marque un rebond significatif",
+    "publisher": "Portail du Royaume du Maroc (maroc.ma)",
+    "url": "https://www.maroc.ma/fr/actualites/agriculture-la-campagne-2025-2026-marque-un-rebond-significatif-de-la-production-et-des-ressources",
+    "date": "2026"
+   },
+   {
+    "title": "Les réserves des barrages s'améliorent après les dernières pluies",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/nation/les-reserves-des-barrages-sameliorent-apres-les-dernieres-pluies/372254/amp",
+    "date": "2026-10"
+   },
+   {
+    "title": "Blé : le Maroc double sa prime forfaitaire à l'importation",
+    "publisher": "Hespress FR",
+    "url": "https://fr.hespress.com/491235-ble-le-maroc-double-sa-prime-forfaitaire-a-limportation-face-a-la-hausse-des-cours-mondiaux.html",
+    "date": "2026-10-06"
+   },
+   {
+    "title": "Génération Green 2020-2030 : lancement du bilan à mi-parcours",
+    "publisher": "Finances News Hebdo",
+    "url": "https://fnh.ma/article/actualite-economique/generation-green-bilan-mi-parcours-strategie-agricole",
+    "date": "2026-07"
+   },
+   {
+    "title": "Bank Al-Maghrib maintient son taux directeur à 2,25 %",
+    "publisher": "Le Matin",
+    "url": "https://lematin.ma/economie/bank-al-maghrib-maintient-son-taux-directeur-a-225/366473/amp",
+    "date": "2026-09"
+   }
+  ],
+  "verify": "Le taux de remplissage bouge chaque jour : reprendre le dernier chiffre du ministère de l'Équipement et de l'Eau / plateforme Maadialna (66,16 % au 20 novembre 2026 selon une source secondaire ; certains articles récents évoquent plus de 70 %, non confirmés). Récolte : 90 Mqx est une estimation de juin. Aucune donnée chiffrée de Génération Green (emplois, irrigation) n'a été confirmée pour 2026."
+ }
+]
