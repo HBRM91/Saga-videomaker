@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Radar Ahmed · finance, énergie verte, économie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f5;--card:#fff;--ink:#17211c;--mute:#5d6b64;--line:#dde6e1;--accent:#0f6b4f;--accent2:#c8962b;--ok:#1f7a4d;--warn:#b7791f;--bad:#b42318}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--accent);color:#fff;padding:10px 14px 8px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{margin:0;font-size:18px}h1 small{font-weight:400;opacity:.85;font-size:12px;display:block}
+.out{color:#fff;opacity:.8;font-size:12px;text-decoration:none}
+.tabs{display:flex;gap:6px;margin:8px 0}
+.tab{flex:1;padding:8px;border:0;border-radius:10px;background:#ffffff26;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.tab.on{background:#fff;color:var(--accent)}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;padding:8px 10px;border-radius:10px;border:0;min-width:0}
+input{flex:1 1 180px}select{flex:1 1 130px}
+.count{font-size:12px;opacity:.9;margin-top:5px}
+main{max-width:880px;margin:0 auto;padding:12px}
+.intro{background:#e8f3ee;border:1px solid #c5ded3;border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.head{width:100%;text-align:left;background:none;border:0;padding:12px 14px;cursor:pointer;font:inherit;color:inherit}
+.t{font-weight:700}.n{color:var(--accent2);font-weight:700;margin-right:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:#e9efec;color:#35453d}
+.risk-low{background:#dcf3e6;color:var(--ok)}.risk-medium{background:#fdf0d5;color:var(--warn)}.risk-high{background:#fde3e0;color:var(--bad)}
+.sub{font-size:14px;color:var(--mute)}
+.ar{direction:rtl;text-align:right;font-family:'Noto Sans Arabic',sans-serif}
+.sub.ar{font-size:16px;color:var(--ink)}
+.h2.ar{font-size:18px;font-weight:700;line-height:1.7}
+.body{display:none;padding:0 14px 14px;border-top:1px solid var(--line)}
+.card.open .body{display:block}
+.sec{margin-top:12px}.sec b.l{display:block;font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.4px;margin-bottom:2px}
+.sec .fr{white-space:pre-line}.sec .ar{font-size:18px;line-height:1.8;white-space:pre-line;margin-top:4px}
+ul.facts{margin:4px 0 0 18px;padding:0}ul.facts li{margin:6px 0}
+.src a,.facts a{color:var(--accent);word-break:break-all;font-size:13px}
+.verify{margin-top:12px;background:#fff6e0;border:1px solid #f0dca8;border-radius:10px;padding:8px 10px;font-size:14px}
+.btns{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+button.copy{font:inherit;padding:7px 11px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;font-size:14px}
+.langs{display:flex;gap:6px;margin:8px 0 0}
+.lg{padding:4px 10px;border-radius:99px;border:1px solid #ffffff80;background:none;color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.lg.on{background:#fff;color:var(--accent)}
+.empty{text-align:center;color:var(--mute);padding:30px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.item .head{cursor:default}
+.why{margin-top:8px;font-size:14px;background:#f1f6f3;border-radius:10px;padding:8px 10px}
+.idea{margin-top:8px;font-size:13px;color:var(--accent2)}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>Radar Ahmed<small>Finance · énergie verte · finance verte · économie · Maroc &amp; monde</small></h1><a class="out" href="/logout">Quitter</a></div>
+  <div class="tabs"><button class="tab on" id="tn" type="button">Actualités du jour</button><button class="tab" id="tt" type="button">50 sujets</button></div>
+  <div class="bar" id="barN"><select id="date"></select><input id="qn" type="search" placeholder="Rechercher dans les actualités"></div>
+  <div class="bar" id="barT" hidden><input id="qt" type="search" placeholder="Rechercher un sujet (taux, hydrogène, CBAM…)"><select id="fg"><option value="">Tous les thèmes</option></select><select id="fs"><option value="">Maroc + monde</option><option value="maroc">Maroc</option><option value="global">Monde</option></select></div>
+  <div class="langs"><button class="lg on" data-l="both" type="button">FR + دارجة</button><button class="lg" data-l="fr" type="button">FR</button><button class="lg" data-l="ary" type="button">دارجة</button></div>
+  <div class="count" id="count"></div>
+</header>
+<main>
+  <div class="intro" id="intro"></div>
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const GROUPS={energie:'Énergie verte',finance_verte:'Finance verte',economie_maroc:'Économie du Maroc',marches:'Marchés & épargne',monde_tech:'Monde & tech'};
+const CATS={maroc_eco:'Économie Maroc',marches:'Marchés',energie_verte:'Énergie verte',finance_verte:'Finance verte',tech:'Tech & fintech',recherche:'Recherche',asie:'Asie',monde:'Monde'};
+const RISK={low:'faible',medium:'moyen',high:'élevé'};
+const KIND={news:'actualité',research:'recherche',data:'données'};
+let TOPICS=[],NEWS=null,mode='news',lang='both',cat='',INDEX=[];
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function safe(u){try{const x=new URL(u);return x.protocol==='https:'?x.href:null}catch(e){return null}}
+function link(u,label){const h=safe(u);if(!h)return el('span','',label||u||'');const a=el('a','',label||h);a.href=h;a.target='_blank';a.rel='noopener noreferrer';return a}
+function bi(o,cls){const w=el('div',cls||'');if(!o)return w;if(lang!=='ary')w.append(el('div','fr',o.fr||''));if(lang!=='fr')w.append(el('div','ar',o.ary||''));return w}
+function sec(label,o){const s=el('div','sec');s.append(el('b','l',label),bi(o));return s}
+function copyBtn(label,get){const b=el('button','copy',label);b.type='button';b.onclick=async()=>{try{await navigator.clipboard.writeText(get());b.textContent='Copié ✓'}catch(_){b.textContent='Copie bloquée'}setTimeout(()=>b.textContent=label,1800)};return b}
+function head(title,tagsEls,hook){const d=el('div');d.append(title);const t=el('div','tags');tagsEls.forEach(x=>t.append(x));d.append(t);if(hook)d.append(hook);return d}
+function titleBlock(o,num){const d=el('div','t');if(num)d.append(el('span','n',num));if(lang!=='ary')d.append(document.createTextNode(o.fr));if(lang==='both')d.append(el('br'));if(lang!=='fr'){d.append(el('span','h2 ar',o.ary));}return d}
+
+function topicCard(t,i){
+  const c=el('div','card');const h=el('button','head');h.type='button';
+  const tags=[el('span','tag',GROUPS[t.group]||t.group),...(t.scope||[]).map(s=>el('span','tag',s==='maroc'?'Maroc':'Monde')),el('span','tag risk-'+t.risk,'sensibilité '+(RISK[t.risk]||t.risk))];
+  h.append(head(titleBlock(t.title,'#'+String(i+1).padStart(2,'0')),tags,(()=>{const x=bi(t.hook,'sub');return x})()));
+  h.onclick=()=>c.classList.toggle('open');
+  const b=el('div','body');
+  b.append(sec('L’essentiel',t.explainer));
+  const kf=el('div','sec');kf.append(el('b','l','Chiffres clés (sources datées)'));const ul=el('ul','facts');
+  (t.key_facts||[]).forEach(f=>{const li=el('li');li.append(bi(f.fact));const m=el('div','src');m.append(document.createTextNode('au '+f.as_of+' · '),link(f.source,'source'));li.append(m);ul.append(li)});kf.append(ul);b.append(kf);
+  b.append(sec('Côté Maroc',t.morocco),sec('Contexte mondial',t.global),sec('À surveiller',t.watch));
+  if(t.angles&&t.angles.length){const a=el('div','sec');a.append(el('b','l','Idées de contenus pour Ahmed'));const u=el('ul','facts');t.angles.forEach(x=>u.append(el('li','',x)));a.append(u);b.append(a)}
+  const s=el('div','sec src');s.append(el('b','l','Sources'));const su=el('ul','facts');(t.sources||[]).forEach(x=>{const li=el('li');li.append(document.createTextNode((x.publisher||'')+' · '+(x.date||'')+' · '),link(x.url,x.title||x.url));su.append(li)});s.append(su);b.append(s);
+  if(t.verify)b.append(el('div','verify','À revérifier avant publication : '+t.verify));
+  const bt=el('div','btns');
+  bt.append(copyBtn('Copier FR',()=>t.title.fr+'\n\n'+t.explainer.fr),copyBtn('Copier دارجة',()=>t.title.ary+'\n\n'+t.explainer.ary));b.append(bt);
+  c.append(h,b);c._t=JSON.stringify([t.title,t.hook,t.explainer,t.morocco,t.global,(t.key_facts||[]).map(f=>f.fact)]).toLowerCase();return c}
+
+function newsCard(it,i){
+  const c=el('div','card item');const h=el('div','head');
+  const tags=[el('span','tag',CATS[it.category]||it.category),el('span','tag',it.scope==='maroc'?'Maroc':'Monde'),el('span','tag',KIND[it.kind]||it.kind)];
+  if(it.confidence==='medium')tags.push(el('span','tag risk-medium','source unique : à recouper'));
+  h.append(head(titleBlock(it.headline,String(i+1).padStart(2,'0')),tags,null));
+  const b=el('div','');b.style.padding='0 14px 14px';
+  b.append(bi(it.summary,'sec'));
+  const w=el('div','why');w.append(el('b','','Pourquoi ça compte : '),bi(it.why_it_matters));b.append(w);
+  if(it.post_idea)b.append(el('div','idea','Idée de contenu : '+it.post_idea));
+  const s=el('div','sec src');s.append(document.createTextNode((it.source.name||'')+' · '+(it.source.published||'')+' · '),link(it.source.url,'lire la source'));
+  (it.also||[]).forEach(a=>{s.append(document.createTextNode(' · '),link(a.url,a.name||'autre source'))});b.append(s);
+  const bt=el('div','btns');bt.append(copyBtn('Copier FR',()=>it.headline.fr+'\n'+it.summary.fr+'\n'+it.source.url),copyBtn('Copier دارجة',()=>it.headline.ary+'\n'+it.summary.ary+'\n'+it.source.url));b.append(bt);
+  c.append(h,b);c._t=JSON.stringify([it.headline,it.summary,it.why_it_matters]).toLowerCase();c._cat=it.category;return c}
+
+function render(){
+  const list=$('#list');list.textContent='';let n=0,total=0;
+  if(mode==='news'){
+    $('#intro').textContent='10 actualités et recherches par jour, sélectionnées pour leur intérêt pour le Maroc, avec leur source. Résumés en français et en darija. Information éducative, jamais un conseil d’investissement.';
+    const items=(NEWS&&NEWS.items)||[];total=items.length;const q=$('#qn').value.trim().toLowerCase();
+    const chips=$('#chips');chips.textContent='';
+    [['','Toutes'],...Object.entries(CATS)].forEach(([k,v])=>{if(k&&!items.some(x=>x.category===k))return;const b=el('button','chip'+(cat===k?' on':''),v);b.type='button';b.onclick=()=>{cat=k;render()};chips.append(b)});
+    items.forEach((it,i)=>{if(cat&&it.category!==cat)return;const c=newsCard(it,i);if(q&&!c._t.includes(q))return;list.append(c);n++});
+    $('#count').textContent=NEWS?n+' actualité'+(n>1?'s':'')+' · '+NEWS.date:'';
+    if(!NEWS)list.append(el('div','empty','Aucune actualité disponible pour le moment.'));
+  }else{
+    $('#intro').textContent='50 sujets de fond (énergie verte, finance verte, économie du Maroc, marchés, monde et tech). Chaque fiche : explication, chiffres sourcés et datés, angle Maroc, contexte mondial, idées de contenus. Les chiffres bougent : revérifier avant de publier.';
+    $('#chips').textContent='';total=TOPICS.length;const q=$('#qt').value.trim().toLowerCase(),g=$('#fg').value,s=$('#fs').value;
+    TOPICS.forEach((t,i)=>{if(g&&t.group!==g)return;if(s&&!(t.scope||[]).includes(s))return;const c=topicCard(t,i);if(q&&!c._t.includes(q))return;list.append(c);n++});
+    $('#count').textContent=n+' sujet'+(n>1?'s':'')+' sur '+total;
+  }
+  if(!n&&(mode==='topics'||NEWS))list.append(el('div','empty','Rien ne correspond.'));
+}
+function setMode(m){mode=m;$('#tn').classList.toggle('on',m==='news');$('#tt').classList.toggle('on',m==='topics');$('#barN').hidden=m!=='news';$('#barT').hidden=m!=='topics';render()}
+async function loadNews(d){try{const r=await fetch('/api/news/'+d);NEWS=r.ok?await r.json():null}catch(e){NEWS=null}cat='';render()}
+async function init(){
+  $('#tn').onclick=()=>setMode('news');$('#tt').onclick=()=>setMode('topics');
+  document.querySelectorAll('.lg').forEach(b=>b.onclick=()=>{lang=b.dataset.l;document.querySelectorAll('.lg').forEach(x=>x.classList.toggle('on',x===b));render()});
+  ['qn','qt','fg','fs'].forEach(id=>$('#'+id).addEventListener('input',render));
+  $('#date').addEventListener('change',e=>loadNews(e.target.value));
+  try{TOPICS=await (await fetch('/topics.json')).json()}catch(e){}
+  Object.entries(GROUPS).forEach(([k,v])=>{const o=el('option','',v);o.value=k;$('#fg').append(o)});
+  try{INDEX=(await (await fetch('/api/index')).json()).dates||[]}catch(e){}
+  INDEX.forEach(d=>{const o=el('option','',d);o.value=d;$('#date').append(o)});
+  if(INDEX.length)await loadNews(INDEX[0]);else render();
+}
+init();
+</script>
+</body>
+</html>
