@@ -14,3 +14,4 @@ assets/music/*
 !assets/music/README.md
 assets/broll/*
 !assets/broll/README.md
+deploy/dist/
