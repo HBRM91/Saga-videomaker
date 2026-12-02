@@ -109,6 +109,64 @@ def cmd_make(a) -> None:
     pipeline.make(_p(a.project), force=a.force, redo=a.redo)
 
 
+def _load_json(path: str):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def cmd_import_script(a) -> None:
+    idea = ideas.pick(a.idea) if a.idea else None
+    proj = scr.import_script(_load_json(a.file), idea)
+    if idea:
+        ideas.set_status(idea["id"], "scripted", proj.id)
+    s = proj.script
+    print(f"Script imported: {proj.id}  ({scr.est_seconds(s)} s, status {s['approval']})")
+    for w in s["lint"]["warnings"]:
+        print("  warning:", w)
+    print(f"  review: {proj.path('review.md')}\n  approve: saga approve {proj.id}")
+
+
+def cmd_import_ideas(a) -> None:
+    raw = _load_json(a.file)
+    added = ideas.register(raw if isinstance(raw, list) else raw.get("ideas", []))
+    print(f"{len(added)} ideas added\n" + ideas.format_list(added))
+
+
+def cmd_import_package(a) -> None:
+    from . import package
+    p = _p(a.project)
+    store.write_json(p.path("post_copy.json"), _load_json(a.file))
+    if p.path("final.mp4").exists():
+        package.build(p)
+        print(f"post pack written: {p.path('post.md')}")
+    else:
+        print("copy saved; the pack is built when the video is rendered (saga make)")
+
+
+def cmd_import_subtitles(a) -> None:
+    p = _p(a.project)
+    sub = p.path("subtitles")
+    sub.mkdir(exist_ok=True)
+    cache = store.read_json(sub / "translations.json", {})
+    cache.update(_load_json(a.file))
+    store.write_json(sub / "translations.json", cache)
+    done = captions.export_subtitles(p, list(cache))
+    print("subtitles written for:", ", ".join(done), f"-> {sub}")
+
+
+def cmd_lint(a) -> None:
+    target = Path(a.target)
+    data = _load_json(a.target) if target.suffix == ".json" and target.exists() else _p(a.target).script
+    err, warn = scr.lint(data)
+    print(f"{scr.est_seconds(data)} s estimated")
+    for e in err:
+        print("ERROR  ", e)
+    for w in warn:
+        print("warning", w)
+    if not err and not warn:
+        print("OK")
+    sys.exit(1 if err else 0)
+
+
 def cmd_record(a) -> None:
     p = _p(a.project)
     sheet = voice.teleprompter(p)
@@ -269,6 +327,13 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("project", nargs="?"); sp.add_argument("--all", action="store_true"); sp.add_argument("--force", action="store_true")
     sp = add("make", cmd_make, "voice -> clips -> captions -> render -> post pack")
     sp.add_argument("project"); sp.add_argument("--force", action="store_true"); sp.add_argument("--redo", action="store_true")
+    sp = add("import-script", cmd_import_script, "session mode: import a script JSON written by Claude (lint + review file)")
+    sp.add_argument("file"); sp.add_argument("--idea", help="idea id this script fulfils")
+    sp = add("import-ideas", cmd_import_ideas, "session mode: import ideas written by Claude (dedupe + score)"); sp.add_argument("file")
+    sp = add("import-package", cmd_import_package, "session mode: import post copy written by Claude"); sp.add_argument("project"); sp.add_argument("file")
+    sp = add("import-subtitles", cmd_import_subtitles, "session mode: import subtitle translations written by Claude")
+    sp.add_argument("project"); sp.add_argument("file")
+    sp = add("lint", cmd_lint, "lint a script (project or .json file)"); sp.add_argument("target")
     sp = add("record", cmd_record, "teleprompter page for Jaouad's voice-over"); sp.add_argument("project")
     sp = add("voice-import", cmd_voice_import, "import Jaouad's recording (1 file = whole script, or 1 file per scene)")
     sp.add_argument("project"); sp.add_argument("audio", nargs="*")
@@ -297,6 +362,9 @@ def main(argv: list[str] | None = None) -> None:
         ap.error("approve needs a project or --all")
     try:
         a.fn(a)
+    except llm.NeedsSession as e:
+        print(f"\nSESSION MODE: {e}\n(In a Claude Code session, Claude writes this text and imports it with the saga import-* commands.)")
+        sys.exit(3)
     except KeyboardInterrupt:
         sys.exit(130)
 

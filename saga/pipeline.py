@@ -5,7 +5,7 @@ from . import api, captions, config, llm, package, render, store, visuals, voice
 
 
 def make(proj: store.Project, force: bool = False, redo: bool = False, log=print) -> str:
-    """Returns 'done', 'waiting-voice' (Jaouad's recording not imported yet) or 'waiting' (clips pending on an external engine)."""
+    """Returns 'done', 'waiting-voice' (Jaouad's recording not imported yet), 'waiting' (clips pending on an external engine) or 'waiting-text' (session mode: Claude still has to write subtitles/post copy)."""
     s = proj.script
     if s.get("approval") != "approved":
         raise SystemExit(f"{proj.id} is '{s.get('approval')}'. Read review.md then `saga approve {proj.id}`.")
@@ -38,13 +38,29 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
         return "waiting"
 
     log("3/6 captions"); captions.build(proj, ledger)
-    log("4/6 render"); render.render(proj)
-    log("5/6 subtitles (SRT/VTT per language)")
+    if redo or not proj.path("final.mp4").exists():
+        log("4/6 render"); render.render(proj)
+    else:
+        log("4/6 render (already done)")
+    missing: list[str] = []
     langs = st.get("subtitles", {}).get("langs", [])
-    captions.export_subtitles(proj, langs, ledger)
-    for lang in st.get("subtitles", {}).get("burn", []):
-        render.variant(proj, lang)
-    log("6/6 post pack"); package.build(proj)
+    log("5/6 subtitles (SRT/VTT per language)")
+    try:
+        captions.export_subtitles(proj, langs, ledger)
+        for lang in st.get("subtitles", {}).get("burn", []):
+            render.variant(proj, lang)
+    except llm.NeedsSession:
+        missing.append(f"subtitle translations for {langs}  ->  write subtitles JSON, then: saga import-subtitles {proj.id} file.json")
+    log("6/6 post pack")
+    try:
+        package.build(proj)
+    except llm.NeedsSession:
+        missing.append(f"post copy (TikTok/Instagram/YouTube)  ->  write copy JSON, then: saga import-package {proj.id} file.json")
     proj.add_cost(llm.ledger().items); llm.ledger().items.clear()
+    if missing:
+        log("    text still to be written by Claude in the session:")
+        for m in missing:
+            log("      - " + m)
+        return "waiting-text"
     log(f"done: {proj.path('final.mp4')}   (spent ${proj.state['cost_usd']})")
     return "done"

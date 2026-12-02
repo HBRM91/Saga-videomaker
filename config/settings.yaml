@@ -1,6 +1,6 @@
 # Engines & budget. Change a line here to swap a model; no code changes needed.
 llm:
-  provider: openrouter            # openrouter | gemini
+  provider: session               # session = Claude writes every text step inside the Claude Code session (your subscription, no API credit) | openrouter | gemini
   models:                         # OpenRouter ids
     ideas:     anthropic/claude-sonnet-5.5
     script:    anthropic/claude-sonnet-5.5
@@ -19,8 +19,8 @@ voice:
   gemini: {model: gemini-3.8-flash-tts, voice: Charon}
   gap_s: 0.12                     # silence between scenes
 
-stt:                              # word timestamps for karaoke captions
-  provider: openrouter            # openrouter | elevenlabs | none (falls back to even spacing)
+stt:                              # word timestamps for captions (a few cents per video)
+  provider: elevenlabs            # elevenlabs (your key, Scribe) | openrouter | none (falls back to even spacing)
   model: elevenlabs/scribe-v2
 
 visuals:

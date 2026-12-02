@@ -30,10 +30,18 @@ saga batch                       # voice + clips + captions + render + post pack
 ```
 Each video ends up in `output/<date>_<slug>/` with `final.mp4`, `cover.jpg`, `post.md` (copy, hashtags, AI-label steps), `review.md`.
 
+## Session mode: you give the idea, Claude makes it
+By default (`llm.provider: session` in `config/settings.yaml`) no text model is called through an API. You run Claude Code in this repository, say
+*"fais une vidéo sur …"*, and **Claude writes the script, fact-checks it with web search, and writes the post copy and subtitle translations itself**,
+using your Claude subscription. The CLI validates and renders:
+`saga lint`, `saga import-script`, `saga import-ideas`, `saga import-package`, `saga import-subtitles`. A command that needs text from Claude exits with code 3
+(`SESSION MODE: ...`) instead of spending credit. The workflow Claude follows is `.claude/skills/saga-session/SKILL.md`.
+To use API models instead (unattended batches), set `llm.provider: openrouter` or `gemini`.
+
 ## Engines and cost
 | Need | Default (one OpenRouter key) | Alternatives |
 |---|---|---|
-| Ideas, scripts, fact-check (web search), post copy | `anthropic/claude-sonnet-5.5` | any OpenRouter model, or Gemini direct (`llm.provider: gemini`) |
+| Ideas, scripts, fact-check (web search), post copy | **Claude in the Claude Code session** (your subscription, no API) or, with `llm.provider: openrouter`, `anthropic/claude-sonnet-5.5` | any OpenRouter model, or Gemini direct (`llm.provider: gemini`) |
 | Voice | **Jaouad's own recording** (`voice.provider: human`, the default): `saga record` -> phone -> `saga voice-import` | synthetic: `elevenlabs/eleven-v3` stock voices, your own ElevenLabs key (cloned voice), Gemini TTS. They were judged not good enough for the main audience |
 | Word timing for captions | `elevenlabs/scribe-v2` | ElevenLabs direct, or none (even spacing) |
 | Talking avatar **lip-synced to his recording** | `heygen/avatar-iv` via OpenRouter (~$0.05/s, automatic) **or** ElevenLabs connector via Claude Code (`heygen-avatar6-turbo`, ~$0.06/s, priced at $0.39 for 6 s; not yet run, needs your OK) | `presenter` mode (below) |

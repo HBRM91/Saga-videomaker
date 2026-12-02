@@ -1,5 +1,10 @@
 # Weekly runbook (about 45 minutes of human time)
 
+> **Session mode (default, `llm.provider: session`)**: you launch the idea in Claude Code ("fais une vidéo sur le safran"); Claude writes the script,
+> fact-checks it with web search, writes the post copy and subtitle translations on your Claude subscription, and the `saga` CLI only imports, validates and renders
+> (`import-script`, `import-package`, `import-subtitles`, `lint`). No text API credit is spent. The skill that drives this is `.claude/skills/saga-session/SKILL.md`.
+> The commands below that say "writes scripts" (`saga batch`, `saga script`, `saga bank`) need an API LLM: use them only after switching `llm.provider` to `openrouter` or `gemini`.
+
 ## One-time setup (20 min)
 1. `cp .env.example .env`, paste `OPENROUTER_API_KEY` (add ~$20 credit at openrouter.ai). `pip install -e .` then `saga doctor`.
 2. Drop 3-6 royalty-free background tracks into `assets/music/` (optional but lifts perceived quality).

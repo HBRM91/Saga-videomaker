@@ -267,3 +267,40 @@ def add_french_reference(proj: store.Project) -> list[str]:
         s["fr_reference"] = fr
     proj.save_script(s)
     return s["fr_reference"]
+
+
+REQUIRED = ("title", "series", "language", "hook_title", "scenes")
+
+
+def import_script(data: dict, idea: dict | None = None) -> store.Project:
+    """Session mode: Claude wrote the script JSON (and its fact-check) in the conversation; validate, lint and create the project."""
+    missing = [k for k in REQUIRED if k not in data]
+    if missing:
+        raise SystemExit(f"script JSON is missing: {', '.join(missing)}")
+    if data["series"] not in config.series()["series"]:
+        raise SystemExit(f"unknown series '{data['series']}'")
+    for i, sc in enumerate(data["scenes"], 1):
+        for k in ("role", "visual", "text"):
+            if not sc.get(k):
+                raise SystemExit(f"scene {i} has no '{k}'")
+        sc.setdefault("on_screen", "")
+        sc.setdefault("broll_prompt", "")
+    data.setdefault("claims", [])
+    data.setdefault("search_keywords", [])
+    data.setdefault("needs_expert_review", (idea or {}).get("claim_risk") == "high")
+    if idea:
+        data["idea_id"] = idea.get("id")
+        data["idea"] = {k: idea.get(k) for k in ("working_title", "angle", "product", "claim_risk", "verify", "hooks")}
+    else:
+        data.setdefault("idea", {"working_title": data["title"], "claim_risk": "medium"})
+    data.setdefault("factcheck", {"verdict": "pending", "claims": [], "sources": [], "note": "à vérifier"})
+    err, warn = lint(data)
+    data["lint"] = {"errors": err, "warnings": warn}
+    if err:
+        raise SystemExit("script rejected by the linter:\n  - " + "\n  - ".join(err))
+    data["approval"] = "blocked" if data["factcheck"].get("verdict") == "block" else "pending"
+    proj = store.Project.create(data["title"])
+    proj.save_script(data)
+    proj.mark("script")
+    review_file(proj)
+    return proj

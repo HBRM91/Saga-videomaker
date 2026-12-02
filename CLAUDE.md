@@ -7,6 +7,11 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 `ideas` -> `plan` -> `script` (write + lint + fact-check + revise) -> **human approval** -> `make`
 (voice -> clips -> word-timed captions -> ffmpeg render -> post pack with cover, copy, AI-disclosure checklist).
 
+## Session mode (default): Claude is the text engine
+`llm.provider: session`. When the user gives an idea, **you** write the script, fact-check it (WebSearch, every scene), write post copy and subtitle translations,
+and feed them to the CLI with `saga lint | import-script | import-ideas | import-package | import-subtitles`. Follow `.claude/skills/saga-session/SKILL.md`.
+Never call a paid text API (Gemini/OpenRouter chat) for text the session can write; a command that exits with code 3 / `SESSION MODE` is asking you for text, not credit.
+
 ## Rules that must not be broken
 - Never publish or approve a script that the fact-checker marked `block`. High-risk series (`vrai_faux`) always need a human.
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.
@@ -25,7 +30,7 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 - The idea bank (`docs/bank/`) is for Jaouad: **French only** (statuses, notes, labels). English notes from the automatic checker are hidden by `bank.note_fr`.
 
 ## Commands
-`saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status`
+`saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status | lint | import-script | import-ideas | import-package | import-subtitles`
 Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.
 
 ## Kling subscription

@@ -7,6 +7,10 @@ from typing import Any
 
 from . import api, config
 
+class NeedsSession(RuntimeError):
+    """Raised in session mode: this text step is written by Claude in the Claude Code session (no API call, no external credit)."""
+
+
 _LEDGER = api.Ledger()
 _client_override = None   # tests inject a fake client
 
@@ -24,6 +28,8 @@ def _client():
     if _client_override is not None:
         return _client_override
     prov = config.settings()["llm"]["provider"]
+    if prov == "session":
+        raise NeedsSession("text step: written by Claude in the session (llm.provider: session). See .claude/skills/saga-session/SKILL.md")
     if prov == "gemini":
         return api.Gemini(ledger=_LEDGER)
     return api.OpenRouter(ledger=_LEDGER)
@@ -32,7 +38,7 @@ def _client():
 def model_for(task: str) -> str:
     cfg = config.settings()["llm"]
     key = "gemini_models" if cfg["provider"] == "gemini" else "models"
-    return cfg[key][task]
+    return cfg[key][task]       # (unused in session mode)
 
 
 def prompt(name: str, **vars: Any) -> str:
