@@ -37,6 +37,8 @@ guardrails:
     - "Conseil pour bébés, femmes enceintes ou malades autre que 'demande à ton médecin'"
     - "Nommer une marque ou un producteur pour le critiquer (risque de diffamation). Parler de catégories de produits."
     - "Affirmer qu'un produit précis est 'faux' sur la base d'un test maison."
+    - "Accuser une profession ou un groupe (bouchers, vendeurs du souk, commerçants, producteurs) : dire « ça arrive », « certains produits », « vérifie »."
+    - "Présenter un test maison comme fiable s'il ne l'est pas : si le test est faible, la vidéo porte sur ce qui est vérifiable (étiquette, origine, prix cohérent, ce qu'on demande au vendeur, conservation)."
     - "Chiffres ou études inventés. Si tu n'es pas sûr : formule sans chiffre."
     - "Politique, religion, comparaison de régions ou de villes de façon blessante."
   always:

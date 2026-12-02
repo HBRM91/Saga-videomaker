@@ -85,6 +85,16 @@ The caption data is language-neutral. Every video produces:
 
 `saga subtitles <video> --langs fr,en,ar,es` translates with the same timing (translation is subtitle-style and keeps numbers and safety wording).
 
+## Idea bank (50 ideas + full scripts in one command)
+```bash
+saga bank -n 50 --workers 5 --out docs/bank      # ideas -> scripts -> fact-check -> French document
+saga load-bank docs/bank/banque.json             # recreate the scripts as projects (pending approval) in a fresh checkout
+```
+Ideas are quota'd by series weight plus calendar slots (Ramadan 2027, Aïd al-Adha), over-generated and ranked, each with a complete script, a
+French reference line per scene and an independent fact-check with sources. Output: `banque.md` (for Jaouad, French), `banque.csv` (overview), `banque.json` (import).
+**Cost warning:** a full 50-script run on the Pro model with web-search fact-checks costs real money (it used up a Google AI Studio credit during the build). Use `--skip-scripts` first to review the ideas, and a cheaper model for ideas in `config/settings.yaml`.
+What the Moroccan audience cares about is written down in `config/market_morocco.md` and injected into every idea/script prompt.
+
 ## Commands
 `doctor` · `ideas [-n --series --theme --list]` · `plan` · `script <idea>|--topic` · `review` · `approve [--all]` · `record` · `voice-import` · `make <video>` · `subtitles` · `render` ·
 `clips` · `jobs` · `cost` · `music` (original background beds via Google Lyria, optional `GEMINI_API_KEY`) · `batch` · `localize <video> --to fr|en|ary|ar` · `learn <analytics.csv>` · `status`.
@@ -99,6 +109,7 @@ Everything is cached (`data/cache`), so re-runs and translations never pay twice
 | `config/settings.yaml`, `profile_*.yaml` | engines, models, caption look, budget, review policy |
 | `saga/prompts/*.md` | the editorial brain: hooks, script rules, fact-check, copy |
 | `config/voice_samples.md` | Jaouad's real lines used as tone anchors |
+| `config/market_morocco.md` | what Moroccan viewers care about (prices, fraud fear, hygiene habits, Ramadan/Aïd, terroir) |
 | `data/inbox.txt` | follower questions -> next ideas (highest priority) |
 
 ## Safety by design

@@ -18,6 +18,9 @@ class FakeLLM:
         if "fact-checker" in system:
             return json.dumps({"verdict": "pass", "claims": [{"scene": 2, "claim": "c", "status": "supported", "note": "ok"}],
                                "issues": [], "fixes": [], "required_disclaimer": ""}), [{"url": "https://example.org/src"}]
+        if "REFERENCE for the chef" in system:
+            n = len(json.loads(user)["lines"])
+            return json.dumps({"fr": [f"repère {i + 1}" for i in range(n)]}), []
         if "translate the spoken lines" in system:
             req = json.loads(user)
             return json.dumps({lang: {"hook_title": f"[{lang}] hook",

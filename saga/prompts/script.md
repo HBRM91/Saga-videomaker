@@ -8,6 +8,9 @@ VOICE ANCHORS (tone only, never copy facts):
 
 {{hooks}}
 
+MOROCCAN MARKET BRIEF (tone, references, what to avoid):
+{{market}}
+
 SERIES FORMAT TO FOLLOW:
 {{series_def}}
 

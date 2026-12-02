@@ -12,7 +12,7 @@ def test_prompt_placeholders_are_all_filled():
     import pytest
     with pytest.raises(FileNotFoundError):
         llm.prompt("revise_does_not_exist")
-    assert "head of content strategy" in llm.prompt("ideas", brand="{}", series="{}", hooks="h")
+    assert "head of content strategy" in llm.prompt("ideas", brand="{}", series="{}", hooks="h", market="m")
 
 
 def test_align_matches_dialect_spelling_and_is_monotonic():
@@ -69,3 +69,13 @@ def test_lint_rejects_fahrenheit_and_us_units_but_accepts_celsius():
     assert any("non-metric" in e for e in err)
     s["scenes"][2]["text"] = "Cuis jusqu'à 74 °C au cœur."
     assert not any("non-metric" in e for e in scr.lint(s)[0])
+
+
+def test_fusha_check_matches_whole_words_only():
+    from fakes import SCRIPT
+    import copy
+    s = copy.deepcopy(SCRIPT)
+    s["scenes"][2]["text"] = "الأنزيمات والأنواع بزاف"                     # contains the letters of 'لأن' but is Darija
+    assert not any("fusha" in w for w in scr.lint(s)[1])
+    s["scenes"][2]["text"] = "حيت لأن الما ساخن"
+    assert any("fusha" in w for w in scr.lint(s)[1])

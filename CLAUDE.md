@@ -21,6 +21,9 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 - Anything addressed to Jaouad (notes, teleprompter, banners) is FRENCH ONLY. Units are Moroccan/metric: °C, g/kg, ml/L, dirhams (the linter rejects °F/oz/lb).
 - Guide cuts (Kling speech) carry a permanent banner; captions show the approved script, never the engine's speech (it misspeaks numbers).
 
+- **LLM cost**: `saga bank -n 50` with the Gemini Pro model + web-search fact-checks exhausted the connected Google AI Studio prepayment credit mid-run (17 scripts failed with HTTP 402). Tell the user the expected spend BEFORE large batches; use `--workers` and a cheaper model for ideas, keep Pro + search for the fact-check only.
+- The idea bank (`docs/bank/`) is for Jaouad: **French only** (statuses, notes, labels). English notes from the automatic checker are hidden by `bank.note_fr`.
+
 ## Commands
 `saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status`
 Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.

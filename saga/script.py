@@ -76,7 +76,7 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
         script["needs_expert_review"] = True
     if script.get("series") == "test_du_chef" and not LIMIT_RE.search(spoken):
         warn.append("home test without an explicit limit ('indice, pas une analyse')")
-    if script.get("language") == "ary" and re.search(r"(لأن|سوف|الذي|الذين|حيث أن| هل )", spoken):
+    if script.get("language") == "ary" and re.search(r"(?<![\u0600-\u06FF])(لأن|سوف|الذي|الذين|حيث أن|هل)(?![\u0600-\u06FF])", spoken):
         warn.append("fusha words detected in a Darija script")
     return err, warn
 
@@ -95,7 +95,7 @@ def generate(idea: dict, language: str | None = None) -> dict:
     system = llm.prompt(
         "script", brand=llm.brand_context(),
         voice_samples=(config.CONFIG_DIR / "voice_samples.md").read_text(encoding="utf-8"),
-        hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"),
+        hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"), market=(config.CONFIG_DIR / "market_morocco.md").read_text(encoding="utf-8"),
         series_def=json.dumps({key: sdef}, ensure_ascii=False, indent=1),
         max_avatar=str(max_avatar(n_scenes)), min_words=str(int(lo * WPS * 0.9)), max_words=str(int(hi * WPS)),
         series_key=key, language=language)
@@ -103,6 +103,11 @@ def generate(idea: dict, language: str | None = None) -> dict:
     script: dict = {}
     for attempt in range(3):
         script, _ = llm.ask_json("script", system, user, max_tokens=7000)
+        while "scenes" not in script and isinstance(script.get("SCRIPT") or script.get("script"), dict):   # model echoed a wrapper
+            script = script.get("SCRIPT") or script.get("script")
+        if "scenes" not in script:
+            user = _build_user(idea, language, "Your previous reply had no 'scenes' array. Return the script object itself.")
+            continue
         script.setdefault("series", key)
         script["language"] = language
         err, _w = lint(script)
@@ -128,11 +133,21 @@ def factcheck(script: dict) -> dict:
 
 
 def revise(script: dict, fixes: list[dict]) -> dict:
-    system = llm.prompt("revise")
-    user = json.dumps({"SCRIPT": script, "FIXES": fixes}, ensure_ascii=False, indent=1)
-    new, _ = llm.ask_json("script", system, user, max_tokens=7000)
-    for k in ("series", "language"):
-        new[k] = script[k]
+    """Apply the fact-checker's exact replacement lines (deterministic: no second model call that could return a broken script)."""
+    import copy
+    new = copy.deepcopy(script)
+    applied = []
+    for f in fixes:
+        try:
+            i = int(f.get("scene")) - 1
+        except (TypeError, ValueError):
+            continue
+        txt = (f.get("replacement_text") or "").strip()
+        if 0 <= i < len(new["scenes"]) and txt:
+            tag = TAG_RE.match(new["scenes"][i]["text"])           # keep a leading delivery tag such as [serious]
+            new["scenes"][i]["text"] = (tag.group(0) if tag and not TAG_RE.match(txt) else "") + txt
+            applied.append({"scene": i + 1, "problem": f.get("problem", "")})
+    new["revisions"] = (script.get("revisions") or []) + applied
     return new
 
 
@@ -232,3 +247,23 @@ def localize(proj: store.Project, language: str) -> store.Project:
     out.mark("script")
     review_file(out)
     return out
+
+
+FRREF_SYSTEM = ("You translate the spoken lines of a short video script into natural spoken French (tutoiement, short sentences) as a REFERENCE for the "
+                "chef who will record it. Keep meaning, numbers (°C) and safety wording exactly. Same number of lines, same order. "
+                'Return ONLY JSON: {"fr": ["line 1", "line 2", ...]}')
+
+
+def add_french_reference(proj: store.Project) -> list[str]:
+    """Stores a French reference version of every spoken line in script.json (fr_reference). No new project is created."""
+    s = proj.script
+    if s["language"] == "fr":
+        s["fr_reference"] = [strip_tags(c["text"]) for c in s["scenes"]]
+    else:
+        res, _ = llm.ask_json("package", FRREF_SYSTEM, json.dumps({"lines": [strip_tags(c["text"]) for c in s["scenes"]]}, ensure_ascii=False), max_tokens=3000)
+        fr = res["fr"] if isinstance(res, dict) else res
+        if len(fr) != len(s["scenes"]):
+            raise ValueError("french reference line count mismatch")
+        s["fr_reference"] = fr
+    proj.save_script(s)
+    return s["fr_reference"]

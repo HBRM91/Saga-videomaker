@@ -57,8 +57,9 @@ def _too_similar(title: str, existing: list[str]) -> bool:
     return any(difflib.SequenceMatcher(None, t, e.lower()).ratio() > 0.78 for e in existing)
 
 
-def generate(n: int = 12, theme: str | None = None, series_key: str | None = None,
-             today: dt.date | None = None) -> list[dict]:
+def propose(n: int = 12, theme: str | None = None, series_key: str | None = None, today: dt.date | None = None,
+            avoid: list[str] | None = None) -> list[dict]:
+    """One LLM call -> raw ideas (no file access, safe to run in parallel threads)."""
     ser = config.series()["series"]
     if series_key and series_key not in ser:
         raise SystemExit(f"Unknown series '{series_key}'. Available: {', '.join(ser)}")
@@ -66,20 +67,24 @@ def generate(n: int = 12, theme: str | None = None, series_key: str | None = Non
                    for k, v in ser.items() if not series_key or k == series_key}
     inbox = INBOX_FILE().read_text(encoding="utf-8").strip() if INBOX_FILE().exists() else ""
     learn = json.loads(LEARN_FILE().read_text(encoding="utf-8")) if LEARN_FILE().exists() else None
-    system = llm.prompt("ideas", brand=llm.brand_context(), series=series_view,
+    system = llm.prompt("ideas", brand=llm.brand_context(), series=series_view, market=(config.CONFIG_DIR / "market_morocco.md").read_text(encoding="utf-8"),
                         hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"))
     user = json.dumps({
         "how_many_ideas": n,
         "theme_requested": theme or "",
         "only_series": series_key or "all, proportional to weights",
         "SEASON": season_context(today),
-        "ALREADY_DONE": _done_titles()[-60:],
+        "ALREADY_DONE": (avoid if avoid is not None else _done_titles())[-60:],
         "AUDIENCE_INBOX (questions, comments, doubts sent by followers; highest priority if present)": inbox[-3000:],
         "LEARNINGS": learn or "none yet",
     }, ensure_ascii=False, indent=1)
-    raw, _ = llm.ask_json("ideas", system, user, max_tokens=9000)
-    raw = raw if isinstance(raw, list) else raw.get("ideas", [])
+    raw, _ = llm.ask_json("ideas", system, user, max_tokens=12000)
+    return raw if isinstance(raw, list) else raw.get("ideas", [])
 
+
+def register(raw: list[dict]) -> list[dict]:
+    """Dedupe against everything already in the bank, score, save. Returns the ideas that were added (best first)."""
+    ser = config.series()["series"]
     existing = _done_titles()
     bank = load_all()
     added = []
@@ -89,12 +94,17 @@ def generate(n: int = 12, theme: str | None = None, series_key: str | None = Non
             continue
         if _too_similar(it["working_title"], existing):
             continue
+        it.setdefault("claim_risk", "medium")
         it["id"], it["score"], it["status"], it["created"] = idea_id(it), score(it), "new", now
         existing.append(it["working_title"])
         added.append(it)
     bank.extend(added)
     save_all(bank)
     return sorted(added, key=lambda i: -i["score"])
+
+
+def generate(n: int = 12, theme: str | None = None, series_key: str | None = None, today: dt.date | None = None) -> list[dict]:
+    return register(propose(n, theme, series_key, today))
 
 
 def pick(ref: str) -> dict:

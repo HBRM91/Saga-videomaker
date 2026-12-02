@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, visuals, voice
+from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -225,6 +225,18 @@ def cmd_music(a) -> None:
         print("created", f)
 
 
+def cmd_bank(a) -> None:
+    picked = bank.build_ideas(a.n, reuse=a.reuse)
+    print(f"{len(picked)} ideas selected")
+    items = bank.build_scripts(picked, workers=a.workers) if not a.skip_scripts else [{"idea": i, "project": None} for i in picked]
+    res = bank.export(items, Path(a.out))
+    print(res)
+
+
+def cmd_load_bank(a) -> None:
+    print(f"{bank.load_bank(Path(a.bundle))} scripts loaded as projects (pending approval)")
+
+
 def cmd_status(a) -> None:
     for p in store.Project.all():
         s, st = p.script, p.state
@@ -273,6 +285,11 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("project"); sp.add_argument("--to", required=True, choices=["fr", "en", "ary", "ar"])
     sp = add("learn", cmd_learn, "ingest analytics CSV and update learnings"); sp.add_argument("csv")
     sp = add("music", cmd_music, "generate original background music beds (needs GEMINI_API_KEY)"); sp.add_argument("-n", type=int, default=4)
+    sp = add("bank", cmd_bank, "generate N ranked ideas + full fact-checked scripts + a French document for Jaouad")
+    sp.add_argument("-n", type=int, default=50); sp.add_argument("--workers", type=int, default=5)
+    sp.add_argument("--out", default="docs/bank"); sp.add_argument("--skip-scripts", action="store_true")
+    sp.add_argument("--reuse", action="store_true", help="curate from the candidates already in the bank (no new idea generation)")
+    sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle"); sp.add_argument("bundle")
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)

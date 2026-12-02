@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banque d'idées · Chef Jaouad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1f2328;--mute:#6b7280;--line:#e7e1d6;--accent:#7b1e3a;--gold:#c8962b;--ok:#1f7a4d;--warn:#b7791f;--bad:#b42318}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--accent);color:#fff;padding:12px 14px 10px}
+h1{margin:0 0 8px;font-size:18px;letter-spacing:.2px}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;padding:9px 10px;border-radius:10px;border:0;min-width:0}
+input{flex:1 1 200px}select{flex:1 1 140px}
+.count{font-size:13px;opacity:.9;margin-top:6px}
+main{max-width:860px;margin:0 auto;padding:12px}
+.intro{background:#fff6e0;border:1px solid #f0dca8;border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.head{width:100%;text-align:left;background:none;border:0;padding:12px 14px;cursor:pointer;font:inherit}
+.t{font-weight:700}.n{color:var(--gold);font-weight:700;margin-right:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:#f1ece2;color:#4b4338}
+.risk-low{background:#dcf3e6;color:var(--ok)}.risk-medium{background:#fdf0d5;color:var(--warn)}.risk-high{background:#fde3e0;color:var(--bad)}
+.hook{font-size:14px;color:var(--mute)}
+.hook .ar{display:block;direction:rtl;font-family:'Noto Sans Arabic',sans-serif;font-size:17px;color:var(--ink);margin-top:2px}
+.body{display:none;padding:0 14px 14px;border-top:1px solid var(--line)}
+.card.open .body{display:block}
+.why{font-size:14px;margin:10px 0}
+.scene{padding:10px 0;border-bottom:1px dashed var(--line)}
+.scene .lab{font-size:12px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.ar{direction:rtl;text-align:right;font-family:'Noto Sans Arabic',sans-serif}
+.scene .ar{font-size:22px;line-height:1.7;margin:2px 0}
+.scene .fr{font-size:14px;color:var(--mute)}
+.scene .ecran{font-size:12px;color:var(--accent)}
+.fc{margin-top:12px;font-size:14px;background:#f7f4ee;border-radius:10px;padding:10px 12px}
+.badge{display:inline-block;font-weight:700;padding:1px 8px;border-radius:99px;font-size:12px}
+.pass{background:#dcf3e6;color:var(--ok)}.revise{background:#fdf0d5;color:var(--warn)}.block{background:#fde3e0;color:var(--bad)}
+.fc ul{margin:6px 0 0 18px;padding:0}.fc li{margin:3px 0}.fc a{color:var(--accent);word-break:break-all}
+.valider{margin-top:10px;background:#fff6e0;border:1px solid #f0dca8;border-radius:10px;padding:8px 10px;font-size:14px}
+.btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+button.copy{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer}
+.empty{text-align:center;color:var(--mute);padding:30px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Banque d'idées · Chef Jaouad</h1>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Rechercher (poulet, safran, Ramadan, حليب…)">
+    <select id="fs"><option value="">Toutes les séries</option></select>
+    <select id="fr"><option value="">Tous les risques</option><option value="low">Risque faible</option><option value="medium">Risque moyen</option><option value="high">Risque élevé</option></select>
+    <select id="fw"><option value="">Toutes les périodes</option></select>
+  </div>
+  <div class="count" id="count"></div>
+</header>
+<main>
+  <div class="intro"><b>À lire d'abord :</b> ce sont des <b>brouillons</b>. Jaouad valide le contenu et reformule avec ses mots avant d'enregistrer (darija mélangé de français). Chaque phrase a été vérifiée par recherche web ; les sources sont indiquées. Le badge ⚠ marque les points à vérifier en priorité. Températures en °C, aucun prix inventé.</div>
+  <div id="list"></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let DATA = [];
+const RISK = {low:'faible', medium:'moyen', high:'élevé'};
+const ROLE = {hook:'Accroche', step:'Étape', result:'Résultat', limit:'Limite du test', cta:'Question finale'};
+const VERD = {pass:'validé', revise:'à revoir (corrigé)', block:'à ne pas utiliser en l’état'};
+const STAT = {supported:'vérifié', partly:'partiel', unsupported:'non étayé', false:'croyance fausse', risky:'pratique risquée'};
+
+function el(tag, cls, text){const e=document.createElement(tag); if(cls) e.className=cls; if(text!==undefined) e.textContent=text; return e;}
+function stripTags(t){return (t||'').replace(/\[[a-z ]+\]\s*/gi,'').trim();}
+
+function card(e){
+  const i=e.idea, s=e.script||{}, fr=s.fr_reference||[];
+  const c=el('div','card');
+  const h=el('button','head'); h.type='button';
+  const t=el('div','t'); t.append(el('span','n','#'+String(e.rank).padStart(2,'0')), document.createTextNode(i.working_title));
+  const tags=el('div','tags');
+  tags.append(el('span','tag',i.series_fr||i.series), el('span','tag risk-'+i.claim_risk,'risque '+(RISK[i.claim_risk]||i.claim_risk)), el('span','tag',i.publish_window||'toute l’année'));
+  const weak=((s.factcheck||{}).claims||[]).filter(x=>['partly','unsupported','risky','false'].includes(x.status)).length;
+  if(weak) tags.append(el('span','tag risk-medium','⚠ '+weak+' point'+(weak>1?'s':'')+' à vérifier'));
+  const hk=(i.hooks||[])[0]||{}; const hook=el('div','hook'); hook.append(document.createTextNode(hk.fr||'')); const ar=el('span','ar',hk.ary||''); hook.append(ar);
+  h.append(t,tags,hook); h.onclick=()=>c.classList.toggle('open');
+  const b=el('div','body');
+  b.append(el('div','why','Pourquoi ça marche au Maroc : '+(i.why_it_works||'')));
+  (s.scenes||[]).forEach((sc,k)=>{
+    const d=el('div','scene');
+    d.append(el('div','lab',(k+1)+' · '+(ROLE[sc.role]||sc.role)+(sc.visual==='avatar'?' · avatar à l’écran':' · plan de coupe')));
+    d.append(el('div','ar',stripTags(sc.text)));
+    if(fr[k]) d.append(el('div','fr','Repère FR : '+fr[k]));
+    if(sc.on_screen) d.append(el('div','ecran','À l’écran : '+sc.on_screen));
+    b.append(d);
+  });
+  const fc=s.factcheck;
+  if(fc){
+    const f=el('div','fc'); const v=el('span','badge '+(fc.verdict||''),'Vérification : '+(VERD[fc.verdict]||fc.verdict||'non vérifié')); f.append(v);
+    if(fc.claims&&fc.claims.length){const ul=el('ul'); fc.claims.forEach(x=>ul.append(el('li','','['+(STAT[x.status]||x.status)+'] '+x.claim+(x.note?' — '+x.note:'')))); f.append(ul);}
+    if(fc.issues&&fc.issues.length) f.append(el('div','', 'Points relevés : '+fc.issues.join(' ; ')));
+    if(fc.required_disclaimer) f.append(el('div','', 'À ajouter en description : '+fc.required_disclaimer));
+    if(fc.sources&&fc.sources.length){const ul=el('ul'); fc.sources.slice(0,4).forEach(u=>{const li=el('li'); const a=el('a','',u); a.href=u; a.target='_blank'; a.rel='noopener'; li.append(a); ul.append(li);}); f.append(el('div','','Sources :'),ul);}
+    b.append(f);
+  }
+  if(i.verify) b.append(el('div','valider','À faire valider par Jaouad : '+i.verify));
+  const btns=el('div','btns'); const cp=el('button','copy','Copier le script (darija)'); cp.type='button';
+  cp.onclick=async()=>{const txt=(s.scenes||[]).map((sc,k)=>(k+1)+'. '+stripTags(sc.text)).join('\n\n'); try{await navigator.clipboard.writeText(txt); cp.textContent='Copié ✓';}catch(_){cp.textContent='Copie bloquée : sélectionne le texte';} setTimeout(()=>cp.textContent='Copier le script (darija)',2000);};
+  btns.append(cp); b.append(btns);
+  c.append(h,b); c._text=(i.working_title+' '+(i.angle||'')+' '+(i.why_it_works||'')+' '+(hk.fr||'')+' '+(hk.ary||'')+' '+(s.scenes||[]).map(x=>x.text).join(' ')).toLowerCase();
+  return c;
+}
+
+function render(){
+  const q=$('#q').value.trim().toLowerCase(), fs=$('#fs').value, fr=$('#fr').value, fw=$('#fw').value;
+  const list=$('#list'); list.textContent=''; let n=0;
+  DATA.forEach(e=>{
+    const i=e.idea;
+    if(fs&&i.series!==fs) return; if(fr&&i.claim_risk!==fr) return; if(fw&&(i.publish_window||'')!==fw) return;
+    if(q&&!e._card._text.includes(q)) return;
+    list.append(e._card); n++;
+  });
+  if(!n) list.append(el('div','empty','Aucune idée ne correspond.'));
+  $('#count').textContent=n+' idée'+(n>1?'s':'')+' sur '+DATA.length;
+}
+
+fetch('banque.json').then(r=>r.json()).then(d=>{
+  DATA=d;
+  const series=[...new Map(d.map(e=>[e.idea.series,e.idea.series_fr||e.idea.series]))];
+  series.forEach(([k,v])=>{const o=el('option','',v); o.value=k; $('#fs').append(o);});
+  [...new Set(d.map(e=>e.idea.publish_window||''))].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fw').append(o);});
+  d.forEach(e=>e._card=card(e));
+  ['q','fs','fr','fw'].forEach(id=>$('#'+id).addEventListener('input',render));
+  render();
+}).catch(()=>{$('#list').textContent='Impossible de charger les données.';});
+</script>
+</body>
+</html>
