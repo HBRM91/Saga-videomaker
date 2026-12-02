@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "n01",
+      "category": "marches",
+      "scope": "maroc",
+      "kind": "data",
+      "headline": {
+        "fr": "Bourse de Casablanca : le MASI recule de 0,56 % à 16 597 points",
+        "ary": "بورصة الدار البيضاء: المازي نزل ب 0,56 % حتى 16 597 نقطة"
+      },
+      "summary": {
+        "fr": "Mercredi 2 décembre 2026, le MASI a clôturé à 16 597,11 points, en baisse de 0,56 %, deuxième séance de repli de décembre. Le volume global des échanges atteint environ 199,5 MDH. Parmi les plus fortes baisses : Les Eaux Minérales d'Oulmès (-5,93 %), Maghreb Monétique (-4,77 %), Lesieur Cristal (-4,74 %) et Crédit du Maroc (-4,15 %).",
+        "ary": "نهار الأربعاء 2 دجنبر 2026، المازي سد على 16 597,11 نقطة، نازل ب 0,56 %، وهادي ثاني حصة د النزول فدجنبر. الحجم الإجمالي د التبادلات تقريبا 199,5 مليون درهم. من بين أكبر النزولات: Oulmès (-5,93 %)، Maghreb Monétique (-4,77 %)، Lesieur Cristal (-4,74 %) و Crédit du Maroc (-4,15 %)."
+      },
+      "why_it_matters": {
+        "fr": "Le MASI est l'indice de référence de la Bourse de Casablanca ; deux séances de baisse d'affilée en début de mois donnent le ton du marché. C'est une information de marché, pas une recommandation.",
+        "ary": "المازي هو المؤشر الرئيسي ديال بورصة الدار البيضاء، وحصتين نازلين فالتسلسل فبداية الشهر كيعطيو فكرة على جو السوق. هادي غير معلومة على السوق، ماشي توصية استثمارية."
+      },
+      "post_idea": "Mini-vidéo « Le MASI en 30 secondes » : niveau de clôture, 3 plus fortes baisses, et rappel que ce n'est pas un conseil d'investissement.",
+      "source": {
+        "name": "Boursenews",
+        "url": "https://boursenews.ma/article/marches/bourse-de-casablanca-cloture-du-2-decembre-2026",
+        "published": "2026-12-02"
+      },
+      "also": [
+        {
+          "name": "Médias24",
+          "url": "https://medias24.com/2026/12/02/bourse-de-casablanca-le-masi-cloture-en-baisse-de-056-ce-2-decembre-1797978/"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n02",
+      "category": "energie_verte",
+      "scope": "maroc",
+      "kind": "news",
+      "headline": {
+        "fr": "Noor Midelt I : le chantier solaire de 630 MW avec stockage démarrerait le 15 janvier 2027",
+        "ary": "Noor Midelt I: أشغال المحطة الشمسية د 630 MW مع التخزين غادي تبدا ف15 يناير 2027"
+      },
+      "summary": {
+        "fr": "Selon TelQuel, le groupe chinois China Energy Engineering (CEEC) annonce une construction du 15 janvier 2027 au 15 juillet 2028. Le projet a changé : au lieu de l'hybride CSP-PV de 800 MW prévu en 2019, il s'agit d'une centrale photovoltaïque de 630 MW avec 1 300 MWh de stockage par batteries. Masen n'a pas encore communiqué officiellement.",
+        "ary": "حسب TelQuel، المجموعة الصينية China Energy Engineering (CEEC) أعلنات أن البناء غادي يبدا ف15 يناير 2027 وينتهي ف15 يوليوز 2028. المشروع تبدل: بدل الهجين CSP-PV د 800 MW اللي كان مبرمج ف2019، دابا كاين محطة فوطوفولطاييك د 630 MW مع تخزين بالبطاريات د 1 300 MWh. Masen ما تواصلاتش رسميا حتى لدابا."
+      },
+      "why_it_matters": {
+        "fr": "Le solaire couplé aux batteries devient la formule du Maroc pour produire de l'électricité propre même quand le soleil se couche. Les dates restent à confirmer officiellement par Masen.",
+        "ary": "الطاقة الشمسية مع البطاريات ولات هي الصيغة د المغرب باش يوفر كهرباء نقية حتى ملي الشمس كتغيب. التواريخ باقي خاص يأكدها Masen رسميا."
+      },
+      "post_idea": "Vidéo explicative : pourquoi Noor Midelt I passe du thermodynamique au photovoltaïque avec batteries, en 3 chiffres (630 MW, 1 300 MWh, juillet 2028).",
+      "source": {
+        "name": "TelQuel",
+        "url": "https://telquel.ma/instant-t/2026/12/02/photovoltaique-noor-midelt-i-debutera-sa-construction-le-15-janvier_2020607/",
+        "published": "2026-12-02"
+      },
+      "also": [
+        {
+          "name": "DNE Africa (ministre de l'Énergie : 46,7 % de renouvelables, plus de 60 % en 2030 avec stockage)",
+          "url": "https://africa.dailynewsegypt.com/morocco-renewable-energy-target/"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "n03",
+      "category": "maroc_eco",
+      "scope": "maroc",
+      "kind": "news",
+      "headline": {
+        "fr": "Holmarcom finalise le rachat des 67 % de BNP Paribas dans la BMCI",
+        "ary": "Holmarcom كمّلات الاستحواذ على 67 % د BMCI من BNP Paribas"
+      },
+      "summary": {
+        "fr": "Dans un communiqué commun daté du 30 novembre 2026, Holmarcom Finance Company et BNP Paribas annoncent la finalisation de la cession. L'opération s'est faite par blocs à 672,10 dirhams l'action, prime de contrôle incluse, après les feux verts de Bank Al-Maghrib, du Conseil de la concurrence, de l'Office des changes et de l'AMMC. L'accord avait été signé le 29 avril 2026.",
+        "ary": "فبلاغ مشترك ب 30 نونبر 2026، Holmarcom Finance Company و BNP Paribas أعلنو بلي الصفقة سالات. العملية دازت بصفقات بالبلوكات ب 672,10 درهم للسهم، مع علاوة د التحكم، من بعد الموافقة د بنك المغرب، مجلس المنافسة، مكتب الصرف و AMMC. الاتفاق كان توقع ف29 أبريل 2026."
+      },
+      "why_it_matters": {
+        "fr": "C'est un changement d'actionnaire majeur dans une grande banque marocaine. Les deux groupes disent que les produits et le fonctionnement quotidien de la BMCI ne changent pas ; BNP Paribas garde un partenariat stratégique.",
+        "ary": "هادا تغيير كبير فملكية وحدة من البنوك الكبرى فالمغرب. المجموعتين كيقولو بلي المنتوجات والخدمات اليومية د BMCI ما غاديش يتبدلو، و BNP Paribas كتبقى شريك استراتيجي."
+      },
+      "post_idea": "Post carrousel : « BMCI change de mains » avec les 3 chiffres clés (67 %, 672,10 MAD l'action, 4 autorisations) et ce que cela change pour le client.",
+      "source": {
+        "name": "Yabiladi",
+        "url": "https://en.yabiladi.com/articles/details/209191/holmarcom-completes-acquisition-paribas-stake.html",
+        "published": "2026-11-30"
+      },
+      "also": [
+        {
+          "name": "MarketScreener (communiqué BNP Paribas)",
+          "url": "https://www.marketscreener.com/news/bnp-paribas-completion-of-the-sale-of-bmci-in-morocco-to-holmarcom-finance-company-hfc-ce7851ded18df723"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n04",
+      "category": "maroc_eco",
+      "scope": "maroc",
+      "kind": "news",
+      "headline": {
+        "fr": "BMI table sur 4 % de croissance au Maroc en 2027, au-dessus des prévisions officielles",
+        "ary": "BMI كتتوقع نمو 4 % للمغرب ف2027، فوق التوقعات الرسمية"
+      },
+      "summary": {
+        "fr": "BMI, filiale de Fitch Solutions, prévoit 4 % de croissance en 2027 (contre 4,1 % en 2026). Les autres prévisions 2027 : gouvernement 3,7 %, HCP 3 %, Bank Al-Maghrib 2,9 %. BMI s'appuie sur l'investissement, la demande européenne et l'expansion industrielle (automobile, phosphates, engrais).",
+        "ary": "BMI، تابعة ل Fitch Solutions، كتتوقع نمو 4 % ف2027 (مقابل 4,1 % ف2026). التوقعات الأخرى ل2027: الحكومة 3,7 %، المندوبية السامية للتخطيط (HCP) 3 %، وبنك المغرب 2,9 %. BMI كتعتمد على الاستثمار، الطلب د أوروبا وتوسع الصناعة (السيارات، الفوسفاط والأسمدة)."
+      },
+      "why_it_matters": {
+        "fr": "L'écart de 1,1 point entre les prévisions est important, et le projet de loi de finances 2027 repose sur 3,7 %. Bank Al-Maghrib anticipe une baisse de 7,6 % de la valeur ajoutée agricole en 2027.",
+        "ary": "الفرق بين التوقعات (1,1 نقطة) كبير، وقانون المالية 2027 مبني على 3,7 %. بنك المغرب كيتوقع نقصان ب 7,6 % فالقيمة المضافة الفلاحية ف2027."
+      },
+      "post_idea": "Vidéo « Qui a raison sur la croissance 2027 ? » : comparer les 4 prévisions (BMI, gouvernement, HCP, BAM) et expliquer pourquoi elles divergent.",
+      "source": {
+        "name": "Hespress EN",
+        "url": "https://en.hespress.com/150297-fitch-solutions-forecasts-4-growth-for-morocco-in-2027-outpacing-government-and-bam-estimates.html",
+        "published": "2026-12-01"
+      },
+      "also": [
+        {
+          "name": "Le360",
+          "url": "https://fr.le360.ma/economie/croissance-pourquoi-bmifitch-solutions-table-sur-un-pib-marocain-en-hausse-de-4-en-2027_HCEPJU2Y7BGPDONVTOCRVA6MMY/"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n05",
+      "category": "finance_verte",
+      "scope": "maroc",
+      "kind": "news",
+      "headline": {
+        "fr": "Maroc-Norvège : accord carbone portant sur 8,78 MtCO2e d'ici 2036",
+        "ary": "المغرب والنرويج: اتفاق كاربون على 8,78 مليون طن د CO₂ حتى 2036"
+      },
+      "summary": {
+        "fr": "Signé le 12 novembre 2026 à Antalya en marge de la COP31, l'accord prévoit le transfert à la Norvège de jusqu'à 8,78 millions de tonnes de CO₂ évitées entre 2027 et 2036, pour soutenir environ 2 GW de solaire, d'éolien et de stockage. Les paiements dépendent de réductions vérifiées de façon indépendante ; les premières sont attendues dès 2028.",
+        "ary": "الاتفاق توقع ف12 نونبر 2026 فأنطاليا، على هامش COP31. كيتوقع نقل حتى 8,78 مليون طن د CO₂ المتفادى بين 2027 و2036 للنرويج، لدعم تقريبا 2 GW د الطاقة الشمسية والريحية والتخزين. الخلاص كيتم غير ملي تتحقق التخفيضات وتتأكد بشكل مستقل، وأولى التخفيضات متوقعة من 2028."
+      },
+      "why_it_matters": {
+        "fr": "Ce mécanisme aide à financer des projets renouvelables qui ne sont pas assez rentables seuls. Il passe par Africa Carbon Link (CDG et Casablanca Finance City Authority) et s'inscrit dans la préparation du marché carbone marocain.",
+        "ary": "هاد الميكانيزم كيعاون فتمويل مشاريع الطاقات المتجددة اللي ماشي مربحة بزاف بوحدها. كيدوز من Africa Carbon Link (CDG و Casablanca Finance City Authority) وداخل فتحضير سوق الكاربون المغربي."
+      },
+      "post_idea": "Vidéo pédagogique : « Comment la Norvège paie le CO2 que le Maroc évite ? » en 3 étapes (projet, vérification, paiement).",
+      "source": {
+        "name": "TelQuel",
+        "url": "https://telquel.ma/2026/11/30/maroc-norvege-le-detail-de-laccord-carbone-signe-a-la-cop31_2020530",
+        "published": "2026-11-30"
+      },
+      "also": [
+        {
+          "name": "Médias24",
+          "url": "https://medias24.com/2026/11/13/cop31-la-norvege-achetera-des-credits-carbone-pour-soutenir-2-gw-au-maroc-1791557/"
+        },
+        {
+          "name": "GGGI",
+          "url": "https://gggi.org/morocco-and-norway-sign-purchase-agreement-on-emission-reductions-to-scale-up-renewable-energy/"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n06",
+      "category": "maroc_eco",
+      "scope": "maroc",
+      "kind": "data",
+      "headline": {
+        "fr": "Carburants : nouvelle baisse à la pompe au Maroc depuis le 1er décembre 2026",
+        "ary": "المحروقات: نقصان جديد فالثمن فالمغرب من 1 دجنبر 2026"
+      },
+      "summary": {
+        "fr": "Depuis le 1er décembre 2026, le gasoil baisse de 0,81 à 1 dirham par litre et l'essence de 0,50 à 0,59 dirham par rapport à la mi-novembre, selon les relevés du Le360 au centre de Casablanca. Le gasoil s'affiche entre 15,20 et 15,89 dirhams le litre, l'essence entre 14,09 et 14,29. Afriquia reste le moins cher des réseaux relevés.",
+        "ary": "من 1 دجنبر 2026، الكازوال نقص ب 0,81 حتى 1 درهم فاللتر والبنزين ب 0,50 حتى 0,59 درهم، مقارنة مع وسط نونبر، حسب قياسات Le360 فوسط الدار البيضاء. اللتر د الكازوال دابا بين 15,20 و15,89 درهم، والبنزين بين 14,09 و14,29 درهم. Afriquia هي الأرخص من بين الشبكات اللي تقاسو."
+      },
+      "why_it_matters": {
+        "fr": "Le gasoil reste plus cher que l'essence de 1,11 à 1,60 dirham le litre, ce qui est inhabituel au Maroc. Les importations de carburants ont augmenté d'environ 44 % sur dix mois, à 131 milliards de dirhams selon l'Office des changes (rapporté par la presse).",
+        "ary": "الكازوال باقي أغلى من البنزين ب 1,11 حتى 1,60 درهم فاللتر، وهادشي ماشي عادي فالمغرب. واردات المحروقات طلعات ب 44 % تقريبا ف10 شهور، حتى 131 مليار درهم حسب مكتب الصرف (كما نقلتها الصحافة)."
+      },
+      "post_idea": "Infographie « Le plein à Casablanca » : prix par enseigne le 1er décembre, écart gasoil/essence, et ce que représente un plein de 50 litres.",
+      "source": {
+        "name": "Le360",
+        "url": "https://fr.le360.ma/economie/carburants-voici-les-prix-affiches-dans-le-centre-de-casablanca-apres-la-baisse-du-1er-decembre_5KDLQXOAIBGI5LFJC4QTNW55UE/",
+        "published": "2026-12-01"
+      },
+      "also": [
+        {
+          "name": "DNE Africa (importations de carburants +44 %, Office des changes)",
+          "url": "https://africa.dailynewsegypt.com/morocco-renewable-energy-target/"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n07",
+      "category": "recherche",
+      "scope": "global",
+      "kind": "research",
+      "headline": {
+        "fr": "AIE : contourner le détroit d'Ormuz coûterait 40 milliards de dollars",
+        "ary": "IEA: تجاوز مضيق هرمز غادي يكلف 40 مليار دولار"
+      },
+      "summary": {
+        "fr": "Dans son World Energy Outlook 2026, l'Agence internationale de l'énergie estime que construire ou agrandir des oléoducs de contournement coûterait 40 milliards de dollars et ajouterait environ 2 dollars par baril exporté du Moyen-Orient. Selon Fortune, environ 10,5 millions de barils par jour transitent par Ormuz depuis début octobre, contre 13,5 millions avant la guerre (données Kpler).",
+        "ary": "فتقرير World Energy Outlook 2026 د وكالة الطاقة الدولية (IEA)، بناء أو توسيع أنابيب د التجاوز ديال مضيق هرمز غادي يكلف 40 مليار دولار ويزيد تقريبا 2 دولار على كل برميل مصدر من الشرق الأوسط. حسب Fortune، كيدوزو من المضيق تقريبا 10,5 مليون برميل فاليوم من بداية أكتوبر، مقابل 13,5 مليون قبل الحرب (معطيات Kpler)."
+      },
+      "why_it_matters": {
+        "fr": "Le Maroc importe tous ses produits pétroliers raffinés : toute tension sur Ormuz peut se répercuter sur la facture énergétique et les prix à la pompe. Les routes alternatives restent exposées aux mêmes risques.",
+        "ary": "المغرب كيستورد كل المنتوجات البترولية المصفاة، وأي توتر فهرمز ممكن يأثر على فاتورة الطاقة وعلى الأثمنة فمحطات البنزين. الطرق البديلة بقات معرضة لنفس المخاطر."
+      },
+      "post_idea": "Vidéo « Ormuz, le goulot qui coûte cher » : carte simple, chiffres IEA, lien avec le prix du gasoil au Maroc.",
+      "source": {
+        "name": "Fortune (sur le World Energy Outlook 2026 de l'AIE)",
+        "url": "https://fortune.com/2026/11/30/cost-of-strait-of-hormuz-alternatives-40-billion-dollars/",
+        "published": "2026-11-30"
+      },
+      "also": [
+        {
+          "name": "IEA - World Energy Outlook 2026",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2026"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "n08",
+      "category": "marches",
+      "scope": "global",
+      "kind": "news",
+      "headline": {
+        "fr": "Wall Street mitigée, les marchés attendent une hausse des taux de la Fed",
+        "ary": "وول ستريت مختلطة والأسواق كتتسنى رفع الفائدة د الفيدرالي"
+      },
+      "summary": {
+        "fr": "Mercredi 2 décembre, le Dow Jones a gagné 0,60 %, le S&P 500 a perdu 0,15 % et le Nasdaq 0,86 % ; le STOXX 600 européen a progressé de 1,17 %. Le rendement du Trésor américain à 10 ans atteint 5,068 %. Selon CME FedWatch, une hausse de taux est attendue les 8 et 9 décembre, avec 8,5 % de chances qu'elle soit de 50 points de base. Brent à 95,76 dollars, or à 3 647,41 dollars l'once.",
+        "ary": "الأربعاء 2 دجنبر، Dow Jones ربح 0,60 %، S&P 500 خسر 0,15 % و Nasdaq 0,86 %، و STOXX 600 الأوروبي طلع ب 1,17 %. العائد د السندات الأمريكية لـ10 سنين وصل 5,068 %. حسب CME FedWatch، الأسواق كتتسنى رفع الفائدة ف8 و9 دجنبر، مع 8,5 % د الاحتمال بلي يكون رفع ب 50 نقطة أساس. Brent ب 95,76 دولار والذهب ب 3 647,41 دولار للأوقية."
+      },
+      "why_it_matters": {
+        "fr": "Les marchés tentent de se stabiliser après un mois de fortes baisses lié aux inquiétudes sur les dépenses en IA. Taux élevés, dollar et pétrole sont des variables à suivre pour l'énergie et le financement, y compris pour le Maroc.",
+        "ary": "الأسواق كتحاول تستقر من بعد شهر د النزول القوي بسبب القلق على النفقات فالذكاء الاصطناعي. الفوائد المرتفعة، الدولار والبترول هوما متغيرات خاص نتبعوها، حيث كيأثرو على الطاقة والتمويل، وبالتالي على المغرب."
+      },
+      "post_idea": "Vidéo « 60 secondes de marchés » : indices, taux US à 10 ans, pétrole, or, et la date clé du 8-9 décembre (Fed).",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+        "published": "2026-12-02"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "n09",
+      "category": "asie",
+      "scope": "global",
+      "kind": "news",
+      "headline": {
+        "fr": "Yen sous pression à 161 pour un dollar : Tokyo se dit prêt à intervenir",
+        "ary": "الين الياباني ف161 مقابل الدولار: طوكيو كتقول بلي جاهزة تتدخل"
+      },
+      "summary": {
+        "fr": "Le yen est tombé jusqu'à 161,47 pour un dollar mercredi, au-delà du seuil de 160 jugé susceptible de déclencher une action de Tokyo. La ministre des Finances Satsuki Katayama assure que le Japon reste prêt à une « decisive action » si nécessaire, et s'entretiendra en ligne jeudi avec le secrétaire au Trésor américain Scott Bessent. Japon et États-Unis étaient intervenus ensemble fin juillet, près de 164 yens.",
+        "ary": "الين وصل حتى 161,47 للدولار الأربعاء، وفات عتبة 160 اللي كتعتابرها السوق نقطة ممكن تدخل فيها طوكيو. وزيرة المالية Satsuki Katayama قالت بلي اليابان باقا جاهزة ل «decisive action» إيلا لزم الحال، وغادي يكون عندها اجتماع أونلاين الخميس مع Scott Bessent د الخزانة الأمريكية. اليابان وأمريكا تدخلو مع بعضهم آخر يوليوز ملي وصل الين قرابة 164."
+      },
+      "why_it_matters": {
+        "fr": "Cela montre la tension sur les marchés des changes mondiaux, liée à la force du dollar. À surveiller avec la réunion de la Fed des 8 et 9 décembre.",
+        "ary": "هادشي كيبين شحال أسواق الصرف العالمية متوترة بسبب قوة الدولار. خاص نتبعو هادشي مع اجتماع الفيدرالي ف8 و9 دجنبر."
+      },
+      "post_idea": "Explication courte : « Pourquoi 160 yens pour un dollar est un seuil surveillé ? » avec l'historique de l'intervention de fin juillet.",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/japans-katayama-hold-online-talks-with-us-treasurys-bessent-tv-asahi-says-2026-12-02/",
+        "published": "2026-12-02"
+      },
+      "also": [
+        {
+          "name": "Asia Tech Review (exportations sud-coréennes au-dessus de 1 000 milliards de dollars, d'après le FT)",
+          "url": "https://www.asiatechreview.com/p/amazon-is-closing-its-e-book-store"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "n10",
+      "category": "tech",
+      "scope": "global",
+      "kind": "news",
+      "headline": {
+        "fr": "Megaspeed : 13,3 milliards de dollars de contrats sur des puces Nvidia sous contrôle américain",
+        "ary": "Megaspeed: 13,3 مليار دولار د العقود على شيبات Nvidia الخاضعة للقيود الأمريكية"
+      },
+      "summary": {
+        "fr": "Selon des documents internes consultés par Reuters, la société singapourienne Megaspeed a enregistré 110 contrats et transactions en 2024 et 2025, d'une valeur de 13,3 milliards de dollars, sur du matériel Nvidia soumis aux contrôles d'exportation américains, dont des accords avec une filiale d'Alibaba. Washington a placé Apex et Megaspeed sur liste noire le 23 novembre. Les documents ne montrent pas que le matériel est arrivé en Chine.",
+        "ary": "حسب وثائق داخلية شافتها Reuters، Megaspeed (شركة من سنغافورة) سجلات 110 د العقود والمعاملات ف2024 و2025، بقيمة 13,3 مليار دولار، على عتاد Nvidia الخاضع لقيود التصدير الأمريكية، منها اتفاقات مع فرع د Alibaba. واشنطن حطات Apex و Megaspeed فاللائحة السوداء ف23 نونبر. الوثائق ما كتبينش بلي العتاد وصل للصين."
+      },
+      "why_it_matters": {
+        "fr": "L'affaire accroît la pression sur la chaîne d'approvisionnement des puces d'IA en Asie du Sud-Est. Nvidia affirme respecter les contrôles à l'exportation ; Alibaba conteste la désignation d'Apex.",
+        "ary": "القضية كتزيد الضغط على سلسلة توريد شيبات الذكاء الاصطناعي فجنوب شرق آسيا. Nvidia كتقول بلي كتحترم قيود التصدير، و Alibaba كتعارض تصنيف Apex."
+      },
+      "post_idea": "Vidéo « Les puces IA, enjeu géopolitique » : expliquer les contrôles d'export américains et pourquoi les centres de données d'Asie du Sud-Est sont concernés.",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+        "published": "2026-12-01"
+      },
+      "confidence": "high"
+    }
+  ]
+}
