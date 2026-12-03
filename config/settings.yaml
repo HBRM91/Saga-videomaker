@@ -28,7 +28,7 @@ visuals:
     provider: openrouter          # openrouter | local | mock
     model: heygen/avatar-iv       # photo + audio -> lip-synced talking head
     resolution: 1080p
-    references: [assets/avatar/jaouad_neutral.jpg, assets/avatar/jaouad_honey.jpg]   # add more stills of Jaouad here: they rotate
+    references: [assets/avatar/jaouad_navy.jpg]   # navy jacket (2026-12-03); older stills: jaouad_neutral.jpg (burgundy), jaouad_honey.jpg   # add more stills of Jaouad here: they rotate
     mode: lipsync                 # lipsync (HeyGen via OpenRouter) | presenter (mouth closed, voice narrates; works with Kling)
     pool_max_s: 8                 # presenter clips are generated in groups of at most this many seconds
     max_share: 0.40               # at most 40% of the video is the talking head (cheaper + more dynamic)
