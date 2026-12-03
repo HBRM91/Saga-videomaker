@@ -14,17 +14,18 @@ def _fonts_arg() -> str:
 
 
 def _segment(src: Path, off: float, length: float, out: Path, fps: int, w: int, h: int, crf: int) -> None:
-    """Cut `length` seconds starting at `off`, fill 9:16, constant fps. Short clips are slowed (<=1.4x) then frozen."""
+    """Cut `length` seconds starting at `off`, fill 9:16, constant fps. Short clips are slowed (<=1.25x) then frozen: generate b-roll with a margin so this never triggers."""
     avail = max(media.duration(src) - off, 0.1)
-    vf = [f"scale={w}:{h}:force_original_aspect_ratio=increase", f"crop={w}:{h}"]
+    # lanczos upscale (Kling clips are 720p) + a light unsharp to win back edge detail lost by the upscale
+    vf = [f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos", f"crop={w}:{h}", "unsharp=5:5:0.5:3:3:0.0"]
     if avail < length:
-        f = min(length / avail, 1.4)
+        f = min(length / avail, 1.25)
         vf.append(f"setpts={f:.4f}*PTS")
         if avail * f < length:
             vf.append(f"tpad=stop_mode=clone:stop_duration={length - avail * f + 0.1:.3f}")
     vf += [f"fps={fps}", "setsar=1", "format=yuv420p"]
     media.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{off:.3f}", "-i", str(src), "-t", f"{length:.3f}",
-               "-vf", ",".join(vf), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+               "-vf", ",".join(vf), "-an", "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
                "-g", str(fps * 2), "-pix_fmt", "yuv420p", str(out)])
 
 
