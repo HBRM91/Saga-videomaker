@@ -32,6 +32,7 @@ clip costs more than the whole prompt-writing effort. Spend thinking, and cheap 
 - Physics must be ordinary: no floating food, no steam from cold food, no flames under a closed oven.
 
 ## 3. Settings that are worth the credits
+Budget: a 28 s video with the chef only in the intro and outro needs about 22 s of b-roll = 4 clips = ~190-210 credits (8 per second, margin included). Reusing one clip from `assets/broll/` saves ~45.
 | Setting | Value | Why |
 |---|---|---|
 | model | `kling-video-v3_0` | best realism; 1080p costs the same 8 credits/s as the 720p turbo |

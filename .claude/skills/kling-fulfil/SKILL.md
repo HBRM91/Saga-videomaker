@@ -11,7 +11,7 @@ Your job: turn each pending job into an mp4 using the Kling MCP tools, then resu
 ## Procedure
 1. `saga jobs <project>` -> JSON with `dir` and `pending[]` (id, kind, mode, need = seconds required, prompt, reference, out).
 2. Read `docs/PROMPTS.md` first (shot sheet, prompt formula, frame check). Call `who_am_i` once (model list). Call `query_membership_and_credits` and tell the user the credits before spending.
-   Measured: `kling-video-v3_0` at 1080p without audio = 8 credits per second (6 s = 48). Chef minimal (intro + outro only) + 3-4 b-roll clips = ~100-150 credits per video.
+   Measured: `kling-video-v3_0` at 1080p without audio = 8 credits per second (6 s = 48). Chef minimal (intro + outro only) + 3-4 b-roll clips of ~5-6 s = ~150-210 credits per video (8 credits x seconds incl. margin).
 3. Submit ALL jobs first (they run in parallel), then poll `query_tasks` (every ~30 s) until each is COMPLETED.
    Do not resubmit a failed/moderated job without asking the user (every job is charged).
 4. Per job type:
