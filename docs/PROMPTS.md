@@ -41,10 +41,13 @@ Budget: a 28 s video with the chef only in the intro and outro needs about 22 s 
 | enable_audio | `false` | the renderer ignores clip audio |
 | duration | `ceil(need) + 1`, min 3 | margin so the renderer never slows or freezes a clip (`gen_seconds` in `saga jobs`) |
 
-## 4. Keyframe first (recommended for risky shots, not yet validated here)
+## 4. Keyframe first (validated 2026-12-04: 2 credits of stills avoided one bad 48-credit clip)
 For shots with hands + liquid or a specific vessel: generate one still with the Kling image model (about 1 to 4 credits), check it,
 then animate that still with `image_to_video`. A wrong vessel or warped hand is visible in the still, so you find it for the price of a still.
 Plain objects (a dish, a pan, a flame) can go straight to `text_to_video`.
+Tool: `text_to_image` model `kling-image-v3_0`, `1k`, `9:16`, 1 credit; then `image_to_video` (`kling-video-v3_0`, 1080p, audio off, `prefer_multi_shots=false`), animation prompt = one short sentence of motion, camera static.
+First still of the hand-flattening shot had the meat half outside the bag and two hands: one diagnosed change (sealed bag, meat fully inside, ONE hand) fixed it.
+Always pass `prefer_multi_shots=false` to v3.0 text_to_video (its default is true and cuts the shot).
 
 ## 5. Frame check before accepting (4 frames: 0.5 s, 40 %, 80 %, last - 0.3 s)
 - Hands: five fingers, natural joints, no merging with objects.
@@ -68,6 +71,9 @@ Reject only on a real defect. Tell the user and ask before spending again.
 - Worked first try (Kling v3.0, 1080p): `A Moroccan clay tajine base on a metal heat diffuser over a low gas flame, chopped onions and pieces of chicken with turmeric and paprika inside, a small splash of water being poured in, gentle steam rising`.
 - Worked first try: `Pieces of meat searing in a hot pan with clear neutral oil, a gentle sizzle and no smoke, a wooden spoon turning the meat`.
 - Worked (720p, v1): `Top-down view of a cooked Moroccan chicken tajine, hands drizzling golden olive oil over the top`.
+- Worked first try (v3.0, 1080p, 2026-12-04, all kept in `assets/broll/`): `Static close-up of thick golden honey falling in one slow stream from a wooden dipper into a small ornate glass of steaming dark Moroccan mint tea with a mint sprig, hammered silver tray, soft daylight from the left`; `Static close-up of a thick round ball of raw minced meat inside a clear zip freezer bag with no label ... light-wood counter`; `Slow push-in on a white freezer drawer where thin flat clear bags of frozen minced meat stand upright side by side like files`; keyframe-first: honey thread on a spoon, one hand flattening meat in a zip bag.
+- Known defect: a jar of honey in the background came out with a pseudo-label even with `unlabeled` in the prompt. Prefer NOT to put a jar in frame (use a dipper or a bowl), or blur the label region in post (static camera makes this easy).
+- Timing: a 6 to 8 s clip at 1080p took 1.5 to 3 min.
 - Not generated yet: oil shimmering and smoking in a hot steel pan (blocked by the permission check; ask the user).
 
 ## 8. Keep the good clips
