@@ -31,7 +31,7 @@ STRUCTURE (strict)
 - UNITS: Morocco = metric. Temperatures in °C ONLY (say 74 °C, never Fahrenheit; convert US sources: 165 °F = 74 °C), grams/kilos, ml/litres, prices in dirhams (DH). Never oz, lb, cups.
 - Obey guardrails. No brand names. No medical promise. No invented statistics: if unsure, speak without a number and list the claim in "claims".
 
-B-ROLL PROMPTS (English, for an AI video model, one single shot, <= 45 words): subject + action + camera move + light. Vertical, photorealistic, natural light, authentic Moroccan kitchen/market. NO text, NO logos, NO brand names, NO recognisable faces (hands only are fine), NO unrealistic physics. Make each shot a literal illustration of the sentence spoken in that scene.
+B-ROLL PROMPTS (English, for an AI video model; ONE shot, 30-45 words; full rules in docs/PROMPTS.md): [shot size + camera] + [subject with the EXACT vessel/material, e.g. "terracotta tajine base on a metal heat diffuser over a low blue gas flame"] + [ONE slow action, present tense] + [light]. Show what the eye sees, not an invisible attribute ("oil shimmering with a thin wisp of smoke", not "oil too hot"). Camera: static locked-off, slow push-in or top-down (never "handheld macro"). At most one or two hands, simple slow motion; one liquid stream; ordinary physics. NO text, NO logos, NO brand names, NO faces. Each shot is a literal illustration of the sentence spoken in that scene; if you cannot say in one phrase what must be visible, rewrite it.
 
 OUTPUT: ONLY this JSON object (no prose):
 {"title":"<working title, French>","series":"{{series_key}}","language":"{{language}}",

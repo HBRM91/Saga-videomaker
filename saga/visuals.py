@@ -15,6 +15,7 @@ All results are cached by content hash in data/cache/clips, so re-renders and tr
 """
 from __future__ import annotations
 
+import math
 import base64
 import hashlib
 import random
@@ -80,6 +81,7 @@ def plan_jobs(proj: store.Project) -> list[dict]:
         else:
             jobs.append({"id": jid, "scene": tsc["n"], "kind": "broll", "mode": "broll", "need": need,
                          "prompt": f"{sc.get('broll_prompt', '')}. {br_cfg['style']}", "out": f"clips/{jid}.mp4",
+                         "gen_seconds": max(3, math.ceil(need + 0.75)),  # ask the engine for this many seconds: margin, so a clip is never slowed or frozen
                          "key": _hash("broll", br_cfg["provider"], br_cfg["model"], br_cfg["resolution"], sc.get("broll_prompt", ""), br_cfg["style"])})
     # presenter pools: group consecutive avatar scenes into clips no longer than the engine allows
     pool_max = float(av_cfg.get("pool_max_s", 8))

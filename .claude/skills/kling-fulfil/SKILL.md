@@ -10,13 +10,14 @@ Your job: turn each pending job into an mp4 using the Kling MCP tools, then resu
 
 ## Procedure
 1. `saga jobs <project>` -> JSON with `dir` and `pending[]` (id, kind, mode, need = seconds required, prompt, reference, out).
-2. Call `who_am_i` once (model list). Call `query_membership_and_credits` and tell the user the credits before spending.
-   Roughly: 720p costs ~10 credits per second of video. A typical video = 5 b-roll clips + 1-2 presenter pools = ~300-450 credits.
+2. Read `docs/PROMPTS.md` first (shot sheet, prompt formula, frame check). Call `who_am_i` once (model list). Call `query_membership_and_credits` and tell the user the credits before spending.
+   Measured: `kling-video-v3_0` at 1080p without audio = 8 credits per second (6 s = 48). Chef minimal (intro + outro only) + 3-4 b-roll clips = ~100-150 credits per video.
 3. Submit ALL jobs first (they run in parallel), then poll `query_tasks` (every ~30 s) until each is COMPLETED.
    Do not resubmit a failed/moderated job without asking the user (every job is charged).
 4. Per job type:
-   - **broll** (`mode: broll`): `text_to_video`, model `kling-video-v3_0_turbo` (or `kling-video-v4_0_flash` for cheaper drafts),
-     arguments: prompt = job.prompt, duration = ceil(job.need) (min 3), aspect_ratio `9:16`, resolution `720p`.
+   - **broll** (`mode: broll`): `text_to_video`, model `kling-video-v3_0`, arguments: prompt = job.prompt, duration = `job.gen_seconds`
+     (= ceil(need + 0.75), min 3, so the renderer never slows or freezes the clip), aspect_ratio `9:16`, resolution `1080p`, enable_audio `false`.
+     For hands + liquid or a specific vessel, make a still first (Kling image model, ~1-4 credits), check it, then `image_to_video` from it.
    - **presenter** (`mode: presenter`, kind avatar): the chef on screen with mouth closed while the voice-over narrates.
      Upload `job.reference` (see below), then `image_to_video`, model `kling-video-v3_0_turbo`, first_image = uploaded url,
      prompt = job.prompt, duration = ceil(job.need), resolution `720p`.

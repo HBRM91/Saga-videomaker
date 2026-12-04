@@ -60,6 +60,10 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
                 err.append(f"scene {i} is b-roll without broll_prompt")
             elif len(bp.split()) > 70:
                 warn.append(f"scene {i}: broll_prompt is long ({len(bp.split())} words)")
+            elif len(bp.split()) < 12:
+                warn.append(f"scene {i}: broll_prompt is vague ({len(bp.split())} words): name the exact vessel/object, one slow action, camera, light (docs/PROMPTS.md)")
+            if re.search(r"\b(then|cut to|transitions? to|and then)\b", bp, re.I):
+                warn.append(f"scene {i}: broll_prompt describes more than one shot/action; keep ONE action per shot")
         if len(words(s.get("text", ""))) > 22:
             warn.append(f"scene {i}: {len(words(s['text']))} words (long for 1 scene)")
     if len(words(sc[0].get("text", ""))) > 16:

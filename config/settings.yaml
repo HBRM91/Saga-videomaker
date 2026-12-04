@@ -38,7 +38,7 @@ visuals:
     model: google/veo-3.1-lite
     resolution: 720p
     generate_audio: false
-    style: "photorealistic, natural light, shallow depth of field, handheld macro, authentic Moroccan kitchen, no text, no logos, no brand names"
+    style: "photorealistic, soft natural daylight, shallow depth of field, static or slow camera, clean uncluttered kitchen, no text, no logos, no brand names, no faces"
   poll_every_s: 15
   timeout_s: 900
   parallel: 4

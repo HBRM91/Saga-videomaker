@@ -59,3 +59,14 @@ def test_make_waits_for_claude_text_then_finishes_with_imported_copy():
     store.write_json(sub / "translations.json", tr)
     assert pipeline.make(proj) == "done"
     assert (sub / "fr.srt").exists() and proj.path("post.md").exists()
+
+
+def test_lint_warns_on_vague_or_multi_shot_broll_prompt():
+    sc = copy.deepcopy(SCRIPT)
+    sc["scenes"][1]["broll_prompt"] = "a glass"
+    _err, warn = scr.lint(sc)
+    assert any("vague" in w for w in warn)
+    sc["scenes"][1]["broll_prompt"] = ("Close-up of a glass of cold water with two saffron threads, then cut to the water slowly "
+                                      "turning golden in soft daylight, static camera")
+    _err, warn = scr.lint(sc)
+    assert any("more than one shot" in w for w in warn)
