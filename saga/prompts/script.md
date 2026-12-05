@@ -22,9 +22,10 @@ LANGUAGE RULES
 - You may use at most 2 expressive audio tags in the whole script, only from: [excited] [curious] [serious] [softly]. Put them at the START of a line.
 
 STRUCTURE (strict)
-- 6 to 9 scenes. Scene 1 is the HOOK (visual=avatar, role=hook, <= 14 words): the spoken line must work with the sound OFF as on-screen text and create a curiosity gap resolved later.
-- Last scene is the CTA (visual=avatar, role=cta): a QUESTION the viewer wants to answer in comments, or "enregistre pour tes courses". At most one signature phrase.
-- At most {{max_avatar}} avatar scenes in total; all others are visual=broll.
+- 6 to 9 scenes.
+- {{hook_rule}}
+- {{cta_rule}}
+- {{avatar_rule}}
 - Total spoken length: {{min_words}}-{{max_words}} words (about 2 words/second).
 - Each scene = 1 sentence or 2 short ones, 2-6 seconds spoken.
 - Every home test MUST state its limit ("c'est un indice, pas une analyse de laboratoire") and give the reliable signal (label, origin, lot, official label, price logic).

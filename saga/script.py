@@ -35,6 +35,11 @@ def max_avatar(n_scenes: int = 8) -> int:
     return max(2, math.floor(n_scenes * share + 0.5))
 
 
+def avatar_free(series_key: str | None) -> bool:
+    """Series declared `avatar: none` (voice-over + b-roll + on-screen keywords, no talking head, no lip-sync)."""
+    return str(config.series()["series"].get(series_key, {}).get("avatar", "")).lower() == "none"
+
+
 def lint(script: dict) -> tuple[list[str], list[str]]:
     """Returns (errors, warnings). Errors trigger an automatic rewrite; warnings go to the review file."""
     err, warn = [], []
@@ -44,13 +49,38 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
         err.append(f"{len(sc)} scenes (need 6-9)")
     if not sc:
         return ["no scenes"], warn
-    if sc[0].get("visual") != "avatar" or sc[0].get("role") != "hook":
-        err.append("scene 1 must be the HOOK shown on the avatar")
-    if sc[-1].get("visual") != "avatar" or sc[-1].get("role") != "cta":
-        err.append("last scene must be the CTA on the avatar")
-    n_av = sum(1 for s in sc if s.get("visual") == "avatar")
-    if n_av > max_avatar(len(sc)):
-        err.append(f"{n_av} avatar scenes (max {max_avatar(len(sc))}); turn the others into b-roll")
+    free = avatar_free(script.get("series"))
+    if free:   # no talking head at all: the hook and the sign-off are b-roll + voice-over + big on-screen keywords
+        if sc[0].get("role") != "hook":
+            err.append("scene 1 must have role=hook")
+        if sc[-1].get("role") != "cta":
+            err.append("last scene must have role=cta (voice-over sign-off)")
+        if any(s.get("visual") == "avatar" for s in sc):
+            err.append("this series is avatar-free (avatar: none): every scene must be visual=broll")
+        if not ((script.get("hook_title") or {}).get("fr") or "").strip():
+            err.append("avatar-free series need hook_title.fr (the giant keyword shown on the first shot)")
+        if len((script.get("hook_title") or {}).get("fr", "").split()) > 6:
+            warn.append("hook_title.fr is longer than 6 words")
+        missing = [i for i, s in enumerate(sc[1:], 2) if not (s.get("on_screen") or "").strip()]
+        if len(missing) > 1:
+            warn.append(f"scenes {missing} have no on_screen keyword: with no avatar, the keywords carry the message")
+        if any(len((s.get("on_screen") or "").split()) > 6 for s in sc):
+            warn.append("on_screen keyword longer than 6 words")
+        cap = int(ser.get("max_words", 48))
+        n_words = sum(len(words(s.get("text", ""))) for s in sc)
+        if n_words > cap:
+            err.append(f"{n_words} spoken words (max {cap} for this format): cut words, let the on-screen keywords speak")
+        long_s = [i for i, s in enumerate(sc, 1) if len(words(s.get("text", ""))) > 11]
+        if long_s:
+            warn.append(f"scenes {long_s}: sentences over 11 words (format = short punchy lines)")
+    else:
+        if sc[0].get("visual") != "avatar" or sc[0].get("role") != "hook":
+            err.append("scene 1 must be the HOOK shown on the avatar")
+        if sc[-1].get("visual") != "avatar" or sc[-1].get("role") != "cta":
+            err.append("last scene must be the CTA on the avatar")
+        n_av = sum(1 for s in sc if s.get("visual") == "avatar")
+        if n_av > max_avatar(len(sc)):
+            err.append(f"{n_av} avatar scenes (max {max_avatar(len(sc))}); turn the others into b-roll")
     for i, s in enumerate(sc, 1):
         if not s.get("text", "").strip():
             err.append(f"scene {i} has no spoken text")
@@ -90,6 +120,21 @@ def _build_user(idea: dict, language: str, extra: str = "") -> str:
                       ensure_ascii=False, indent=1)
 
 
+def _format_rules(series_key: str, n_scenes: int) -> dict[str, str]:
+    """Prompt fragments: talking-head series vs avatar-free series."""
+    if avatar_free(series_key):
+        return {
+            "hook_rule": "Scene 1 is the HOOK (visual=broll, role=hook, <= 10 words). The giant on-screen keyword is `hook_title` (<= 5 words, ALL CAPS) and must create a curiosity gap or expose a trick (ex: 'EAU INJECTÉE + FUMÉE LIQUIDE').",
+            "cta_rule": "Last scene is a voice-over SIGN-OFF (visual=broll, role=cta, <= 9 words): 'Ne te fais plus avoir, abonne-toi pour d'autres réflexes' or a question for the comments. NO avatar, NO talking head anywhere.",
+            "avatar_rule": "AVATAR-FREE FORMAT: every scene is visual=broll (zero avatar scenes, no lip-sync). Fill `on_screen` on EVERY scene after the first: 2-5 ALL-CAPS words (the keyword the viewer reads with the sound off). Keep the whole script under the word limit: fewer words, bigger visuals.",
+        }
+    return {
+        "hook_rule": "Scene 1 is the HOOK (visual=avatar, role=hook, <= 14 words): the spoken line must work with the sound OFF as on-screen text and create a curiosity gap resolved later.",
+        "cta_rule": "Last scene is the CTA (visual=avatar, role=cta): a QUESTION the viewer wants to answer in comments, or \"enregistre pour tes courses\". At most one signature phrase.",
+        "avatar_rule": f"At most {max_avatar(n_scenes)} avatar scenes in total; all others are visual=broll.",
+    }
+
+
 def generate(idea: dict, language: str | None = None) -> dict:
     language = language or config.brand()["language"]["default"]
     key = idea["series"]
@@ -101,7 +146,7 @@ def generate(idea: dict, language: str | None = None) -> dict:
         voice_samples=(config.CONFIG_DIR / "voice_samples.md").read_text(encoding="utf-8"),
         hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"), market=(config.CONFIG_DIR / "market_morocco.md").read_text(encoding="utf-8"),
         series_def=json.dumps({key: sdef}, ensure_ascii=False, indent=1),
-        max_avatar=str(max_avatar(n_scenes)), min_words=str(int(lo * WPS * 0.9)), max_words=str(int(hi * WPS)),
+        **_format_rules(key, n_scenes), min_words=str(int(lo * WPS * 0.9)), max_words=str(int(hi * WPS)),
         series_key=key, language=language)
     user = _build_user(idea, language)
     script: dict = {}

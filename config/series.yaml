@@ -53,6 +53,21 @@ series:
     promise: "Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment bien l'acheter."
     structure: "HOOK fierté/curiosité -> histoire du produit -> comment bien l'acheter/conserver -> CTA 'tu es de quelle région ?'."
     visuals: "paysages, récolte, souk, produit en gros plan"
+  reflexe:
+    name_fr: "Le Réflexe du Chef"
+    name_ary: "ريفلاكس الشيف"
+    weight: 5
+    claim_risk: medium          # "ce que l'industrie fait" = affirmations vérifiables -> fact-check obligatoire, wording prudent ("souvent", "certains")
+    avatar: none                # FORMAT SANS AVATAR : voix off + b-roll + mots-clés à l'écran, aucun lip-sync (voir docs/FORMAT_REFLEXE.md)
+    length_s: [18, 26]
+    max_words: 48               # peu de mots : les mots-clés à l'écran portent le message
+    promise: "Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai."
+    structure: |
+      1 HOOK visuel + mot-clé géant (exposé : 'EAU INJECTÉE + FUMÉE LIQUIDE', 'ton X est peut-être faux') ->
+      2 CE QUI SE PASSE vraiment (1 plan, 1 phrase) -> 3 LE RÉSULTAT concret (texture, goût, couleur) ->
+      4 RÉFLEXE : le geste ('retourne le paquet') -> 5 LES 3 MENTIONS/CRITÈRES à exiger (1 plan macro sur l'étiquette) ->
+      6 LE SIGNE DU VRAI (couleur, texture) -> 7 SIGNATURE : 'Ne te fais plus avoir, abonne-toi pour d'autres réflexes' (voix off, pas d'avatar).
+    visuals: "usine/chaîne de production (gros plan), mains avec pinces, paquets SANS marque lisible, macro d'étiquette, produit nu sur ardoise, lumière froide puis chaude"
   recette_express:
     name_fr: "Recette express + secret de chef"
     name_ary: "وصفة سريعة + سر الشيف"
@@ -69,10 +84,10 @@ cadence:
   timezone: "Africa/Casablanca"
   slots: ["12:30", "19:30", "21:30"]
   weekly_template:            # which series on which day (used by `saga plan`)
-    mon: test_du_chef
-    tue: reflexes_courses
+    mon: reflexe
+    tue: reflexe
     wed: vrai_faux
-    thu: terroir
-    fri: recette_express
-    sat: test_du_chef
-    sun: coulisses_chef
+    thu: reflexe
+    fri: test_du_chef
+    sat: reflexe
+    sun: terroir

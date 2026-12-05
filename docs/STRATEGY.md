@@ -100,3 +100,44 @@ Short-video growth is nonlinear and platform-controlled; nobody can promise a nu
 - **AI-avatar disclosure** is mandatory on all three platforms and also protects the brand (see `COMPLIANCE.md`). Mitigation for audience trust: keep the avatar short, put the *real chef's expertise* in the bio, and occasionally show his real hands/kitchen footage (`assets/broll/`).
 - **Accuracy.** One wrong health claim can end the channel's credibility. The pipeline runs an independent fact-check of *every* scene and `vrai_faux` always needs human sign-off. See the poultry example in the README.
 - **Platform dependency.** Collect an email/WhatsApp channel from day 30 (link in bio) so the audience is not only rented.
+
+## 11. Mise à jour du 5 déc. 2026 : premières données YouTube Shorts -> passage au format sans avatar
+
+**Source** : export « Statistiques sur les vidéos » de YouTube Studio (PDF envoyé par Hamza, 5 pages, vidéo non nommée ; je pars de
+l'hypothèse que c'est la vidéo exemple « Saumon fumé » de 21,5 s publiée le 4 déc. vers 15 h 30). **1 seule vidéo, ~9 h de recul** : ce sont
+des indices, pas des preuves.
+
+### 11.1 Ce que disent les chiffres
+
+| Mesure (depuis la publication) | Valeur | Lecture |
+|---|---|---|
+| Visionnements | **892** (YouTube l'étiquette « performances habituelles » pour la chaîne) | Bon signe d'être distribué, mais pas une vidéo virale. |
+| Visionnements volontaires | 463 (≈ 52 %) | La moitié des vues sont des gens qui choisissent de rester. |
+| Interactions des spectateurs (flux Shorts) | **57,4 % restent, 42,6 % passent** | Presque 4 personnes sur 10 partent dans les premières secondes : **le levier n° 1 est l'accroche** (plan 1 + mot-clé géant). |
+| Durée moyenne de visionnement | **0:13** sur 21,5 s (≈ 61 %) | Ceux qui restent regardent l'essentiel : un format court tient bien. Rester ≤ 25 s. |
+| J'aime / partages / abonnés | 14 (1,6 %) / 4 (0,45 %) / **+3** (0,34 %) | Faible conversion en abonnés : la signature « abonne-toi pour d'autres réflexes » + une promesse de série claire doivent travailler. |
+| Source du trafic | **95,2 % flux Shorts**, 1,7 % recherche, 1,8 % pages de chaîne | Tout vient de l'algorithme : titre/mots-clés pèsent peu pour l'instant, **l'accroche et la rétention décident**. |
+| Abonnés vs non-abonnés (durée de visionnement) | 0 % / **100 %** | On ne touche que des nouveaux : bon pour croître, aucun noyau fidèle encore. |
+| Appareils (durée de visionnement) | téléphone 74,2 %, **téléviseur 14,3 %**, tablette 7,8 %, ordinateur 3,7 % | Un quart du temps est sur grand écran : texte **gros** et au centre de l'image (zone de sécurité). |
+| Sous-titres | « aucun sous-titre » 100 % | Les sous-titres sont brûlés : YouTube n'a aucune piste de texte. **Téléverser `subtitles/fr.srt` (+ darija)** à chaque vidéo. |
+| Fidélisation de l'auditoire, démographie, pays, âge, termes de recherche | données insuffisantes / en cours de traitement (jusqu'à 2 jours) | **Ré-exporter dans 48 h** : la courbe de rétention dira *où* les gens partent. |
+
+### 11.2 Décisions
+
+1. **Nouveau format par défaut : « Réflexe » sans avatar** (voix off + b-roll + gros mots-clés, plan toutes les ~3 s), fiche complète dans
+   `docs/FORMAT_REFLEXE.md`, série `reflexe` (`avatar: none`) dans `config/series.yaml`. `saga lint` refuse tout avatar dans cette série. Le rythme hebdo passe à
+   **4 vidéos Réflexe/semaine** (lun, mar, jeu, sam) + Vrai/Faux (mer) + Test du Chef (ven) + Terroir (dim).
+2. **Moins de mots** : ≤ 48 mots, phrases ≤ 11 mots (l'exemple en a 74 en 21 s). Les mots-clés à l'écran portent le message.
+3. **Accroche = les 2 premières secondes** (mot-clé géant + plan d'« exposé »). Mesure à suivre en priorité : le **% qui restent** (cible : dépasser 57 %), puis la durée moyenne.
+4. **Voix** : voix off de Jaouad ; **français + sous-titres darija en variante** (comme l'exemple). Cela remplace la règle « darija parlé d'abord » du § 4 *pour ce format* ; c'est une
+   expérience (aucune donnée d'audience ne permet de trancher). Tester plus tard la même vidéo en voix off darija et comparer.
+5. **YouTube Shorts devient le canal de référence pour mesurer** : on y a des données de rétention que TikTok ne donne pas aussi finement ; garder TikTok/Reels en copie du même fichier propre.
+6. **À chaque vidéo** : téléverser le `.srt`, titre + description avec le mot-clé produit (« saumon fumé étiquette »), question en commentaire épinglé.
+
+### 11.3 Règle de décision (une variable à la fois)
+
+Publier **6 vidéos Réflexe** puis comparer à cette vidéo de référence (892 vues, 57,4 % restent, 0:13) : on garde le format si **le % qui restent** et **les abonnés pour 1 000 vues** (cible > 3,4) s'améliorent ; sinon on change **l'accroche**, pas le sujet. Ré-exporter chaque semaine et lancer `saga learn`.
+
+### 11.4 Risque propre à ce format
+
+Il met en scène « ce que fait l'industrie » : chaque affirmation doit être **vérifiée et prudente** (« souvent », « certains industriels »), et les plans d'usine sont des **illustrations IA, pas des images réelles** (divulgation IA obligatoire, ne jamais désigner une marque). Voir `docs/FORMAT_REFLEXE.md` § 3.

@@ -164,11 +164,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         top += lines * lh + 10
 
     # 2) per-scene keyword stamps (below the chin on avatar scenes, upper third on b-roll)
+    free = str(config.series()["series"].get(script.get("series"), {}).get("avatar", "")).lower() == "none"
     for sc, tsc in zip(script["scenes"], timeline["scenes"]):
         kw = esc(sc.get("on_screen", "")).strip()
         if kw and tsc["n"] > 1:
             t0 = tsc["start"] + 0.1
-            t1 = min(tsc["end"], t0 + 2.4)
+            t1 = tsc["end"] if free else min(tsc["end"], t0 + 2.4)   # avatar-free format: the keyword stays for the whole shot
             style = "StampAr" if is_arabic(kw) else "StampLat"
             ys = int(H * (cap.get("face_safe_top", 0.47) + 0.035 if sc.get("visual") == "avatar" else 0.30))
             ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{ys})\\fad(100,120)}}{kw}")

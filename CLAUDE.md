@@ -12,6 +12,10 @@ Instagram Reels / YouTube Shorts. Strategy lives in `docs/STRATEGY.md`; weekly r
 and feed them to the CLI with `saga lint | import-script | import-ideas | import-package | import-subtitles`. Follow `.claude/skills/saga-session/SKILL.md`.
 Never call a paid text API (Gemini/OpenRouter chat) for text the session can write; a command that exits with code 3 / `SESSION MODE` is asking you for text, not credit.
 
+## Format sans avatar (défaut depuis le 5 déc. 2026): série `reflexe`
+`config/series.yaml` -> `reflexe` a `avatar: none`: voix off + b-roll + mots-clés géants à l'écran, **aucun avatar, aucun lip-sync**, <= 48 mots, 18-26 s, `hook_title.fr` obligatoire et `on_screen` par scène (affiché pendant tout le plan).
+`saga lint` refuse les scènes avatar dans une série `avatar: none`. Fiche: `docs/FORMAT_REFLEXE.md`; données YouTube et décisions: `docs/STRATEGY.md` § 11. Les affirmations sur « ce que fait l'industrie » exigent un fact-check et un wording prudent; les plans d'usine sont des illustrations IA.
+
 ## Rules that must not be broken
 - Never publish or approve a script that the fact-checker marked `block`. High-risk series (`vrai_faux`) always need a human.
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.

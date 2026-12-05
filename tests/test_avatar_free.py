@@ -1,0 +1,82 @@
+"""Avatar-free format (series `reflexe`, avatar: none): voice-over + b-roll + on-screen keywords, no talking head, no lip-sync."""
+import copy
+
+import pytest
+
+from saga import config, llm, media, pipeline, render, script as scr
+
+
+def S(role, text, on="", b=""):
+    return {"role": role, "visual": "broll", "text": text, "on_screen": on, "broll_prompt": b}
+
+
+# Fictional product, test fixture only.
+FREE = {
+    "title": "Test réflexe", "series": "reflexe", "language": "fr",
+    "hook_title": {"fr": "SIROP DE SYNTHÈSE ?", "ary": "سيرو؟"},
+    "scenes": [
+        S("hook", "Regarde comment on fabrique ce sirop.", "", "Static close-up of amber syrup pouring on a steel conveyor belt in a bright factory, cold light"),
+        S("step", "L'usine ajoute de l'eau et du sucre.", "EAU + SUCRE", "Top-down view of a stainless steel vat being filled with clear water, slow push-in, cold light"),
+        S("result", "Résultat : un goût plat et sucré.", "GOÛT PLAT", "Close-up of a spoon lifting pale thick syrup above a white bowl, soft daylight"),
+        S("step", "Réflexe : retourne le flacon.", "RETOURNE LE FLACON", "Two hands turning an unlabeled glass bottle to show its back, static camera, warm kitchen light"),
+        S("step", "Exige trois mentions claires.", "3 MENTIONS", "Macro close-up of a blurred paper label with three blank lines, static camera, soft light"),
+        S("cta", "Ne te fais plus avoir, abonne-toi pour d'autres réflexes.", "ABONNE-TOI", "Static shot of an amber bottle on a slate board in warm light, shallow depth of field"),
+    ],
+    "claims": [{"claim": "fixture", "kind": "fact", "confidence": "high"}],
+    "needs_expert_review": False, "search_keywords": ["sirop"],
+}
+
+
+def test_avatar_free_series_is_declared():
+    assert scr.avatar_free("reflexe") and not scr.avatar_free("vrai_faux")
+
+
+def test_lint_accepts_an_all_broll_script_for_an_avatar_free_series():
+    err, _ = scr.lint(copy.deepcopy(FREE))
+    assert err == []
+
+
+def test_lint_rejects_avatar_scenes_missing_hook_title_and_wordy_scripts():
+    s = copy.deepcopy(FREE)
+    s["scenes"][0]["visual"] = "avatar"
+    assert any("avatar-free" in e for e in scr.lint(s)[0])
+    s = copy.deepcopy(FREE)
+    s["hook_title"] = {"fr": "", "ary": ""}
+    assert any("hook_title" in e for e in scr.lint(s)[0])
+    s = copy.deepcopy(FREE)
+    s["scenes"][2]["text"] = " ".join(["mot"] * 60)
+    assert any("spoken words" in e for e in scr.lint(s)[0])
+
+
+def test_talking_head_series_still_require_an_avatar_hook():
+    s = copy.deepcopy(FREE)
+    s["series"] = "vrai_faux"
+    assert any("avatar" in e for e in scr.lint(s)[0])
+
+
+def test_prompt_fills_avatar_free_rules():
+    r = scr._format_rules("reflexe", 8)
+    assert "AVATAR-FREE" in r["avatar_rule"] and "avatar" in r["cta_rule"].lower()
+    assert "AVATAR-FREE" not in scr._format_rules("vrai_faux", 8)["avatar_rule"]
+
+
+def test_avatar_free_video_renders_end_to_end_with_no_avatar_job():
+    llm.set_client(None)
+    old = config.settings()["llm"]["provider"]
+    config.settings()["llm"]["provider"] = "session"
+    try:
+        data = copy.deepcopy(FREE)
+        data["factcheck"] = {"verdict": "pass", "claims": [], "sources": ["https://example.org"], "issues": []}
+        proj = scr.import_script(data)
+        scr.approve(proj)
+        assert pipeline.make(proj) in ("done", "waiting-text")
+        import json
+        jobs = proj.path("jobs.json")
+        if jobs.exists():
+            assert all(j["kind"] != "avatar" for j in json.loads(jobs.read_text(encoding="utf-8")).get("pending", []))
+        ass = proj.path("captions.ass").read_text(encoding="utf-8")
+        assert "SIROP DE SYNTHÈSE ?" in ass and "RETOURNE LE FLACON" in ass
+        info = media.probe(proj.path("final_clean.mp4"))
+        assert any(s["codec_type"] == "audio" for s in info["streams"])
+    finally:
+        config.settings()["llm"]["provider"] = old
