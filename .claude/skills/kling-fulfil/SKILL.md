@@ -30,7 +30,7 @@ Your job: turn each pending job into an mp4 using the Kling MCP tools, then resu
 7. When every job file exists: `saga make <project>` (renders, captions, post pack). Show the user `final.mp4` frames and the post pack.
 
 ## Quality gates before you hand over
-- **Le bon produit est visible et reconnaissable** (règle du 6 déc. 2026): avant de soumettre, relis chaque prompt: s'il décrit un emballage générique (« plain unbranded sachet »), réécris-le avec le produit réel et ses indices (pot de cumin moulu + graines, bouteille d'huile…). Après génération, rejette un plan où le produit n'est pas identifiable.
+- **Format du produit reconnaissable, jamais un produit réel** (règle du 6 déc. 2026): avant de soumettre, relis chaque prompt: pas d'emballage générique sans indice (« plain unbranded sachet »), pas de marque. Décris la forme et le contenu de la catégorie (pot de cumin moulu + graines, bouteille d'huile neutre…). Après génération, rejette un plan où la catégorie n'est pas identifiable ou où une marque / un texte lisible apparaît.
 - Look at 3-4 extracted frames of every clip (ffmpeg -ss ... -frames:v 1). Reject only obvious failures
   (distorted hands/faces, text or logos in the shot, wrong subject) and ask before re-spending credits.
 - Captions must sit above the bottom 480 px and left of the right 150 px (the renderer already does this).

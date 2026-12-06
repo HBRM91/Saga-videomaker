@@ -20,7 +20,7 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
    `title, series, language (ary), hook_title{fr,ary}, scenes[{role,visual,text,on_screen,broll_prompt}], claims[], needs_expert_review, search_keywords`.
    Darija in Arabic script (Casablanca spoken style, Latin loan-words), sentences <= 11 words, 6-8 scenes, **all b-roll (no avatar, every series is `avatar: none`)**, <= 48 words in total, `hook_title.fr` + an `on_screen` keyword (French CAPS, 2-5 words) on every scene, hook first, voice-over sign-off/question last (docs/FORMAT_REFLEXE.md).
    Add `fr_reference` (one French line per scene, for Jaouad) and `idea` / `verify` notes (French).
-2b. **Produit pertinent dans chaque plan**: les `broll_prompt` nomment le produit réel et son emballage typique, reconnaissable sans sous-titre (voir `docs/PROMPTS.md` § 1b). Pas de sachet ou boîte générique.
+2b. **Format du produit dans chaque plan**: les `broll_prompt` décrivent la forme et le contenu typiques de la catégorie (pot, sachet kraft transparent, bouteille, brique), reconnaissables sans sous-titre, **sans marque, sans logo, sans texte lisible, jamais un vrai produit** (voir `docs/PROMPTS.md` § 1b).
 3. **Fact-check it yourself, every scene**, not only the listed claims: WebSearch (or Firecrawl search) primary sources (FSA, USDA/FSIS, CDC, ONSSA, COI, EU texts).
    Check: numbers, temperatures (°C), health wording, internal consistency between scenes, home tests state their limit.
    Fix the text until it holds. Record the result in the JSON as
