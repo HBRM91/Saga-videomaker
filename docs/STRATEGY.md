@@ -142,3 +142,15 @@ Publier **6 vidéos Réflexe** puis comparer à cette vidéo de référence (892
 ### 11.4 Risque propre à ce format
 
 Il met en scène « ce que fait l'industrie » : chaque affirmation doit être **vérifiée et prudente** (« souvent », « certains industriels »), et les plans d'usine sont des **illustrations IA, pas des images réelles** (divulgation IA obligatoire, ne jamais désigner une marque). Voir `docs/FORMAT_REFLEXE.md` § 3.
+
+## 12. Étude de marché du 6 déc. 2026 : ce qui attire le public marocain, français et maghrébin
+
+Étude complète et sources : `docs/ETUDE_MARCHE.md`. Décisions retenues :
+
+1. **Positionnement** : « le chef qui dit vrai : ni peur, ni marketing ». Trois postures, chacune avec une preuve : *décoder* (étiquette réelle en gros plan), *rassurer* (source officielle citée) quand la rumeur est fausse, *alerter* (signes pratiques) quand la fraude est réelle. Les données confirment la peur de l'artificiel au Maroc (61 % de méfiance envers l'info hors médias officiels, rumeurs virales chaque saison) **et** le risque de l'amplifier.
+2. **Accroches** : affirmation ou objet inattendu, **jamais une question** ; voix de Jaouad dès 0 s ; mot-clé ≤ 3 mots. Bibliothèque d'accroches par peur et niveau de risque : `ETUDE_MARCHE.md` § 8.3.
+3. **Confiance et IA** : garder l'étiquette IA ; images IA jamais utilisées comme preuve ; **un plan réel par vidéo** (étiquette) et **Jaouad identifiable** (nom, vraie voix, idéalement 1-3 s filmées).
+4. **Plateformes** : YouTube Shorts = mesure ; TikTok = croissance Maroc ; Reels/Facebook = relais ; **WhatsApp = diffusion** (fin de vidéo : « envoie ça à ta famille »).
+5. **Calendrier** : huile d'olive et miel maintenant → fév. ; Ramadan (vers le 8 fév. 2027, à confirmer) ; pastèque et conservation en été.
+6. **Garde-fous** : aucune promesse de santé, aucun régime viral, aucune marque nommée sans fait prouvé, démentis uniquement sourcés, prudence pour l'Algérie.
+7. **Tests** (une variable à la fois, ≥ 2 vidéos par variante, écart < 5 pts = bruit) : accroche affirmation vs question, voix FR vs darija, ≤ 48 vs ≤ 25 mots, étiquette réelle vs tout IA, plan réel de Jaouad vs bandeau, mots-clés géants vs sans.

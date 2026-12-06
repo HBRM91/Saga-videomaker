@@ -18,6 +18,8 @@ Never call a paid text API (Gemini/OpenRouter chat) for text the session can wri
 
 **Audio = brouillon minimal (6 déc. 2026).** Jaouad enregistre lui-même la voix ET choisit la musique: ne pas investir dans l'audio. Brouillon = `SAGA_PROFILE=draft` (voix ElevenLabs Flash, 1 prise, ~0,01 $, sans lip-sync, sans musique générée, son natif Kling coupé). Toutes les séries sont `avatar: none`; les 50 scripts de `docs/bank/` sont au format sans avatar. But du compte: augmenter la notoriété et la visibilité de Jaouad.
 
+**Étude de marché (6 déc. 2026)** : `docs/ETUDE_MARCHE.md` (Maroc, France, Maghreb) et `docs/STRATEGY.md` § 12. Accroches = affirmation ou objet, pas de question; une preuve par vidéo (étiquette réelle ou source officielle); aucune promesse de santé, aucun régime viral, aucune marque nommée sans fait prouvé; les images IA ne servent jamais de preuve; fin de vidéo: partage WhatsApp.
+
 ## Rules that must not be broken
 - Never publish or approve a script that the fact-checker marked `block`. High-risk series (`vrai_faux`) always need a human.
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.
