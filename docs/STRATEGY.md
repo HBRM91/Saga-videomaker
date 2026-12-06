@@ -131,8 +131,9 @@ des indices, pas des preuves.
 3. **Accroche = les 2 premières secondes** (mot-clé géant + plan d'« exposé »). Mesure à suivre en priorité : le **% qui restent** (cible : dépasser 57 %), puis la durée moyenne.
 4. **Voix** : voix off de Jaouad ; **français + sous-titres darija en variante** (comme l'exemple). Cela remplace la règle « darija parlé d'abord » du § 4 *pour ce format* ; c'est une
    expérience (aucune donnée d'audience ne permet de trancher). Tester plus tard la même vidéo en voix off darija et comparer.
-5. **YouTube Shorts devient le canal de référence pour mesurer** : on y a des données de rétention que TikTok ne donne pas aussi finement ; garder TikTok/Reels en copie du même fichier propre.
-6. **À chaque vidéo** : téléverser le `.srt`, titre + description avec le mot-clé produit (« saumon fumé étiquette »), question en commentaire épinglé.
+5. **Audio minimal et provisoire** (décision du 6 déc.) : Jaouad refait la voix et choisit la musique ; le brouillon utilise une voix IA Flash à ~0,01 $, sans lip-sync ni musique générée (`SAGA_PROFILE=draft`). On ne dépense des crédits que sur les plans Kling. Objectif de la chaîne : **augmenter la notoriété et la visibilité de Jaouad** (sa voix et son expertise sont la marque, pas l'avatar).
+6. **YouTube Shorts devient le canal de référence pour mesurer** : on y a des données de rétention que TikTok ne donne pas aussi finement ; garder TikTok/Reels en copie du même fichier propre.
+7. **À chaque vidéo** : téléverser le `.srt`, titre + description avec le mot-clé produit (« saumon fumé étiquette »), question en commentaire épinglé.
 
 ### 11.3 Règle de décision (une variable à la fois)
 

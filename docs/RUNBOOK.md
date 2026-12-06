@@ -8,8 +8,8 @@
 ## One-time setup (20 min)
 1. `cp .env.example .env`, paste `OPENROUTER_API_KEY` (add ~$20 credit at openrouter.ai). `pip install -e .` then `saga doctor`.
 2. Drop 3-6 royalty-free background tracks into `assets/music/` (optional but lifts perceived quality).
-3. Add 2-4 more stills of Jaouad (different pose/set) to `assets/avatar/` and list them in `config/settings.yaml` (`visuals.avatar.references`); they rotate so videos do not all look identical.
-4. Decide the engine (`SAGA_PROFILE`; `human` = his voice + external lip-sync + Kling b-roll, see README):
+3. (Legacy, only if you ever bring the talking avatar back) stills of Jaouad in `assets/avatar/`. **The default format has no avatar** (`docs/FORMAT_REFLEXE.md`).
+4. Decide the engine (`SAGA_PROFILE`). **Default workflow: `draft`** = cheap draft voice (ElevenLabs Flash, ~$0.01), Kling b-roll, no lip-sync, no generated music; Jaouad then re-records the voice and picks the music (`human`). Others, see README:
    - **openrouter** (default, fully automatic): real lip-sync (HeyGen) + AI b-roll, about **$1-2 per video**.
    - **kling**: uses your Kling subscription via Claude Code, about **340 credits per video**; avatar is a "presenter" (no lip-sync, the voice narrates).
 
@@ -21,9 +21,9 @@
 | 3. Read the queue, fix odd wording in `output/<id>/script.json` | `saga review` | 10 min |
 | 4. Approve | `saga approve --all` | 10 s |
 | 5. Teleprompter pages are generated for every approved script | `saga batch` (stops with "waiting for Jaouad's recording") | automatic |
-| **6. Jaouad records the week's scripts** (phone, teleprompter page, one take per video, ~2 min each) | | **~15 min for 5 videos** |
+| **6. Jaouad records the week's voice-overs** (phone, teleprompter page, one take per video, ~1 min each, 48 words max) and **picks his music** (mp3 into `assets/music/`) | | **~10 min for 5 videos** |
 | 7. Import each recording | `saga voice-import <video> file.m4a` | 1 min |
-| 8. Produce the videos (b-roll, lip-sync, captions, render, subtitles, post pack) | `saga batch`, then the Claude Code fulfil skill for Kling/lip-sync jobs | 20-40 min, runs alone |
+| 8. Produce the videos (b-roll, captions, render, subtitles, post pack). **No lip-sync, no avatar.** | `saga batch`, then the Claude Code fulfil skill for Kling jobs | 20-40 min, runs alone |
 | 9. Look at each `final.mp4` once: you are the last quality gate | | 10 min |
 | 10. Schedule from `post.md` (TikTok/Reels: `final.mp4`; YouTube: `final_clean.mp4` + SRT files) | | 15 min |
 

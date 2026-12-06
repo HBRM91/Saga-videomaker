@@ -86,7 +86,7 @@ function card(e){
   b.append(el('div','why','Pourquoi ça marche au Maroc : '+(i.why_it_works||'')));
   (s.scenes||[]).forEach((sc,k)=>{
     const d=el('div','scene');
-    d.append(el('div','lab',(k+1)+' · '+(ROLE[sc.role]||sc.role)+(sc.visual==='avatar'?' · avatar à l’écran':' · plan de coupe')));
+    d.append(el('div','lab',(k+1)+' · '+(ROLE[sc.role]||sc.role)+(sc.visual==='avatar'?' · avatar à l’écran':' · plan')));
     d.append(el('div','ar',stripTags(sc.text)));
     if(fr[k]) d.append(el('div','fr','Repère FR : '+fr[k]));
     if(sc.on_screen) d.append(el('div','ecran','À l’écran : '+sc.on_screen));

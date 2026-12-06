@@ -27,6 +27,14 @@ FREE = {
 }
 
 
+def test_every_shipped_series_is_avatar_free():
+    import pathlib
+    import yaml
+    shipped = yaml.safe_load((pathlib.Path(__file__).resolve().parent.parent / "config" / "series.yaml").read_text(encoding="utf-8"))["series"]
+    assert shipped and all(str(v.get("avatar")).lower() == "none" for v in shipped.values())
+    assert all(v["length_s"][1] <= 28 for v in shipped.values())
+
+
 def test_avatar_free_series_is_declared():
     assert scr.avatar_free("reflexe") and not scr.avatar_free("vrai_faux")
 

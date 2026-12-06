@@ -41,9 +41,23 @@ très dense ; plafond ici : 48 mots, phrases ≤ 11 mots, les mots-clés portent
 - Aucun nom de marque, aucune étiquette lisible réelle, aucune allégation santé (le linter les signale déjà).
 - Les critères donnés (ex. « 3 mentions ») doivent être vérifiables sur une étiquette réelle ; mentionner la réglementation seulement si elle est sourcée.
 
-## 4. Voix, sous-titres, coût
+## 4. Audio : minimal et provisoire (Jaouad refait tout)
 
-- **Voix off de Jaouad** (ou voix guide provisoire pour valider) : `saga record` -> `saga voice-import`. Pas d'avatar donc **aucun coût de lip-sync** (~0,36 $ économisés par vidéo par rapport au format avec chef).
-- Vidéo de base **sans texte de sous-titre** ; mots-clés à l'écran inclus dans le rendu ; **sous-titres darija = variante de rendu** (`render.variant`, comme l'exemple) et `.srt` séparés (`final_clean.mp4` + `subtitles/*.srt`) à téléverser sur YouTube comme pistes de sous-titres.
-- Coût Kling ≈ durée de la vidéo x 8 crédits (~200 crédits pour 21 s, plans de 3 s environ). Réutiliser les plans génériques (mains qui retournent un paquet, macro d'étiquette, pinces) depuis `assets/broll/` pour réduire encore le coût.
+**Principe (6 déc. 2026) : Jaouad enregistre lui-même la voix ET choisit la musique.** Notre vidéo n'est qu'un **brouillon** pour montrer l'idée, les plans et le rythme.
+On n'investit donc rien dans l'audio : pas de voix premium, pas de lip-sync, pas de musique générée, pas de transcription payante.
+
+| Élément | Brouillon (profil `SAGA_PROFILE=draft`) | Version finale |
+|---|---|---|
+| Voix | **1 prise** IA française, ElevenLabs **Flash** (voix Sebastian), ~0,01 $ la vidéo | **Voix de Jaouad** (`saga record` -> `saga voice-import`) |
+| Musique | aucune musique générée ; le lit sonore gratuit de `assets/music/` à très bas volume (ou rien) | **Musique choisie par Jaouad** : il dépose son mp3 dans `assets/music/` (mixé sous la voix, baisse auto) |
+| Timing des mots | espacement régulier (aucune transcription payante) | transcription de sa voix par `voice-import` |
+| Son des plans Kling | **coupé** par défaut (gain de crédits) ; l'audio natif Kling reste possible plan par plan si on veut des bruitages « pour l'idée » (à tester avec l'estimation de crédits avant) | le son de Jaouad + sa musique |
+| Bandeau | « BROUILLON · voix et son provisoires, ne pas publier » sur `final.mp4` ; `final_clean.mp4` sans bandeau | aucun |
+
+- Aucun lip-sync dans ce format (pas d'avatar) : **plus de dépense HeyGen/ElevenLabs vidéo**.
+- Les **sous-titres** restent des données séparées : `final_clean.mp4` (sans texte de sous-titre) + `subtitles/*.srt` pour YouTube ; les sous-titres darija brûlés sont une **variante de rendu**.
+- **Kling** : ≈ durée x 8 crédits (~200 crédits pour 21 s, plans d'environ 3 s). Réutiliser les plans génériques (mains qui retournent un paquet, macro d'étiquette, pinces) depuis `assets/broll/`.
 - Export 1080x1920 (le pipeline) puis version 720p si le poids compte (`ffmpeg -vf scale=720:1280`).
+
+**Toutes les séries** sont maintenant sans avatar (`avatar: none` dans `config/series.yaml`). La série `reflexes_courses` est fusionnée dans `reflexe` (gardée à poids 0 pour les anciennes idées).
+**Les 50 scripts de la banque** (`docs/bank/`) ont été réécrits à ce format le 6 déc. 2026 : mêmes affirmations déjà vérifiées, moins de mots, un mot-clé par plan.

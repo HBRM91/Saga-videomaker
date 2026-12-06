@@ -18,7 +18,7 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
    `config/brand.yaml` (guardrails), `config/series.yaml` (pick the series), `config/market_morocco.md`, `config/voice_samples.md`.
 2. **Write the script JSON** in `scratchpad/<slug>.json` following the schema of `script.md`:
    `title, series, language (ary), hook_title{fr,ary}, scenes[{role,visual,text,on_screen,broll_prompt}], claims[], needs_expert_review, search_keywords`.
-   Darija in Arabic script (Casablanca spoken style, Latin loan-words), sentences <= 12 words, 6-9 scenes, <= max avatar scenes, hook first, CTA question last.
+   Darija in Arabic script (Casablanca spoken style, Latin loan-words), sentences <= 11 words, 6-8 scenes, **all b-roll (no avatar, every series is `avatar: none`)**, <= 48 words in total, `hook_title.fr` + an `on_screen` keyword (French CAPS, 2-5 words) on every scene, hook first, voice-over sign-off/question last (docs/FORMAT_REFLEXE.md).
    Add `fr_reference` (one French line per scene, for Jaouad) and `idea` / `verify` notes (French).
 3. **Fact-check it yourself, every scene**, not only the listed claims: WebSearch (or Firecrawl search) primary sources (FSA, USDA/FSIS, CDC, ONSSA, COI, EU texts).
    Check: numbers, temperatures (°C), health wording, internal consistency between scenes, home tests state their limit.
@@ -34,7 +34,7 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
 6. **Voice**: Jaouad records. `saga record <project>` -> teleprompter page (French UI); the user gives the audio; `saga voice-import <project> <audio>`.
    (Guide cut with Kling's own voice: `SAGA_PROFILE=guide`, `--native`.)
 7. **Clips**: `saga make <project>` stops with pending Kling jobs -> run the **`kling-fulfil`** skill (tell the user the credit estimate first: `saga cost <project>`).
-8. **Lip-sync** of his recording only with the user's explicit OK (ElevenLabs connector `heygen-avatar6-turbo` / OmniHuman, or OpenRouter HeyGen).
+8. **Audio = draft only.** Jaouad records the real voice and picks the music, so do not invest in audio: use `SAGA_PROFILE=draft` (one cheap Flash take ~$0.01, no lip-sync, no generated music, Kling native audio off). No lip-sync step exists in the avatar-free format.
 9. `saga make <project>` renders everything it can. If it ends with `waiting-text`, write the missing text yourself:
    - **Post copy** -> `post_copy.json` following `saga/prompts/package.md` (TikTok/Instagram/YouTube captions, hashtags, pinned comment, `cover_text{fr,ary}`);
      import: `saga import-package <project> post_copy.json`. Darija + French search words in the first line; no medical claims; reflect any disclaimer.

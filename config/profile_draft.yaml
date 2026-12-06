@@ -1,0 +1,16 @@
+# SAGA_PROFILE=draft  ->  BROUILLON minimal : juste de quoi voir l'idée de la vidéo. Jaouad refait la voix ET choisit la musique.
+#   voix   : une voix IA française, modèle ElevenLabs le moins cher (Flash), UNE prise, aucun lip-sync (les vidéos n'ont pas d'avatar).
+#   musique: aucune musique générée ; le lit sonore gratuit déjà dans assets/music est mixé très bas (ou rien si le dossier est vide).
+#   stt    : aucun (espacement régulier des mots) -> pas de frais de transcription ; le brouillon n'a pas besoin de timing mot à mot.
+#   b-roll : Kling (abonnement) via la skill kling-fulfil, audio natif Kling coupé par défaut (le brouillon n'a pas besoin de bruitages).
+#   NE JAMAIS investir ici : tout est refait par Jaouad. Coût visé d'un brouillon hors Kling : ~0,01 $.
+voice:
+  provider: elevenlabs
+  elevenlabs: {voice_id: "imDSDag6GbkW8mdzqJ0D", model_id: eleven_flash_v2_5}   # Sebastian - Podcast Host (français, accent parisien)
+stt: {provider: none}
+visuals:
+  broll: {provider: external}
+render:
+  music_volume: 0.08
+  guide_banner: "BROUILLON · voix et son provisoires, ne pas publier"
+subtitles: {langs: [], burn: []}

@@ -199,7 +199,8 @@ def _entries(items: list[dict]) -> list[dict]:
     res = []
     for rank, e in enumerate(items, 1):
         proj = store.Project(config.OUTPUT_DIR / e["project"]) if e.get("project") else None
-        res.append({"rank": rank, "idea": e["idea"], "project": e.get("project"), "script": proj.script if proj else None, "error": e.get("error")})
+        script = proj.script if proj else e.get("script")          # inline script: used when re-exporting from banque.json
+        res.append({"rank": rank, "idea": e["idea"], "project": e.get("project"), "script": script, "error": e.get("error")})
     return res
 
 
@@ -221,7 +222,9 @@ def export(items: list[dict], outdir: Path) -> dict:
     L = ["# Banque de 50 idées virales + scripts complets", "",
          f"Chef Jaouad · public marocain · généré le {dt.date.today():%d/%m/%Y}. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**", "",
          "## Comment lire ce document",
-         "- Chaque idée a un **script complet en darija** (mélange avec le français comme il parle), avec un **repère en français** sous chaque phrase.",
+         "- **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.",
+         "- **La voix et la musique sont celles de Jaouad** : il enregistre lui-même et choisit sa musique. Notre vidéo « brouillon » n'a qu'une voix et un son provisoires, juste pour montrer l'idée et le rythme.",
+         "- Chaque idée a un **script complet en darija** (mélange avec le français comme il parle), avec un **repère en français** sous chaque phrase (le repère français sert aussi de version française à enregistrer).",
          "- **Risque** : `faible` = sans danger · `moyen` = à vérifier · `élevé` = santé/sécurité, **validation par Jaouad obligatoire**.",
          "- **Vérification** : chaque phrase a été vérifiée par recherche web ; les sources sont listées. `validé` = OK · `à revoir (corrigé)` = corrigé, à relire · `bloqué` = ne pas utiliser en l'état.",
          "- Toutes les températures sont en °C, les unités métriques, les prix en dirhams (aucun prix n'est inventé).",
@@ -269,7 +272,7 @@ def _entry_md(e: dict) -> list[str]:
     L += [f"**Titre à l'écran :** {ht.get('fr', '')} / {ht.get('ary', '')}", "", "**Script complet**", ""]
     fr = s.get("fr_reference") or []
     for n_, sc in enumerate(s["scenes"], 1):
-        who = "avatar" if sc["visual"] == "avatar" else "plan de coupe"
+        who = "avatar" if sc["visual"] == "avatar" else "plan"
         L.append(f"{n_}. _({who})_ {scr.strip_tags(sc['text'])}")
         if n_ - 1 < len(fr):
             L.append(f"   - repère FR : {fr[n_ - 1]}")
@@ -298,11 +301,24 @@ def _entry_md(e: dict) -> list[str]:
     return L + ["", "---", ""]
 
 
-def load_bank(path: Path) -> int:
-    """Recreate projects (pending approval) from banque.json: output/ is ephemeral, the bundle is what you keep."""
+def load_bank(path: Path, lang: str | None = None, ranks: list[int] | None = None) -> int:
+    """Recreate projects (pending approval) from banque.json: output/ is ephemeral, the bundle is what you keep.
+
+    lang="fr": the spoken text becomes the French reference line of each scene (draft voice-over in French, subtitles stay language-neutral).
+    ranks: only these bank numbers (default: all 50)."""
     n = 0
     for e in json.loads(Path(path).read_text(encoding="utf-8")):
+        if ranks and e["rank"] not in ranks:
+            continue
         s = e["script"]
+        if lang == "fr":
+            fr = s.get("fr_reference") or []
+            if len(fr) != len(s["scenes"]):
+                raise SystemExit(f"bank #{e['rank']:02d}: fr_reference has {len(fr)} lines for {len(s['scenes'])} scenes")
+            s = json.loads(json.dumps(s))
+            for sc, line in zip(s["scenes"], fr):
+                sc["text"] = line
+            s["language"] = "fr"
         proj = store.Project.create(s.get("title") or e["idea"]["working_title"])
         s["approval"] = "pending" if s.get("approval") != "blocked" else "blocked"
         proj.save_script(s)

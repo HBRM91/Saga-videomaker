@@ -292,7 +292,7 @@ def cmd_bank(a) -> None:
 
 
 def cmd_load_bank(a) -> None:
-    print(f"{bank.load_bank(Path(a.bundle))} scripts loaded as projects (pending approval)")
+    print(f"{bank.load_bank(Path(a.bundle), a.lang, a.rank)} scripts loaded as projects (pending approval)")
 
 
 def cmd_status(a) -> None:
@@ -354,7 +354,8 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("-n", type=int, default=50); sp.add_argument("--workers", type=int, default=5)
     sp.add_argument("--out", default="docs/bank"); sp.add_argument("--skip-scripts", action="store_true")
     sp.add_argument("--reuse", action="store_true", help="curate from the candidates already in the bank (no new idea generation)")
-    sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle"); sp.add_argument("bundle")
+    sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle (--lang fr: French voice-over draft; --rank N: only those)")
+    sp.add_argument("bundle"); sp.add_argument("--lang", choices=["fr"], default=None); sp.add_argument("--rank", type=int, nargs="*", default=None)
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)

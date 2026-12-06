@@ -16,6 +16,8 @@ Never call a paid text API (Gemini/OpenRouter chat) for text the session can wri
 `config/series.yaml` -> `reflexe` a `avatar: none`: voix off + b-roll + mots-clés géants à l'écran, **aucun avatar, aucun lip-sync**, <= 48 mots, 18-26 s, `hook_title.fr` obligatoire et `on_screen` par scène (affiché pendant tout le plan).
 `saga lint` refuse les scènes avatar dans une série `avatar: none`. Fiche: `docs/FORMAT_REFLEXE.md`; données YouTube et décisions: `docs/STRATEGY.md` § 11. Les affirmations sur « ce que fait l'industrie » exigent un fact-check et un wording prudent; les plans d'usine sont des illustrations IA.
 
+**Audio = brouillon minimal (6 déc. 2026).** Jaouad enregistre lui-même la voix ET choisit la musique: ne pas investir dans l'audio. Brouillon = `SAGA_PROFILE=draft` (voix ElevenLabs Flash, 1 prise, ~0,01 $, sans lip-sync, sans musique générée, son natif Kling coupé). Toutes les séries sont `avatar: none`; les 50 scripts de `docs/bank/` sont au format sans avatar. But du compte: augmenter la notoriété et la visibilité de Jaouad.
+
 ## Rules that must not be broken
 - Never publish or approve a script that the fact-checker marked `block`. High-risk series (`vrai_faux`) always need a human.
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.
