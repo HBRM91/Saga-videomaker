@@ -1811,38 +1811,38 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 **Script complet**
 
 1. _(plan)_ الكامون ولا البزار يقدر يكون مخلط بالطحين.
-   - repère FR : Ton cumin ou ton poivre est peut-être coupé avec de la farine.
+   - repère FR : Ton cumin est peut-être coupé à la farine.
 2. _(plan)_ كتشوف «Mélange d'épices»؟ دور الساشي وقرا اللائحة.
-   - repère FR : Tu vois « mélange d'épices » ? Retourne le sachet et lis la liste.
+   - repère FR : « Mélange d'épices » ? Retourne le sachet.
    - à l'écran : `RETOURNE LE SACHET`
 3. _(plan)_ المكونات ديما مرتبين بالوزن.
-   - repère FR : Les ingrédients sont toujours rangés par ordre de poids.
+   - repère FR : Les ingrédients suivent l'ordre de poids.
    - à l'écran : `ORDRE DÉCROISSANT DE POIDS`
 4. _(plan)_ الملحة ولا amidon هو الأول؟
-   - repère FR : Le sel ou l'amidon en premier ?
+   - repère FR : Sel ou amidon en tête : méfie-toi.
    - à l'écran : `SEL OU AMIDON D'ABORD ?`
 5. _(plan)_ إيلا هكا، كتخلص الملحة بثمن العطرية.
-   - repère FR : Alors tu paies du sel au prix des épices.
+   - repère FR : Tu paies du sel au prix des épices.
    - à l'écran : `TU PAIES DU SEL`
 6. _(plan)_ الريفلاكس: عطرية نقية، وأنا كنخلطها.
-   - repère FR : Mon réflexe : j'achète les épices pures et je les mélange moi-même.
+   - repère FR : Mon réflexe : épices pures, je mélange.
    - à l'écran : `ACHÈTE PUR, MÉLANGE TOI-MÊME`
 7. _(plan)_ هادا ريفلاكس ديالي. صيفطها لعائلتك.
-   - repère FR : C'est mon réflexe. Envoie-le à ta famille.
+   - repère FR : Envoie-le à ta famille.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
-- [vérifié] scène 1 : « Ton cumin ou ton poivre est peut-être coupé avec de la farine. » — sources citées : FDA, FSA
-- [vérifié] scène 2 : « Tu vois « mélange d'épices » ? Retourne le sachet et lis la liste. » — Standard consumer protection advice.
-- [vérifié] scène 3 : « Les ingrédients sont toujours rangés par ordre de poids. » — sources citées : ONSSA, Codex
-- [vérifié] scène 4 : « Le sel ou l'amidon en premier ? »
-- [vérifié] scène 5 : « Alors tu paies du sel au prix des épices. »
-- [vérifié] scène 6 : « Mon réflexe : j'achète les épices pures et je les mélange moi-même. »
-- [vérifié] scène 7 : « C'est mon réflexe. Envoie-le à ta famille. »
+**Vérification :** `validé` — Vérifié par recherche web (texte du règlement UE 1169/2011). Règle marocaine équivalente à confirmer auprès de l'ONSSA avant publication.
+- [vérifié] Les ingrédients d'un produit emballé sont listés par ordre décroissant de poids. — Règlement UE 1169/2011, art. 18. Exception : un mélange d'épices où aucune ne domine peut être listé dans un autre ordre, avec la mention « en proportion variable » (annexe VII, partie A).
+- [partiel] Un cumin ou un poivre moulu peut être coupé à la farine. — Formulé au conditionnel (« peut-être »). La falsification des épices moulues par de l'amidon ou de la farine est un risque connu, sans chiffre au Maroc.
+- [vérifié] Du sel ou de l'amidon en tête de liste = on paie du sel au prix des épices. — Un mélange peut légalement contenir du sel et de l'amidon (ex. norme FSSAI du curry), à condition qu'ils soient déclarés : la liste le montre.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:304:0018:0063:en:PDF · https://www.legislation.gov.uk/eur/2011/1169/article/18 · https://www.fssai.gov.in/upload/uploadfiles/files/10_%20Chapter%202_9%20(Salt,%20Spices,%20Condiments%20and%20related%20products).pdf
 
 **Commentaire à épingler :** Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves.
 
-**À faire valider par Jaouad :** Rappel de la règle légale : la liste des ingrédients est TOUJOURS par ordre décroissant de poids.
+**À faire valider par Jaouad :** Règle (UE 1169/2011) : liste par ordre décroissant de poids, sauf mélange d'épices sans épice dominante (« en proportion variable »). Confirmer la règle marocaine (ONSSA) et éviter « toujours » à l'oral.
 
 ---
 

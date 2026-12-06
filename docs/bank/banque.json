@@ -1638,7 +1638,7 @@
         "Geste de stop de la main"
       ],
       "claim_risk": "medium",
-      "verify": "Rappel de la règle légale : la liste des ingrédients est TOUJOURS par ordre décroissant de poids.",
+      "verify": "Règle (UE 1169/2011) : liste par ordre décroissant de poids, sauf mélange d'épices sans épice dominante (« en proportion variable »). Confirmer la règle marocaine (ONSSA) et éviter « toujours » à l'oral.",
       "publish_window": "avant Ramadan (mi-janvier à début février 2027)",
       "season_fit": 3,
       "virality": 9,
@@ -1734,65 +1734,42 @@
         "melange epices etiquettes"
       ],
       "fr_reference": [
-        "Ton cumin ou ton poivre est peut-être coupé avec de la farine.",
-        "Tu vois « mélange d'épices » ? Retourne le sachet et lis la liste.",
-        "Les ingrédients sont toujours rangés par ordre de poids.",
-        "Le sel ou l'amidon en premier ?",
-        "Alors tu paies du sel au prix des épices.",
-        "Mon réflexe : j'achète les épices pures et je les mélange moi-même.",
-        "C'est mon réflexe. Envoie-le à ta famille."
+        "Ton cumin est peut-être coupé à la farine.",
+        "« Mélange d'épices » ? Retourne le sachet.",
+        "Les ingrédients suivent l'ordre de poids.",
+        "Sel ou amidon en tête : méfie-toi.",
+        "Tu paies du sel au prix des épices.",
+        "Mon réflexe : épices pures, je mélange.",
+        "Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.",
+        "note": "Vérifié par recherche web (texte du règlement UE 1169/2011). Règle marocaine équivalente à confirmer auprès de l'ONSSA avant publication.",
         "claims": [
           {
-            "scene": 1,
-            "claim": "الكامون ولا البزار ديالك يقدر يكون مخلط بالطحين (Cumin or pepper can be mixed with flour).",
             "status": "supported",
-            "note": "Food fraud reports (FDA, FSA) confirm spices are frequently adulterated with flour or starches."
+            "claim": "Les ingrédients d'un produit emballé sont listés par ordre décroissant de poids.",
+            "note": "Règlement UE 1169/2011, art. 18. Exception : un mélange d'épices où aucune ne domine peut être listé dans un autre ordre, avec la mention « en proportion variable » (annexe VII, partie A)."
           },
           {
-            "scene": 2,
-            "claim": "Advice: When you see 'Mélange d'épices' (Spice mix), check the ingredient list.",
-            "status": "supported",
-            "note": "Standard consumer protection advice."
+            "status": "partly",
+            "claim": "Un cumin ou un poivre moulu peut être coupé à la farine.",
+            "note": "Formulé au conditionnel (« peut-être »). La falsification des épices moulues par de l'amidon ou de la farine est un risque connu, sans chiffre au Maroc."
           },
           {
-            "scene": 3,
-            "claim": "المكونات ديما مكتوبين بالترتيب د الوزن (Ingredients are always written in descending order of weight).",
             "status": "supported",
-            "note": "ONSSA (Décret n° 2-12-389) and Codex Alimentarius labeling standards."
-          },
-          {
-            "scene": 4,
-            "claim": "Some spice mixes have salt or starch as the first ingredient.",
-            "status": "supported",
-            "note": "Common food industry practice for bulking commercial spice blends."
-          },
-          {
-            "scene": 5,
-            "claim": "If salt is the first ingredient, you are paying spice prices for salt.",
-            "status": "supported",
-            "note": "Logical deduction based on descending order of weight labeling."
-          },
-          {
-            "scene": 6,
-            "claim": "Advice: Buy pure spices and mix them yourself.",
-            "status": "supported",
-            "note": "Safe and practical culinary advice to avoid fillers."
-          },
-          {
-            "scene": 7,
-            "claim": "Advice: Check your spices at home.",
-            "status": "supported",
-            "note": "Safe consumer awareness call-to-action."
+            "claim": "Du sel ou de l'amidon en tête de liste = on paie du sel au prix des épices.",
+            "note": "Un mélange peut légalement contenir du sel et de l'amidon (ex. norme FSSAI du curry), à condition qu'ils soient déclarés : la liste le montre."
           }
         ],
         "issues": [],
         "fixes": [],
         "required_disclaimer": "",
-        "sources": []
+        "sources": [
+          "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:304:0018:0063:en:PDF",
+          "https://www.legislation.gov.uk/eur/2011/1169/article/18",
+          "https://www.fssai.gov.in/upload/uploadfiles/files/10_%20Chapter%202_9%20(Salt,%20Spices,%20Condiments%20and%20related%20products).pdf"
+        ]
       },
       "approval": "pending"
     }
