@@ -88,3 +88,49 @@ def test_avatar_free_video_renders_end_to_end_with_no_avatar_job():
         assert any(s["codec_type"] == "audio" for s in info["streams"])
     finally:
         config.settings()["llm"]["provider"] = old
+
+
+def _bank():
+    import json
+    import pathlib
+    return json.loads((pathlib.Path(__file__).resolve().parent.parent / "docs" / "bank" / "banque.json").read_text(encoding="utf-8"))
+
+
+def test_the_50_bank_scripts_match_the_avatar_free_format():
+    bank = _bank()
+    assert len(bank) == 50
+    # the test config keeps legacy talking-head series; the shipped one is avatar-free everywhere, so lint against that
+    series = config.series()["series"]
+    saved = {k: v.get("avatar") for k, v in series.items()}
+    for v in series.values():
+        v["avatar"] = "none"
+    try:
+        _check_bank(bank)
+    finally:
+        for k, a in saved.items():
+            if a is None:
+                series[k].pop("avatar", None)
+            else:
+                series[k]["avatar"] = a
+
+
+def _check_bank(bank):
+    for e in bank:
+        s = e["script"]
+        err, _ = scr.lint(copy.deepcopy(s))
+        assert err == [], (e["rank"], err)
+        assert e["idea"]["series"] == s["series"] != "reflexes_courses"
+        assert all(sc["visual"] == "broll" for sc in s["scenes"])
+        assert sum(len(scr.words(sc["text"])) for sc in s["scenes"]) <= 48
+        assert len(s["fr_reference"]) == len(s["scenes"])
+        assert (s["hook_title"].get("fr") or "").strip() and (s["hook_title"].get("ary") or "").strip()
+
+
+def test_load_bank_in_french_uses_the_french_reference_lines():
+    from saga import bank, store
+    n = bank.load_bank(__import__("pathlib").Path(__file__).resolve().parent.parent / "docs" / "bank" / "banque.json", lang="fr", ranks=[1, 3])
+    assert n == 2
+    projs = [store.Project(p) for p in sorted(config.OUTPUT_DIR.iterdir()) if (p / "script.json").exists()]
+    assert len(projs) == 2 and all(p.script["language"] == "fr" for p in projs)
+    ref = {e["rank"]: e["script"]["fr_reference"] for e in _bank()}
+    assert [sc["text"] for sc in projs[0].script["scenes"]] in ref.values()

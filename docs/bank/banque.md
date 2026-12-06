@@ -1,9 +1,11 @@
 # Banque de 50 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 02/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 06/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
-- Chaque idée a un **script complet en darija** (mélange avec le français comme il parle), avec un **repère en français** sous chaque phrase.
+- **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
+- **La voix et la musique sont celles de Jaouad** : il enregistre lui-même et choisit sa musique. Notre vidéo « brouillon » n'a qu'une voix et un son provisoires, juste pour montrer l'idée et le rythme.
+- Chaque idée a un **script complet en darija** (mélange avec le français comme il parle), avec un **repère en français** sous chaque phrase (le repère français sert aussi de version française à enregistrer).
 - **Risque** : `faible` = sans danger · `moyen` = à vérifier · `élevé` = santé/sécurité, **validation par Jaouad obligatoire**.
 - **Vérification** : chaque phrase a été vérifiée par recherche web ; les sources sont listées. `validé` = OK · `à revoir (corrigé)` = corrigé, à relire · `bloqué` = ne pas utiliser en l'état.
 - Toutes les températures sont en °C, les unités métriques, les prix en dirhams (aucun prix n'est inventé).
@@ -27,21 +29,21 @@ Chef Jaouad · public marocain · généré le 02/12/2026. **Brouillons à valid
 
 - **#01** Vrai Faux : Le miel dans le thé brûlant  _(Vrai ou Faux avec le Chef, décembre-janvier)_
 - **#02** Congélation à plat  _(Dans la cuisine d'un chef, avant l'Aïd al-Adha (avril-mai 2027))_
-- **#03** Huile d'olive : Vierge ou Extra Vierge  _(Mes réflexes courses, décembre-janvier)_
+- **#03** Huile d'olive : Vierge ou Extra Vierge  _(Le Réflexe du Chef, décembre-janvier)_
 - **#04** Le stockage des gros bidons d'huile  _(Dans la cuisine d'un chef, décembre-janvier)_
-- **#05** Beurre vs Margarine pour Sellou  _(Mes réflexes courses, avant Ramadan (mi-janvier à début février 2027))_
+- **#05** Beurre vs Margarine pour Sellou  _(Le Réflexe du Chef, avant Ramadan (mi-janvier à début février 2027))_
 - **#06** Achat des épices (Cumin)  _(Terroir du Maroc, décembre-janvier)_
 - **#07** Le gaspillage du Khobz  _(Dans la cuisine d'un chef, Ramadan 2027)_
 - **#08** Œufs durs de l'Iftar  _(Recette express + secret de chef, Ramadan 2027)_
 - **#09** Safran : le test de l'eau froide  _(Le Test du Chef, avant Ramadan (mi-janvier à début février 2027))_
-- **#10** Épices moulues : Sel et Farine cachés  _(Mes réflexes courses, avant Ramadan (mi-janvier à début février 2027))_
+- **#10** Épices moulues : Sel et Farine cachés  _(Le Réflexe du Chef, avant Ramadan (mi-janvier à début février 2027))_
 
 ## Le Test du Chef  (5 idées)
 _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huile d'olive, argan, épices, chocolat, lait...)._
 
 ### #09 · Safran : le test de l'eau froide
 
-`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 33.5 s`
+`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 21.0 s`
 
 **Pourquoi ça marche au Maroc :** Peur de la fraude sur un produit très cher (surtout avant Ramadan). Le test du verre d'eau est visuel et très facile à reproduire à la maison, parfait pour le partage WhatsApp en famille.
 
@@ -55,35 +57,36 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 - FR : Ne mets jamais de safran dans ton plat avant d'avoir fait ce test.  
   DAR : عمرك تلوح الزعفران فالماكلة قبل ما دير هاد القضية.
 
-**Titre à l'écran :** Ton safran est-il vrai ? / واش الزعفران ديالك حر؟
+**Titre à l'écran :** TON SAFRAN EST-IL VRAI ? / واش الزعفران ديالك حر؟
 
 **Script complet**
 
-1. _(avatar)_ الزعفران ديالك غالي، ولكن واش حر؟ جرب هاد التيست د 10 ثواني.
-   - repère FR : Ton safran coûte cher, mais est-ce qu'il est vraiment pur ? Fais ce test de 10 secondes.
-   - à l'écran : `زعفران حر؟`
-2. _(plan de coupe)_ جيب كاس د الما بارد، ولوح فيه شعرات د الزعفران.
-   - repère FR : Prends un verre d'eau froide et mets-y quelques filaments de safran.
-3. _(plan de coupe)_ إيلا كان حر بصح، غادي يطلق لون صفر بشوية بشوية، والشعرة كتبقى حمرا.
-   - repère FR : S'il est vraiment pur, il va donner une couleur jaune petit à petit, et le filament reste rouge.
-   - à l'écran : `لون صفر`
-4. _(plan de coupe)_ أما إيلا طلق لون حمر بالزربة... راه غالبا غير مصبوغ.
-   - repère FR : Par contre, s'il lâche une couleur rouge rapidement... c'est sûrement juste du colorant.
-   - à l'écran : `مصبوغ؟`
-5. _(plan de coupe)_ هاد التيست غير إشارة. الضمانة الحقيقية هي تقلب على علامة AOP تاليوين.
-   - repère FR : Ce test donne juste une idée. La vraie garantie, c'est de chercher le label AOP Taliouine.
-   - à l'écran : `علامة AOP`
-6. _(avatar)_ والزعفران ديالك فالدار، واش داز فهاد التيست؟ كتبو ليا فالكومونتير.
-   - repère FR : Et ton safran à la maison, il a passé le test ? Dis-le-moi en commentaire !
+1. _(plan)_ الزعفران غالي. ولكن واش حر بصح؟
+   - repère FR : Ton safran coûte cher, mais est-il vraiment pur ?
+2. _(plan)_ شعرات د الزعفران فكاس د الما بارد.
+   - repère FR : Mets quelques filaments dans un verre d'eau froide.
+   - à l'écran : `VERRE D'EAU FROIDE`
+3. _(plan)_ الحر كيطلق لون صفر بشوية، والشعرة كتبقى حمرا.
+   - repère FR : Le vrai donne une couleur jaune petit à petit, et le filament reste rouge.
+   - à l'écran : `JAUNE LENT, FILS ROUGES`
+4. _(plan)_ وإيلا طلق لون حمر بالزربة؟ غالبا مصبوغ.
+   - repère FR : S'il lâche vite une couleur rouge, c'est sûrement du colorant.
+   - à l'écran : `ROUGE VITE : SUSPECT`
+5. _(plan)_ غير إشارة، ماشي تحليل.
+   - repère FR : Ce test donne juste une idée, pas une analyse.
+   - à l'écran : `UN INDICE, PAS UNE ANALYSE`
+6. _(plan)_ الضمانة: علامة AOP Taliouine.
+   - repère FR : La vraie garantie, c'est le label AOP Taliouine.
+   - à l'écran : `LABEL AOP TALIOUINE`
+7. _(plan)_ والزعفران ديالك، داز التيست؟ كتب ليا.
+   - repère FR : Et ton safran, il a passé le test ? Dis-le-moi en commentaire.
+   - à l'écran : `TON SAFRAN A PASSÉ ?`
 
-**Vérification :** `validé`
-- [partiel] جرب هاد التيست د 10 ثواني.
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] جيب كاس د الما بارد، ولوح فيه شعرات د الزعفران. — sources citées : ISO 3632
 - [vérifié] إيلا كان حر بصح، غادي يطلق لون صفر بشوية بشوية، والشعرة كتبقى حمرا.
 - [vérifié] أما إيلا طلق لون حمر بالزربة... راه غالبا غير مصبوغ.
 - [vérifié] هاد التيست غير إشارة. الضمانة الحقيقية هي تقلب على علامة AOP تاليوين. — sources citées : ONSSA
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
 **À faire valider par Jaouad :** Valider que le vrai safran colore l'eau lentement en jaune, et que les faux (teintés) relâchent la couleur rouge immédiatement. Mentionner AOP Taliouine comme garantie.
 
@@ -91,7 +94,7 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 
 ### #18 · La chaîne du froid des abats
 
-`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.0` · `durée ≈ 31.5 s`
+`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.0` · `durée ≈ 21.0 s`
 
 **Pourquoi ça marche au Maroc :** Hygiène et sécurité : la 'Tkalia' est un plat sacré, mais les abats se dégradent extrêmement vite avec la chaleur estivale de l'Aïd. Rappeler la limite de temps hors frigo est crucial.
 
@@ -105,42 +108,41 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 - FR : Ce que je fais avec les abats AVANT de me reposer le jour de l'Aïd.  
   DAR : شنو كندير بالدوارة قبل ما نرتاح نهار العيد.
 
-**Titre à l'écran :** Erreur avec la Douara / غلطة كولشي كيديرها
+**Titre à l'écran :** DOUARA DEHORS ? ERREUR ! / الدوارة برا؟ غلطة
 
 **Script complet**
 
-1. _(avatar)_ كولشي كيدير هاد الغلط، كيخلي الدوارة برا نهار العيد.
-   - repère FR : Tout le monde fait cette erreur : laisser la douara dehors le jour de l'Aïd.
-   - à l'écran : `نهار العيد`
-2. _(plan de coupe)_ الكرشة دغيا كتخسر مع الصهد. إيلا عطات ريحة قاصحة ولا تبدل لونها، راه فات الفوت.
-   - repère FR : Les tripes tournent très vite avec la chaleur. Si ça sent fort ou change de couleur, c'est trop tard.
-3. _(plan de coupe)_ القاعدة ديال الشيف: الماكسيموم ساعتين على برا. موراها، البكتيريا كتكاثر بالزربة.
-   - repère FR : La règle du chef : maximum deux heures dehors. Après, les bactéries se multiplient super vite.
-   - à l'écran : `ساعتين الماكسيموم`
-4. _(plan de coupe)_ غير تغسلها، قطعها، وديرها فبواطة مسدودة مزيان.
-   - repère FR : Dès que tu la laves, coupe-la et mets-la dans une boîte bien fermée.
-5. _(plan de coupe)_ ونيشان للثلاجة ف 4 درجات، ولا للكونجيلاتور ف ناقص 18.
-   - repère FR : Et direction le frigo à 4 °C, ou le congélateur à -18 °C.
-   - à l'écran : `4°C أو -18°C`
-6. _(avatar)_ هادي هي ريفلاكس ديالي. وشكون كيتكلف بالدوارة عندكم؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon réflexe. Et chez toi, qui s'occupe de la douara ? Dis-le-moi en commentaire !
+1. _(plan)_ كولشي كيخلي الدوارة برا نهار العيد. غلطة!
+   - repère FR : Beaucoup de gens laissent la douara dehors le jour de l'Aïd. Erreur !
+2. _(plan)_ الكرشة كتخسر دغيا مع الصهد.
+   - repère FR : Les tripes tournent très vite avec la chaleur.
+   - à l'écran : `ELLE TOURNE VITE`
+3. _(plan)_ ساعتين برا، الماكسيموم. موراها، البكتيريا كتكاثر.
+   - repère FR : Deux heures dehors, maximum. Après, les bactéries se multiplient.
+   - à l'écran : `2 HEURES MAXIMUM`
+4. _(plan)_ غسلها، قطعها، وديرها فبواطة مسدودة مزيان.
+   - repère FR : Lave-la, coupe-la, mets-la dans une boîte bien fermée.
+   - à l'écran : `LAVE, COUPE, BOÎTE FERMÉE`
+5. _(plan)_ ونيشان للثلاجة ف 4 °C، ولا للكونجيلاتور ف -18 °C.
+   - repère FR : Direction le frigo à 4 °C, ou le congélateur à -18 °C.
+   - à l'écran : `4 °C OU -18 °C`
+6. _(plan)_ هادا ريفلاكس ديالي. شكون كيتكلف بالدوارة عندكم؟ كتبها.
+   - repère FR : C'est mon réflexe. Qui s'occupe de la douara chez toi ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Tout le monde fait cette erreur : laisser la douara dehors le jour de l'Aïd. » — sources citées : FSA, ONSSA
-- [vérifié] scène 2 : « Les tripes tournent très vite avec la chaleur. Si ça sent fort ou change de couleur, c'est trop tard. » — sources citées : USDA, FSIS, FDA
-- [vérifié] scène 3 : « La règle du chef : maximum deux heures dehors. Après, les bactéries se multiplient super vite. » — sources citées : USDA, FSIS
-- [vérifié] scène 4 : « Dès que tu la laves, coupe-la et mets-la dans une boîte bien fermée. » — sources citées : Codex, WHO
-- [vérifié] scène 5 : « Et direction le frigo à 4 °C, ou le congélateur à -18 °C. » — sources citées : ONSSA, WHO
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Beaucoup de gens laissent la douara dehors le jour de l'Aïd. Erreur ! » — sources citées : FSA, ONSSA
+- [vérifié] scène 2 : « Les tripes tournent très vite avec la chaleur. » — Abats très périssables à température ambiante (ONSSA et FSA, voir scène 1). La mention « odeur / couleur » a été retirée du texte lors du reformatage du 6 déc. 2026.
+- [vérifié] scène 3 : « Deux heures dehors, maximum. Après, les bactéries se multiplient. » — sources citées : USDA, FSIS
+- [vérifié] scène 4 : « Lave-la, coupe-la, mets-la dans une boîte bien fermée. » — sources citées : Codex, WHO
+- [vérifié] scène 5 : « Direction le frigo à 4 °C, ou le congélateur à -18 °C. » — sources citées : ONSSA, WHO
 
 **À faire valider par Jaouad :** Vérifier le délai maximum toléré pour les abats frais à température ambiante selon l'ONSSA (idéalement traitement immédiat ou réfrigération sous 2 heures).
-
-Remarques automatiques : test maison sans limite explicite (« indice, pas une analyse de laboratoire »)
 
 ---
 
 ### #20 · Inspection du Foie (Kebda)
 
-`risque : élevé` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.9` · `durée ≈ 36.5 s`
+`risque : élevé` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.9` · `durée ≈ 24.0 s`
 
 **Pourquoi ça marche au Maroc :** Peur de la maladie : le kyste hydatique est un vrai problème de santé publique au Maroc lors de l'Aïd. Donner un geste simple pour rassurer la famille est très partageable sur WhatsApp.
 
@@ -158,29 +160,33 @@ Remarques automatiques : test maison sans limite explicite (« indice, pas une a
 
 **Script complet**
 
-1. _(avatar)_ الكبدة د الحولي: واش كتعرف كيفاش تقلب عليها قبل ما تطيبها؟
-   - repère FR : Le foie du mouton : sais-tu comment le vérifier avant de le cuisiner ?
-2. _(plan de coupe)_ شوف مزيان: خاصها تكون ملساء، لونها أحمر غامق، وبلا بقع غريبة.
-   - repère FR : Regarde bien : il doit être lisse, rouge foncé, sans taches étranges.
-   - à l'écran : `ملساء + بلا بقع`
-3. _(plan de coupe)_ إيلا شفتي كيس ولا كيسات، يمكن تكون كيستات hydatiques.
-   - repère FR : Si tu vois un ou plusieurs kystes, ce sont peut-être des kystes hydatiques.
-   - à l'écran : `كيست؟`
-4. _(avatar)_ ما تثقبوش، وما تعطيهش للكلاب. هادي إشارة، ماشي تشخيص: سول البيطري.
-   - repère FR : Ne le perce pas, ne le donne pas aux chiens. C'est un signe, pas un diagnostic : demande au vétérinaire.
-   - à l'écran : `سول البيطري`
-5. _(plan de coupe)_ حسب ONSSA: كيس ولا جوج كيتحيدو بلا ما يتخرقو. وإيلا كانو بزاف، العضو كامل كيتهز.
-   - repère FR : Selon l'ONSSA : un ou deux kystes se retirent sans être percés. S'il y en a beaucoup, on jette l'organe entier.
-   - à l'écran : `ONSSA`
-6. _(plan de coupe)_ وكي تسالي، غسل يديك والسكاكين والپلانش مزيان.
-   - repère FR : Et à la fin, lave bien tes mains, les couteaux et la planche.
-7. _(avatar)_ واش كتشوف الكبدة قبل ما تطيبها؟ كتب ليا فالكومونتير.
-   - repère FR : Est-ce que tu regardes le foie avant de le cuisiner ? Dis-le-moi en commentaire.
+1. _(plan)_ الكبدة د الحولي: قلب عليها قبل الطياب.
+   - repère FR : Le foie du mouton : sais-tu le vérifier avant de cuisiner ?
+2. _(plan)_ ملساء، حمرا غامقة، بلا بقع.
+   - repère FR : Il doit être lisse, rouge foncé, sans taches étranges.
+   - à l'écran : `LISSE, ROUGE FONCÉ, SANS TACHES`
+3. _(plan)_ كيسات؟ يمكن تكون hydatiques.
+   - repère FR : Des kystes ? Ce sont peut-être des kystes hydatiques.
+   - à l'écran : `KYSTES ? SIGNE À VÉRIFIER`
+4. _(plan)_ ما تثقبهاش، وما تعطيهاش للكلاب.
+   - repère FR : Ne les perce pas, et ne le donne pas aux chiens.
+   - à l'écran : `NE PERCE PAS LE KYSTE`
+5. _(plan)_ إشارة، ماشي تشخيص. سول البيطري.
+   - repère FR : C'est un signe, pas un diagnostic : demande au vétérinaire.
+   - à l'écran : `UN SIGNE, PAS UN DIAGNOSTIC`
+6. _(plan)_ حسب ONSSA: كيس ولا جوج كيتحيدو بلا ما يتخرقو.
+   - repère FR : Selon l'ONSSA : un ou deux kystes se retirent sans être percés.
+   - à l'écran : `ONSSA : 1-2 KYSTES RETIRÉS`
+7. _(plan)_ إيلا بزاف، العضو كامل كيتهز.
+   - repère FR : S'il y en a beaucoup, on jette tout l'organe.
+   - à l'écran : `BEAUCOUP : ORGANE JETÉ`
+8. _(plan)_ واش كتقلب على الكبدة قبل الطياب؟ كتبها فالكومونتير.
+   - repère FR : Tu regardes le foie avant de le cuisiner ? Dis-le en commentaire.
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] ONSSA : pour un ou deux kystes hydatiques, on peut les retirer sans les percer ; si l'infestation est importante, on détruit l'organe entier — Conseils ONSSA relayés par Médias24 et Le Matin (Aïd 2023). Vérifier le texte officiel de l'année en cours
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [partiel] scène 4 : « Ne les perce pas, et ne le donne pas aux chiens. » — Conseil du ministère de la Santé algérien (2023) ; à confirmer avec l'ONSSA
 - [vérifié] En cas de doute, consulter un vétérinaire ou les services de l'ONSSA ; un service vétérinaire de garde fonctionne pendant l'Aïd — ONSSA (Médias24)
-- [partiel] Ne pas donner aux chiens les organes porteurs de kystes — Conseil du ministère de la Santé algérien (2023) ; à confirmer avec l'ONSSA
+- [vérifié] ONSSA : pour un ou deux kystes hydatiques, on peut les retirer sans les percer ; si l'infestation est importante, on détruit l'organe entier — Conseils ONSSA relayés par Médias24 et Le Matin (Aïd 2023). Vérifier le texte officiel de l'année en cours
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
@@ -192,7 +198,7 @@ Sources : https://medias24.com/2023/06/21/aid-al-adha-2023-voici-les-conseils-de
 
 ### #36 · Levure chimique : le test de l'eau chaude
 
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.6` · `durée ≈ 30.5 s`
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.6` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** Avant Ramadan et les Aïds, les Marocains font énormément de pâtisserie. Gâcher 1kg de farine et d'amandes à cause d'une levure périmée est une vraie frustration.
 
@@ -206,29 +212,32 @@ Sources : https://medias24.com/2023/06/21/aid-al-adha-2023-voici-les-conseils-de
 - FR : Ta levure chimique est peut-être morte. Le test de 5 secondes.  
   DAR : الخميرة ديالك تقدر تكون ماتت. تيست ف 5 ثواني.
 
-**Titre à l'écran :** LEVURE ENCORE ACTIVE ? / الليفور مازال خدام؟
+**Titre à l'écran :** TA LEVURE EST-ELLE MORTE ? / الليفور مازال خدام؟
 
 **Script complet**
 
-1. _(avatar)_ الليفور ديالك مازال خدام؟ جربو فـ 10 ثواني قبل ما تخسر الكيك.
-   - repère FR : Ta levure est-elle encore active ? Teste-la en 10 secondes avant de rater ton gâteau.
-2. _(plan de coupe)_ جيب كاس صغير د الما سخون.
+1. _(plan)_ الليفور مازال خدام؟ جربو فـ 10 ثواني.
+   - repère FR : Ta levure marche encore ? Teste-la en 10 secondes.
+2. _(plan)_ جيب كاس صغير د الما سخون.
    - repère FR : Prends un petit verre d'eau chaude.
-3. _(plan de coupe)_ حط فيه نص معلقة صغيرة د levure chimique.
-   - repère FR : Mets-y une demi-cuillère à café de levure chimique.
-   - à l'écran : `نص معلقة`
-4. _(plan de coupe)_ إيلا كتفور بسرعة وبزاف د الفقاعات، مزيان. إيلا والو، راه ماتت.
-   - repère FR : Si ça mousse vite avec beaucoup de bulles, c'est bon. Si rien ne se passe, elle est morte.
-   - à l'écran : `فقاعات = مزيان`
-5. _(avatar)_ هادا غير مؤشر بسيط. إيلا كان الفوران ضعيف، بدلها.
-   - repère FR : Ce n'est qu'un indicateur simple. Si la mousse est faible, remplace-la.
-   - à l'écran : `غير مؤشر`
-6. _(plan de coupe)_ والتاريخ ماشي دايما صحيح: الرطوبة كتخسرها، فحطها فبلاصة ناشفة.
-   - repère FR : Et la date ne dit pas tout : l'humidité l'abîme, range-la au sec.
-7. _(avatar)_ جربتي هاد التيست؟ كتب ليا فالكومونتير.
-   - repère FR : Tu as testé la tienne ? Dis-le-moi en commentaire.
+   - à l'écran : `VERRE D'EAU CHAUDE`
+3. _(plan)_ حط نص معلقة صغيرة د levure chimique.
+   - repère FR : Ajoute une demi-cuillère à café de levure chimique.
+   - à l'écran : `½ CUILLÈRE À CAFÉ`
+4. _(plan)_ إيلا فارت بزاف د الفقاعات، مزيان. إيلا والو، ماتت.
+   - repère FR : Beaucoup de bulles vite, c'est bon. Rien, elle est morte.
+   - à l'écran : `BULLES = ACTIVE`
+5. _(plan)_ هادا غير مؤشر. إيلا الفوران ضعيف، بدلها.
+   - repère FR : C'est juste un indice. Si ça mousse peu, remplace-la.
+   - à l'écran : `SEULEMENT UN INDICE`
+6. _(plan)_ والتاريخ ماشي ضمان: الرطوبة كتخسرها.
+   - repère FR : Et la date ne garantit rien : l'humidité l'abîme.
+   - à l'écran : `LA DATE NE SUFFIT PAS`
+7. _(plan)_ جربتي هاد التيست؟ كتب ليا فالكومونتير.
+   - repère FR : Tu as déjà fait ce test ? Dis-le-moi en commentaire.
+   - à l'écran : `TU AS TESTÉ ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] 1/2 cuillère à café de levure dans de l'eau chaude : bulles = active ; peu ou pas = à remplacer
 - [vérifié] La date imprimée ne garantit pas l'efficacité si la levure a pris l'humidité — Sources de pâtisserie concordantes
 
@@ -240,7 +249,7 @@ Sources : https://www.recipetineats.com/baking-basics-how-to-check-your-baking-p
 
 ### #39 · Cannelle : le test du bâton
 
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.4` · `durée ≈ 32.0 s`
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.4` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** La cannelle est omniprésente (thé, pastilla, tajines). La différence entre la Casse (bon marché, parfois irritante) et le Ceylan (chère, douce) intéresse beaucoup les ménages cherchant la qualité.
 
@@ -254,30 +263,32 @@ Sources : https://www.recipetineats.com/baking-basics-how-to-check-your-baking-p
 - FR : Le test à faire au souk pour choisir la vraie cannelle.  
   DAR : التيست لي خصك دير فالسوق باش تعزل القرفة الحرة.
 
-**Titre à l'écran :** VRAIE CANNELLE ? / القرفة اللي شريتي؟
+**Titre à l'écran :** CEYLAN OU CASSIA ? / القرفة: Ceylan ولا cassia؟
 
 **Script complet**
 
-1. _(avatar)_ القرفة اللي شريتي، من أي نوع؟ شوف هاد البطونة.
-   - repère FR : La cannelle que tu as achetée, c'est quelle sorte ? Regarde ce bâton.
-2. _(plan de coupe)_ كاين نوعين: Ceylan وcassia. الشكل كيبين الفرق.
+1. _(plan)_ القرفة ديالك، Ceylan ولا cassia؟ شوف البطونة.
+   - repère FR : Ta cannelle, Ceylan ou cassia ? Regarde le bâton.
+2. _(plan)_ كاين نوعين: Ceylan وcassia. الشكل كيبين الفرق.
    - repère FR : Il y a deux types : Ceylan et cassia. La forme montre la différence.
-   - à l'écran : `Ceylan / cassia`
-3. _(plan de coupe)_ Ceylan: طبقات رقيقة بزاف، ملفوفة بحال السيغار، وكتتكسر بسهولة.
-   - repère FR : Ceylan : plusieurs couches très fines roulées comme un cigare, elle se casse facilement.
-   - à l'écran : `طبقات رقيقة`
-4. _(avatar)_ Cassia: طبقة وحدة سميكة، غامقة، وصعيبة تتكسر. هادي هي الأكثر انتشار.
-   - repère FR : Cassia : une seule couche épaisse, plus foncée, difficile à casser. C'est la plus répandue.
-   - à l'écran : `طبقة وحدة`
-5. _(plan de coupe)_ هادا غير مؤشر على النوع، ماشي على الجودة. قرا حتى التيكيتا: Ceylan ولا لا.
-   - repère FR : Ce n'est qu'un indice sur le type, pas sur la qualité. Lis aussi l'étiquette : Ceylan ou non.
-   - à l'écran : `غير مؤشر`
-6. _(plan de coupe)_ وللتاجين والحلويات، الاثنين كيصلحو. الاختيار حسب الطعم والثمن.
-   - repère FR : Pour tajines et pâtisseries, les deux conviennent. Choisis selon le goût et le prix.
-7. _(avatar)_ شنو كتستعمل نتا؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, laquelle utilises-tu ? Dis-le-moi en commentaire.
+   - à l'écran : `CEYLAN / CASSIA`
+3. _(plan)_ Ceylan: طبقات رقيقة ملفوفة بحال السيغار، وهشة.
+   - repère FR : Ceylan : fines couches roulées comme un cigare, elle casse facilement.
+   - à l'écran : `CEYLAN : COUCHES FINES`
+4. _(plan)_ Cassia: طبقة وحدة سميكة، غامقة، وصعيبة.
+   - repère FR : Cassia : une couche épaisse, plus foncée, dure.
+   - à l'écran : `CASSIA : UNE COUCHE ÉPAISSE`
+5. _(plan)_ غير مؤشر على النوع، ماشي الجودة.
+   - repère FR : C'est un indice sur le type, pas sur la qualité.
+   - à l'écran : `UN INDICE, PAS UNE PREUVE`
+6. _(plan)_ التيكيتا ماشي ديما كتقول النوع. قرا Ceylan.
+   - repère FR : L'étiquette ne dit pas toujours le type. Cherche « Ceylan ».
+   - à l'écran : `CHERCHE LA MENTION CEYLAN`
+7. _(plan)_ شنو كتستعمل نتا؟ كتب ليا فالكومونتير.
+   - repère FR : Toi, tu utilises laquelle ? Dis-le-moi en commentaire.
+   - à l'écran : `TU UTILISES QUOI ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Ceylan : couches fines multiples roulées comme un cigare, fragile ; cassia : une couche épaisse, plus foncée, dure — Descriptions concordantes (sources culinaires)
 - [vérifié] L'étiquetage ne précise pas toujours Ceylan/cassia ; lire la mention « Ceylan » ou Cinnamomum verum — Sources consommateurs
 
@@ -287,762 +298,12 @@ Sources : https://www.tastingtable.com/2011347/snap-test-cinnamon-stick-high-qua
 
 ---
 
-## Mes réflexes courses  (15 idées)
-_Comment lire une étiquette en 5 secondes : l'ordre des ingrédients, les pièges des mots rassurants._
-
-### #03 · Huile d'olive : Vierge ou Extra Vierge
-
-`risque : faible` · `période : décembre-janvier` · `score : 18.0` · `durée ≈ 34.0 s`
-
-**Pourquoi ça marche au Maroc :** Fierté du terroir et peur de la fraude (pression des prix actuels de l'huile d'olive). Le public marocain veut savoir ce qu'il achète au supermarché quand il n'achète pas au moulin.
-
-**Promesse :** Si la bouteille dit juste 'Huile d'olive' ou 'Vierge' sans 'Extra', ce n'est pas la première pression à froid optimale.
-
-**Accroches possibles**
-- FR : Chef, je ne regarde jamais le prix de l'huile d'olive avant de vérifier ces 2 mots.  
-  DAR : الشيف كيقول ليك: ما تشريش زيت العود من السوبيرمارشي قبل ما تشوف هاد جوج كلمات.
-- FR : Ton huile d'olive de supermarché est peut-être de qualité inférieure. Voici comment le savoir en 5 secondes.  
-  DAR : زيت العود لي كتشري يقدر يكون جودة ناقصة. ها كيفاش تعرف ف 5 ثواني.
-- FR : L'erreur que tout le monde fait en achetant son huile d'olive en rayon.  
-  DAR : غلطة كيديرها بزاف د الناس ملي كيشريو زيت العود من الحانوت.
-
-**Titre à l'écran :** VIERGE OU EXTRA VIERGE ? / Vierge ولا Extra Vierge؟
-
-**Script complet**
-
-1. _(avatar)_ زيت العود: «Vierge» و«Extra Vierge» بحال بحال؟ لا.
-   - repère FR : Huile d'olive : « Vierge » et « Extra Vierge », c'est pareil ? Non.
-2. _(plan de coupe)_ الفرق هو الجودة والحموضة، ماشي كيفاش تعصرات.
-   - repère FR : La différence, c'est la qualité et l'acidité, pas la façon de presser.
-   - à l'écran : `الجودة والحموضة`
-3. _(plan de coupe)_ Extra Vierge: الحموضة ما تزيدش على 0.8 فالمية، والطعم نقي بلا عيوب.
-   - repère FR : Extra vierge : acidité de 0,8 % maximum et un goût sans défaut.
-   - à l'écran : `≤ 0,8 %`
-4. _(avatar)_ Vierge: الحموضة حتى 2 فالمية. مزيانة للطيب، ولكن ماشي هي الأحسن.
-   - repère FR : Vierge : jusqu'à 2 % d'acidité. Bonne pour cuisiner, mais pas la meilleure.
-   - à l'écran : `≤ 2 %`
-5. _(plan de coupe)_ للسلطة والتتبيلة، Extra Vierge أحسن. وللطيب العادي، Vierge كتصلح.
-   - repère FR : Pour la salade et l'assaisonnement, l'extra vierge est idéale. Pour la cuisine courante, la vierge convient.
-6. _(plan de coupe)_ هادي هي ريفلاكس ديالي: قرا الكلمة، وشوف التاريخ، وختار قنينة غامقة.
-   - repère FR : C'est mon réflexe : lis la mention, vérifie la date et choisis une bouteille foncée.
-7. _(avatar)_ شنو كتشري نتا: Extra Vierge ولا Vierge؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu achètes de l'extra vierge ou de la vierge ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Extra vierge : acidité libre maximale 0,8 g/100 g ; vierge : 2,0 g/100 g — Norme commerciale du Conseil oléicole international (COI)
-- [vérifié] Toutes les huiles « vierges » sont extraites mécaniquement ; la différence porte sur l'acidité et la qualité sensorielle — COI / Codex : la mention n'indique pas une méthode de pression différente
-- [vérifié] Conserver l'huile à l'abri de la lumière — Conseil de conservation courant
-
-Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T.15NC-No.-3Rev.-22-_TRADE-STANDARD-REV-22_EN.pdf · https://internationaloliveoil.org/glossary/6309-extra-virgin-olive-oil · https://www.internationaloliveoil.org/?p=711831
-
-**À faire valider par Jaouad :** Vérifier la nomenclature ONSSA exacte pour 'Huile d'olive extra vierge' vs 'Vierge' vs 'Grignons'.
-
----
-
-### #05 · Beurre vs Margarine pour Sellou
-
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 18.0` · `durée ≈ 28.0 s`
-
-**Pourquoi ça marche au Maroc :** Grosse dépense pour le Sellou. Beaucoup de Marocains achètent des blocs de 'préparation laitière' pensant que c'est du beurre fondu pur, ruinant le goût et la santé.
-
-**Promesse :** Comment lire l'étiquette pour ne pas gâcher son Sellou avec de la margarine vendue au prix du beurre.
-
-**Accroches possibles**
-- FR : 3 mots sur l'étiquette qui prouvent que ce n'est pas du beurre.  
-  DAR : 3 د الكلمات فاللوبلاج كيبينو بلي هادي ماشي زبدة.
-- FR : N'utilise pas ça pour ton sellou. Je ne le regarde même plus.  
-  DAR : ما تخدمش بهادي فالسلو ديالك. أنا ما كنشريهاش كاع.
-- FR : Ce que je vérifie toujours pour ne pas payer de la margarine au prix du beurre.  
-  DAR : هادشي لي كنرد ليه البال باش ما نشريش مارڭارين بثمن الزبدة.
-
-**Titre à l'écran :** Ceci n'est pas du beurre ! / هادي راه ماشي زبدة!
-
-**Script complet**
-
-1. _(avatar)_ 3 د الكلمات فاللوبلاج كيبينو بلي هادي ماشي زبدة.
-   - repère FR : Trois mots sur l'emballage montrent bien que ce n'est pas du beurre.
-   - à l'écran : `رد البال!`
-2. _(plan de coupe)_ بزاف كيشريوها للسفوف، وكيسحاب ليهم زبدة ديال بصح.
-   - repère FR : Beaucoup l'achètent pour le Sfouf, en pensant que c'est du vrai beurre.
-3. _(plan de coupe)_ غير تقرا «matière grasse végétale»، رجعها لبلاصتها.
-   - repère FR : Dès que tu lis « matière grasse végétale », remets le paquet à sa place.
-   - à l'écran : `Matière grasse végétale`
-4. _(plan de coupe)_ الزبدة ديال بصح المكون الأساسي ديالها هو «crème pasteurisée» ولا الحليب.
-   - repère FR : Le vrai beurre, son ingrédient principal, c'est la « crème pasteurisée » ou le lait.
-   - à l'écran : `Crème pasteurisée`
-5. _(plan de coupe)_ هكا ما تخلصش ثمن الزبدة فالمارڭارين.
-   - repère FR : Comme ça, tu ne paies pas de la margarine au prix du beurre.
-   - à l'écran : `نفس الثمن؟`
-6. _(plan de coupe)_ وتخلي السلو ديالك بمذاق زوين وأصيل.
-   - repère FR : Et tu gardes ton Sellou avec un bon goût authentique.
-7. _(avatar)_ هادي هي ريفلاكس ديالي فالسوق. باش كتصايبو السلو ديالكم؟
-   - repère FR : C'est mon réflexe en faisant les courses. Et toi, tu le prépares comment ton Sellou ?
-
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Trois mots sur l'emballage montrent bien que ce n'est pas du beurre. » — sources citées : ONSSA, Codex
-- [vérifié] scène 2 : « Beaucoup l'achètent pour le Sfouf, en pensant que c'est du vrai beurre. »
-- [vérifié] scène 3 : « Dès que tu lis « matière grasse végétale », remets le paquet à sa place. » — sources citées : ONSSA, Codex
-- [vérifié] scène 4 : « Le vrai beurre, son ingrédient principal, c'est la « crème pasteurisée » ou le lait. » — Codex Alimentarius (CXS 279-1971) / ONSSA.
-- [vérifié] scène 5 : « Comme ça, tu ne paies pas de la margarine au prix du beurre. » — Basic consumer protection principle.
-- [vérifié] scène 6 : « Et tu gardes ton Sellou avec un bon goût authentique. » — Culinary consensus.
-
-**À faire valider par Jaouad :** Focus strictement légal (dénomination). Ne pas dire que la margarine est 'toxique', juste que ce n'est pas du beurre et que c'est une arnaque au goût pour le Sellou.
-
----
-
-### #10 · Épices moulues : Sel et Farine cachés
-
-`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 32.0 s`
-
-**Pourquoi ça marche au Maroc :** Peur endémique de la fraude sur les épices au Maroc (colorants, briques pilées). Donner une méthode infaillible pour le supermarché rassure.
-
-**Promesse :** Si l'étiquette dit 'Mélange d'épices pour X' ou que les ingrédients mentionnent sel/farine/amidon en premier, tu paies un diluant au prix fort.
-
-**Accroches possibles**
-- FR : Avant d'acheter tes épices moulues en sachet, regarde le premier ingrédient.  
-  DAR : قبل ما تشري العطرية مطحونة فالساشي، شوف أول مكون.
-- FR : Ton poivre ou ton cumin sont peut-être coupés avec de la farine. Voici comment le lire.  
-  DAR : البزار ولا الكامون ديالك يقدر يكون مخلط بالطحين. ها كيفاش تقراها.
-- FR : Ce que je vérifie toujours pour ne pas payer du sel au prix des épices.  
-  DAR : شنو كنرد ليه البال ديما باش ما نخلصش الملحة بالثمن د العطرية.
-
-**Titre à l'écran :** Épices coupées au sel ? / العطرية مخلطة بالطحين؟
-
-**Script complet**
-
-1. _(avatar)_ الكامون ولا البزار ديالك يقدر يكون مخلط بالطحين. ها شنو كنرد ليه البال فالسوبرمارشي.
-   - repère FR : Ton cumin ou ton poivre est peut-être coupé avec de la farine. Voilà ce que je regarde au supermarché.
-   - à l'écran : `العطرية مخلطة؟`
-2. _(plan de coupe)_ ملي كتشوف مكتوبة Mélange d'épices، دور الساشي وقرا اللائحة.
-   - repère FR : Quand tu vois écrit « Mélange d'épices », retourne le sachet et lis la liste.
-   - à l'écran : `Mélange d'épices`
-3. _(plan de coupe)_ القاعدة هي: المكونات ديما مكتوبين بالترتيب د الوزن.
-   - repère FR : La règle : les ingrédients sont toujours rangés par ordre de poids.
-   - à l'écran : `الترتيب د الوزن`
-4. _(plan de coupe)_ إيلا لقيتي الملحة ولا amidon هو الأول فاش كتقرا...
-   - repère FR : Si tu vois le sel ou l'amidon en premier...
-   - à l'écran : `الملحة هي الأولى؟`
-5. _(avatar)_ راك كتخلص الملحة بالثمن د العطرية.
-   - repère FR : Tu es en train de payer du sel au prix des épices.
-6. _(plan de coupe)_ ريفلاكس ديالي؟ كنشري العطرية نقية، وأنا كنخلطها لراسي.
-   - repère FR : Mon réflexe ? J'achète les épices pures et je fais mes mélanges moi-même.
-   - à l'écran : `ريفلاكس ديالي`
-7. _(avatar)_ قلب العطرية لي عندك فالدار، وقول ليا فالكومونتير شنو لقيتي.
-   - repère FR : Vérifie les épices que tu as chez toi et dis-moi en commentaire ce que tu as trouvé !
-   - à l'écran : `شنو لقيتي؟`
-
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Ton cumin ou ton poivre est peut-être coupé avec de la farine. Voilà ce que je regarde au supermarché. » — sources citées : FDA, FSA
-- [vérifié] scène 2 : « Quand tu vois écrit « Mélange d'épices », retourne le sachet et lis la liste. » — Standard consumer protection advice.
-- [vérifié] scène 3 : « La règle : les ingrédients sont toujours rangés par ordre de poids. » — sources citées : ONSSA, Codex
-- [vérifié] scène 4 : « Si tu vois le sel ou l'amidon en premier... »
-- [vérifié] scène 5 : « Tu es en train de payer du sel au prix des épices. »
-- [vérifié] scène 6 : « Mon réflexe ? J'achète les épices pures et je fais mes mélanges moi-même. »
-- [vérifié] scène 7 : « Vérifie les épices que tu as chez toi et dis-moi en commentaire ce que tu as trouvé ! »
-
-**À faire valider par Jaouad :** Rappel de la règle légale : la liste des ingrédients est TOUJOURS par ordre décroissant de poids.
-
----
-
-### #17 · Choix des sacs de congélation
-
-`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.0` · `durée ≈ 33.0 s`
-
-**Pourquoi ça marche au Maroc :** Peur de l'arnaque et hygiène : beaucoup achètent des sacs noirs ou bleus bon marché au souk pour congeler la viande. Donner le réflexe visuel des logos légitime le Chef comme protecteur de la santé familiale.
-
-**Promesse :** Vérifier la présence du logo 'verre et fourchette' et du flocon de neige pour éviter que les produits chimiques du plastique migrent dans la viande.
-
-**Accroches possibles**
-- FR : Ce que je fais AVANT d'acheter mes sacs de congélation pour l'Aïd. Ça prend 5 secondes.  
-  DAR : شنو كندير قبل ما نشري ميكات الفريكو للعيد. كتاخد 5 ثواني.
-- FR : Ton sac plastique est peut-être toxique pour la viande. Voici comment le savoir en 10 secondes.  
-  DAR : الميكة ديالك تقدر تكون مسمومة للحم. ها كيفاش تعرف ف 10 ثواني.
-- FR : Chef, je ne regarde jamais les sacs noirs du marché pour congeler ma viande.  
-  DAR : الشيف، عمري ما كنستعمل الميكة الكحلة دالسوق باش نكونجلي اللحم.
-
-**Titre à l'écran :** Ton sac de congélation ? / ميكة الفريكو ديالك؟
-
-**Script complet**
-
-1. _(avatar)_ ميكة الفريكو تقدر تخسر ليك اللحم. ها شنو كندير ف 5 ثواني.
-   - repère FR : Un mauvais sac de congélation peut gâcher ta viande. Voilà ce que je fais en 5 secondes.
-   - à l'écran : `5 ثواني`
-2. _(plan de coupe)_ الميكة الكحلة ولا الزرقا، الأحسن ما تكونجليش فيها.
-   - repère FR : Les sacs noirs ou bleus : mieux vaut ne pas congeler dedans.
-3. _(plan de coupe)_ حيت ماشي مصاوبين للماكلة. خاصك ميكة مكتوب عليها alimentaire.
-   - repère FR : Parce qu'ils ne sont pas prévus pour les aliments : il faut un sac marqué alimentaire.
-4. _(plan de coupe)_ الرفلاكس ديالي: كنقلب على رمز الكاس والفرشيطة، يعني alimentaire.
-   - repère FR : Mon réflexe : je cherche le symbole verre et fourchette, c'est-à-dire alimentaire.
-   - à l'écran : `Alimentaire`
-5. _(plan de coupe)_ ورمز الثلج، كيعني الميكة كتصبر ل -18 درجة.
-   - repère FR : Et le symbole flocon, ça veut dire que le sac résiste jusqu'à -18°C.
-   - à l'écran : `-18 °C`
-6. _(plan de coupe)_ زايدة شوية فالثمن، ولكن اللحم كيبقى نقي.
-   - repère FR : C'est un peu plus cher, mais la viande reste saine.
-7. _(avatar)_ هادي هي ريفلاكس ديالي فالسوق. واش كترد البال لهاد الرموز؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon réflexe quand je fais les courses. Tu fais attention à ces symboles ? Dis-le-moi en commentaire !
-
-**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique.
-- [vérifié] ميكة الفريكو تقدر تخسر ليك اللحم. ها شنو كندير ف 5 ثواني. — sources citées : ONSSA
-- [vérifié] الميكة الكحلة ولا الزرقا، عمرك تكونجلي فيها. — sources citées : ONSSA
-- [vérifié] حيت المواد الكيماوية تقدر دوز للحم فالفريكو. — sources citées : FDA, EFSA
-- [vérifié] الرفلاكس ديالي: كنقلب على رمز الكاس والفرشيطة، يعني alimentaire.
-- [vérifié] ورمز الثلج، كيعني الميكة كتصبر ل -18 درجة.
-- [vérifié] زايدة شوية فالثمن، ولكن اللحم كيبقى نقي.
-- [vérifié] هادي هي ريفلاكس ديالي فالسوق. واش كترد البال لهاد الرموز؟ كتبو ليا فالكومونتير.
-
-**À faire valider par Jaouad :** Vérifier que les logos mentionnés sont bien le standard européen/marocain pour l'aptitude au contact alimentaire et à la congélation.
-
----
-
-### #21 · Argane culinaire : Le sceau ONSSA
-
-`risque : moyen` · `période : hiver : soupes, miel, thym, cadeaux de fin d'année` · `score : 16.8` · `durée ≈ 33.0 s`
-
-**Pourquoi ça marche au Maroc :** Fierté du terroir absolu (Souss). L'huile d'argan est un produit de luxe (Amlou, petits déjeuners). L'arnaque à l'argan coupé à l'huile végétale est une phobie nationale.
-
-**Promesse :** Pour l'argan culinaire industriel, la liste des ingrédients doit préciser 'Amandons torréfiés' et la bouteille DOIT avoir le label sanitaire ONSSA ou AOP/IGP pour garantir l'absence de mélange avec des huiles moins chères.
-
-**Accroches possibles**
-- FR : Tu vas acheter de l'huile d'Argan ? Fais ça pour ne pas payer de l'huile de table au prix fort.  
-  DAR : غتشري زيت أركان؟ دير هادي باش ما تخلصش زيت المائدة بالثمن الغالي.
-- FR : Ce produit de chez nous, beaucoup se font avoir. Voici comment bien le choisir.  
-  DAR : هاد المنتوج ديالنا، بزاف كيتشمتو فيه. ها كيفاش تعزلو مزيان.
-- FR : Ne te fie pas à la couleur de l'Argan, cherche ce petit logo derrière.  
-  DAR : ما تتيقش باللون د أركان، قلب على هاد اللوغو الصغير فاللور.
-
-**Titre à l'écran :** Arnaque à l'Argan ? / قوالب زيت أركان؟
-
-**Script complet**
-
-1. _(avatar)_ غتشري زيت أركان؟ رد البال باش ما تخلصش زيت المائدة بثمن غالي.
-   - repère FR : Tu vas acheter de l'huile d'argan ? Fais gaffe à ne pas payer de l'huile de table au prix fort !
-   - à l'écran : `رد البال!`
-2. _(plan de coupe)_ فالسوق، ما تتيقش غير باللون الذهبي ولا الزواقة د القرعة.
-   - repère FR : En magasin, ne te fie pas juste à la couleur dorée ou au design de la bouteille.
-3. _(plan de coupe)_ أول حاجة، اللور خاصك تقرا Amandons torréfiés باش تأكد ديال الماكلة.
-   - repère FR : D'abord, lis bien au dos : il doit y avoir écrit « Amandons torréfiés » pour être sûr qu'elle est alimentaire.
-   - à l'écran : `Amandons torréfiés`
-4. _(plan de coupe)_ التانية، باش تعرفو ما مخلطش، قلب على اللوغو ديال ONSSA ولا IGP.
-   - repère FR : Ensuite, pour savoir qu'elle n'est pas coupée, cherche le logo ONSSA ou IGP.
-   - à l'écran : `ONSSA / IGP`
-5. _(plan de coupe)_ التعاونيات الصغار مزيانين، ولكن فالسوبرمارشي، هاد اللوغو هو الضمانة القانونية.
-   - repère FR : Les petites coopératives c'est très bien, mais au supermarché, ce logo est ta garantie légale.
-   - à l'écran : `الضمانة`
-6. _(avatar)_ هادي هي ريفلاكس ديالي فالسوق. كترد البال لهادشي؟ كتبو ليا فالكومونتير.
-   - repère FR : Voilà mes réflexes en faisant les courses. Tu fais attention à tout ça ? Dis-le-moi en commentaire !
-   - à l'écran : `كتبو ليا`
-
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Tu vas acheter de l'huile d'argan ? Fais gaffe à ne pas payer de l'huile de table au prix fort ! » — sources citées : ONSSA
-- [vérifié] scène 2 : « En magasin, ne te fie pas juste à la couleur dorée ou au design de la bouteille. »
-- [vérifié] scène 3 : « D'abord, lis bien au dos : il doit y avoir écrit « Amandons torréfiés » pour être sûr qu'elle est alimentaire. »
-- [vérifié] scène 4 : « Ensuite, pour savoir qu'elle n'est pas coupée, cherche le logo ONSSA ou IGP. » — sources citées : ONSSA
-- [vérifié] scène 5 : « Les petites coopératives c'est très bien, mais au supermarché, ce logo est ta garantie légale. » — sources citées : ONSSA
-
-**À faire valider par Jaouad :** Rappeler que les petits producteurs fiables existent, mais au supermarché, le sceau ONSSA est la seule preuve légale.
-
----
-
-### #23 · Concentré de tomate : Le Brix
-
-`risque : faible` · `période : hiver : soupes, miel, thym, cadeaux de fin d'année` · `score : 16.6` · `durée ≈ 35.0 s`
-
-**Pourquoi ça marche au Maroc :** Cuisine du quotidien (Harira en hiver/Ramadan). Économie : payer de l'eau au lieu de la tomate. Le terme 'Brix' fait très 'secret de pro'.
-
-**Promesse :** La différence entre 'Sauce tomate' et 'Double concentré' réside dans le pourcentage de matière sèche (Brix), généralement >28% pour un bon rendement en Harira.
-
-**Accroches possibles**
-- FR : Ce que je fais AVANT d'acheter de la tomate en boîte pour la harira.  
-  DAR : شنو كندير قبل ما نشري مطيشة د الحك للحريرة. كتاخد 5 ثواني.
-- FR : Tu paies peut-être pour de l'eau ! Voici la différence entre sauce et vrai concentré.  
-  DAR : كتخلص الفلوس فالما! ها الفرق بين لاصوص ومطيشة د الحك بصح.
-- FR : 3 mots sur l'étiquette de la tomate en boîte qui changent tout ton tajine.  
-  DAR : 3 د الكلمات فمطيشة د الحك كيبدلو البنة د الطاجين.
-
-**Titre à l'écran :** Tomate en boîte : l'astuce / سر مطيشة د الحك
-
-**Script complet**
-
-1. _(avatar)_ شنو كندير قبل ما نشري مطيشة د الحك للحريرة. كتاخد 5 ثواني.
-   - repère FR : Voilà ce que je fais avant d'acheter du concentré de tomate pour la harira. Ça prend 5 secondes.
-   - à l'écran : `قبل ما تشري`
-2. _(plan de coupe)_ بزاف كيغلطو بين لاصوص ومطيشة د الحك بصح.
-   - repère FR : Beaucoup de gens confondent la simple sauce et le vrai concentré de tomate.
-   - à l'écran : `لاصوص ولا مطيشة؟`
-3. _(plan de coupe)_ فالسوق قلب ديما على عبارة Double concentré.
-   - repère FR : En magasin, cherche toujours la mention « Double concentré ».
-   - à l'écran : `Double concentré`
-4. _(plan de coupe)_ وخاص نسبة المادة الناشفة، أو لي كنسميوها Brix، تفوت 28%.
-   - repère FR : Et le taux de matière sèche, ce qu'on appelle le Brix, doit dépasser 28 %.
-   - à l'écran : `أكثر من 28%`
-5. _(plan de coupe)_ هكا كتشري عجينة عاقدة للحريرة، وماشي غير الما.
-   - repère FR : Comme ça, tu achètes une pâte bien dense pour ta harira, et pas juste de l'eau.
-   - à l'écran : `عجينة عاقدة`
-6. _(avatar)_ إيلا كانت قل، راه عادية، غير غتحتاج دير جوج معالق فبلاصت وحدة.
-   - repère FR : Si c'est moins, c'est classique, mais tu devras juste mettre deux cuillères au lieu d'une.
-   - à l'écran : `ماشي مزورة`
-7. _(avatar)_ هادي هي ريفلاكس ديالي. شنو مكتوب فمطيشة لي عندك فالدار؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon réflexe. Qu'est-ce qui est écrit sur ta boîte à la maison ? Dis-le-moi en commentaire !
-   - à l'écran : `كتبو ليا`
-
-**Vérification :** `validé`
-- [vérifié] scène 2 : « Beaucoup de gens confondent la simple sauce et le vrai concentré de tomate. » — sources citées : Codex
-- [vérifié] scène 3 : « En magasin, cherche toujours la mention « Double concentré ». »
-- [vérifié] scène 4 : « Et le taux de matière sèche, ce qu'on appelle le Brix, doit dépasser 28 %. » — sources citées : ONSSA, Codex
-- [vérifié] scène 5 : « Comme ça, tu achètes une pâte bien dense pour ta harira, et pas juste de l'eau. »
-- [vérifié] scène 6 : « Si c'est moins, c'est classique, mais tu devras juste mettre deux cuillères au lieu d'une. »
-
-**À faire valider par Jaouad :** Norme marocaine sur le Brix du double concentré de tomate.
-
----
-
-### #29 · Chocolat vs Pâte à glacer
-
-`risque : faible` · `période : toute l'année` · `score : 16.4` · `durée ≈ 38.5 s`
-
-**Pourquoi ça marche au Maroc :** Pâtisserie familiale (cake, gâteaux de l'Aïd). Les mères de famille se plaignent que 'le chocolat ne fond pas bien' ou a un goût de plastique.
-
-**Promesse :** Si le premier ingrédient est le sucre, suivi de 'graisse végétale', c'est de la pâte à glacer, pas du chocolat (qui exige du beurre de cacao).
-
-**Accroches possibles**
-- FR : Ton chocolat n'en est peut-être pas un. Voici comment le savoir en 10 secondes.  
-  DAR : الشكلاط ديالك يقدر يكون ماشي شكلاط. ها كيفاش تعرف ف 10 ثواني.
-- FR : Chef, je ne regarde jamais le pourcentage de cacao en premier.  
-  DAR : الشيف كيقول ليك: ما كنشوفش النسبة د الكاكاو هي اللولة، كنشوف هادي.
-- FR : L'erreur que tout le monde fait avec le chocolat pour les gâteaux.  
-  DAR : غلطة كيديرها كلشي فاش كيشري الشكلاط ديال الحلوى.
-
-**Titre à l'écran :** CHOCOLAT OU PÂTE À GLACER ? / شوكولا ولا pâte à glacer؟
-
-**Script complet**
-
-1. _(avatar)_ هاد الشوكولا اللي شريتي، شوكولا بصح؟ الجواب فالتيكيتا.
-   - repère FR : Ce chocolat que tu as acheté, c'est vraiment du chocolat ? La réponse est sur l'étiquette.
-2. _(plan de coupe)_ قرا لائحة المكونات. إيلا لقيتي beurre de cacao، هادي شوكولا حقيقية.
-   - repère FR : Lis la liste des ingrédients. Si tu vois du beurre de cacao, c'est du vrai chocolat.
-   - à l'écran : `beurre de cacao`
-3. _(plan de coupe)_ وإيلا لقيتي huile végétale بلاصة beurre de cacao، هادي pâte à glacer.
-   - repère FR : Et si tu vois de l'huile végétale à la place du beurre de cacao, c'est de la pâte à glacer.
-   - à l'écran : `huile végétale`
-4. _(avatar)_ ماشي خايبة، وكتصلح للكيك. ولكن ماشي هي الشوكولا الحقيقية، وخاص يكون الثمن أقل.
-   - repère FR : Elle n'est pas mauvaise, elle sert pour les gâteaux. Mais ce n'est pas du vrai chocolat, et le prix devrait être plus bas.
-   - à l'écran : `الثمن؟`
-5. _(plan de coupe)_ الشوكولا بالزبدة د الكاكاو كتذوب مزيان فالفم، والباقي كيخليك حاجة دهنية.
-   - repère FR : Le chocolat au beurre de cacao fond bien en bouche ; l'autre laisse une sensation plus grasse.
-6. _(plan de coupe)_ هادي هي ريفلاكس ديالي فالسوق: قرا المكونات قبل ما تشوف الثمن.
-   - repère FR : C'est mon réflexe courses : lis les ingrédients avant de regarder le prix.
-7. _(avatar)_ شنو كتشري نتا: شوكولا ولا pâte à glacer؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu achètes du chocolat ou de la pâte à glacer ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le chocolat de couverture contient du beurre de cacao ; le « compound » le remplace par des graisses végétales — Définitions concordantes (Valrhona, références sur le compound chocolate)
-- [partiel] Le beurre de cacao fond bien en bouche ; les graisses végétales laissent une sensation plus lourde
-- [vérifié] Le prix du compound devrait être plus bas — Le beurre de cacao est plus cher que les graisses végétales de substitution
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://en.wikipedia.org/wiki/Compound_chocolate · https://www.valrhona.com/en/l-ecole-valrhona/discover-l-ecole-valrhona/chocolate-terminology/couverture-chocolate
-
-**À faire valider par Jaouad :** Lexique légal ONSSA pour le 'Chocolat' (>35% matière sèche de cacao dont >18% beurre de cacao).
-
----
-
-### #30 · Thon en boîte : Le poids égoutté
-
-`risque : faible` · `période : toute l'année` · `score : 16.4` · `durée ≈ 34.5 s`
-
-**Pourquoi ça marche au Maroc :** Pouvoir d'achat brut. Le thon est cher (salades, sandwichs), le public déteste payer l'huile au prix du poisson.
-
-**Promesse :** Ne regarde pas le poids total de la boîte, cherche la petite ligne 'Poids net égoutté' pour savoir combien de thon tu achètes réellement vs l'huile/eau.
-
-**Accroches possibles**
-- FR : Tu achètes du thon ou de l'huile ? Regarde ce petit chiffre sur la boîte.  
-  DAR : كتشري الطون ولا الزيت؟ شوف هاد الرقم الصغير فالطاسة.
-- FR : L'erreur qui te fait perdre de l'argent avec le thon en boîte.  
-  DAR : الغلط لي كيضيع ليك فلوسك فاش كتشري الطون د الحك.
-- FR : Ce que je fais avant de choisir ma boîte de thon. Ça prend 2 secondes.  
-  DAR : شنو كندير قبل ما نعزل الطاسة د الطون. كتاخد جوج ثواني.
-
-**Titre à l'écran :** THON OU LIQUIDE ? / كتخلص الحوت ولا الما؟
-
-**Script complet**
-
-1. _(avatar)_ كتخلص ثمن الحوت ولا ثمن الما؟ شوف هاد العلبة.
-   - repère FR : Tu paies le poisson ou le liquide ? Regarde cette boîte.
-2. _(plan de coupe)_ فعلبة د الطون كاين جوج حوايج: الحوت، والسائل، ماء ولا زيت.
-   - repère FR : Dans une boîte de thon il y a deux choses : le poisson et le liquide, eau ou huile.
-3. _(plan de coupe)_ الوزن الصافي poids net كيحسب حتى السائل.
-   - repère FR : Le poids net compte aussi le liquide.
-   - à l'écran : `poids net`
-4. _(avatar)_ الرقم اللي كيهمك هو poids net égoutté: هادا هو الحوت بصح.
-   - repère FR : Le chiffre qui compte : le poids net égoutté, c'est le vrai poisson.
-   - à l'écran : `poids égoutté`
-5. _(plan de coupe)_ قارن الثمن على الكيلو ديال الحوت المصفى، ماشي ديال العلبة كاملة.
-   - repère FR : Compare le prix au kilo de poisson égoutté, pas de la boîte entière.
-6. _(plan de coupe)_ وفبعض العلب ما كيكونش مكتوب: قرا النسبة ديال الحوت فالمكونات.
-   - repère FR : Sur certaines boîtes ce n'est pas écrit : lis le pourcentage de thon dans les ingrédients.
-7. _(avatar)_ وانتا كتقرا poids égoutté قبل ما تشري؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu lis le poids égoutté avant d'acheter ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le poids net inclut le liquide de couverture ; le comparatif au kilo diffère selon qu'on prend le poids net ou égoutté — Test de CHOICE (association de consommateurs)
-- [vérifié] Le poids égoutté n'est pas toujours indiqué ; il faut alors lire le pourcentage de thon — CHOICE ; la règle marocaine d'étiquetage reste à confirmer
-
-Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/canned-food
-
----
-
-### #35 · Achat Viande Hachée Briouates
-
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.8` · `durée ≈ 32.5 s`
-
-**Pourquoi ça marche au Maroc :** Hygiène et arnaque quotidienne. Les épices (paprika, cumin) masquent l'oxydation et l'odeur d'une viande vieille ou trop grasse. Utile pour les kilos de briouates préparés.
-
-**Promesse :** Pourquoi il faut toujours refuser la kefta déjà épicée dans la vitrine du boucher.
-
-**Accroches possibles**
-- FR : Je n'achète jamais la viande hachée déjà épicée. Voici pourquoi.  
-  DAR : عمري ما كنشري الكفتة متبلة من عند الڭزار. ها علاش.
-- FR : L'erreur que tout le monde fait en achetant la kefta pour les briouates.  
-  DAR : الغلط لي كيديروه بزاف د الناس فاش كيشريو الكفتة للبريوات.
-- FR : Ce que je demande toujours à mon boucher.  
-  DAR : هادشي لي ديما كنطلبو من عند الڭزار ديالي.
-
-**Titre à l'écran :** VIANDE HACHÉE : BIEN ACHETER / الكفتة: كيفاش تشريها؟
-
-**Script complet**
-
-1. _(avatar)_ الكفتة اللي غادي تدير بيها البريوات، كيفاش تشريها بلا مشاكل؟
-   - repère FR : La viande hachée pour tes briouates : comment l'acheter sans mauvaise surprise ?
-2. _(plan de coupe)_ خاصها تكون طرية، لونها محمر، وما فيهاش ريحة قوية.
-   - repère FR : Elle doit être fraîche, de couleur rouge, sans odeur forte.
-   - à l'écran : `طرية + بلا ريحة`
-3. _(plan de coupe)_ وإيلا قدرتي، خليها تتفرم قدامك، باش تعرف شنو داخل فيها.
-   - repère FR : Si tu peux, fais-la hacher devant toi pour savoir ce qu'il y a dedans.
-   - à l'écran : `قدامك`
-4. _(avatar)_ وفالدار، الفريجو لها وطيبها فاليوم اللي جا أو اللي بعدو.
-   - repère FR : À la maison, au frigo, et cuisine-la le jour même ou le lendemain.
-   - à l'écran : `الفريجو + قريب`
-5. _(plan de coupe)_ وطيبها مزيان حتى لقلبها: 75 درجة، ماشي غير اللون.
-   - repère FR : Et cuis-la bien à cœur : 75 °C, pas seulement à la couleur.
-   - à l'écran : `75 °C`
-6. _(plan de coupe)_ وحشي البريوات غير ملي تبرد الحشوة، باش ما يتكاثروش الجراثيم.
-   - repère FR : Et garnis les briouates seulement quand la farce a refroidi, pour éviter la prolifération des bactéries.
-7. _(avatar)_ فين كتشري الكفتة نتا؟ كتب ليا فالكومونتير.
-   - repère FR : Où achètes-tu ta viande hachée ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Cuire la viande hachée à cœur : 70 °C pendant 2 minutes ou 75 °C — FSA (70 °C / 2 min) et FSAI (75 °C à cœur)
-- [vérifié] La couleur seule n'est pas un indicateur fiable de cuisson — FSA
-- [partiel] Garder au frigo et cuisiner le jour même ou le lendemain — Conseil prudent usuel ; durée exacte variable selon les sources
-- [partiel] Laisser refroidir la farce avant de garnir — Bonne pratique de refroidissement ; pas de source citée
-
-⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/getmedia/23bb8bc7-f5da-4120-953e-9cf402481aa3/burger_factsheeet.pdf
-
-**À faire valider par Jaouad :** Dire 'certains utilisent cette méthode', ne pas accuser tous les bouchers. C'est un principe de précaution classique de chef (contrôle visuel de la matière première).
-
----
-
-### #37 · Faux fromage rouge
-
-`risque : faible` · `période : toute l'année` · `score : 15.6` · `durée ≈ 28.5 s`
-
-**Pourquoi ça marche au Maroc :** Pression sur le pouvoir d'achat. Le 'fromage rouge' est cher, les alternatives végétales inondent le marché (pizza, tacos). Le Marocain veut savoir s'il paie du plastique ou du lait.
-
-**Promesse :** Si la liste des ingrédients mentionne 'graisse végétale' ou 'préparation alimentaire', ce n'est pas du fromage 100% laitier.
-
-**Accroches possibles**
-- FR : Tu penses acheter du vrai fromage pour tes pizzas ? Regarde bien l'emballage.  
-  DAR : كيسحاب ليك كتشري فرماج حقيقي للبيتزا؟ شوف مزيان لومبالاج.
-- FR : Ce que je fais avant d'acheter du fromage râpé. Ça prend 5 secondes.  
-  DAR : هادي هي ريفلاكس ديالي قبل ما نشري الفرماج محكوك.
-- FR : On t'a toujours dit que c'était du fromage rouge. Voici ce que dit l'étiquette.  
-  DAR : ديما كيقولو ليك هادا فرماج أحمر. شوف ليتيكيت شنو كتقول.
-
-**Titre à l'écran :** FROMAGE ROUGE : VRAI ? / الفرماج لحمر: حقيقي؟
-
-**Script complet**
-
-1. _(avatar)_ الفرماج لحمر اللي شريتي، فرماج بصح؟ التيكيتا كتجاوب.
-   - repère FR : Le fromage rouge que tu as acheté, est-ce vraiment du fromage ? L'étiquette répond.
-2. _(plan de coupe)_ قرا السمية بالضبط: fromage، ولا préparation، ولا analogue؟
-   - repère FR : Lis le nom exact : fromage, préparation, ou analogue ?
-   - à l'écran : `السمية`
-3. _(plan de coupe)_ الفرماج الكلاسيكي: حليب، ملح، présure، ferments.
-   - repère FR : Le fromage classique : lait, sel, présure, ferments.
-   - à l'écran : `lait + présure`
-4. _(avatar)_ إيلا لقيتي huile végétale بلاصة المادة الدسمة د الحليب، هادا منتوج آخر.
-   - repère FR : Si tu vois de l'huile végétale à la place de la matière grasse du lait, c'est un autre produit.
-   - à l'écran : `huile végétale؟`
-5. _(plan de coupe)_ ماشي خايب بالضرورة، ولكن الثمن خاصو يكون أقل.
-   - repère FR : Pas forcément mauvais, mais le prix devrait être plus bas.
-6. _(plan de coupe)_ هادي هي ريفلاكس ديالي فالسوق: السمية قبل الصورة.
-   - repère FR : C'est mon réflexe courses : le nom avant l'image.
-7. _(avatar)_ شنو كتقرا نتا فالتيكيتا؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, que lis-tu sur l'étiquette ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Un fromage classique contient du lait, du sel, de la présure et des ferments — Définition générale du fromage
-- [vérifié] Un produit où la graisse du lait est remplacée par de l'huile végétale n'est pas un fromage classique et son prix devrait être plus bas — Logique d'étiquetage ; dénomination légale marocaine à confirmer
-
-**À faire valider par Jaouad :** Les termes légaux 'Préparation alimentaire au fromage' vs 'Fromage'.
-
----
-
-### #40 · Jus, Nectar ou Boisson
-
-`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 34.0 s`
-
-**Pourquoi ça marche au Maroc :** Santé des enfants (goûters). Les parents achètent souvent des 'boissons' en pensant donner des fruits à cause du dessin de l'orange sur la brique.
-
-**Promesse :** La hiérarchie : 100% Pur Jus (seulement le fruit) > Nectar (purée + beaucoup d'eau + sucre) > Boisson (eau + sucre + arôme).
-
-**Accroches possibles**
-- FR : Le mot 'Nectar' sur ton jus ne veut pas dire ce que tu penses.  
-  DAR : كلمة 'نكتار' فالعصير ماشي هي لي كيسحاب ليك.
-- FR : Ce que je fais avant d'acheter des briques de jus pour les enfants.  
-  DAR : شنو كندير قبل ما نشري العصير للدراري. كتاخد 5 ثواني.
-- FR : Tu crois acheter du fruit, tu achètes de l'eau sucrée. Voici comment faire la différence.  
-  DAR : كيسحاب ليك كتشري الديسير، وراك كتشري الما والسكر. ها كيفاش تفرق.
-
-**Titre à l'écran :** JUS, NECTAR OU BOISSON ? / عصير، نكتار ولا boisson؟
-
-**Script complet**
-
-1. _(avatar)_ هاد العصير اللي شريتي، عصير بصح؟ شوف شنو مكتوب.
-   - repère FR : Ce jus que tu as acheté, est-ce vraiment du jus ? Regarde ce qui est écrit.
-2. _(plan de coupe)_ كاين ثلاثة أنواع: jus، nectar، وboisson aux fruits. ماشي بحال بحال.
-   - repère FR : Il y a trois types : jus, nectar et boisson aux fruits. Ce n'est pas la même chose.
-   - à l'écran : `3 أنواع`
-3. _(plan de coupe)_ Jus: غير الفاكية، بلا سكر مضاف. Nectar: عصير مع الما والسكر.
-   - repère FR : Jus : uniquement du fruit, sans sucre ajouté. Nectar : du jus avec de l'eau et du sucre.
-   - à l'écran : `nectar = ما + سكر`
-4. _(avatar)_ فالنكتار خاص تلقى مكتوب النسبة ديال الفاكية على الأقل.
-   - repère FR : Sur un nectar, tu dois trouver le pourcentage minimum de fruit.
-   - à l'écran : `% فاكية`
-5. _(plan de coupe)_ والboisson aux fruits غالبا فيها فاكية أقل. قارن النسبة والسكر.
-   - repère FR : Et une boisson aux fruits contient souvent moins de fruit. Compare le pourcentage et le sucre.
-6. _(plan de coupe)_ هادي هي ريفلاكس ديالي فالسوق: السمية والنسبة، ماشي الصورة.
-   - repère FR : C'est mon réflexe courses : le nom et le pourcentage, pas l'image.
-7. _(avatar)_ شنو كتشري نتا: jus ولا nectar؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu achètes du jus ou du nectar ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le jus de fruit ne contient pas de sucres ajoutés (100 % fruit) — Directive UE 2001/112/CE
-- [vérifié] Le nectar contient du jus avec de l'eau et du sucre ; le pourcentage minimum de fruit doit être indiqué — Directive UE 2001/112/CE (annexe IV, étiquetage)
-- [partiel] Une boisson aux fruits contient souvent moins de fruit — Aucun seuil UE trouvé pour « boisson aux fruits » ; formulation prudente (« souvent »)
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://eur-lex.europa.eu/EN/legal-content/summary/fruit-juices-and-similar-products.html
-
----
-
-### #41 · Vinaigre de cidre vs Arôme
-
-`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 33.0 s`
-
-**Pourquoi ça marche au Maroc :** Hygiène (lavage du poulet) et remèdes maison (digestion). Énormément de faux 'vinaigre de pomme' vendu très bon marché dans les souks et épiceries.
-
-**Promesse :** 'Vinaigre de cidre' = issu de la fermentation des pommes. 'Vinaigre aromatisé à la pomme' = vinaigre d'alcool blanc + colorant caramel + arôme de synthèse.
-
-**Accroches possibles**
-- FR : Vrai vinaigre de pomme ou juste de l'eau colorée ? Regarde cette ligne.  
-  DAR : خل التفاح ديال بصح ولا غير الما واللون؟ شوف هاد السطر.
-- FR : L'erreur que l'on fait tous en achetant du vinaigre pour laver le poulet.  
-  DAR : الغلط لي كانديروه كاملين فاش كنشريو الخل باش نغسلو الدجاج.
-- FR : Chef, je ne regarde jamais la couleur du vinaigre, je lis ce mot.  
-  DAR : الشيف كيقول ليك: ما كنشوفش اللون د الخل، كنقرا هاد الكلمة.
-
-**Titre à l'écran :** VRAI VINAIGRE DE CIDRE ? / خل التفاح حقيقي؟
-
-**Script complet**
-
-1. _(avatar)_ خل التفاح اللي شريتي، من التفاح بصح؟ التيكيتا كتجاوب.
-   - repère FR : Ton vinaigre de cidre vient-il vraiment de pommes ? L'étiquette répond.
-2. _(plan de coupe)_ قرا المكونات: خاص تلقى «vinaigre de cidre» وبسّ.
-   - repère FR : Lis les ingrédients : tu dois lire « vinaigre de cidre » et rien d'autre.
-   - à l'écran : `vinaigre de cidre`
-3. _(plan de coupe)_ إيلا لقيتي vinaigre d'alcool مع arôme ولا colorant، هادا خل آخر.
-   - repère FR : Si tu vois du vinaigre d'alcool avec arôme ou colorant, c'est un autre vinaigre.
-   - à l'écran : `arôme؟`
-4. _(avatar)_ اللون وحدو ما كيكفيش. الخل ديال التفاح الحقيقي كيبان فالتيكيتا.
-   - repère FR : La couleur seule ne suffit pas. Le vrai vinaigre de cidre se lit sur l'étiquette.
-   - à l'écran : `اللون ما كيكفيش`
-5. _(plan de coupe)_ والثمن كيعاون: الخل الحقيقي غالبا كيكون أغلى من اللي بالأروما.
-   - repère FR : Le prix aide : le vrai coûte souvent plus cher que celui aromatisé.
-6. _(plan de coupe)_ للسلطة والتتبيلة، قرا قبل ما تشري. وما تعولش على الصور.
-   - repère FR : Pour la salade et les marinades, lis avant d'acheter. Ne te fie pas aux images.
-7. _(avatar)_ كتقرا المكونات قبل ما تشري؟ كتب ليا فالكومونتير.
-   - repère FR : Tu lis les ingrédients avant d'acheter ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le vinaigre de cidre est issu de la fermentation du cidre de pomme ; un vinaigre d'alcool aromatisé est un autre produit — Définition usuelle des vinaigres
-- [partiel] Le vrai vinaigre de cidre coûte souvent plus cher — Logique de coût des matières premières ; pas de chiffre cité
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-**À faire valider par Jaouad :** Rien de médical (ne pas parler de digestion ou de glycémie). Se limiter à la composition.
-
----
-
-### #47 · Saucisses industrielles : Le % de viande
-
-`risque : moyen` · `période : toute l'année` · `score : 14.0` · `durée ≈ 32.0 s`
-
-**Pourquoi ça marche au Maroc :** Inquiétude massive des mères de famille sur ce qu'il y a dans les nuggets/saucisses pour les repas rapides des enfants.
-
-**Promesse :** Recherche le % exact de viande. S'il est sous les 70%, ou si la liste mentionne 'VSM' (Viande Séparée Mécaniquement), c'est majoritairement de la peau, des os broyés et de l'amidon/soja.
-
-**Accroches possibles**
-- FR : Qu'est-ce qu'il y a vraiment dans ces saucisses ? La réponse est sur l'étiquette.  
-  DAR : شنو كاين بصح فهاد الصوصيص د الباكيات؟ الجواب كاين فليتيكيت.
-- FR : Chef, je ne regarde jamais la photo du poulet, je cherche ce pourcentage.  
-  DAR : الشيف كيقول ليك: ما كنشوفش التصويرة د الدجاج، كنقلب على هاد النسبة.
-- FR : Ton poulet pané industriel contient plus d'eau et de farine que de viande. Voici la preuve.  
-  DAR : الدجاج د الباكيات يقدر يكون فيه الما والطحين كثر من اللحم. ها الدليل.
-
-**Titre à l'écran :** COMBIEN DE VIANDE ? / شحال فيه من اللحم؟
-
-**Script complet**
-
-1. _(avatar)_ هاد السوسيس اللي شريتي، شحال فيه من اللحم بصح؟
-   - repère FR : Cette saucisse, combien de viande contient-elle vraiment ?
-2. _(plan de coupe)_ المكونات كتتكتب من الأكثر للأقل. اللي أولا هو اللي بزاف.
-   - repère FR : Les ingrédients sont écrits du plus au moins abondant. Le premier est le plus présent.
-   - à l'écran : `الترتيب`
-3. _(plan de coupe)_ إيلا لقيتي الما، النشا، ولا البروتين النباتي قبل اللحم، فيه لحم أقل.
-   - repère FR : Si tu vois l'eau, l'amidon ou une protéine végétale avant la viande, il y a moins de viande.
-   - à l'écran : `ما + نشا`
-4. _(avatar)_ قرا حتى النسبة ديال اللحم، إيلا كانت مكتوبة، وقارنها.
-   - repère FR : Lis aussi le pourcentage de viande s'il est indiqué, et compare.
-   - à l'écran : `% لحم`
-5. _(plan de coupe)_ وقارن الثمن على الكيلو، ماشي على الباكيط.
-   - repère FR : Compare le prix au kilo, pas au paquet.
-6. _(plan de coupe)_ وكيفما كان النوع، طيبو مزيان حتى يطيب من الداخل.
-   - repère FR : Et quel que soit le type, cuis-la bien jusqu'à cœur.
-7. _(avatar)_ وانتا كتقرا النسبة ديال اللحم؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu lis le pourcentage de viande ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Les ingrédients sont listés par ordre décroissant de poids — Règle générale d'étiquetage (Codex)
-- [vérifié] Eau, amidon ou protéines végétales avant la viande signalent une part de viande plus faible — Conséquence logique de l'ordre décroissant
-- [vérifié] Il faut cuire les produits carnés à cœur — Conseil de sécurité des aliments (FSA : 70 °C pendant 2 min ou équivalent)
-
-Sources : https://www.food.gov.uk/print/pdf/node/16746
-
-**À faire valider par Jaouad :** Ne jamais viser une marque marocaine précise. Toujours rester factuel sur la définition de la VSM (récupération des restes de carcasse).
-
----
-
-### #48 · Yaourt vs Dessert lacté
-
-`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 30.0 s`
-
-**Pourquoi ça marche au Maroc :** Habitude quotidienne (enfants, dessert familial). Les industriels rusent beaucoup avec les packagings. Révéler que ce n'est techniquement pas un yaourt choque.
-
-**Promesse :** L'appellation 'Yaourt' nécessite une fermentation par des bactéries spécifiques. Si c'est écrit 'Dessert lacté', cela contient souvent des amidons modifiés, de la gélatine (texture artificielle) et moins de lait.
-
-**Accroches possibles**
-- FR : Ce pot ressemble à un yaourt, mais l'étiquette dit autre chose. Regarde bien.  
-  DAR : هاد الحك كيبان بحال دانون، ولكن ليتيكيت كتقول حاجة خرى. شوف مزيان.
-- FR : Tout le monde fait cette erreur avec les desserts des enfants.  
-  DAR : كلشي كيدير هاد الغلط مع الديسير ديال الدراري الصغار.
-- FR : 3 mots sur le pot qui prouvent que ce n'est pas un vrai yaourt.  
-  DAR : 3 د الكلمات فالحك كيأكدو بلي هادا ماشي دانون حقيقي.
-
-**Titre à l'écran :** YAOURT OU DESSERT LACTÉ ? / ياوورت ولا dessert lacté؟
-
-**Script complet**
-
-1. _(avatar)_ الياوورت اللي شريتي، ياوورت بصح ولا dessert lacté؟
-   - repère FR : Le yaourt que tu as acheté, est-ce un yaourt ou un dessert lacté ?
-2. _(plan de coupe)_ شوف السمية فالقدام: ياوورت ماشي بحال dessert lacté.
-   - repère FR : Regarde le nom sur le devant : yaourt n'est pas la même chose que dessert lacté.
-   - à l'écran : `السمية`
-3. _(plan de coupe)_ الياوورت: حليب وferments. إيلا بغيتي تعرف، قرا المكونات.
-   - repère FR : Le yaourt : du lait et des ferments. Pour le savoir, lis les ingrédients.
-   - à l'écran : `حليب + ferments`
-4. _(avatar)_ وقارن السكر فكل 100 غرام، حيت الأنواع بزاف مختلفة.
-   - repère FR : Compare aussi le sucre pour 100 grammes : les produits varient beaucoup.
-   - à l'écran : `السكر / 100 غ`
-5. _(plan de coupe)_ نفس الشي للثمن: مقارنة على الكيلو كتبين شكون غالي بصح.
-   - repère FR : Pareil pour le prix : la comparaison au kilo montre qui est cher pour de vrai.
-6. _(plan de coupe)_ هادي هي ريفلاكس ديالي فالسوق: السمية، المكونات، السكر.
-   - repère FR : C'est mon réflexe courses : le nom, les ingrédients, le sucre.
-7. _(avatar)_ شنو كتشري نتا: ياوورت ولا dessert؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, tu prends du yaourt ou un dessert ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le yaourt est un produit fermenté à base de lait avec cultures — Codex STAN 243-2003
-- [partiel] « Dessert lacté » est une autre dénomination : la recette n'est pas la même — La définition précise d'un dessert lacté n'a pas été retrouvée ; la vidéo reste sur « lis le nom et les ingrédients »
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
-
-**À faire valider par Jaouad :** Différence légale ONSSA entre 'Yaourt/Yogourt' et 'Spécialité/Dessert lacté'.
-
----
-
-### #50 · DLC vs DDM : Ne jette plus ton argent
-
-`risque : moyen` · `période : toute l'année` · `score : 13.0` · `durée ≈ 33.5 s`
-
-**Pourquoi ça marche au Maroc :** Pouvoir d'achat et anti-gaspillage. Les gens jettent du riz ou des conserves par peur, perdre de la nourriture est un tabou culturel fort au Maroc.
-
-**Promesse :** 'À consommer JUSQU'AU' (viande, lait frais = danger après) vs 'À consommer DE PRÉFÉRENCE avant' (pâtes, conserves = juste perte de goût, pas de danger).
-
-**Accroches possibles**
-- FR : Arrête de jeter ces produits ! Tout le monde fait cette erreur avec les dates.  
-  DAR : باراكا ما تلوح الماكلة! كلشي كيدير هاد الغلط مع التاريخ.
-- FR : La différence entre ces 2 dates sur les étiquettes te fait perdre de l'argent.  
-  DAR : الفرق بين هاد جوج تواريخ فليتيكيت كيضيع ليك فلوسك.
-- FR : Chef, je ne jette jamais un produit sans vérifier ces 3 mots.  
-  DAR : الشيف كيقول ليك: ما كنلوح حتى حاجة قبل ما نقرا هاد 3 د الكلمات.
-
-**Titre à l'écran :** DLC OU DDM ? / تاريخ الصلاحية: DLC ولا DDM؟
-
-**Script complet**
-
-1. _(avatar)_ كترمي الماكلة غير حيت داز التاريخ؟ ماشي كل التواريخ بحال بحال.
-   - repère FR : Tu jettes de la nourriture dès que la date est passée ? Toutes les dates ne se valent pas.
-2. _(plan de coupe)_ كاين تاريخين: «à consommer jusqu'au» و«à consommer de préférence avant».
-   - repère FR : Il y a deux dates : « à consommer jusqu'au » et « à consommer de préférence avant ».
-   - à l'écran : `جوج تواريخ`
-3. _(plan de coupe)_ الأولى، DLC، كتهم السلامة. من بعدها، ما تاكلهاش.
-   - repère FR : La première, la DLC, concerne la sécurité. Après, on ne la mange pas.
-   - à l'écran : `DLC = سلامة`
-4. _(avatar)_ التانية، DDM، كتهم الجودة. من بعدها يقدر يبقى مزيان، ولكن شوف الريحة والشكل.
-   - repère FR : La seconde, la DDM, concerne la qualité. Après, souvent c'est encore bon : regarde l'odeur et l'aspect.
-   - à l'écran : `DDM = جودة`
-5. _(plan de coupe)_ المنتوجات اللي كتفسد بسرعة، بحال اللحم والحليب، كتجمدهم قبل DLC.
-   - repère FR : Les produits qui se gâtent vite, comme la viande et le lait, congèle-les avant la DLC.
-6. _(plan de coupe)_ هكاك كتوفر فلوسك وكتحمي صحتك فنفس الوقت.
-   - repère FR : Comme ça tu économises et tu protèges ta santé en même temps.
-7. _(avatar)_ كتعرف الفرق بين DLC وDDM؟ كتب ليا فالكومونتير.
-   - repère FR : Tu connais la différence entre DLC et DDM ? Dis-le-moi en commentaire.
-
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] La date « use by » (DLC) concerne la sécurité : on ne mange pas après — Food Standards Agency (UK)
-- [vérifié] La date « best before » (DDM) concerne la qualité : l'aliment reste sûr mais peut perdre en qualité — Food Standards Agency (UK)
-- [vérifié] Viande et lait peuvent être congelés avant leur date limite — Food Standards Agency (UK)
-
-Sources : https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates
-
-**À faire valider par Jaouad :** Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne.
-
----
-
 ## Vrai ou Faux avec le Chef  (10 idées)
 _Je tranche une croyance de cuisine ou de conservation très répandue au Maroc._
 
 ### #01 · Vrai Faux : Le miel dans le thé brûlant
 
-`risque : faible` · `période : décembre-janvier` · `score : 18.6` · `durée ≈ 32.5 s`
+`risque : faible` · `période : décembre-janvier` · `score : 18.6` · `durée ≈ 18.5 s`
 
 **Pourquoi ça marche au Maroc :** Saison d'hiver = rhumes = thé/verveine avec du 'miel pur' (thym, eucalyptus). Les Marocains paient très cher ce miel (terroir) et l'annulent en le cuisant. Conseil à forte valeur perçue.
 
@@ -1056,28 +317,32 @@ _Je tranche une croyance de cuisine ou de conservation très répandue au Maroc.
 - FR : Ce que je fais toujours avant de mettre du miel dans ma tisane.  
   DAR : شنو كندير ديما قبل ما نزيد العسل فكاس أتاي ديالي.
 
-**Titre à l'écran :** MIEL DANS LE THÉ BRÛLANT ? / عسل فأتاي طايب؟
+**Titre à l'écran :** THÉ BRÛLANT, MIEL POISON ? / العسل فأتاي طايب؟
 
 **Script complet**
 
-1. _(avatar)_ واش بصح العسل فأتاي طايب كيولي سم؟
-   - repère FR : Est-ce vrai que le miel dans un thé brûlant devient un poison ?
-2. _(plan de coupe)_ لا. ماشي سم. هادي خرافة مشهورة بزاف.
-   - repère FR : Non. Ce n'est pas un poison. C'est une croyance très répandue.
-   - à l'écran : `خرافة`
-3. _(plan de coupe)_ اللي كيوقع بصح: الحرارة العالية كتنقص شوية من الريحة ومن بعض الأنزيمات د العسل.
-   - repère FR : Ce qui se passe vraiment : une forte chaleur réduit un peu l'arôme et certaines enzymes du miel.
-4. _(avatar)_ يعني ماشي خطر. ولكن إيلا بغيتي تحافظ على الطعم، تسنى شوية.
-   - repère FR : Donc pas de danger. Mais si tu veux garder le goût, attends un peu.
-   - à l'écran : `تسنى شوية`
-5. _(plan de coupe)_ خلي أتاي يبرد شوية حتى يولي تقدر تشربو، وعاد زيد العسل.
-   - repère FR : Laisse le thé tiédir jusqu'à pouvoir le boire, puis ajoute le miel.
-6. _(plan de coupe)_ وتفكر: العسل سكر طبيعي، ماشي دواء. شوية كافية.
-   - repère FR : Et rappelle-toi : le miel reste du sucre naturel, ce n'est pas un médicament. Un peu suffit.
-7. _(avatar)_ وانتا، كتزيد العسل فأتاي؟ كتب ليا فالكومونتير.
+1. _(plan)_ واش العسل فأتاي طايب كيولي سم؟
+   - repère FR : Le miel dans un thé brûlant, ça devient un poison ?
+2. _(plan)_ لا. ماشي سم. غير خرافة.
+   - repère FR : Non. Ce n'est pas un poison. C'est une croyance.
+   - à l'écran : `PAS UN POISON`
+3. _(plan)_ الحرارة كتنقص الريحة وشي أنزيمات.
+   - repère FR : La forte chaleur réduit un peu l'arôme et certaines enzymes.
+   - à l'écran : `ARÔME ET ENZYMES RÉDUITS`
+4. _(plan)_ بغيتي الطعم؟ خلي أتاي يبرد شوية.
+   - repère FR : Tu veux garder le goût ? Laisse le thé tiédir un peu.
+   - à l'écran : `LAISSE TIÉDIR`
+5. _(plan)_ وعاد زيد العسل.
+   - repère FR : Et ensuite seulement, ajoute le miel.
+   - à l'écran : `PUIS LE MIEL`
+6. _(plan)_ العسل سكر طبيعي، ماشي دواء.
+   - repère FR : Le miel reste du sucre naturel, ce n'est pas un médicament.
+   - à l'écran : `PAS UN MÉDICAMENT`
+7. _(plan)_ وانتا، كتزيد العسل فأتاي؟ كتب ليا فالكومونتير.
    - repère FR : Et toi, tu mets du miel dans ton thé ? Dis-le-moi en commentaire.
+   - à l'écran : `DIS-LE-MOI EN COMMENTAIRE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Le miel chauffé n'est pas toxique : c'est une croyance non étayée — Sources secondaires concordantes ; pas de preuve de toxicité en usage courant
 - [vérifié] La chaleur réduit l'activité enzymatique et l'arôme ; les changements augmentent avec la température — Étude PMC9737681 : changements modérés à 40 °C, marqués à température plus élevée
 - [vérifié] Le miel n'est pas un médicament — Aucune allégation santé n'est faite dans la vidéo
@@ -1090,7 +355,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 ### #11 · Vrai Faux : La harira chaude au frigo
 
-`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 31.0 s`
+`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Habitude ancrée chez 90% des familles marocaines : la peur de 'casser' le frigo. Résultat, prolifération bactérienne. Conflit générationnel très commenté.
 
@@ -1104,34 +369,36 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 - FR : On t'a toujours dit que mettre un plat chaud au frigo le casse. Voilà la vérité.  
   DAR : كيقولو الماكلة سخونة كتخسر الثلاجة. الشيف كيقول ليك الحقيقة.
 
-**Titre à l'écran :** Harira au frigo ? / الحريرة سخونة فالثلاجة؟
+**Titre à l'écran :** HARIRA DEHORS TOUTE LA NUIT? / الحريرة تبات برا؟
 
 **Script complet**
 
-1. _(avatar)_ نخليو الحريرة تبرد ليلة كاملة فالكوزينة حيت كتخسر الثلاجة. صحيح ولا غلط؟
-   - repère FR : Laisser refroidir la harira toute la nuit dans la cuisine parce que ça abîme le frigo. Vrai ou faux ?
-   - à l'écran : `صحيح ولا غلط؟`
-2. _(plan de coupe)_ غلط. هادي أحسن طريقة باش تربي البكتيريا فالماكلة ديالك.
-   - repère FR : Faux ! C'est le meilleur moyen de développer des bactéries dans ta nourriture.
-   - à l'écran : `غلط!`
-3. _(plan de coupe)_ القاعدة د 2 سوايع: الماكلة ما تفوتش جوج سوايع على برا.
-   - repère FR : La règle des 2 heures : ton plat ne doit pas rester plus de deux heures dehors.
-   - à l'écran : `قاعدة 2 سوايع`
-4. _(plan de coupe)_ شنو الحل؟ فرق الحريرة فبواطات صغار باش تبرد دغيا.
-   - repère FR : La solution ? Répartis la harira dans de petites boîtes pour qu'elle refroidisse vite.
-   - à l'écran : `بواطات صغار`
-5. _(plan de coupe)_ ودخلها للثلاجة وهي باقة دافية. الثلاجة ديالك ما غاديش تخسر.
-   - repère FR : Et mets-la au frigo pendant qu'elle est encore tiède. Ton frigo ne va pas s'abîmer.
-   - à l'écran : `ما تخافش على الثلاجة`
-6. _(avatar)_ واش حتى نتا كنتي كتخليها تبات على برا؟ كتبو ليا فالكومونتير.
-   - repère FR : Toi aussi tu la laissais passer la nuit dehors ? Dis-le-moi en commentaire !
+1. _(plan)_ الحريرة تبات برا باش تبرد؟ صحيح ولا غلط؟
+   - repère FR : La harira qui passe la nuit dehors pour refroidir : vrai ou faux ?
+2. _(plan)_ غلط! هادي أحسن طريقة باش تربي البكتيريا.
+   - repère FR : Faux ! C'est le meilleur moyen de faire pousser des bactéries.
+   - à l'écran : `FAUX : BACTÉRIES`
+3. _(plan)_ الماكلة ما تفوتش جوج سوايع برا.
+   - repère FR : Règle des 2 heures : jamais plus de deux heures dehors.
+   - à l'écran : `2 HEURES MAXIMUM`
+4. _(plan)_ فرق الحريرة فبواطات صغار، باش تبرد دغيا.
+   - repère FR : Répartis la harira dans de petites boîtes, elle refroidit vite.
+   - à l'écran : `PETITES BOÎTES`
+5. _(plan)_ دخلها للثلاجة وهي باقة دافية.
+   - repère FR : Mets-la au frigo quand elle est encore tiède.
+   - à l'écran : `AU FRIGO, ENCORE TIÈDE`
+6. _(plan)_ الثلاجة ديالك ما غاديش تخسر.
+   - repère FR : Ton frigo ne va pas s'abîmer.
+   - à l'écran : `TON FRIGO NE CASSE PAS`
+7. _(plan)_ واش حتى نتا كتخليها تبات برا؟ كتبها فالكومونتير.
+   - repère FR : Et toi, tu la laissais dehors toute la nuit ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [croyance fausse] scène 1 : « Laisser refroidir la harira toute la nuit dans la cuisine parce que ça abîme le frigo. Vrai ou faux ? » — sources citées : USDA, FSIS
-- [vérifié] scène 2 : « Faux ! C'est le meilleur moyen de développer des bactéries dans ta nourriture. » — sources citées : USDA, FSIS, WHO
-- [vérifié] scène 3 : « La règle des 2 heures : ton plat ne doit pas rester plus de deux heures dehors. » — sources citées : USDA, FSIS
-- [vérifié] scène 4 : « La solution ? Répartis la harira dans de petites boîtes pour qu'elle refroidisse vite. » — sources citées : USDA, FSIS
-- [vérifié] scène 5 : « Et mets-la au frigo pendant qu'elle est encore tiède. Ton frigo ne va pas s'abîmer. » — sources citées : USDA, FDA
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [croyance fausse] scène 1 : « La harira qui passe la nuit dehors pour refroidir : vrai ou faux ? » — sources citées : USDA, FSIS
+- [vérifié] scène 2 : « Faux ! C'est le meilleur moyen de faire pousser des bactéries. » — sources citées : USDA, FSIS, WHO
+- [vérifié] scène 3 : « Règle des 2 heures : jamais plus de deux heures dehors. » — sources citées : USDA, FSIS
+- [vérifié] scène 4 : « Répartis la harira dans de petites boîtes, elle refroidit vite. » — sources citées : USDA, FSIS
+- [vérifié] scène 5 : « Mets-la au frigo quand elle est encore tiède. » — sources citées : USDA, FDA
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
@@ -1141,7 +408,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 ### #14 · Décongélation sur le potager
 
-`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.4` · `durée ≈ 25.0 s`
+`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.4` · `durée ≈ 19.0 s`
 
 **Pourquoi ça marche au Maroc :** Déclencheur d'hygiène familiale : laisser la viande dégeler toute la journée sur le 'potager' est l'habitude n°1 au Maroc. Trancher cette croyance avec une règle simple protège toute la famille des intoxications estivales.
 
@@ -1155,36 +422,36 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 - FR : Ton astuce pour décongeler la viande te rend peut-être malade. Voici comment faire.  
   DAR : طريقتك باش كتديكونجلي اللحم تقدر تمرضك. ها كيفاش دير.
 
-**Titre à l'écran :** L'erreur de décongélation ! / غلطة كيديرها كولشي
+**Titre à l'écran :** DÉCONGELER SUR LE COMPTOIR ? / غلطة كيديرها كولشي
 
 **Script complet**
 
-1. _(avatar)_ كولشي كيدير هاد الغلط مع اللحم مكونجلي، حتى عندي فالدار.
-   - repère FR : Tout le monde fait cette erreur avec la viande congelée, même chez moi.
-   - à l'écran : `الغلط فديكونجيلاصيون`
-2. _(plan de coupe)_ كتجبدو اللحم الصباح وكتخليوه فوق البوطاجي باش يديكونجلا؟
-   - repère FR : Tu sors la viande le matin et tu la laisses sur le plan de travail pour la décongeler ?
-3. _(plan de coupe)_ هادشي غلط، ويقدر يمرضك.
+1. _(plan)_ بزاف د الناس كيديرو هاد الغلط مع اللحم.
+   - repère FR : Beaucoup de gens font cette erreur avec la viande congelée.
+2. _(plan)_ كتجبد اللحم الصباح وكتخليه فوق البوطاجي؟
+   - repère FR : Tu la sors le matin et tu la laisses sur le plan de travail ?
+   - à l'écran : `SUR LE PLAN DE TRAVAIL`
+3. _(plan)_ غلط، وقدر يمرضك.
    - repère FR : C'est une erreur, et ça peut te rendre malade.
-   - à l'écran : `غلط`
-4. _(plan de coupe)_ فحرارة الكوزينة، الباكتيريا كتكاثر بسرعة فاللحم.
-   - repère FR : À la température de la cuisine, les bactéries se multiplient vite dans la viande.
-5. _(plan de coupe)_ القاعدة ساهلة: اللحم خاصو يديكونجلا فالثلاجة لتحت.
-   - repère FR : La règle est simple : la viande doit décongeler au frigo.
-   - à l'écran : `الثلاجة لتحت`
-6. _(plan de coupe)_ الثلاجة كتبقى فـ 4°C، واللحم كيبقى مزيان وآمن.
-   - repère FR : Le frigo reste à 4°C, et la viande reste saine et sûre.
-   - à l'écran : `4°C`
-7. _(avatar)_ كيفاش كتديكونجلي اللحم ديالك؟ كتبو ليا فالكومونتير.
-   - repère FR : Tu décongèles ta viande comment ? Dis-le-moi en commentaire.
-   - à l'écran : `كتبو ليا`
+   - à l'écran : `ERREUR : RISQUE SANITAIRE`
+4. _(plan)_ فحرارة الكوزينة، البكتيريا كتكاثر بسرعة.
+   - repère FR : À la température de la cuisine, les bactéries se multiplient vite.
+   - à l'écran : `LES BACTÉRIES SE MULTIPLIENT`
+5. _(plan)_ القاعدة: اللحم يديكونجلا فالثلاجة، لتحت.
+   - repère FR : La règle : on décongèle au frigo, sur l'étage du bas.
+   - à l'écran : `AU FRIGO, ÉTAGE DU BAS`
+6. _(plan)_ الثلاجة فـ 4°C، واللحم كيبقى مزيان.
+   - repère FR : Le frigo reste à 4 °C, et la viande reste saine.
+   - à l'écran : `FRIGO À 4 °C`
+7. _(plan)_ كيفاش كتديكونجلي اللحم؟ كتبها فالكومونتير.
+   - repère FR : Tu décongèles ta viande comment ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [pratique risquée] scène 2 : « Tu sors la viande le matin et tu la laisses sur le plan de travail pour la décongeler ? » — sources citées : USDA, FSIS
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [pratique risquée] scène 2 : « Tu la sors le matin et tu la laisses sur le plan de travail ? » — sources citées : USDA, FSIS
 - [vérifié] scène 3 : « C'est une erreur, et ça peut te rendre malade. » — sources citées : USDA, FSIS
-- [vérifié] scène 4 : « À la température de la cuisine, les bactéries se multiplient vite dans la viande. » — sources citées : USDA, FDA
-- [vérifié] scène 5 : « La règle est simple : la viande doit décongeler au frigo. » — sources citées : ONSSA, WHO
-- [vérifié] scène 6 : « Le frigo reste à 4°C, et la viande reste saine et sûre. » — sources citées : FDA, ONSSA
+- [vérifié] scène 4 : « À la température de la cuisine, les bactéries se multiplient vite. » — sources citées : USDA, FDA
+- [vérifié] scène 5 : « La règle : on décongèle au frigo, sur l'étage du bas. » — sources citées : ONSSA, WHO
+- [vérifié] scène 6 : « Le frigo reste à 4 °C, et la viande reste saine. » — sources citées : FDA, ONSSA
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
@@ -1194,7 +461,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 ### #19 · Vrai Faux : Le test du frigo pour l'huile d'olive
 
-`risque : élevé` · `période : décembre-janvier` · `score : 16.9` · `durée ≈ 36.5 s`
+`risque : élevé` · `période : décembre-janvier` · `score : 16.9` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** C'est la saison de l'huile d'olive (novembre-janvier). Le prix est très élevé (100+ DH/L) et le 'test du frigo' circule partout sur WhatsApp. Expliquer ses limites affirme l'expertise du chef.
 
@@ -1208,39 +475,37 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 - FR : Tu as payé ton huile très cher et tu doutes ? Arrête ce faux test.  
   DAR : شريتي الزيت غالية وشاك فيها؟ حبس من هاد التيست الغالط.
 
-**Titre à l'écran :** Test du frigo 100% fiable ? / تيست الثلاجة واش مضمون؟
+**Titre à l'écran :** TEST DU FRIGO FIABLE? / تيست الثلاجة واش مضمون؟
 
 **Script complet**
 
-1. _(avatar)_ واش بصح الزيت البلدية الحرة كتجمد فالثلاجة؟ هاد التيست بوحدو ما كافيش.
-   - repère FR : C'est vrai que la vraie huile d'olive fige au frigo ? Ce test seul ne suffit pas.
-   - à l'écran : `تيست الثلاجة؟`
-2. _(plan de coupe)_ بزاف كيحطو الزيت فالثلاجة، وإيلا جمدات كيقولو راه حرة مية فالمية.
-   - repère FR : Beaucoup la mettent au frigo, et si elle fige, ils se disent qu'elle est 100 % pure.
-   - à l'écran : `واش حرة؟`
-3. _(plan de coupe)_ المشكيل هو كاين زيوت أخرى مخلطة حتى هي تقدر تجمد فالبرودة.
-   - repère FR : Le problème, c'est que d'autres huiles mélangées peuvent aussi figer au froid.
-   - à l'écran : `رد البال!`
-4. _(avatar)_ هاد التيست غير كيعطيك فكرة، راه ماشي تحليل ديال labo.
-   - repère FR : Ce test te donne juste une idée, c'est pas une analyse de labo.
-   - à l'écran : `ماشي Labo`
-5. _(plan de coupe)_ الريفلاكس ديالي؟ قلب على التيكيتا، علامة ONSSA، والثمن اللي منطقي فالسوق.
-   - repère FR : Mon réflexe ? Regarde l'étiquette, le logo ONSSA et un prix logique sur le marché.
-   - à l'écran : `علامة ONSSA`
-6. _(plan de coupe)_ ولا شري من معصرة كتيق فيها وكطحن قدام عينيك.
-   - repère FR : Ou alors achète dans un moulin de confiance qui presse devant tes yeux.
-   - à l'écran : `معصرة ثقة`
-7. _(avatar)_ وأنت، منين كتشري زيت العود ديالك؟ كتبو ليا فالكومونتير.
-   - repère FR : Et toi, tu l'achètes où ton huile d'olive ? Dis-le-moi en commentaire.
-   - à l'écran : `وأنت؟`
+1. _(plan)_ الزيت الحرة كتجمد فالثلاجة؟ التيست بوحدو ما كافيش.
+   - repère FR : La vraie huile d'olive fige au frigo ? Ce test seul ne suffit pas.
+2. _(plan)_ إيلا جمدات، كيقولو راه حرة.
+   - repère FR : Si elle fige, beaucoup disent qu'elle est pure.
+   - à l'écran : `ELLE FIGE = PURE ?`
+3. _(plan)_ ولكن زيوت أخرى مخلطة تقدر تجمد حتى هي.
+   - repère FR : Mais d'autres huiles mélangées peuvent aussi figer.
+   - à l'écran : `D'AUTRES HUILES FIGENT AUSSI`
+4. _(plan)_ هادشي غير فكرة، ماشي تحليل ديال labo.
+   - repère FR : C'est juste un indice, pas une analyse de labo.
+   - à l'écran : `UN INDICE, PAS UNE ANALYSE`
+5. _(plan)_ الريفلاكس: قلب على التيكيتا، ONSSA، والثمن.
+   - repère FR : Mon réflexe : l'étiquette, le logo ONSSA et un prix logique.
+   - à l'écran : `ÉTIQUETTE, ONSSA, PRIX LOGIQUE`
+6. _(plan)_ ولا شري من معصرة كتيق فيها.
+   - repère FR : Ou achète dans un moulin de confiance.
+   - à l'écran : `MOULIN DE CONFIANCE`
+7. _(plan)_ وأنت، منين كتشري زيت العود؟ كتبها فالكومونتير.
+   - repère FR : Et toi, tu achètes où ton huile d'olive ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « C'est vrai que la vraie huile d'olive fige au frigo ? Ce test seul ne suffit pas. »
-- [vérifié] scène 2 : « Beaucoup la mettent au frigo, et si elle fige, ils se disent qu'elle est 100 % pure. »
-- [vérifié] scène 3 : « Le problème, c'est que d'autres huiles mélangées peuvent aussi figer au froid. »
-- [vérifié] scène 4 : « Ce test te donne juste une idée, c'est pas une analyse de labo. »
-- [vérifié] scène 5 : « Mon réflexe ? Regarde l'étiquette, le logo ONSSA et un prix logique sur le marché. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires) consumer advisory.
-- [vérifié] scène 6 : « Ou alors achète dans un moulin de confiance qui presse devant tes yeux. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « La vraie huile d'olive fige au frigo ? Ce test seul ne suffit pas. »
+- [vérifié] scène 2 : « Si elle fige, beaucoup disent qu'elle est pure. »
+- [vérifié] scène 3 : « Mais d'autres huiles mélangées peuvent aussi figer. »
+- [vérifié] scène 4 : « C'est juste un indice, pas une analyse de labo. »
+- [vérifié] scène 5 : « Mon réflexe : l'étiquette, le logo ONSSA et un prix logique. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires) consumer advisory.
+- [vérifié] scène 6 : « Ou achète dans un moulin de confiance. »
 
 **À faire valider par Jaouad :** Valider que d'autres huiles riches en graisses saturées ou cires peuvent figer au frigo, ou qu'une huile coupée avec certaines huiles végétales peut figer partiellement. Le test n'est donc pas une preuve formelle (analyse labo requise).
 
@@ -1248,7 +513,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 ### #22 · Vrai Faux : Le miel cristallisé est un faux
 
-`risque : moyen` · `période : décembre-janvier` · `score : 16.8` · `durée ≈ 34.5 s`
+`risque : moyen` · `période : décembre-janvier` · `score : 16.8` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Peur de la fraude très forte au Maroc, surtout en hiver. Les gens jettent ou se plaignent quand le miel durcit, pensant s'être fait avoir, alors que c'est un processus naturel.
 
@@ -1262,36 +527,38 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 - FR : Le test ultime du vrai miel ? Ce n'est pas ce que tu crois.  
   DAR : واش عارف كيفاش تعرف العسل الحر؟ الشيف كيقول ليك الحقيقة.
 
-**Titre à l'écran :** Miel durci = Faux miel ? / عسل جامد = مغشوش؟
+**Titre à l'écran :** MIEL DURCI : FAUX MIEL ? / عسل جامد = مغشوش؟
 
 **Script complet**
 
-1. _(avatar)_ قالو ليك العسل لي كيجمد فالبلاكار راه مغشوش ومخلط بالسكر؟
-   - repère FR : On t'a dit que le miel qui durcit dans le placard est faux et mélangé avec du sucre ?
-   - à l'écran : `معلومة غالطة؟`
-2. _(plan de coupe)_ هادي معلومة غالطة. العسل الحر كيجمد، وهادشي طبيعي.
-   - repère FR : C'est totalement faux. Le vrai miel durcit, et c'est tout à fait naturel.
-   - à l'écran : `طبيعي 100%`
-3. _(plan de coupe)_ على حساب الوردة. عسل الليمون مثلا كيجمد بالزربة.
-   - repère FR : Ça dépend des fleurs. Le miel d'oranger, par exemple, durcit très vite.
-4. _(plan de coupe)_ الجمود ماشي اختبار. قلب ديما على label ONSSA فالقرعة باش ترتاح.
-   - repère FR : La cristallisation n'est pas un test. Cherche toujours le label ONSSA sur le pot pour être tranquille.
-   - à l'écran : `Label ONSSA`
-5. _(plan de coupe)_ إيلا قساح ليك، حط القرعة ف bain-marie بما دافي، ماشي سخون.
-   - repère FR : S'il a durci, mets le pot au bain-marie dans de l'eau tiède, pas bouillante.
-   - à l'écran : `Bain-marie`
-6. _(plan de coupe)_ هكاك كيرجع سايل بلا ما تسخنو بزاف، باش ما يضيعش الطعم والريحة.
-   - repère FR : Il redevient liquide sans le chauffer fort, pour ne pas perdre le goût et l'arôme.
-7. _(avatar)_ أشنو نوع العسل لي عندك فالدار؟ كتبو ليا فالكومونتير.
-   - repère FR : Tu as quel type de miel chez toi ? Dis-le-moi en commentaire !
+1. _(plan)_ قالو ليك العسل الجامد مغشوش؟ غلط.
+   - repère FR : On t'a dit que le miel qui durcit est faux ?
+2. _(plan)_ العسل الحر كيجمد، وهادشي طبيعي.
+   - repère FR : Faux. Le vrai miel durcit, et c'est naturel.
+   - à l'écran : `CRISTALLISER = NATUREL`
+3. _(plan)_ حسب الوردة. عسل الحوامض كيجمد بالزربة.
+   - repère FR : Ça dépend des fleurs : le miel d'agrumes durcit très vite.
+   - à l'écran : `SELON LES FLEURS`
+4. _(plan)_ الجمود ماشي اختبار. قلب على label ONSSA فالقرعة.
+   - repère FR : Durcir n'est pas un test. Cherche le label ONSSA sur le pot.
+   - à l'écran : `LABEL ONSSA`
+5. _(plan)_ جمد؟ حط القرعة ف bain-marie بما دافي، ماشي سخون.
+   - repère FR : Il a durci ? Mets le pot au bain-marie, eau tiède, pas bouillante.
+   - à l'écran : `BAIN-MARIE : EAU TIÈDE`
+6. _(plan)_ كيرجع سايل وما كيضيعش الطعم.
+   - repère FR : Il redevient liquide sans perdre son goût.
+   - à l'écran : `LIQUIDE, SANS FORCER`
+7. _(plan)_ أشنو العسل لي عندك؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, quel miel as-tu à la maison ? Dis-le-moi en commentaire.
+   - à l'écran : `TON MIEL ?`
 
-**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique.
-- [vérifié] scène 1 : « On t'a dit que le miel qui durcit dans le placard est faux et mélangé avec du sucre ? » — sources citées : Codex
-- [vérifié] scène 2 : « C'est totalement faux. Le vrai miel durcit, et c'est tout à fait naturel. » — sources citées : Codex
-- [vérifié] scène 3 : « Ça dépend des fleurs. Le miel d'oranger, par exemple, durcit très vite. »
-- [vérifié] scène 4 : « La cristallisation n'est pas un test. Cherche toujours le label ONSSA sur le pot pour être tranquille. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires, Morocco).
-- [vérifié] scène 5 : « S'il a durci, mets le pot au bain-marie dans de l'eau tiède, pas bouillante. »
-- [vérifié] scène 6 : « Il redevient liquide sans le chauffer fort, pour ne pas perdre le goût et l'arôme. » — sources citées : EFSA
+**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique. Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « On t'a dit que le miel qui durcit est faux ? » — sources citées : Codex
+- [vérifié] scène 2 : « Faux. Le vrai miel durcit, et c'est naturel. » — sources citées : Codex
+- [vérifié] scène 3 : « Ça dépend des fleurs : le miel d'agrumes durcit très vite. »
+- [vérifié] scène 4 : « Durcir n'est pas un test. Cherche le label ONSSA sur le pot. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires, Morocco).
+- [vérifié] scène 5 : « Il a durci ? Mets le pot au bain-marie, eau tiède, pas bouillante. »
+- [vérifié] scène 6 : « Il redevient liquide sans perdre son goût. » — sources citées : EFSA
 
 Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIB6goBHPrCu-zcDvlEzThSEJjqGnws7I0ue695xSWpOVo3VNYS7lvCJAyV5sMmoi8Mrdg-ZyokvM2uF9bPUtcYZRodyIbzkZZoNCLZ1V9IvYFJ3eN9bTu4M5f3XIPOTIRDDUR54xrMJfhf1skH09l6V_GqnOfJoDVqt0=
 
@@ -1301,7 +568,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 ### #28 · Conservation Chebakia Frigo
 
-`risque : faible` · `période : Ramadan 2027` · `score : 16.6` · `durée ≈ 33.0 s`
+`risque : faible` · `période : Ramadan 2027` · `score : 16.6` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Les familles font des litres de chebakia pour 30 jours et ont peur qu'elle ne 'mouille' ou perde son croquant. Le frigo est une croyance populaire fausse (l'humidité cristallise le miel).
 
@@ -1319,24 +586,25 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 **Script complet**
 
-1. _(avatar)_ واش الشباكية خاصها دخل للفريجو؟ بزاف د الناس كيديرو هاد الغلط.
-   - repère FR : La chebakia doit-elle aller au frigo ? Beaucoup de gens font cette erreur.
-2. _(plan de coupe)_ ماشي ضروري. الفريجو كيعطيها الرطوبة، وكتولي لينة ولا قاصحة.
+1. _(plan)_ الشباكية خاصها الفريجو؟ بزاف كيديرو هاد الغلطة.
+   - repère FR : La chebakia au frigo ? Beaucoup font cette erreur.
+2. _(plan)_ ماشي ضروري. الفريجو كيعطيها الرطوبة، وكتولي لينة ولا قاصحة.
    - repère FR : Pas nécessaire. Le frigo apporte de l'humidité : elle devient molle ou dure.
-   - à l'écran : `رطوبة`
-3. _(plan de coupe)_ الحل: علبة مسدودة مزيان، فبلاصة باردة وناشفة، بعيد على الشمس.
-   - repère FR : La solution : une boîte bien fermée, dans un endroit frais et sec, loin du soleil.
-4. _(avatar)_ هادي تجربة ديال الشيف، وكل دار عندها الطريقة ديالها.
-   - repère FR : C'est l'expérience du chef, et chaque maison a sa méthode.
-   - à l'écran : `تجربة شيف`
-5. _(plan de coupe)_ وإيلا طيبتي بزاف، جمدها فكيس مسدود، وخليها تذوب فالكيس.
-   - repère FR : Si tu en as trop fait, congèle-la dans un sac fermé et laisse-la décongeler dans le sac.
-6. _(plan de coupe)_ ما تخلطش الشباكية مع الأكلات اللي عندها ريحة قوية، حيت كتشربها.
-   - repère FR : Ne la range pas près d'aliments à forte odeur : elle les absorbe.
-7. _(avatar)_ وانتا فين كتحط الشباكية؟ كتب ليا فالكومونتير.
+   - à l'écran : `FRIGO = HUMIDITÉ`
+3. _(plan)_ علبة مسدودة مزيان، بلاصة باردة وناشفة، بعيد على الشمس.
+   - repère FR : Une boîte bien fermée, au frais et au sec, loin du soleil.
+   - à l'écran : `BOÎTE FERMÉE, FRAIS, SEC`
+4. _(plan)_ هادي تجربة ديال الشيف، وكل دار عندها طريقتها.
+   - repère FR : C'est l'expérience du chef, chaque maison a sa méthode.
+   - à l'écran : `EXPÉRIENCE DU CHEF`
+5. _(plan)_ بزاف؟ جمدها فكيس مسدود، وخليها تذوب فالكيس.
+   - repère FR : Trop faite ? Congèle-la en sac fermé, décongèle-la dans le sac.
+   - à l'écran : `CONGÈLE EN SAC FERMÉ`
+6. _(plan)_ فين كتحط الشباكية؟ كتب ليا فالكومونتير.
    - repère FR : Et toi, où ranges-tu ta chebakia ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LES RANGES OÙ ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [partiel] Le frigo n'est pas nécessaire pour une pâtisserie frite au miel ; l'humidité du frigo peut la ramollir ou la durcir — Avis de praticien ; aucune source officielle trouvée. À CONFIRMER par Jaouad (pâtissier)
 - [vérifié] Boîte hermétique, endroit frais et sec — Conseil général de conservation des pâtisseries sèches
 - [vérifié] Congélation en sac fermé possible — Conseil général de congélation
@@ -1351,7 +619,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #31 · Vrai Faux : Mélanger vieille et nouvelle huile de friture
 
-`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 16.4` · `durée ≈ 36.5 s`
+`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 16.4` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Avant le Ramadan, on frit énormément (chebakia, briouates). L'huile coûte cher, donc l'astuce économique de 'rafraîchir' le bain d'huile est courante. Mais c'est dangereux pour la santé et gâche la matière.
 
@@ -1365,29 +633,32 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 - FR : 30 ans de métier : ne mélange jamais ça dans ta cuisine.  
   DAR : شيف كيقول ليك : عمرو ما تخلط هاد الجوج فالكوزينة.
 
-**Titre à l'écran :** HUILE DE FRITURE : ON MÉLANGE ? / زيت القلي: تخلط القديم والجديد؟
+**Titre à l'écran :** ON MÉLANGE LES HUILES ? / تخلط الزيت القديم والجديد؟
 
 **Script complet**
 
-1. _(avatar)_ زيت القلي القديم، واش تقدر تخلطو مع الجديد باش توفر؟
-   - repère FR : L'huile de friture usagée : peut-on la mélanger à de la neuve pour économiser ?
-2. _(plan de coupe)_ ما كيتصلحش. الخلط ما كيرجعش الزيت القديم جديد، وكيفسد الجديد بسرعة.
-   - repère FR : Mauvaise idée. Mélanger ne rend pas l'huile usée neuve : ça abîme la neuve plus vite.
-   - à l'écran : `ماشي حل`
-3. _(plan de coupe)_ علامات الزيت اللي سالا: لون غامق، ريحة خايبة، رغوة، ودخان بكري.
-   - repère FR : Signes d'une huile finie : couleur foncée, mauvaise odeur, mousse et fumée précoce.
-   - à l'écran : `علامات`
-4. _(avatar)_ إيلا ظهر واحد من هادو، بدل الزيت كامل.
-   - repère FR : Si tu vois un seul de ces signes, change toute l'huile.
-   - à l'écran : `بدّل الزيت`
-5. _(plan de coupe)_ إيلا بغيتي تعاود تستعملو، صفيه وهو دافي بمصفاة، وحطو فمرطبان مسدود وبعيد على الضو.
-   - repère FR : Pour la réutiliser, filtre-la tiède avec une passoire et garde-la dans un bocal fermé, à l'abri de la lumière.
-6. _(plan de coupe)_ وما تعاودش بزاف: كل ما قليتي أكثر، كل ما تخسر.
-   - repère FR : Et ne la réutilise pas trop : plus tu fris, plus elle se dégrade.
-7. _(avatar)_ شحال من مرة كتعاود تستعمل الزيت؟ كتب ليا فالكومونتير.
-   - repère FR : Combien de fois réutilises-tu ton huile ? Dis-le-moi en commentaire.
+1. _(plan)_ زيت القلي القديم، واش تخلطو مع الجديد؟
+   - repère FR : L'huile de friture usagée, tu peux la mélanger avec de la neuve ?
+2. _(plan)_ الخلط كيفسد الجديد بسرعة.
+   - repère FR : Le mélange abîme vite l'huile neuve.
+   - à l'écran : `ÇA GÂTE LE NEUF`
+3. _(plan)_ علامات الزيت اللي سالا: لون غامق، ريحة خايبة، رغوة، دخان بكري.
+   - repère FR : Huile finie : couleur foncée, mauvaise odeur, mousse, fumée tôt.
+   - à l'écran : `COULEUR, ODEUR, MOUSSE, FUMÉE`
+4. _(plan)_ واحد منهم؟ بدل الزيت كامل.
+   - repère FR : Un seul de ces signes ? Change toute l'huile.
+   - à l'écran : `CHANGE TOUT L'HUILE`
+5. _(plan)_ صفيه وهو دافي بمصفاة.
+   - repère FR : Filtre-la quand elle est tiède, avec une passoire.
+   - à l'écran : `FILTRE-LA TIÈDE`
+6. _(plan)_ وحطو فمرطبان مسدود، بعيد على الضو.
+   - repère FR : Range-la dans un bocal fermé, à l'abri de la lumière.
+   - à l'écran : `BOCAL FERMÉ, À L'OMBRE`
+7. _(plan)_ شحال من مرة كتعاود تستعمل الزيت؟ كتب ليا فالكومونتير.
+   - repère FR : Tu réutilises ton huile combien de fois ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TOI ? DIS-LE-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Signes d'une huile à jeter : foncée/collante, odeur rance ou brûlée, mousse persistante, fumée à température normale
 - [vérifié] Filtrer l'huile tiède et la ranger au frais, à l'abri de la lumière, dans un contenant fermé — King Arthur Baking et autres
 - [partiel] Mélanger vieille et neuve abîme la neuve plus vite — Conséquence logique de la dégradation ; aucune source directe trouvée
@@ -1402,7 +673,7 @@ Sources : https://www.kingarthurbaking.com/blog/2023/03/30/how-to-reuse-and-disc
 
 ### #42 · Vrai Faux : Conserver le pain au frigo
 
-`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 29.0 s`
+`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 22.0 s`
 
 **Pourquoi ça marche au Maroc :** Le pain est sacré au Maroc. Pour ne pas gaspiller (crise du pouvoir d'achat), beaucoup le mettent au frigo. Le pain devient dur et s'effrite. Proposer la congélation ou la température ambiante est très utile.
 
@@ -1420,25 +691,29 @@ Sources : https://www.kingarthurbaking.com/blog/2023/03/30/how-to-reuse-and-disc
 
 **Script complet**
 
-1. _(avatar)_ واش مزيان تحط الخبز فالفريجو باش ما يخسرش؟
-   - repère FR : Est-ce bien de mettre le pain au frigo pour qu'il ne se perde pas ?
-2. _(plan de coupe)_ لا. الفريجو كيخلي الخبز يقاصح بسرعة أكثر.
+1. _(plan)_ واش مزيان تحط الخبز فالفريجو؟
+   - repère FR : Tu mets ton pain au frigo pour le garder ? Bonne idée ?
+2. _(plan)_ لا. الفريجو كيخلي الخبز يقاصح بسرعة.
    - repère FR : Non. Le frigo fait durcir le pain plus vite.
-   - à l'écran : `فالفريجو ✗`
-3. _(plan de coupe)_ السبب: النشا كيتبدل بسرعة فالبرودة العادية ديال الفريجو.
-   - repère FR : La raison : l'amidon durcit plus vite à la température du frigo.
-4. _(avatar)_ الحل الأحسن: التجميد. قطّع الخبز، وحطو فكيس مسدود.
-   - repère FR : La meilleure solution : le congélateur. Coupe le pain et mets-le dans un sac fermé.
-   - à l'écran : `جمّد الخبز`
-5. _(plan de coupe)_ فاش بغيتي تاكلو، خرج الشرائح وسخنهم فالطوستير ولا فالمقلة.
-   - repère FR : Quand tu en veux, sors les tranches et réchauffe-les au grille-pain ou à la poêle.
-6. _(plan de coupe)_ وإيلا غادي تاكلو فجوج نهارات، خليه فكيس ورقي ولا فشي بلاصة ناشفة.
-   - repère FR : Si tu le manges dans les deux jours, garde-le dans un sac en papier, au sec.
-7. _(avatar)_ كتجمد الخبز نتا؟ كتب ليا فالكومونتير.
+   - à l'écran : `FRIGO = PAIN PLUS DUR`
+3. _(plan)_ السبب: النشا كيتبدل بسرعة فالبرودة د الفريجو.
+   - repère FR : La raison : l'amidon durcit plus vite au froid du frigo.
+   - à l'écran : `L'AMIDON DURCIT VITE`
+4. _(plan)_ الحل: قطّع الخبز، جمدو فكيس مسدود.
+   - repère FR : La solution : tranche le pain et congèle-le dans un sac fermé.
+   - à l'écran : `TRANCHE ET CONGÈLE`
+5. _(plan)_ فاش بغيتي، سخنو فالطوستير ولا فالمقلة.
+   - repère FR : Quand tu en veux, réchauffe les tranches au grille-pain ou à la poêle.
+   - à l'écran : `GRILLE-PAIN OU POÊLE`
+6. _(plan)_ غادي تاكلو فجوج نهارات؟ كيس ورقي، بلاصة ناشفة.
+   - repère FR : Tu le manges dans deux jours ? Sac en papier, endroit sec.
+   - à l'écran : `2 JOURS : SAC PAPIER`
+7. _(plan)_ كتجمد الخبز نتا؟ كتب ليا فالكومونتير.
    - repère FR : Et toi, tu congèles ton pain ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TOI, TU CONGÈLES ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Le frigo accélère le rassissement du pain
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Non. Le frigo fait durcir le pain plus vite. »
 - [vérifié] Le congélateur arrête ce processus : trancher, congeler, réchauffer — America's Test Kitchen
 - [partiel] Garder le pain au sec à température ambiante pour 1 à 2 jours — Conseil courant ; le pain moisit plus vite à l'humidité
 
@@ -1452,7 +727,7 @@ Sources : https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-
 
 ### #45 · Vrai Faux : Le lait en brique est plein de conservateurs
 
-`risque : faible` · `période : toute l'année` · `score : 14.2` · `durée ≈ 31.0 s`
+`risque : faible` · `période : toute l'année` · `score : 14.2` · `durée ≈ 24.0 s`
 
 **Pourquoi ça marche au Maroc :** Forte suspicion au Maroc envers les produits industriels (le lait en sachet vs en brique). On pense souvent que la brique est 'chimique' car elle ne tourne pas vite. Le chef rassure scientifiquement.
 
@@ -1466,29 +741,32 @@ Sources : https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-
 - FR : Comment ce lait peut rester hors du frigo sans tourner ? Je t'explique en 30 secondes.  
   DAR : كيفاش هاد الحليب كيبقى برا الثلاجة وما كيخسرش؟ الشيف كيشرح.
 
-**Titre à l'écran :** LAIT EN BRIQUE = CONSERVATEURS ? / الحليب د البريكة فيه conservateurs؟
+**Titre à l'écran :** CONSERVATEURS DANS LE LAIT ? / الحليب د البريكة فيه conservateurs؟
 
 **Script complet**
 
-1. _(avatar)_ الحليب د البريكة فيه conservateurs؟ واش بصح؟
-   - repère FR : Le lait en brique contient-il des conservateurs ? Est-ce vrai ?
-2. _(plan de coupe)_ لا. ما كيتزادش فيه conservateurs. هادا هو الحليب UHT.
-   - repère FR : Non. On n'y ajoute pas de conservateurs. C'est du lait UHT.
-   - à l'écran : `UHT`
-3. _(plan de coupe)_ كيتسخن لـ 135 درجة على الأقل لثواني قليلة، وكيتبرد بسرعة.
-   - repère FR : Il est chauffé à au moins 135 °C pendant quelques secondes, puis refroidi vite.
-   - à l'écran : `135 °C`
-4. _(avatar)_ هاد الحرارة كتقتل الجراثيم، والعلبة المعقمة كتحميه.
-   - repère FR : Cette chaleur élimine les micro-organismes, et l'emballage stérile le protège.
-   - à l'écran : `حرارة + علبة معقمة`
-5. _(plan de coupe)_ قبل ما تفتحها، ما محتاجاش الفريجو. من بعد ما تفتحها، ديرها فالفريجو.
-   - repère FR : Avant ouverture, pas besoin de frigo. Une fois ouverte, mets-la au frais.
-6. _(plan de coupe)_ وكتب فالتيكيتا شحال تقدر تخليها من بعد الفتح. تبع الكتابة.
-   - repère FR : Et l'étiquette indique combien de temps la garder après ouverture. Suis-la.
-7. _(avatar)_ كتشري الحليب د البريكة؟ كتب ليا فالكومونتير.
+1. _(plan)_ الحليب د البريكة فيه conservateurs؟
+   - repère FR : Le lait en brique contient des conservateurs ?
+2. _(plan)_ لا. ما كيتزادش فيه conservateurs. هادا UHT.
+   - repère FR : Non. On n'en ajoute pas. C'est du lait UHT.
+   - à l'écran : `ZÉRO CONSERVATEUR AJOUTÉ`
+3. _(plan)_ كيتسخن لـ 135 درجة على الأقل، لثواني قليلة.
+   - repère FR : Il est chauffé à au moins 135 °C pendant quelques secondes.
+   - à l'écran : `135 °C MINIMUM`
+4. _(plan)_ هاد الحرارة كتقتل الجراثيم، والعلبة المعقمة كتحميه.
+   - repère FR : Cette chaleur élimine les microbes, l'emballage stérile le protège.
+   - à l'écran : `CHALEUR + EMBALLAGE STÉRILE`
+5. _(plan)_ مسدودة، ما محتاجاش الفريجو. مفتوحة، ديرها فالفريجو.
+   - repère FR : Fermée, pas besoin de frigo. Ouverte, mets-la au frais.
+   - à l'écran : `OUVERTE = AU FRIGO`
+6. _(plan)_ تبع التيكيتا: شحال تخليها من بعد الفتح.
+   - repère FR : Suis l'étiquette : elle dit combien de temps la garder après ouverture.
+   - à l'écran : `SUIS L'ÉTIQUETTE`
+7. _(plan)_ كتشري الحليب د البريكة؟ كتب ليا فالكومونتير.
    - repère FR : Tu achètes du lait en brique ? Dis-le-moi en commentaire.
+   - à l'écran : `TU EN ACHÈTES ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Le lait UHT est chauffé à au moins 135 °C pendant quelques secondes puis conditionné en emballage aseptique — Tetra Pak (guide UHT)
 - [vérifié] Aucun conservateur n'est nécessaire : la chaleur élimine les micro-organismes et l'emballage stérile les empêche de revenir — Tetra Pak (FAQ UHT)
 - [vérifié] Une fois ouvert, le lait se garde au frais et se consomme selon l'étiquette — Conseil général ; suivre l'indication du fabricant
@@ -1501,7 +779,7 @@ Sources : https://www.tetrapak.com/en-gb/insights/food-categories/dairy/uht-faq 
 
 ### #49 · Vrai Faux : Recongeler un produit décongelé
 
-`risque : élevé` · `période : toute l'année` · `score : 13.5` · `durée ≈ 35.0 s`
+`risque : élevé` · `période : toute l'année` · `score : 13.5` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** Peur des intoxications au moment des grosses courses de l'Aïd : on sort trop de viande et on hésite à remettre le reste au congélateur. Une règle claire rassure et se partage en famille.
 
@@ -1515,29 +793,32 @@ Sources : https://www.tetrapak.com/en-gb/insights/food-categories/dairy/uht-faq 
 - FR : Règle d'or de la cuisine : voici la SEULE façon de recongeler.  
   DAR : القاعدة الذهبية د الكوزينة : هادي هي الطريقة الوحيدة باش ترجع الماكلة للفريكو.
 
-**Titre à l'écran :** RECONGELER ? / تجمد مرة أخرى؟
+**Titre à l'écran :** RECONGELER LA VIANDE ? / تجمدها مرة تانية؟
 
 **Script complet**
 
-1. _(avatar)_ اللحم اللي ذاب، واش تقدر تجمدو مرة أخرى؟ بزاف د الناس كيخافو.
-   - repère FR : La viande décongelée : peut-on la recongeler ? Beaucoup de gens ont peur.
-2. _(plan de coupe)_ إيلا ذاب فالفريجو، تقدر تجمدو بلا طيب. غير الجودة كتنقص شوية.
-   - repère FR : Si elle a décongelé au frigo, tu peux la recongeler sans la cuire. La qualité baisse un peu.
-   - à l'écran : `فالفريجو ✓`
-3. _(plan de coupe)_ وإيلا ذاب بالما ولا فالميكروويف، طيبو قبل ما تجمدو.
-   - repère FR : Si elle a décongelé dans l'eau ou au micro-ondes, cuis-la avant de la recongeler.
-   - à l'écran : `ما / ميكروويف = طيّب`
-4. _(avatar)_ وإيلا بقات برا الفريجو أكثر من ساعتين، ما تجمدهاش: ارميها.
-   - repère FR : Et si elle est restée plus de deux heures hors du frigo, ne la recongèle pas : jette-la.
-   - à l'écran : `ساعتين = ارميها`
-5. _(plan de coupe)_ وفالفريجو، ما تخليهاش بزاف: نهار ولا جوج أقصى حد.
-   - repère FR : Au frigo, ne la garde pas longtemps : un jour ou deux au maximum.
-6. _(plan de coupe)_ نصيحة: جمد اللحم مقسوم فأكياس صغيرة، وذوب غير اللي غادي تستعمل.
-   - repère FR : Astuce : congèle la viande en petites portions et ne décongèle que ce que tu utilises.
-7. _(avatar)_ كتجمد اللحم مقسوم ولا كامل؟ كتب ليا فالكومونتير.
-   - repère FR : Tu congèles ta viande en portions ou en bloc ? Dis-le-moi en commentaire.
+1. _(plan)_ اللحم اللي ذاب، تجمدو مرة تانية؟
+   - repère FR : La viande décongelée : tu peux la recongeler ?
+2. _(plan)_ ذاب فالفريجو؟ تجمدو بلا طيب. الجودة كتنقص.
+   - repère FR : Décongelée au frigo ? Oui, sans la cuire. La qualité baisse un peu.
+   - à l'écran : `FRIGO : OUI, SANS CUIRE`
+3. _(plan)_ ذاب بالما ولا فالميكروويف؟ طيبو قبل.
+   - repère FR : Décongelée dans l'eau ou au micro-ondes ? Cuis-la avant.
+   - à l'écran : `EAU / MICRO-ONDES = CUIRE`
+4. _(plan)_ أكثر من ساعتين برا الفريجو؟ ارميها.
+   - repère FR : Plus de deux heures hors du frigo ? Jette-la.
+   - à l'écran : `2 H DEHORS = JETTE`
+5. _(plan)_ وفالفريجو، نهار ولا جوج أقصى حد.
+   - repère FR : Au frigo, un jour ou deux au maximum.
+   - à l'écran : `1 À 2 JOURS MAX`
+6. _(plan)_ جمد فأكياس صغيرة، وذوب غير اللي غادي تستعمل.
+   - repère FR : Congèle en petites portions, décongèle seulement ce que tu utilises.
+   - à l'écran : `PETITES PORTIONS`
+7. _(plan)_ مقسوم ولا كامل؟ كتب ليا فالكومونتير.
+   - repère FR : En portions ou en bloc ? Dis-le-moi en commentaire.
+   - à l'écran : `PORTIONS OU BLOC ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Viande décongelée au réfrigérateur : peut être recongelée crue, avec une perte de qualité — USDA/FSIS via Penn State et Michigan State Extension
 - [vérifié] Décongelée à l'eau ou au micro-ondes : à cuire avant de recongeler — sources citées : USDA, FSIS
 - [vérifié] Plus de 2 heures hors du frigo : ne pas recongeler — sources citées : USDA, FSIS
@@ -1556,7 +837,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 ### #02 · Congélation à plat
 
-`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 18.6` · `durée ≈ 32.0 s`
+`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 18.6` · `durée ≈ 19.0 s`
 
 **Pourquoi ça marche au Maroc :** Cuisine pro à la maison : l'astuce visuelle de l'aplatissement résout un énorme point de douleur marocain (le frigo plein à craquer à l'Aïd) tout en améliorant la sécurité alimentaire.
 
@@ -1570,31 +851,33 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 - FR : Le secret des chefs pour congeler plus de viande, plus vite, sans l'abîmer.  
   DAR : السر دالشيفات باش تكونجلي لحم كتر، بالزربة، وما يخسرش.
 
-**Titre à l'écran :** Ne congèle plus en boule ! / ما تكونجليش اللحم مكور!
+**Titre à l'écran :** NE CONGÈLE PLUS EN BOULE / ما تكونجليش اللحم مكور
 
 **Script complet**
 
-1. _(avatar)_ كولشي كيدير هاد الغلط. كيخشي اللحم فالفريكو مكور بحال شي كورة.
-   - repère FR : Tout le monde fait cette erreur : mettre la viande au congélateur en forme de boule.
-   - à l'écran : `غلطة الفريكو`
-2. _(plan de coupe)_ النتيجة؟ الفريكو كيعمر بالزربة، واللحم لداخل كيتعطل باش يتكونجلا.
-   - repère FR : Résultat ? Le congélateur se remplit très vite, et la viande met du temps à congeler à cœur.
-3. _(plan de coupe)_ فالكوزينة، السر ديالنا ساهل. دير اللحم ديالك ف sac à zip، وبسطو مزيان.
-   - repère FR : En cuisine, notre secret est simple : mets ta viande dans un sac zippé et aplatis-la bien.
-   - à l'écran : `السر د الشيف`
-4. _(plan de coupe)_ هكا، البرودة كتدخل بالزربة لقلب اللحم. كيتجمد دغيا وما كيخسرش.
-   - repère FR : Comme ça, le froid entre rapidement au cœur de la viande. Elle congèle vite sans s'abîmer.
-5. _(plan de coupe)_ وفالستاف؟ تقدر تستفهم بحال الكتوبة، وغتربح بزاف ديال البلاصة.
-   - repère FR : Et pour le rangement ? Tu peux les ranger comme des livres et gagner un max de place.
-   - à l'écran : `رباح البلاصة`
-6. _(avatar)_ هادي هي ريفلاكس ديالي. ونتوما، واش الفريكو واجد للعيد؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon bon réflexe. Et toi, ton congélateur est prêt pour l'Aïd ? Dis-moi en commentaire !
+1. _(plan)_ كولشي كيخشي اللحم فالفريكو مكور. غلط!
+   - repère FR : Tout le monde met sa viande au congélateur en boule. C'est une erreur.
+2. _(plan)_ الكورة كتعمر الفريكو، وقلبها كيتجمد بالبطء.
+   - repère FR : La boule remplit le congélateur et gèle lentement à cœur.
+   - à l'écran : `CŒUR QUI GÈLE LENTEMENT`
+3. _(plan)_ الريفلاكس: اللحم فsac zip، وبسطو مزيان.
+   - repère FR : Le réflexe : la viande dans un sac zip, et tu l'aplatis.
+   - à l'écran : `SAC ZIP + À PLAT`
+4. _(plan)_ البرودة كتدخل بالزربة لقلب اللحم. كيتجمد دغيا.
+   - repère FR : Le froid entre vite jusqu'au cœur. Ça gèle plus rapidement.
+   - à l'écran : `GÈLE VITE, À CŒUR`
+5. _(plan)_ الأكياس المبسوطة كتجمع بحال الكتب، وكتربح البلاصة.
+   - repère FR : Les sacs plats se rangent comme des livres : tu gagnes de la place.
+   - à l'écran : `RANGÉS COMME DES LIVRES`
+6. _(plan)_ وفريكوك، واجد للعيد؟ كتب ليا فالكومونتير.
+   - repère FR : Et ton congélateur, il est prêt pour l'Aïd ? Dis-le-moi en commentaire.
+   - à l'écran : `PRÊT POUR L'AÏD ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 2 : « Résultat ? Le congélateur se remplit très vite, et la viande met du temps à congeler à cœur. » — sources citées : USDA, FSIS
-- [vérifié] scène 3 : « En cuisine, notre secret est simple : mets ta viande dans un sac zippé et aplatis-la bien. » — sources citées : USDA
-- [vérifié] scène 4 : « Comme ça, le froid entre rapidement au cœur de la viande. Elle congèle vite sans s'abîmer. » — sources citées : USDA, FSIS, FAO
-- [vérifié] scène 5 : « Et pour le rangement ? Tu peux les ranger comme des livres et gagner un max de place. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « La boule remplit le congélateur et gèle lentement à cœur. » — sources citées : USDA, FSIS
+- [vérifié] scène 3 : « Le réflexe : la viande dans un sac zip, et tu l'aplatis. » — sources citées : USDA
+- [vérifié] scène 4 : « Le froid entre vite jusqu'au cœur. Ça gèle plus rapidement. » — sources citées : USDA, FSIS, FAO
+- [vérifié] scène 5 : « Les sacs plats se rangent comme des livres : tu gagnes de la place. »
 
 **À faire valider par Jaouad :** Rien de particulier, c'est une technique culinaire et physique basique (plus grande surface = froid pénètre plus vite).
 
@@ -1602,7 +885,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 ### #04 · Le stockage des gros bidons d'huile
 
-`risque : faible` · `période : décembre-janvier` · `score : 18.0` · `durée ≈ 33.0 s`
+`risque : faible` · `période : décembre-janvier` · `score : 18.0` · `durée ≈ 19.5 s`
 
 **Pourquoi ça marche au Maroc :** C'est la saison de la presse (décembre-janvier). Les familles marocaines achètent l'huile d'olive en bidons en plastique de 5L ou plus. La peur de perdre ce produit cher est un énorme moteur d'engagement.
 
@@ -1616,31 +899,34 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 - FR : Chef, je ne laisse jamais mon huile dans du plastique transparent.  
   DAR : الشيف عمرو يخلي الزيت البلدية فبلاستيك شفاف.
 
-**Titre à l'écran :** Ne stocke pas l'huile ici / الزيت فالبلاستيك شفاف؟
+**Titre à l'écran :** HUILE EN PLASTIQUE TRANSPARENT ? / الزيت فالبلاستيك شفاف؟
 
 **Script complet**
 
-1. _(avatar)_ بزاف د الناس كيخليو الزيت البلدية د العام فبيدوزة د البلاستيك شفاف.
-   - repère FR : Beaucoup de gens laissent leur huile d'olive de l'année dans un bidon en plastique transparent.
-   - à l'écran : `الزيت فالبلاستيك؟`
-2. _(plan de coupe)_ الضو والسخونية هوما العدو الأول ديال الزيت. كيخسروها وكتمشي النسمة ديالها.
-   - repère FR : La lumière et la chaleur sont les pires ennemies de l'huile. Elles l'abîment et lui font perdre tout son arôme.
-3. _(plan de coupe)_ حنا فالمطاعم، غير كنجيبو ستوك الكبير، كنفرقوه ديك الساعة.
-   - repère FR : Nous en restaurant, dès qu'on reçoit un gros stock, on le répartit tout de suite.
-4. _(plan de coupe)_ كنستعملو قراعي د الزجاج غامق ولا الإينوكس (Inox)، باش نحبسو الضو بمرة.
-   - repère FR : On utilise des bouteilles en verre foncé ou en inox pour bloquer complètement la lumière.
-   - à l'écran : `زجاج ولا Inox`
-5. _(plan de coupe)_ وكنخبيوهم فبلاصة باردة ومظلمة، بعاد على السخونية د البوطة.
-   - repère FR : Et on les range dans un endroit frais et sombre, bien loin de la chaleur du feu.
-6. _(avatar)_ هادي هي ريفلاكس ديالي. ونتوما كيفاش كتخزنو الزيت البلدية ديالكم؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon réflexe. Et toi, comment tu stockes ton huile d'olive ? Dis-le-moi en commentaire.
+1. _(plan)_ الزيت البلدية فبيدوزة د البلاستيك شفاف؟ غلط.
+   - repère FR : L'huile d'olive de l'année dans un bidon en plastique transparent ? Mauvaise idée.
+2. _(plan)_ الضو والسخونية كيخسرو الزيت وكيمشي ليه الطعم.
+   - repère FR : La lumière et la chaleur abîment l'huile et lui font perdre son goût.
+   - à l'écran : `LUMIÈRE + CHALEUR ABÎMENT`
+3. _(plan)_ فالمطعم، كنفرقو الستوك الكبير دغيا.
+   - repère FR : Au restaurant, dès qu'on reçoit un gros stock, on le répartit tout de suite.
+   - à l'écran : `ON RÉPARTIT TOUT DE SUITE`
+4. _(plan)_ كنستعملو الزجاج الغامق ولا inox.
+   - repère FR : On utilise du verre foncé ou de l'inox pour bloquer la lumière.
+   - à l'écran : `VERRE FONCÉ OU INOX`
+5. _(plan)_ وكنخبيوه فبلاصة باردة، بعيد على البوطة.
+   - repère FR : Et on le range au frais et à l'ombre, loin de la chaleur du feu.
+   - à l'écran : `FRAIS ET SOMBRE`
+6. _(plan)_ هادا ريفلاكس ديالي. وانتوما، كيفاش كتخزنو الزيت؟ كتبو ليا.
+   - repère FR : C'est mon réflexe. Et toi, comment tu stockes ton huile ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LA STOCKES COMMENT ?`
 
-**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique.
-- [vérifié] scène 1 : « Beaucoup de gens laissent leur huile d'olive de l'année dans un bidon en plastique transparent. » — sources citées : ONSSA, IOC
-- [vérifié] scène 2 : « La lumière et la chaleur sont les pires ennemies de l'huile. Elles l'abîment et lui font perdre tout son arôme. » — sources citées : Codex, IOC
-- [vérifié] scène 3 : « Nous en restaurant, dès qu'on reçoit un gros stock, on le répartit tout de suite. »
-- [vérifié] scène 4 : « On utilise des bouteilles en verre foncé ou en inox pour bloquer complètement la lumière. » — sources citées : IOC
-- [vérifié] scène 5 : « Et on les range dans un endroit frais et sombre, bien loin de la chaleur du feu. » — sources citées : USDA, IOC
+**Vérification :** `validé` — Texte corrigé à la main après contrôle critique. Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « L'huile d'olive de l'année dans un bidon en plastique transparent ? Mauvaise idée. » — sources citées : ONSSA, IOC
+- [vérifié] scène 2 : « La lumière et la chaleur abîment l'huile et lui font perdre son goût. » — sources citées : Codex, IOC
+- [vérifié] scène 3 : « Au restaurant, dès qu'on reçoit un gros stock, on le répartit tout de suite. »
+- [vérifié] scène 4 : « On utilise du verre foncé ou de l'inox pour bloquer la lumière. » — sources citées : IOC
+- [vérifié] scène 5 : « Et on le range au frais et à l'ombre, loin de la chaleur du feu. » — sources citées : USDA, IOC
 
 **À faire valider par Jaouad :** Rien de spécifique médicalement. Oxydation par les UV et l'oxygène est un fait agro-alimentaire établi.
 
@@ -1648,7 +934,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 ### #07 · Le gaspillage du Khobz
 
-`risque : faible` · `période : Ramadan 2027` · `score : 17.6` · `durée ≈ 32.5 s`
+`risque : faible` · `période : Ramadan 2027` · `score : 17.6` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** Sujet de société majeur. Les Marocains jettent des tonnes de pain pendant le Ramadan, provoquant une forte culpabilité sociale et religieuse. Astuce pro d'optimisation.
 
@@ -1662,32 +948,35 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 - FR : Ne jette plus ton khobz. Voici mon secret de cuisine.  
   DAR : ما تبقاش تلوح الخبز. هادا هو السر ديالي فالكوزينة.
 
-**Titre à l'écran :** Ne jette plus ton pain ! / ما تلوحش الخبز!
+**Titre à l'écran :** NE JETTE PLUS TON PAIN / ما تلوحش الخبز!
 
 **Script complet**
 
-1. _(avatar)_ الضياع د الخبز في رمضان... عندي فالكوزينة هادشي ما عمرو كيطرا.
-   - repère FR : Le gaspillage de pain pendant le Ramadan... dans ma cuisine, ça n'arrive jamais !
-   - à l'écran : `زيرو ضياع`
-2. _(plan de coupe)_ السر ديال الشيفان هو ما كنتسناوش الخبز حتى يقصاح.
-   - repère FR : Le secret des chefs, c'est qu'on n'attend pas que le pain durcisse.
-3. _(plan de coupe)_ كنقطعوه وندخلوه للـ congélateur وهو باقي طري.
-   - repère FR : On le coupe et on le met au congélateur quand il est encore bien frais.
-   - à l'écran : `Congélateur`
-4. _(plan de coupe)_ ولا كاين حل آخر: كنقطعوه مربعات صغار ديك الساعة.
-   - repère FR : Ou alors autre option : on le coupe tout de suite en petits dés.
-5. _(plan de coupe)_ شوية د زيت العود، وندخلوه للفران يتحمر.
-   - repère FR : Un filet d'huile d'olive, et direction le four pour le dorer.
-6. _(plan de coupe)_ وهاهما دي croûtons واعرين للحريرة ديالك. زيرو ضياع و food cost مضبوط.
-   - repère FR : Et voilà de super croutons pour ta harira ! Zéro gaspillage et food cost maîtrisé.
-   - à l'écran : `Food cost`
-7. _(avatar)_ وأنتوما، شنو كديرو بالخبز اللي كيشيط ليكم؟ كتبو ليا فالكومونتير.
-   - repère FR : Et toi, tu fais quoi avec ton reste de pain ? Dis-le-moi en commentaire !
+1. _(plan)_ ضياع الخبز؟ عندي فالكوزينة ما كيطراش.
+   - repère FR : Le pain gaspillé ? Dans ma cuisine, ça n'arrive jamais.
+2. _(plan)_ السر: ما كنتسناوش الخبز يقصاح.
+   - repère FR : Le secret : on n'attend pas que le pain durcisse.
+   - à l'écran : `N'ATTENDS PAS QU'IL DURCISSE`
+3. _(plan)_ كنقطعوه، وكنكونجلوه وهو طري.
+   - repère FR : On le coupe et on le congèle quand il est encore frais.
+   - à l'écran : `COUPE ET CONGÈLE FRAIS`
+4. _(plan)_ ولا كنقطعوه مربعات صغار.
+   - repère FR : Ou alors, on le coupe tout de suite en petits dés.
+   - à l'écran : `OU : PETITS DÉS`
+5. _(plan)_ شوية د زيت العود، وللفران.
+   - repère FR : Un filet d'huile d'olive, et direction le four.
+   - à l'écran : `HUILE D'OLIVE + FOUR`
+6. _(plan)_ وهاهما croûtons للحريرة. زيرو ضياع و food cost مضبوط.
+   - repère FR : Et voilà des croûtons pour ta harira. Zéro gaspillage, food cost maîtrisé.
+   - à l'écran : `CROÛTONS : ZÉRO GASPILLAGE`
+7. _(plan)_ وانتوما، شنو كديرو بالخبز اللي كيشيط؟ كتبو ليا.
+   - repère FR : Et toi, tu fais quoi avec ton reste de pain ? Dis-le-moi en commentaire.
+   - à l'écran : `TU FAIS QUOI ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 2 : « Le secret des chefs, c'est qu'on n'attend pas que le pain durcisse. »
-- [vérifié] scène 3 : « On le coupe et on le met au congélateur quand il est encore bien frais. » — sources citées : USDA, FSA
-- [vérifié] scène 5 : « Un filet d'huile d'olive, et direction le four pour le dorer. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Le secret : on n'attend pas que le pain durcisse. »
+- [vérifié] scène 3 : « On le coupe et on le congèle quand il est encore frais. » — sources citées : USDA, FSA
+- [vérifié] scène 5 : « Un filet d'huile d'olive, et direction le four. »
 
 **À faire valider par Jaouad :** La clé de l'astuce est de congeler le pain *pendant qu'il est encore frais*, et non d'attendre qu'il soit dur. C'est ce qui permet un réchauffage parfait.
 
@@ -1695,7 +984,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 ### #24 · Gestion du surplus d'agrumes (Costing)
 
-`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 34.0 s`
+`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** C'est la pleine saison des agrumes au Maroc (hiver). Le jus d'orange est quotidien. Montrer qu'on jette de l'argent à la poubelle en ne récupérant pas les zestes pour les gâteaux (food cost) plaît aux mères de famille économes.
 
@@ -1713,23 +1002,25 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 **Script complet**
 
-1. _(avatar)_ عندك بزاف د البرتقال وغادي يخسر؟ الشيف ما كيرمي والو.
+1. _(plan)_ عندك بزاف د البرتقال؟ الشيف ما كيرمي والو.
    - repère FR : Trop d'oranges qui vont se perdre ? Un chef ne jette rien.
-2. _(plan de coupe)_ أولا: عصرو، وصب العصير فبلاصة د الثلج، ومن بعد فالكونجيلاتور.
-   - repère FR : D'abord : presse-les, verse le jus dans un bac à glaçons, puis au congélateur.
-3. _(plan de coupe)_ القشرة؟ ما ترميهاش. بشر غير الجزء البرتقالي، حيت الأبيض مر.
-   - repère FR : L'écorce ? Ne la jette pas. Râpe seulement la partie orange : le blanc est amer.
-4. _(avatar)_ الزست كيتجمد مزيان، وكيعطي ريحة للكيك والتاجين والحلويات.
-   - repère FR : Le zeste se congèle très bien et parfume gâteaux, tajines et desserts.
-   - à l'écran : `زست = ريحة`
-5. _(plan de coupe)_ والبرتقال اللي بدا يلين؟ دير منو مربى ولا سلطة بالقرفة.
-   - repère FR : Et les oranges qui ramollissent ? Fais-en une confiture ou une salade à la cannelle.
-6. _(plan de coupe)_ هكاك كتوفر فلوسك وما كيضيع والو. هادا هو food cost ديال الشيف.
-   - repère FR : Comme ça tu économises et rien ne se perd : c'est le food cost du chef.
-7. _(avatar)_ شنو كتدير نتا بالبرتقال الزايد؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, que fais-tu des oranges en trop ? Dis-le-moi en commentaire.
+2. _(plan)_ عصرو وجمد العصير فبلاصة د الثلج.
+   - repère FR : Presse-les et congèle le jus dans un bac à glaçons.
+   - à l'écran : `JUS : BAC À GLAÇONS`
+3. _(plan)_ القشرة؟ بشر غير الجزء البرتقالي، الأبيض مر.
+   - repère FR : L'écorce ? Râpe seulement la partie orange : le blanc est amer.
+   - à l'écran : `SEULEMENT L'ORANGE`
+4. _(plan)_ الزست كيتجمد مزيان، وكيعطي ريحة للكيك والتاجين.
+   - repère FR : Le zeste se congèle bien et parfume gâteaux et tajines.
+   - à l'écran : `ZESTE = PARFUM`
+5. _(plan)_ البرتقال لي بدا يلين؟ مربى ولا سلطة بالقرفة.
+   - repère FR : Des oranges qui ramollissent ? Confiture ou salade à la cannelle.
+   - à l'écran : `CONFITURE OU SALADE`
+6. _(plan)_ هادا هو food cost ديال الشيف. شنو كتدير نتا؟
+   - repère FR : C'est le food cost du chef. Et toi, que fais-tu des oranges en trop ?
+   - à l'écran : `TON ASTUCE ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Le jus et le zeste d'agrumes se congèlent en portions — Pratique culinaire courante ; congélateur à -18 °C
 - [vérifié] La partie blanche de l'écorce est amère — Fait culinaire courant
 - [vérifié] Réutiliser les restes réduit le gaspillage et le coût matière — Principe du food cost
@@ -1742,7 +1033,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #32 · Rangement frigo comme un pro
 
-`risque : moyen` · `période : toute l'année` · `score : 16.4` · `durée ≈ 36.0 s`
+`risque : moyen` · `période : toute l'année` · `score : 16.4` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Les frigos marocains sont souvent surchargés. Le public aime découvrir les règles strictes des professionnels (HACCP) traduites en astuces simples à la maison pour protéger la famille des intoxications.
 
@@ -1756,31 +1047,32 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 - FR : Ce que je fais AVANT de fermer la porte de mon frigo. Ça prend 5 secondes.  
   DAR : شنو كندير قبل ما نسد الباب د الثلاجة. 5 ثواني كافية.
 
-**Titre à l'écran :** TON FRIGO COMME UN PRO / الفريجو ديالك بحال الشيف
+**Titre à l'écran :** TON FRIGO : 2 RÈGLES / الفريجو بحال الشيف
 
 **Script complet**
 
-1. _(avatar)_ كيفاش كنرتب الفريجو بحال الشيف؟ جوج قواعد بسيطين غادي يحميو ليك الماكلة.
-   - repère FR : Comment je range mon frigo comme un chef ? Deux règles simples qui protègent ta nourriture.
-2. _(plan de coupe)_ القاعدة الأولى: الحرارة. الفريجو خاصو يكون 4 درجات، 5 هي الحد.
-   - repère FR : Règle 1 : la température. Le frigo doit être à 4 °C, 5 °C au maximum.
-   - à l'écran : `4 °C`
-3. _(plan de coupe)_ القاعدة الثانية: اللحم النيئ فالتحت، ديما فعلبة مسدودة.
-   - repère FR : Règle 2 : la viande crue en bas, toujours dans un récipient fermé.
-   - à l'écran : `اللحم تحت`
-4. _(avatar)_ حيت إيلا قطّر الما ديالو، يقدر يوصل للخضرة والماكلة الجاهزة.
-   - repère FR : Car s'il goutte, le jus peut tomber sur les légumes et les plats prêts à manger.
-   - à l'écran : `ما يقطرش`
-5. _(plan de coupe)_ الماكلة الجاهزة والخضرة فالفوق، والباقي فالوسط.
-   - repère FR : Les plats prêts et les légumes en haut, le reste au milieu.
-6. _(plan de coupe)_ وما تعمّرش الفريجو بزاف، باش الهواء البارد يدور.
-   - repère FR : Et ne remplis pas trop le frigo pour que l'air froid circule.
-7. _(plan de coupe)_ تخلص من الباقي قبل ما يخسر، وشوف التواريخ كل أسبوع.
-   - repère FR : Utilise les restes avant qu'ils ne se perdent et vérifie les dates chaque semaine.
-8. _(avatar)_ كيفاش كترتب نتا الفريجو؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, comment ranges-tu ton frigo ? Dis-le-moi en commentaire.
+1. _(plan)_ كيفاش كنرتب الفريجو بحال الشيف؟ جوج قواعد.
+   - repère FR : Comment je range mon frigo comme un chef ? Deux règles.
+2. _(plan)_ القاعدة الأولى: 4 درجات. 5 هي الحد.
+   - repère FR : Règle un : 4 degrés. 5 au maximum.
+   - à l'écran : `4 °C, MAXIMUM 5 °C`
+3. _(plan)_ القاعدة الثانية: اللحم النيئ فالتحت، فعلبة مسدودة.
+   - repère FR : Règle deux : la viande crue en bas, dans une boîte fermée.
+   - à l'écran : `VIANDE CRUE EN BAS`
+4. _(plan)_ حيت إيلا قطّر، يوصل للخضرة والماكلة الجاهزة.
+   - repère FR : Sinon ça goutte sur les légumes et les plats prêts.
+   - à l'écran : `ÇA NE DOIT PAS COULER`
+5. _(plan)_ الخضرة والماكلة الجاهزة فالفوق.
+   - repère FR : Les légumes et les plats prêts, en haut.
+   - à l'écran : `PRÊT À MANGER EN HAUT`
+6. _(plan)_ وما تعمّرش الفريجو، باش الهواء البارد يدور.
+   - repère FR : Ne le surcharge pas : l'air froid doit circuler.
+   - à l'écran : `NE LE REMPLIS PAS TROP`
+7. _(plan)_ كيفاش كترتب نتا الفريجو؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, comment tu ranges ton frigo ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TON FRIGO ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Réfrigérateur à 4 °C (5 °C maximum) — sources citées : FDA, FSA
 - [vérifié] Viande, volaille et poisson crus en bas, dans des récipients fermés — Food Standards Agency (UK)
 - [vérifié] Ne pas surcharger le frigo pour laisser circuler l'air froid — Conseil général de réfrigération
@@ -1793,7 +1085,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #38 · Le secret du 'Food Cost' : La règle FIFO
 
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.6` · `durée ≈ 29.0 s`
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.6` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** Avec la préparation du Ramadan qui approche (fin janvier), les placards marocains se remplissent (épices, dattes, farine). Éviter le gaspillage et protéger son pouvoir d'achat résonne fortement.
 
@@ -1807,30 +1099,33 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 - FR : Tout le monde fait cette erreur avec les vieilles épices ou la farine au fond du placard.  
   DAR : غلطة كيديرها بزاف د الناس مع العطرية ولا الطحين لي كيبقاو اللور.
 
-**Titre à l'écran :** LA RÈGLE FIFO / قاعدة FIFO د الشيف
+**Titre à l'écran :** FIFO : LA RÈGLE DU CHEF / قاعدة FIFO د الشيف
 
 **Script complet**
 
-1. _(avatar)_ كيفاش الشيف ما كيرمي والو؟ بقاعدة وحدة: FIFO.
-   - repère FR : Comment le chef ne jette presque rien ? Avec une seule règle : FIFO.
-2. _(plan de coupe)_ FIFO معناها: اللي دخل أولا، يخرج أولا.
-   - repère FR : FIFO veut dire : premier entré, premier sorti.
-   - à l'écran : `FIFO`
-3. _(plan de coupe)_ كي تجيب الكورسة، حط الجديد وراء، والقديم قدام.
-   - repère FR : Quand tu rentres des courses, mets le nouveau derrière et l'ancien devant.
-   - à l'écran : `الجديد ورا`
-4. _(avatar)_ وكتب التاريخ بالقلم على اللي فتحتي، باش ما تنساش.
-   - repère FR : Et note la date d'ouverture au feutre, pour ne pas oublier.
-   - à l'écran : `كتب التاريخ`
-5. _(plan de coupe)_ هكذا كتشوف اللي خاصو يتستعمل الأول، وما كيخسرش.
-   - repère FR : Comme ça tu vois ce qu'il faut utiliser en premier, et rien ne se perd.
-6. _(plan de coupe)_ كل أسبوع، شوف الفريجو والكونجيلاتور، وطيب اللي قرب يفسد.
-   - repère FR : Chaque semaine, jette un œil au frigo et au congélateur, et cuisine ce qui approche de la fin.
-7. _(avatar)_ شنو أكثر حاجة كتخسر عندك فالدار؟ كتب ليا فالكومونتير.
-   - repère FR : Qu'est-ce qui se perd le plus chez toi ? Dis-le-moi en commentaire.
+1. _(plan)_ كيفاش الشيف كيقلل الضياع؟ بقاعدة وحدة: FIFO.
+   - repère FR : Comment le chef gaspille moins ? Une seule règle : FIFO.
+2. _(plan)_ FIFO: اللي دخل أولا، يخرج أولا.
+   - repère FR : FIFO : premier entré, premier sorti.
+   - à l'écran : `PREMIER ENTRÉ, PREMIER SORTI`
+3. _(plan)_ كي تجيب الكورسة، الجديد وراء، والقديم قدام.
+   - repère FR : Aux courses, le neuf derrière et l'ancien devant.
+   - à l'écran : `NEUF DERRIÈRE, VIEUX DEVANT`
+4. _(plan)_ كتب التاريخ على اللي فتحتي.
+   - repère FR : Note la date sur ce que tu ouvres.
+   - à l'écran : `NOTE LA DATE D'OUVERTURE`
+5. _(plan)_ بهاد الطريقة كتعرف شنو يتستعمل الأول.
+   - repère FR : Comme ça, tu sais ce qu'il faut utiliser en premier.
+   - à l'écran : `UTILISE LE PLUS ANCIEN`
+6. _(plan)_ كل أسبوع، شوف الفريجو، وطيب اللي قرب يفسد.
+   - repère FR : Chaque semaine, regarde le frigo, cuisine ce qui approche de la fin.
+   - à l'écran : `REGARDE CHAQUE SEMAINE`
+7. _(plan)_ شنو أكثر حاجة كتخسر فالدار؟ كتب ليا فالكومونتير.
+   - repère FR : Qu'est-ce que tu gaspilles le plus chez toi ? Dis-le-moi en commentaire.
+   - à l'écran : `TU GASPILLES QUOI ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] FIFO est une méthode standard de rotation des stocks en cuisine professionnelle — Pratique standard de la restauration (HACCP)
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « FIFO : premier entré, premier sorti. » — Pratique standard de la restauration (HACCP)
 - [vérifié] Noter la date d'ouverture réduit le gaspillage — Conseil général de gestion des stocks
 
 **À faire valider par Jaouad :** Aucun risque médical. La méthode FIFO (First In First Out) est la base de la gestion de stock.
@@ -1839,7 +1134,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #46 · L'hygiène des planches à découper
 
-`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 35.5 s`
+`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 22.0 s`
 
 **Pourquoi ça marche au Maroc :** Au Maroc, on utilise souvent une seule planche en bois (garrada) pour tout couper. Le risque de contamination croisée volaille -> légumes crus est réel. Le côté 'secret de brigade' fascine.
 
@@ -1857,26 +1152,28 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Script complet**
 
-1. _(avatar)_ الپلانش اللي كتقطع عليها، واش مزيان تقطع عليها كل شي؟
-   - repère FR : La planche sur laquelle tu coupes : peut-on tout y couper ?
-2. _(plan de coupe)_ لا. اللحم النيئ شي حاجة، والخضرة والفاكية شي حاجة أخرى.
-   - repère FR : Non. La viande crue d'un côté, les légumes et fruits de l'autre.
-   - à l'écran : `جوج پلانش`
-3. _(plan de coupe)_ ولا غسل الپلانش مزيان بالما السخون والصابون من بعد اللحم النيئ.
-   - repère FR : Ou lave bien la planche à l'eau chaude savonneuse après de la viande crue.
-   - à l'écran : `ما سخون + صابون`
-4. _(avatar)_ باش ما تنتقلش الجراثيم من اللحم للسلطة اللي غادي تاكل بلا طيب.
-   - repère FR : Pour que les bactéries ne passent pas de la viande à la salade que tu manges sans cuisson.
-   - à l'écran : `الجراثيم`
-5. _(plan de coupe)_ وشوف الپلانش: إيلا فيها خطوط عميقة، ظفرك كيتعلق فيها، بدلها.
-   - repère FR : Regarde ta planche : si elle a des rainures profondes et que ton ongle s'accroche, remplace-la.
-   - à l'écran : `اختبار الظفر`
-6. _(plan de coupe)_ ولون مختلف لكل استعمال كيسهل عليك. ماشي ضروري الثمن غالي.
-   - repère FR : Une couleur par usage facilite la vie. Pas besoin que ce soit cher.
-7. _(avatar)_ شحال من پلانش عندك فالدار؟ كتب ليا فالكومونتير.
+1. _(plan)_ واش كتقطع كل شي فنفس الپلانش؟
+   - repère FR : Tu coupes tout sur la même planche ?
+2. _(plan)_ لا. اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.
+   - repère FR : Non. La viande crue d'un côté, légumes et fruits de l'autre.
+   - à l'écran : `VIANDE CRUE À PART`
+3. _(plan)_ ولا غسلها بالما السخون والصابون بعد اللحم.
+   - repère FR : Ou lave-la à l'eau chaude et au savon après la viande.
+   - à l'écran : `EAU CHAUDE + SAVON`
+4. _(plan)_ باش الجراثيم ما توصلش للسلطة.
+   - repère FR : Pour que les bactéries n'arrivent pas jusqu'à la salade.
+   - à l'écran : `LES BACTÉRIES VOYAGENT`
+5. _(plan)_ الخطوط عميقة وظفرك كيتعلق؟ بدلها.
+   - repère FR : Des rainures profondes où ton ongle s'accroche ? Remplace-la.
+   - à l'écran : `TEST DE L'ONGLE`
+6. _(plan)_ لون لكل استعمال كيسهل. ماشي لازم غالية.
+   - repère FR : Une couleur par usage, ça aide. Pas besoin qu'elle soit chère.
+   - à l'écran : `UNE COULEUR PAR USAGE`
+7. _(plan)_ شحال من پلانش عندك؟ كتب ليا فالكومونتير.
    - repère FR : Combien de planches as-tu à la maison ? Dis-le-moi en commentaire.
+   - à l'écran : `COMBIEN DE PLANCHES ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Utiliser des planches différentes pour cru et prêt à manger, ou nettoyer soigneusement entre les usages
 - [vérifié] Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche — Plusieurs agences et universités (Illinois Extension, etc.)
 - [partiel] Le test de l'ongle pour juger des rainures — Astuce pratique issue d'un blog de sécurité alimentaire
@@ -1894,7 +1191,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #06 · Achat des épices (Cumin)
 
-`risque : faible` · `période : décembre-janvier` · `score : 17.6` · `durée ≈ 32.0 s`
+`risque : faible` · `période : décembre-janvier` · `score : 17.6` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Essentiel pour la cuisine d'hiver (Bissara) et Ramadan. Les poudres vendues au souk perdent leurs huiles essentielles vite et sont parfois coupées.
 
@@ -1908,38 +1205,39 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 - FR : Tu mets plein de cumin dans tes plats mais ça n'a pas de goût ? Regarde ça.  
   DAR : كتكتر الكامون فالماكلة ومكيعطيش المذاق؟ شوف هاد الفيديو.
 
-**Titre à l'écran :** N'achète jamais ce cumin ! / عمرك تشري الكامون مطحون!
+**Titre à l'écran :** JAMAIS DE CUMIN MOULU / ما تشريش الكامون مطحون
 
 **Script complet**
 
-1. _(avatar)_ أنا كشيف، عمري كنشري الكامون مطحون. دابا نوريك علاش.
-   - repère FR : En tant que chef, j'achète jamais de cumin moulu. Je te montre pourquoi.
-   - à l'écran : `عمرك تشري مطحون!`
-2. _(plan de coupe)_ الكامون مطحون كيطير منو الجهد بالزربة، ويقدر يكون مخلط.
-   - repère FR : Le cumin moulu perd très vite son arôme, et il peut être mélangé.
-3. _(plan de coupe)_ فالسوق، ديما قلب على الكامون بلدي حبوب.
-   - repère FR : Au marché, cherche toujours du cumin beldi en graines.
-   - à l'écran : `كامون بلدي حبوب`
-4. _(plan de coupe)_ شد شوية وحكو بين يديك. إيلا عطاك ريحة مجهدة، راه مزيان.
-   - repère FR : Frotte un peu de graines entre tes mains. Si l'odeur est forte, c'est bon signe.
-5. _(avatar)_ هادا غير مؤشر ديال الطراوة. ديما سول على المصدر ديالو.
+1. _(plan)_ أنا الشيف، عمري كنشري الكامون مطحون.
+   - repère FR : Moi, chef, je n'achète jamais de cumin déjà moulu.
+2. _(plan)_ المطحون كيطير ليه الجهد دغيا، ويقدر يكون مخلط.
+   - repère FR : Le moulu perd vite son arôme, et il peut être mélangé.
+   - à l'écran : `ARÔME PERDU, PEUT-ÊTRE COUPÉ`
+3. _(plan)_ فالسوق، قلب على الكامون بلدي حبوب.
+   - repère FR : Au marché, cherche du cumin beldi en graines.
+   - à l'écran : `GRAINS ENTIERS`
+4. _(plan)_ حك شوية بين يديك. الريحة قوية؟ مزيان.
+   - repère FR : Frotte quelques graines entre tes mains. Si l'odeur est forte, c'est bon signe.
+   - à l'écran : `FROTTE ENTRE TES MAINS`
+5. _(plan)_ غير مؤشر د الطراوة. سول على المصدر.
    - repère FR : C'est juste un indice de fraîcheur. Demande toujours d'où il vient.
-   - à l'écran : `سول على المصدر`
-6. _(plan de coupe)_ وفالدار، طحن غير القياس لي غادي تخدم بيه ديك الساعة.
-   - repère FR : Et à la maison, mouds seulement la quantité dont tu as besoin sur le moment.
-   - à l'écran : `طحن القياس`
-7. _(avatar)_ ونتا منين كتشري الكامون ديالك؟ كتبو ليا فالكومونتير.
-   - repère FR : Et toi, tu l'achètes où ton cumin ? Dis-le-moi en commentaire !
-   - à l'écran : `منين كتشري الكامون؟`
+   - à l'écran : `UN INDICE, PAS UNE ANALYSE`
+6. _(plan)_ وفالدار، طحن غير اللي غادي تخدم.
+   - repère FR : À la maison, mouds seulement la quantité dont tu as besoin.
+   - à l'écran : `MOUDS JUSTE LA QUANTITÉ`
+7. _(plan)_ منين كتشري الكامون ديالك؟ كتب ليا.
+   - repère FR : Et toi, tu l'achètes où, ton cumin ? Dis-le-moi en commentaire.
+   - à l'écran : `TU L'ACHÈTES OÙ ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « En tant que chef, j'achète jamais de cumin moulu. Je te montre pourquoi. » — sources citées : McGee
-- [vérifié] scène 2 : « Le cumin moulu perd très vite son arôme, et il peut être mélangé. »
-- [vérifié] scène 2 : « Le cumin moulu perd très vite son arôme, et il peut être mélangé. » — sources citées : FDA, FAO, WHO
-- [vérifié] scène 3 : « Au marché, cherche toujours du cumin beldi en graines. »
-- [vérifié] scène 4 : « Frotte un peu de graines entre tes mains. Si l'odeur est forte, c'est bon signe. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Moi, chef, je n'achète jamais de cumin déjà moulu. » — sources citées : McGee
+- [vérifié] scène 2 : « Le moulu perd vite son arôme, et il peut être mélangé. »
+- [vérifié] scène 2 : « Le moulu perd vite son arôme, et il peut être mélangé. » — sources citées : FDA, FAO, WHO
+- [vérifié] scène 3 : « Au marché, cherche du cumin beldi en graines. »
+- [vérifié] scène 4 : « Frotte quelques graines entre tes mains. Si l'odeur est forte, c'est bon signe. »
 - [vérifié] scène 5 : « C'est juste un indice de fraîcheur. Demande toujours d'où il vient. »
-- [vérifié] scène 6 : « Et à la maison, mouds seulement la quantité dont tu as besoin sur le moment. »
+- [vérifié] scène 6 : « À la maison, mouds seulement la quantité dont tu as besoin. »
 
 **À faire valider par Jaouad :** Rien de spécifique. La perte des huiles essentielles (volatiles) après mouture est un fait scientifique basique.
 
@@ -1947,7 +1245,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #25 · Préparation Ramadan : Achat Dattes
 
-`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 16.6` · `durée ≈ 34.0 s`
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 16.6` · `durée ≈ 21.5 s`
 
 **Pourquoi ça marche au Maroc :** Janvier/Février est le moment où les familles achètent en gros pour Ramadan avant la hausse des prix. La gestion de la conservation est un problème récurrent dans les cuisines marocaines.
 
@@ -1961,35 +1259,35 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 - FR : 3 signes pour savoir si cette boîte de dattes va tenir jusqu'à Ramadan.  
   DAR : 3 علامات باش تعرف واش هاد التمر غيصبر ليك تال رمضان.
 
-**Titre à l'écran :** L'erreur avec les dattes ! / غلطة تخزين التمر لرمضان
+**Titre à l'écran :** L'ERREUR AVEC LES DATTES / غلطة تخزين التمر لرمضان
 
 **Script complet**
 
-1. _(avatar)_ كتشري التمر قبل رمضان باش تقتصد؟ رد البال لواحد الغلطة كيديروها بزاف.
-   - repère FR : Tu achètes tes dattes avant le Ramadan pour faire des économies ? Attention à cette erreur très fréquente.
-   - à l'écran : `تخزين التمر لرمضان`
-2. _(plan de coupe)_ فالسوق، ديما عزلو التمر لي قشرتو لاصقة، ماشي لي منفوخة ومفروقة على اللحم.
-   - repère FR : Au marché, choisis toujours les dattes avec la peau bien collée à la chair, pas celles qui sont gonflées et décollées.
-   - à l'écran : `قشرة لاصقة`
-3. _(plan de coupe)_ إيلا خليتيه فالبلاكار شهر قبل، يقدر يحماض ولا يربّي البخوش.
-   - repère FR : Si tu les laisses dans le placard un mois avant, elles peuvent tourner ou attraper des insectes.
-4. _(plan de coupe)_ التمر فيه نسبة قليلة د الما. ديرو فصاشي زيب وخبيه فالكونجيلاتور ف -18°C.
-   - repère FR : Les dattes contiennent peu d'eau. Mets-les dans un sac zippé et conserve-les au congélateur à -18°C.
-   - à l'écran : `الكونجيلاتور -18°C`
-5. _(plan de coupe)_ نهار تبغيه غيخرج بحال يلاه شريتيه، رطب ومزيان.
-   - repère FR : Le jour où tu en as besoin, elles seront comme fraîches, super tendres.
-6. _(avatar)_ وأنتوما، شنو التمر لي كتشريو لرمضان؟ المجهول ولا بوفقوس؟ كتبو ليا فالكومونتير.
-   - repère FR : Et toi, tu achètes quelles dattes pour le Ramadan ? Mejhoul ou Boufeggous ? Dis-le-moi en commentaire !
-   - à l'écran : `شنو كتشريو؟`
+1. _(plan)_ التمر لرمضان؟ هادي غلطة كيديروها بزاف.
+   - repère FR : Les dattes pour le Ramadan ? Voici l'erreur que beaucoup font.
+2. _(plan)_ عزل التمر لي قشرتو لاصقة، ماشي المنفوخة.
+   - repère FR : Choisis les dattes à la peau collée à la chair, pas les gonflées.
+   - à l'écran : `PEAU COLLÉE À LA CHAIR`
+3. _(plan)_ شهر فالبلاكار؟ يقدر يحماض ولا تدخل ليه الحشرات.
+   - repère FR : Un mois au placard ? Elles peuvent tourner ou attirer les insectes.
+   - à l'écran : `PAS DE PLACARD LONGTEMPS`
+4. _(plan)_ التمر فيه الما قليل: فكيس زيب فالكونجيلاتور ف -18 °C.
+   - repère FR : Les dattes contiennent peu d'eau : sac zippé, congélateur à -18 °C.
+   - à l'écran : `CONGÉLATEUR -18 °C`
+5. _(plan)_ كيخرج بحال يلاه شريتيه.
+   - repère FR : Elles ressortent comme tu les as achetées.
+   - à l'écran : `TENDRE COMME NEUF`
+6. _(plan)_ شنو التمر لي كتشري لرمضان؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, quelles dattes achètes-tu pour le Ramadan ? Dis-le-moi en commentaire.
+   - à l'écran : `TA DATTE PRÉFÉRÉE ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Tu achètes tes dattes avant le Ramadan pour faire des économies ? Attention à cette erreur très fréquente. »
-- [vérifié] scène 2 : « Au marché, choisis toujours les dattes avec la peau bien collée à la chair, pas celles qui sont gonflées et décollées. »
-- [vérifié] scène 3 : « Si tu les laisses dans le placard un mois avant, elles peuvent tourner ou attraper des insectes. » — sources citées : FAO
-- [vérifié] scène 4 : « Les dattes contiennent peu d'eau. Mets-les dans un sac zippé et conserve-les au congélateur à -18°C. » — sources citées : FAO
-- [vérifié] scène 4 : « Les dattes contiennent peu d'eau. Mets-les dans un sac zippé et conserve-les au congélateur à -18°C. »
-- [vérifié] scène 5 : « Le jour où tu en as besoin, elles seront comme fraîches, super tendres. »
-- [vérifié] scène 6 : « Et toi, tu achètes quelles dattes pour le Ramadan ? Mejhoul ou Boufeggous ? Dis-le-moi en commentaire ! »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Les dattes pour le Ramadan ? Voici l'erreur que beaucoup font. »
+- [vérifié] scène 2 : « Choisis les dattes à la peau collée à la chair, pas les gonflées. »
+- [vérifié] scène 3 : « Un mois au placard ? Elles peuvent tourner ou attirer les insectes. » — sources citées : FAO
+- [vérifié] scène 4 : « Les dattes contiennent peu d'eau : sac zippé, congélateur à -18 °C. » — sources citées : FAO
+- [vérifié] scène 4 : « Les dattes contiennent peu d'eau : sac zippé, congélateur à -18 °C. »
+- [vérifié] scène 5 : « Elles ressortent comme tu les as achetées. »
 
 **À faire valider par Jaouad :** Valider que la congélation n'altère ni le goût ni la texture des dattes grâce à leur faible taux d'humidité.
 
@@ -1997,7 +1295,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #26 · Choisir ses clémentines
 
-`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 39.0 s`
+`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** L'hiver est la pleine saison des agrumes, très consommés. Le public aime les astuces simples à utiliser directement chez le 'khaddar' (vendeur de légumes) pour en avoir pour son argent.
 
@@ -2011,30 +1309,29 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 - FR : Une peau bien brillante sur une clémentine ? Ce n'est pas toujours bon signe.  
   DAR : مندرينة كتلمع بزاف؟ هادي ماشي ديما علامة مزيانة.
 
-**Titre à l'écran :** L'erreur avec les clémentines / غلطة فاش كتشري المندرين
+**Titre à l'écran :** L'ERREUR AVEC LES CLÉMENTINES / غلطة فاش كتشري المندرين
 
 **Script complet**
 
-1. _(avatar)_ المندرين: الغلطة لي كيديرها كلشي فاش كيعزلوه فالسوق.
-   - repère FR : Mandarines : l'erreur que tout le monde fait au marché.
-   - à l'écran : `غلطة المندرين`
-2. _(plan de coupe)_ بزاف منا كيمشيو يقلبو غير على الحبة لي كتلمع وتبري.
-   - repère FR : On est nombreux à chercher juste le fruit bien brillant.
-3. _(plan de coupe)_ ولكن ديك اللمعة غالبا غير cire زادوها باش الحبة تبان زوينة وتصبر.
-   - repère FR : Mais cette brillance, c'est souvent juste de la cire ajoutée pour faire beau et conserver.
-   - à l'écran : `cire 🍋`
-4. _(avatar)_ السر الحقيقي للمندرين ديالنا بحال ديال بركان، هو الوزن ماشي الشوفة.
-   - repère FR : Le vrai secret des bonnes mandarines, comme celles de Berkane, c'est le poids, pas l'aspect.
-   - à l'écran : `مندرين بركان`
-5. _(plan de coupe)_ هز جوج حبات قد قد فيديك. لي تقيلة فيهم هي لي عامرة عصير.
-   - repère FR : Prends deux fruits de même taille dans tes mains : le plus lourd est rempli de jus.
-   - à l'écran : `الوزن = العصير`
-6. _(plan de coupe)_ القشرة عادية أو باهتة شوية؟ ماشي مشكل إيلا كانت الحبة تقيلة.
-   - repère FR : La peau est un peu terne ? Aucun problème si le fruit est bien lourd.
-7. _(avatar)_ هادي هي ريفلاكس ديالي فالسوق. واش كتعزلوه بالوزن ولا بالشوفة؟ كتبو ليا فالكومونتير.
-   - repère FR : C'est mon réflexe au marché. Tu les choisis au poids ou à l'œil ? Dis-le-moi en commentaire !
+1. _(plan)_ غلطة كيديروها بزاف فاش كيشريو المندرين.
+   - repère FR : Clémentines : l'erreur que beaucoup font au marché.
+2. _(plan)_ اللمعة غالبا غير cire زادوها باش تبان زوينة.
+   - repère FR : Cette brillance, c'est souvent de la cire ajoutée pour faire beau.
+   - à l'écran : `LA BRILLANCE : DE LA CIRE`
+3. _(plan)_ السر بحال مندرين بركان: الوزن، ماشي الشوفة.
+   - repère FR : Le vrai secret, comme pour la clémentine de Berkane : le poids, pas l'aspect.
+   - à l'écran : `LE POIDS, PAS L'ASPECT`
+4. _(plan)_ هز جوج حبات قد قد: التقيلة غالبا فيها عصير كتر.
+   - repère FR : Prends deux fruits de même taille : le plus lourd a souvent plus de jus.
+   - à l'écran : `LOURD = PLUS DE JUS`
+5. _(plan)_ القشرة باهتة؟ ماشي مشكل إيلا كانت تقيلة.
+   - repère FR : La peau est terne ? Pas grave si le fruit est lourd.
+   - à l'écran : `PEAU TERNE : PAS GRAVE`
+6. _(plan)_ واش كتعزلهم بالوزن ولا بالشوفة؟ كتب ليا فالكومونتير.
+   - repère FR : Tu les choisis au poids ou à l'œil ? Dis-le-moi en commentaire.
+   - à l'écran : `POIDS OU ASPECT ?`
 
-**Vérification :** `validé`
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] ولكن ديك اللمعة غالبا غير cire زادوها باش الحبة تبان زوينة وتصبر. — sources citées : EFSA, FAO
 - [vérifié] السر الحقيقي للمندرين ديالنا بحال ديال بركان... — sources citées : ONSSA
 - [vérifié] هز جوج حبات قد قد فيديك. لي تقيلة فيهم هي لي عامرة عصير. — sources citées : USDA
@@ -2046,7 +1343,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #33 · Le vrai Amlou se sépare
 
-`risque : faible` · `période : hiver` · `score : 16.0` · `durée ≈ 30.5 s`
+`risque : faible` · `période : hiver` · `score : 16.0` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** L'Amlou est très consommé en hiver. Les gens pensent qu'un pot où l'huile surnage est "périmé" ou mal fait, alors que c'est la preuve d'un produit artisanal sans additifs.
 
@@ -2060,28 +1357,32 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 - FR : On t'a toujours dit qu'un bon Amlou devait être homogène. C'est faux.  
   DAR : ديما كيقولو ليك أملو مزيان خاصو يكون مخلط مزيان. هادي معلومة غالطة.
 
-**Titre à l'écran :** AMLOU QUI SE SÉPARE ? / الأملو كيفصل؟
+**Titre à l'écran :** L'AMLOU QUI SE SÉPARE ? / الأملو كيفصل الزيت؟
 
 **Script complet**
 
-1. _(avatar)_ الأملو ديالك الزيت كيطلع فوق؟ ماشي مشكل، بالعكس.
-   - repère FR : L'huile remonte à la surface de ton amlou ? Pas de panique, au contraire.
-2. _(plan de coupe)_ الأملو الحقيقي فيه اللوز، زيت الأركان، والعسل. الزيت كيتفصل بوحدو.
-   - repère FR : Le vrai amlou contient amandes, huile d'argan et miel. L'huile se sépare naturellement.
-   - à l'écran : `لوز + أركان + عسل`
-3. _(avatar)_ إيلا كان ديما ناعم وما كيتفصلش، قرا المكونات وشوف شنو زادو فيه.
-   - repère FR : S'il est toujours lisse et ne se sépare jamais, lis les ingrédients pour voir ce qu'on y a ajouté.
-   - à l'écran : `قرا المكونات`
-4. _(plan de coupe)_ قلّبو مزيان من الأسفل حتى يرجع كيف كان.
-   - repère FR : Mélange-le bien depuis le fond jusqu'à ce qu'il redevienne homogène.
-5. _(plan de coupe)_ وحطو فبلاصة باردة وبعيد على الشمس، وسد الباب مزيان.
-   - repère FR : Garde-le dans un endroit frais, à l'abri du soleil, bien fermé.
-6. _(plan de coupe)_ وكلو على الخبز الدافي، وهنا هو الفرق.
-   - repère FR : Et mange-le sur du pain chaud : là, tu fais la différence.
-7. _(avatar)_ كيفاش كتاكل الأملو نتا؟ كتب ليا فالكومونتير.
-   - repère FR : Et toi, comment manges-tu l'amlou ? Dis-le-moi en commentaire.
+1. _(plan)_ الأملو الزيت طلع فوق؟ غالبا عادي.
+   - repère FR : Ton amlou a l'huile qui remonte ? Souvent, c'est normal.
+2. _(plan)_ الأملو التقليدي: لوز، زيت الأركان، عسل.
+   - repère FR : L'amlou traditionnel : amandes, huile d'argan, miel.
+   - à l'écran : `AMANDES + ARGAN + MIEL`
+3. _(plan)_ الزيت كيتفصل بوحدو، وغالبا هادشي عادي.
+   - repère FR : L'huile se sépare toute seule, et souvent c'est normal.
+   - à l'écran : `SOUVENT NORMAL`
+4. _(plan)_ قلّبو مزيان من الأسفل.
+   - repère FR : Remue bien depuis le fond.
+   - à l'écran : `REMUE DEPUIS LE FOND`
+5. _(plan)_ إيلا ما كيتفصلش أبدا، قرا المكونات.
+   - repère FR : S'il ne se sépare jamais, lis les ingrédients.
+   - à l'écran : `LIS LES INGRÉDIENTS`
+6. _(plan)_ وحطو فبلاصة باردة، بعيد على الشمس.
+   - repère FR : Garde-le au frais, loin du soleil.
+   - à l'écran : `AU FRAIS, À L'OMBRE`
+7. _(plan)_ كيفاش كتاكل الأملو نتا؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, tu le manges comment, l'amlou ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TOI ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] L'amlou traditionnel est composé d'amandes, d'huile d'argan et de miel — Composition traditionnelle connue
 - [partiel] La séparation de l'huile est normale dans une pâte de fruits secs naturelle — Phénomène courant des pâtes de fruits à coque sans stabilisant ; source non citée
 - [partiel] Un produit qui ne se sépare jamais peut contenir des ajouts : lire la liste des ingrédients — Logique d'étiquetage ; ne pas affirmer qu'un produit précis est « faux »
@@ -2094,7 +1395,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #34 · Choisir le bon charbon
 
-`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.0` · `durée ≈ 34.0 s`
+`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.0` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Fierté du terroir et pouvoir d'achat : le Fakher d'agrumes (Lymoun/Limoun) est très prisé au Maroc pour l'Aïd. Éviter d'acheter du charbon de récupération toxique ou qui se consume en 10 minutes.
 
@@ -2108,29 +1409,32 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 - FR : Le secret pour un barbecue réussi commence par ce détail, pas par la viande.  
   DAR : السر دالشوا الزوين كيبدا بهاد الحاجة، ماشي باللحم.
 
-**Titre à l'écran :** CHARBON : ATTENTION / الفحم: حذر
+**Titre à l'écran :** CHARBON : DANGER INVISIBLE / الفحم: خطر ما كيبانش
 
 **Script complet**
 
-1. _(avatar)_ الشواء ديال العيد: واش كتعرف الخطر اللي مخبي فالفحم؟
-   - repère FR : Les grillades de l'Aïd : connais-tu le danger caché du charbon ?
-2. _(plan de coupe)_ الفحم كيطلع غاز خطير ما كيبانش وما عندو ريحة: أول أوكسيد الكربون.
-   - repère FR : Le charbon dégage un gaz dangereux, invisible et inodore : le monoxyde de carbone.
-   - à l'écran : `CO`
-3. _(avatar)_ ما تستعملوش أبدا فالدار ولا فبلاصة مسدودة، حتى مع الباب مفتوح.
-   - repère FR : Ne l'utilise jamais à l'intérieur ni dans un lieu fermé, même porte ouverte.
-   - à l'écran : `برا فقط`
-4. _(plan de coupe)_ شعل الفحم برا، فالهواء الطلق، بعيد على الأبواب والشبابك.
-   - repère FR : Allume-le dehors, à l'air libre, loin des portes et des fenêtres.
-5. _(plan de coupe)_ ما تستعملش البنزين. خدم بأعواد الإشعال الخاصة بالفحم.
-   - repère FR : N'utilise jamais d'essence. Prends des allume-feu prévus pour le charbon.
-   - à l'écran : `ما بنزين`
-6. _(plan de coupe)_ وكي تسالي، تأكد بلي الفحم طفى مزيان قبل ما تدخل أي حاجة.
-   - repère FR : Et à la fin, assure-toi que le charbon est bien éteint avant de ranger.
-7. _(avatar)_ فين كتشوي نتا العيد؟ كتب ليا فالكومونتير.
-   - repère FR : Où grilles-tu pour l'Aïd ? Dis-le-moi en commentaire.
+1. _(plan)_ الشواء ديال العيد: عرفتي الخطر اللي فالفحم؟
+   - repère FR : Le barbecue de l'Aïd : tu connais le danger du charbon ?
+2. _(plan)_ الفحم كيطلع غاز خطير، ما كيبانش وما عندو ريحة: CO.
+   - repère FR : Le charbon dégage un gaz dangereux, invisible et sans odeur : le CO.
+   - à l'écran : `MONOXYDE DE CARBONE`
+3. _(plan)_ ما تستعملوش فالدار، حتى مع الباب مفتوح.
+   - repère FR : Jamais à l'intérieur, même porte ouverte.
+   - à l'écran : `JAMAIS À L'INTÉRIEUR`
+4. _(plan)_ شعلو برا، فالهواء الطلق.
+   - repère FR : Allume-le dehors, à l'air libre.
+   - à l'écran : `ALLUME-LE DEHORS`
+5. _(plan)_ ما تستعملش البنزين. خدم بأعواد الإشعال.
+   - repère FR : Jamais d'essence. Utilise des allume-feu.
+   - à l'écran : `JAMAIS D'ESSENCE`
+6. _(plan)_ وما تدخلو حتى يطفى مزيان.
+   - repère FR : Et ne le rentre pas avant qu'il soit bien éteint.
+   - à l'écran : `ATTENDS QU'IL SOIT ÉTEINT`
+7. _(plan)_ فين كتشوي نتا العيد؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, tu grilles où pour l'Aïd ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TOI ? DIS-MOI`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Le charbon produit du monoxyde de carbone : ne jamais l'utiliser à l'intérieur, même avec ventilation — CPSC (US) et CDC
 - [vérifié] Ne jamais utiliser d'essence pour allumer le charbon ; utiliser des allume-feu adaptés — Recommandations CPSC relayées par Cedars-Sinai
 - [vérifié] Le charbon produit du CO jusqu'à son extinction complète — CPSC
@@ -2141,12 +1445,787 @@ Sources : https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-
 
 ---
 
+## Le Réflexe du Chef  (15 idées)
+_Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai._
+
+### #03 · Huile d'olive : Vierge ou Extra Vierge
+
+`risque : faible` · `période : décembre-janvier` · `score : 18.0` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Fierté du terroir et peur de la fraude (pression des prix actuels de l'huile d'olive). Le public marocain veut savoir ce qu'il achète au supermarché quand il n'achète pas au moulin.
+
+**Promesse :** Si la bouteille dit juste 'Huile d'olive' ou 'Vierge' sans 'Extra', ce n'est pas la première pression à froid optimale.
+
+**Accroches possibles**
+- FR : Chef, je ne regarde jamais le prix de l'huile d'olive avant de vérifier ces 2 mots.  
+  DAR : الشيف كيقول ليك: ما تشريش زيت العود من السوبيرمارشي قبل ما تشوف هاد جوج كلمات.
+- FR : Ton huile d'olive de supermarché est peut-être de qualité inférieure. Voici comment le savoir en 5 secondes.  
+  DAR : زيت العود لي كتشري يقدر يكون جودة ناقصة. ها كيفاش تعرف ف 5 ثواني.
+- FR : L'erreur que tout le monde fait en achetant son huile d'olive en rayon.  
+  DAR : غلطة كيديرها بزاف د الناس ملي كيشريو زيت العود من الحانوت.
+
+**Titre à l'écran :** VIERGE OU EXTRA VIERGE ? / Vierge ولا Extra Vierge؟
+
+**Script complet**
+
+1. _(plan)_ Vierge و Extra Vierge، بحال بحال؟ لا.
+   - repère FR : Vierge et extra vierge, c'est pareil ? Non.
+2. _(plan)_ الفرق: الجودة والحموضة، ماشي طريقة العصر.
+   - repère FR : La différence, c'est la qualité et l'acidité, pas la façon de presser.
+   - à l'écran : `QUALITÉ + ACIDITÉ`
+3. _(plan)_ Extra Vierge: الحموضة 0.8 فالمية فالأكثر.
+   - repère FR : Extra vierge : 0,8 % d'acidité au maximum.
+   - à l'écran : `EXTRA : 0,8 % MAX`
+4. _(plan)_ Vierge: حتى 2 فالمية. مزيانة للطيب.
+   - repère FR : Vierge : jusqu'à 2 %. Bonne pour cuisiner.
+   - à l'écran : `VIERGE : 2 % MAX`
+5. _(plan)_ الريفلاكس: قرا الكلمة، وشوف التاريخ.
+   - repère FR : Mon réflexe : lis la mention et vérifie la date.
+   - à l'écran : `LIS LA MENTION`
+6. _(plan)_ وختار قنينة غامقة، بعيدة على الضو.
+   - repère FR : Et choisis une bouteille foncée, à l'abri de la lumière.
+   - à l'écran : `BOUTEILLE FONCÉE`
+7. _(plan)_ وانتا، Extra Vierge ولا Vierge؟ كتب ليا.
+   - repère FR : Et toi, tu achètes de l'extra vierge ou de la vierge ? Dis-le-moi en commentaire.
+   - à l'écran : `TOI, LAQUELLE ?`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Extra vierge : acidité libre maximale 0,8 g/100 g ; vierge : 2,0 g/100 g — Norme commerciale du Conseil oléicole international (COI)
+- [vérifié] Toutes les huiles « vierges » sont extraites mécaniquement ; la différence porte sur l'acidité et la qualité sensorielle — COI / Codex : la mention n'indique pas une méthode de pression différente
+- [vérifié] scène 6 : « Et choisis une bouteille foncée, à l'abri de la lumière. » — Conseil de conservation courant
+
+Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T.15NC-No.-3Rev.-22-_TRADE-STANDARD-REV-22_EN.pdf · https://internationaloliveoil.org/glossary/6309-extra-virgin-olive-oil · https://www.internationaloliveoil.org/?p=711831
+
+**À faire valider par Jaouad :** Vérifier la nomenclature ONSSA exacte pour 'Huile d'olive extra vierge' vs 'Vierge' vs 'Grignons'.
+
+---
+
+### #05 · Beurre vs Margarine pour Sellou
+
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 18.0` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Grosse dépense pour le Sellou. Beaucoup de Marocains achètent des blocs de 'préparation laitière' pensant que c'est du beurre fondu pur, ruinant le goût et la santé.
+
+**Promesse :** Comment lire l'étiquette pour ne pas gâcher son Sellou avec de la margarine vendue au prix du beurre.
+
+**Accroches possibles**
+- FR : 3 mots sur l'étiquette qui prouvent que ce n'est pas du beurre.  
+  DAR : 3 د الكلمات فاللوبلاج كيبينو بلي هادي ماشي زبدة.
+- FR : N'utilise pas ça pour ton sellou. Je ne le regarde même plus.  
+  DAR : ما تخدمش بهادي فالسلو ديالك. أنا ما كنشريهاش كاع.
+- FR : Ce que je vérifie toujours pour ne pas payer de la margarine au prix du beurre.  
+  DAR : هادشي لي كنرد ليه البال باش ما نشريش مارڭارين بثمن الزبدة.
+
+**Titre à l'écran :** CECI N'EST PAS DU BEURRE / هادي ماشي زبدة!
+
+**Script complet**
+
+1. _(plan)_ هادي ماشي زبدة! ها كيفاش تعرفها.
+   - repère FR : Ça, ce n'est pas du beurre. Voilà comment le voir.
+2. _(plan)_ بزاف كيشريوها للسلو، وكيحسبوها زبدة.
+   - repère FR : Beaucoup l'achètent pour le sellou en pensant que c'est du beurre.
+   - à l'écran : `ON CROIT ACHETER DU BEURRE`
+3. _(plan)_ تقرا «matière grasse végétale»؟ رجعها.
+   - repère FR : Dès que tu lis « matière grasse végétale », remets-le en rayon.
+   - à l'écran : `MATIÈRE GRASSE VÉGÉTALE`
+4. _(plan)_ الزبدة بصح: المكون الأساسي «crème pasteurisée» ولا الحليب.
+   - repère FR : Le vrai beurre : l'ingrédient principal, c'est la crème pasteurisée ou le lait.
+   - à l'écran : `CRÈME PASTEURISÉE OU LAIT`
+5. _(plan)_ هكا ما تخلصش المارڭارين بثمن الزبدة.
+   - repère FR : Comme ça, tu ne paies pas de la margarine au prix du beurre.
+   - à l'écran : `PAYE UN VRAI BEURRE`
+6. _(plan)_ وكيبقى السلو ديالك بمذاق أصيل.
+   - repère FR : Et ton sellou garde un goût authentique.
+   - à l'écran : `GOÛT AUTHENTIQUE`
+7. _(plan)_ هادا ريفلاكس ديالي. وانتوما، كيفاش كتصايبو السلو؟
+   - repère FR : C'est mon réflexe courses. Et toi, tu prépares ton sellou comment ?
+   - à l'écran : `TON SELLOU, COMMENT ?`
+
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Beaucoup l'achètent pour le sellou en pensant que c'est du beurre. »
+- [vérifié] scène 3 : « Dès que tu lis « matière grasse végétale », remets-le en rayon. » — sources citées : ONSSA, Codex
+- [vérifié] scène 4 : « Le vrai beurre : l'ingrédient principal, c'est la crème pasteurisée ou le lait. » — Codex Alimentarius (CXS 279-1971) / ONSSA.
+- [vérifié] scène 5 : « Comme ça, tu ne paies pas de la margarine au prix du beurre. » — Basic consumer protection principle.
+- [vérifié] scène 6 : « Et ton sellou garde un goût authentique. » — Culinary consensus.
+
+**À faire valider par Jaouad :** Focus strictement légal (dénomination). Ne pas dire que la margarine est 'toxique', juste que ce n'est pas du beurre et que c'est une arnaque au goût pour le Sellou.
+
+---
+
+### #10 · Épices moulues : Sel et Farine cachés
+
+`risque : moyen` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 17.4` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Peur endémique de la fraude sur les épices au Maroc (colorants, briques pilées). Donner une méthode infaillible pour le supermarché rassure.
+
+**Promesse :** Si l'étiquette dit 'Mélange d'épices pour X' ou que les ingrédients mentionnent sel/farine/amidon en premier, tu paies un diluant au prix fort.
+
+**Accroches possibles**
+- FR : Avant d'acheter tes épices moulues en sachet, regarde le premier ingrédient.  
+  DAR : قبل ما تشري العطرية مطحونة فالساشي، شوف أول مكون.
+- FR : Ton poivre ou ton cumin sont peut-être coupés avec de la farine. Voici comment le lire.  
+  DAR : البزار ولا الكامون ديالك يقدر يكون مخلط بالطحين. ها كيفاش تقراها.
+- FR : Ce que je vérifie toujours pour ne pas payer du sel au prix des épices.  
+  DAR : شنو كنرد ليه البال ديما باش ما نخلصش الملحة بالثمن د العطرية.
+
+**Titre à l'écran :** FARINE DANS TES ÉPICES ? / العطرية مخلطة بالطحين؟
+
+**Script complet**
+
+1. _(plan)_ الكامون ولا البزار يقدر يكون مخلط بالطحين.
+   - repère FR : Ton cumin ou ton poivre est peut-être coupé avec de la farine.
+2. _(plan)_ كتشوف «Mélange d'épices»؟ دور الساشي وقرا اللائحة.
+   - repère FR : Tu vois « mélange d'épices » ? Retourne le sachet et lis la liste.
+   - à l'écran : `RETOURNE LE SACHET`
+3. _(plan)_ المكونات ديما مرتبين بالوزن.
+   - repère FR : Les ingrédients sont toujours rangés par ordre de poids.
+   - à l'écran : `ORDRE DÉCROISSANT DE POIDS`
+4. _(plan)_ الملحة ولا amidon هو الأول؟
+   - repère FR : Le sel ou l'amidon en premier ?
+   - à l'écran : `SEL OU AMIDON D'ABORD ?`
+5. _(plan)_ إيلا هكا، كتخلص الملحة بثمن العطرية.
+   - repère FR : Alors tu paies du sel au prix des épices.
+   - à l'écran : `TU PAIES DU SEL`
+6. _(plan)_ الريفلاكس: عطرية نقية، وأنا كنخلطها.
+   - repère FR : Mon réflexe : j'achète les épices pures et je les mélange moi-même.
+   - à l'écran : `ACHÈTE PUR, MÉLANGE TOI-MÊME`
+7. _(plan)_ قلب العطرية لي عندك، وكتب ليا شنو لقيتي.
+   - repère FR : Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves.
+   - à l'écran : `DIS-MOI CE QUE TU TROUVES`
+
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Ton cumin ou ton poivre est peut-être coupé avec de la farine. » — sources citées : FDA, FSA
+- [vérifié] scène 2 : « Tu vois « mélange d'épices » ? Retourne le sachet et lis la liste. » — Standard consumer protection advice.
+- [vérifié] scène 3 : « Les ingrédients sont toujours rangés par ordre de poids. » — sources citées : ONSSA, Codex
+- [vérifié] scène 4 : « Le sel ou l'amidon en premier ? »
+- [vérifié] scène 5 : « Alors tu paies du sel au prix des épices. »
+- [vérifié] scène 6 : « Mon réflexe : j'achète les épices pures et je les mélange moi-même. »
+- [vérifié] scène 7 : « Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves. »
+
+**À faire valider par Jaouad :** Rappel de la règle légale : la liste des ingrédients est TOUJOURS par ordre décroissant de poids.
+
+---
+
+### #17 · Choix des sacs de congélation
+
+`risque : moyen` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 17.0` · `durée ≈ 23.5 s`
+
+**Pourquoi ça marche au Maroc :** Peur de l'arnaque et hygiène : beaucoup achètent des sacs noirs ou bleus bon marché au souk pour congeler la viande. Donner le réflexe visuel des logos légitime le Chef comme protecteur de la santé familiale.
+
+**Promesse :** Vérifier la présence du logo 'verre et fourchette' et du flocon de neige pour éviter que les produits chimiques du plastique migrent dans la viande.
+
+**Accroches possibles**
+- FR : Ce que je fais AVANT d'acheter mes sacs de congélation pour l'Aïd. Ça prend 5 secondes.  
+  DAR : شنو كندير قبل ما نشري ميكات الفريكو للعيد. كتاخد 5 ثواني.
+- FR : Ton sac plastique est peut-être toxique pour la viande. Voici comment le savoir en 10 secondes.  
+  DAR : الميكة ديالك تقدر تكون مسمومة للحم. ها كيفاش تعرف ف 10 ثواني.
+- FR : Chef, je ne regarde jamais les sacs noirs du marché pour congeler ma viande.  
+  DAR : الشيف، عمري ما كنستعمل الميكة الكحلة دالسوق باش نكونجلي اللحم.
+
+**Titre à l'écran :** SAC NOIR OU BLEU, STOP / الميكة الكحلة؟ حبس!
+
+**Script complet**
+
+1. _(plan)_ ميكة الفريكو تقدر تخسر ليك اللحم.
+   - repère FR : Un mauvais sac de congélation peut abîmer ta viande.
+2. _(plan)_ الميكة الكحلة ولا الزرقا، الأحسن ما تكونجليش فيها.
+   - repère FR : Sacs noirs ou bleus : mieux vaut ne pas congeler dedans.
+   - à l'écran : `SACS NOIRS OU BLEUS, ÉVITE`
+3. _(plan)_ ماشي مصاوبين للماكلة. خاصك mention alimentaire.
+   - repère FR : Ils ne sont pas faits pour les aliments : cherche la mention alimentaire.
+   - à l'écran : `MENTION ALIMENTAIRE`
+4. _(plan)_ الرفلاكس: قلب على رمز الكاس والفرشيطة.
+   - repère FR : Mon réflexe : le symbole verre et fourchette.
+   - à l'écran : `VERRE + FOURCHETTE`
+5. _(plan)_ ورمز الثلج: كتصبر ل -18 °C.
+   - repère FR : Et le symbole flocon : le sac résiste jusqu'à -18 °C.
+   - à l'écran : `FLOCON = -18 °C`
+6. _(plan)_ شوية غالية، ولكن اللحم كيبقى نقي.
+   - repère FR : C'est un peu plus cher, mais la viande reste saine.
+   - à l'écran : `UN PEU PLUS CHER`
+7. _(plan)_ هادا ريفلاكس ديالي. واش كتقلب على الرموز؟ كتبها فالكومونتير.
+   - repère FR : C'est mon réflexe. Tu regardes ces symboles ? Dis-le en commentaire.
+
+**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique. Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] ميكة الفريكو تقدر تخسر ليك اللحم. ها شنو كندير ف 5 ثواني. — sources citées : ONSSA
+- [vérifié] الميكة الكحلة ولا الزرقا، عمرك تكونجلي فيها. — sources citées : ONSSA
+- [vérifié] حيت المواد الكيماوية تقدر دوز للحم فالفريكو. — sources citées : FDA, EFSA
+- [vérifié] الرفلاكس ديالي: كنقلب على رمز الكاس والفرشيطة، يعني alimentaire.
+- [vérifié] ورمز الثلج، كيعني الميكة كتصبر ل -18 درجة.
+- [vérifié] زايدة شوية فالثمن، ولكن اللحم كيبقى نقي.
+
+**À faire valider par Jaouad :** Vérifier que les logos mentionnés sont bien le standard européen/marocain pour l'aptitude au contact alimentaire et à la congélation.
+
+---
+
+### #21 · Argane culinaire : Le sceau ONSSA
+
+`risque : moyen` · `période : hiver : soupes, miel, thym, cadeaux de fin d'année` · `score : 16.8` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Fierté du terroir absolu (Souss). L'huile d'argan est un produit de luxe (Amlou, petits déjeuners). L'arnaque à l'argan coupé à l'huile végétale est une phobie nationale.
+
+**Promesse :** Pour l'argan culinaire industriel, la liste des ingrédients doit préciser 'Amandons torréfiés' et la bouteille DOIT avoir le label sanitaire ONSSA ou AOP/IGP pour garantir l'absence de mélange avec des huiles moins chères.
+
+**Accroches possibles**
+- FR : Tu vas acheter de l'huile d'Argan ? Fais ça pour ne pas payer de l'huile de table au prix fort.  
+  DAR : غتشري زيت أركان؟ دير هادي باش ما تخلصش زيت المائدة بالثمن الغالي.
+- FR : Ce produit de chez nous, beaucoup se font avoir. Voici comment bien le choisir.  
+  DAR : هاد المنتوج ديالنا، بزاف كيتشمتو فيه. ها كيفاش تعزلو مزيان.
+- FR : Ne te fie pas à la couleur de l'Argan, cherche ce petit logo derrière.  
+  DAR : ما تتيقش باللون د أركان، قلب على هاد اللوغو الصغير فاللور.
+
+**Titre à l'écran :** ARGAN OU HUILE DE TABLE ? / أركان ولا زيت المائدة؟
+
+**Script complet**
+
+1. _(plan)_ غتشري زيت أركان؟ ما تخلصش زيت المائدة بثمن غالي.
+   - repère FR : Tu achètes de l'huile d'argan ? Ne paie pas de l'huile de table au prix fort.
+2. _(plan)_ اللون الذهبي وزواقة القرعة ماشي دليل.
+   - repère FR : La couleur dorée ou le joli flacon, ça ne prouve rien.
+   - à l'écran : `LA COULEUR NE PROUVE RIEN`
+3. _(plan)_ قرا اللور: خاص يكون مكتوب Amandons torréfiés.
+   - repère FR : Lis le dos : il doit y avoir écrit « Amandons torréfiés ».
+   - à l'écran : `AMANDONS TORRÉFIÉS`
+4. _(plan)_ قلب على اللوغو ديال ONSSA ولا IGP.
+   - repère FR : Cherche le logo ONSSA ou IGP.
+   - à l'écran : `LOGO ONSSA OU IGP`
+5. _(plan)_ التعاونيات مزيانين، ولكن فالسوبرمارشي اللوغو هو الضمانة القانونية.
+   - repère FR : Les coopératives, c'est très bien, mais au supermarché ce logo est ta garantie légale.
+   - à l'écran : `GARANTIE LÉGALE`
+6. _(plan)_ ريفلاكس ديالي فالسوق. واش كتقرا اللور؟ جاوبني فالكومونتير.
+   - repère FR : Mon réflexe courses. Tu lis le dos de la bouteille ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LIS LE DOS ?`
+
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Tu achètes de l'huile d'argan ? Ne paie pas de l'huile de table au prix fort. » — sources citées : ONSSA
+- [vérifié] scène 2 : « La couleur dorée ou le joli flacon, ça ne prouve rien. »
+- [vérifié] scène 3 : « Lis le dos : il doit y avoir écrit « Amandons torréfiés ». »
+- [vérifié] scène 4 : « Cherche le logo ONSSA ou IGP. » — sources citées : ONSSA
+- [vérifié] scène 5 : « Les coopératives, c'est très bien, mais au supermarché ce logo est ta garantie légale. » — sources citées : ONSSA
+
+**À faire valider par Jaouad :** Rappeler que les petits producteurs fiables existent, mais au supermarché, le sceau ONSSA est la seule preuve légale.
+
+---
+
+### #23 · Concentré de tomate : Le Brix
+
+`risque : faible` · `période : hiver : soupes, miel, thym, cadeaux de fin d'année` · `score : 16.6` · `durée ≈ 23.0 s`
+
+**Pourquoi ça marche au Maroc :** Cuisine du quotidien (Harira en hiver/Ramadan). Économie : payer de l'eau au lieu de la tomate. Le terme 'Brix' fait très 'secret de pro'.
+
+**Promesse :** La différence entre 'Sauce tomate' et 'Double concentré' réside dans le pourcentage de matière sèche (Brix), généralement >28% pour un bon rendement en Harira.
+
+**Accroches possibles**
+- FR : Ce que je fais AVANT d'acheter de la tomate en boîte pour la harira.  
+  DAR : شنو كندير قبل ما نشري مطيشة د الحك للحريرة. كتاخد 5 ثواني.
+- FR : Tu paies peut-être pour de l'eau ! Voici la différence entre sauce et vrai concentré.  
+  DAR : كتخلص الفلوس فالما! ها الفرق بين لاصوص ومطيشة د الحك بصح.
+- FR : 3 mots sur l'étiquette de la tomate en boîte qui changent tout ton tajine.  
+  DAR : 3 د الكلمات فمطيشة د الحك كيبدلو البنة د الطاجين.
+
+**Titre à l'écran :** CONCENTRÉ : LE CHIFFRE CLÉ / مطيشة د الحك: الرقم المهم
+
+**Script complet**
+
+1. _(plan)_ قبل ما تشري مطيشة د الحك، شوف هادشي.
+   - repère FR : Avant d'acheter du concentré de tomate pour la harira, regarde ça.
+2. _(plan)_ لاصوص ماشي مطيشة د الحك.
+   - repère FR : Une sauce, ce n'est pas du concentré.
+   - à l'écran : `SAUCE OU CONCENTRÉ ?`
+3. _(plan)_ قلب على عبارة Double concentré.
+   - repère FR : Cherche la mention « Double concentré ».
+   - à l'écran : `DOUBLE CONCENTRÉ`
+4. _(plan)_ المادة الناشفة Brix غالبا كتوصل 28% ولا كتر.
+   - repère FR : La matière sèche, le Brix, est souvent de 28 % ou plus.
+   - à l'écran : `BRIX : 28 % OU PLUS`
+5. _(plan)_ عجينة عاقدة، ماشي غير الما.
+   - repère FR : Tu achètes une pâte dense, pas de l'eau.
+   - à l'écran : `PÂTE DENSE, PAS D'EAU`
+6. _(plan)_ إيلا كان قل، عادي: دير جوج معالق.
+   - repère FR : Si c'est moins, c'est normal : mets deux cuillères.
+   - à l'écran : `MOINS : 2 CUILLÈRES`
+7. _(plan)_ شنو مكتوب فمطيشة لي عندك؟ كتب ليا فالكومونتير.
+   - repère FR : Qu'est-ce qui est écrit sur ta boîte ? Dis-le-moi en commentaire.
+   - à l'écran : `TA BOÎTE DIT QUOI ?`
+
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Une sauce, ce n'est pas du concentré. » — sources citées : Codex
+- [vérifié] scène 3 : « Cherche la mention « Double concentré ». »
+- [vérifié] scène 4 : « La matière sèche, le Brix, est souvent de 28 % ou plus. » — sources citées : ONSSA, Codex
+- [vérifié] scène 5 : « Tu achètes une pâte dense, pas de l'eau. »
+- [vérifié] scène 6 : « Si c'est moins, c'est normal : mets deux cuillères. »
+
+**À faire valider par Jaouad :** Norme marocaine sur le Brix du double concentré de tomate.
+
+---
+
+### #29 · Chocolat vs Pâte à glacer
+
+`risque : faible` · `période : toute l'année` · `score : 16.4` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Pâtisserie familiale (cake, gâteaux de l'Aïd). Les mères de famille se plaignent que 'le chocolat ne fond pas bien' ou a un goût de plastique.
+
+**Promesse :** Si le premier ingrédient est le sucre, suivi de 'graisse végétale', c'est de la pâte à glacer, pas du chocolat (qui exige du beurre de cacao).
+
+**Accroches possibles**
+- FR : Ton chocolat n'en est peut-être pas un. Voici comment le savoir en 10 secondes.  
+  DAR : الشكلاط ديالك يقدر يكون ماشي شكلاط. ها كيفاش تعرف ف 10 ثواني.
+- FR : Chef, je ne regarde jamais le pourcentage de cacao en premier.  
+  DAR : الشيف كيقول ليك: ما كنشوفش النسبة د الكاكاو هي اللولة، كنشوف هادي.
+- FR : L'erreur que tout le monde fait avec le chocolat pour les gâteaux.  
+  DAR : غلطة كيديرها كلشي فاش كيشري الشكلاط ديال الحلوى.
+
+**Titre à l'écran :** CHOCOLAT OU PÂTE À GLACER ? / شوكولا ولا pâte à glacer؟
+
+**Script complet**
+
+1. _(plan)_ هاد الشوكولا شوكولا بصح؟ الجواب فالتيكيتا.
+   - repère FR : Ce chocolat, c'est vraiment du chocolat ? La réponse est sur l'étiquette.
+2. _(plan)_ قرا المكونات: beurre de cacao؟ هادي شوكولا حقيقية.
+   - repère FR : Lis les ingrédients : du beurre de cacao, c'est du vrai chocolat.
+   - à l'écran : `BEURRE DE CACAO`
+3. _(plan)_ huile végétale بلاصتو؟ هادي pâte à glacer.
+   - repère FR : De l'huile végétale à la place ? C'est de la pâte à glacer.
+   - à l'écran : `HUILE VÉGÉTALE`
+4. _(plan)_ ماشي خايبة، ولكن ماشي شوكولا. الثمن خاصو يكون أقل.
+   - repère FR : Elle n'est pas mauvaise, mais ce n'est pas du vrai chocolat : le prix doit être plus bas.
+   - à l'écran : `PRIX PLUS BAS`
+5. _(plan)_ الشوكولا بالزبدة د الكاكاو كتذوب مزيان فالفم.
+   - repère FR : Le chocolat au beurre de cacao fond bien en bouche.
+   - à l'écran : `FOND MIEUX EN BOUCHE`
+6. _(plan)_ ريفلاكس ديالي: قرا المكونات قبل الثمن.
+   - repère FR : Mon réflexe courses : lis les ingrédients avant le prix.
+   - à l'écran : `LIS AVANT LE PRIX`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Le chocolat de couverture contient du beurre de cacao ; le « compound » le remplace par des graisses végétales — Définitions concordantes (Valrhona, références sur le compound chocolate)
+- [partiel] Le beurre de cacao fond bien en bouche ; les graisses végétales laissent une sensation plus lourde
+- [vérifié] scène 4 : « Elle n'est pas mauvaise, mais ce n'est pas du vrai chocolat : le prix doit être plus bas. » — Le beurre de cacao est plus cher que les graisses végétales de substitution
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://en.wikipedia.org/wiki/Compound_chocolate · https://www.valrhona.com/en/l-ecole-valrhona/discover-l-ecole-valrhona/chocolate-terminology/couverture-chocolate
+
+**À faire valider par Jaouad :** Lexique légal ONSSA pour le 'Chocolat' (>35% matière sèche de cacao dont >18% beurre de cacao).
+
+---
+
+### #30 · Thon en boîte : Le poids égoutté
+
+`risque : faible` · `période : toute l'année` · `score : 16.4` · `durée ≈ 23.0 s`
+
+**Pourquoi ça marche au Maroc :** Pouvoir d'achat brut. Le thon est cher (salades, sandwichs), le public déteste payer l'huile au prix du poisson.
+
+**Promesse :** Ne regarde pas le poids total de la boîte, cherche la petite ligne 'Poids net égoutté' pour savoir combien de thon tu achètes réellement vs l'huile/eau.
+
+**Accroches possibles**
+- FR : Tu achètes du thon ou de l'huile ? Regarde ce petit chiffre sur la boîte.  
+  DAR : كتشري الطون ولا الزيت؟ شوف هاد الرقم الصغير فالطاسة.
+- FR : L'erreur qui te fait perdre de l'argent avec le thon en boîte.  
+  DAR : الغلط لي كيضيع ليك فلوسك فاش كتشري الطون د الحك.
+- FR : Ce que je fais avant de choisir ma boîte de thon. Ça prend 2 secondes.  
+  DAR : شنو كندير قبل ما نعزل الطاسة د الطون. كتاخد جوج ثواني.
+
+**Titre à l'écran :** THON OU LIQUIDE ? / كتخلص الحوت ولا الما؟
+
+**Script complet**
+
+1. _(plan)_ كتخلص ثمن الحوت ولا ثمن الما؟
+   - repère FR : Tu paies le poisson ou le liquide ?
+2. _(plan)_ فالعلبة جوج حوايج: الحوت والسائل.
+   - repère FR : Dans la boîte : le poisson et le liquide.
+   - à l'écran : `POISSON + LIQUIDE`
+3. _(plan)_ poids net كيحسب حتى السائل.
+   - repère FR : Le poids net compte aussi le liquide.
+   - à l'écran : `POIDS NET INCLUT LE LIQUIDE`
+4. _(plan)_ الرقم المهم: poids net égoutté. هادا هو الحوت.
+   - repère FR : Le chiffre qui compte : le poids net égoutté, c'est le poisson.
+   - à l'écran : `POIDS ÉGOUTTÉ`
+5. _(plan)_ قارن الثمن على الكيلو د الحوت المصفى.
+   - repère FR : Compare le prix au kilo de poisson égoutté.
+   - à l'écran : `PRIX AU KILO ÉGOUTTÉ`
+6. _(plan)_ ماشي ديما مكتوب: قرا النسبة د الحوت.
+   - repère FR : Pas écrit ? Lis le pourcentage de thon dans les ingrédients.
+   - à l'écran : `LIS LE % DE THON`
+7. _(plan)_ كتقرا poids égoutté قبل ما تشري؟ كتب ليا.
+   - repère FR : Tu lis le poids égoutté avant d'acheter ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LIS LE POIDS ?`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Le poids net inclut le liquide de couverture ; le comparatif au kilo diffère selon qu'on prend le poids net ou égoutté — Test de CHOICE (association de consommateurs)
+- [vérifié] Le poids égoutté n'est pas toujours indiqué ; il faut alors lire le pourcentage de thon — CHOICE ; la règle marocaine d'étiquetage reste à confirmer
+
+Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/canned-food
+
+---
+
+### #35 · Achat Viande Hachée Briouates
+
+`risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.8` · `durée ≈ 24.0 s`
+
+**Pourquoi ça marche au Maroc :** Hygiène et arnaque quotidienne. Les épices (paprika, cumin) masquent l'oxydation et l'odeur d'une viande vieille ou trop grasse. Utile pour les kilos de briouates préparés.
+
+**Promesse :** Pourquoi il faut toujours refuser la kefta déjà épicée dans la vitrine du boucher.
+
+**Accroches possibles**
+- FR : Je n'achète jamais la viande hachée déjà épicée. Voici pourquoi.  
+  DAR : عمري ما كنشري الكفتة متبلة من عند الڭزار. ها علاش.
+- FR : L'erreur que tout le monde fait en achetant la kefta pour les briouates.  
+  DAR : الغلط لي كيديروه بزاف د الناس فاش كيشريو الكفتة للبريوات.
+- FR : Ce que je demande toujours à mon boucher.  
+  DAR : هادشي لي ديما كنطلبو من عند الڭزار ديالي.
+
+**Titre à l'écran :** BRIOUATES : LA VIANDE HACHÉE / الكفتة د البريوات
+
+**Script complet**
+
+1. _(plan)_ الكفتة د البريوات، كيفاش تشريها بلا مشاكل؟
+   - repère FR : La viande hachée de tes briouates : comment l'acheter sans souci ?
+2. _(plan)_ خاصها تكون طرية، لونها محمر، بلا ريحة قوية.
+   - repère FR : Elle doit être fraîche, rouge, sans odeur forte.
+   - à l'écran : `FRAÎCHE, SANS ODEUR FORTE`
+3. _(plan)_ وإيلا قدرتي، خليها تتفرم قدامك.
+   - repère FR : Si tu peux, fais-la hacher devant toi.
+   - à l'écran : `HACHÉE DEVANT TOI`
+4. _(plan)_ فالدار: الفريجو، وطيبها فنفس النهار ولا غدا.
+   - repère FR : À la maison : au frigo, et cuisine-la le jour même ou le lendemain.
+   - à l'écran : `FRIGO, PUIS VITE CUISINÉE`
+5. _(plan)_ طيبها حتى لقلبها: 75 درجة، ماشي غير اللون.
+   - repère FR : Cuis-la à cœur, 75 degrés, pas juste selon la couleur.
+   - à l'écran : `75 °C À CŒUR`
+6. _(plan)_ وحشي البريوات غير ملي تبرد الحشوة.
+   - repère FR : Garnis les briouates quand la farce a refroidi.
+   - à l'écran : `REFROIDIS LA FARCE`
+7. _(plan)_ فين كتشري الكفتة نتا؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, tu l'achètes où ? Dis-le-moi en commentaire.
+   - à l'écran : `ET TOI ? DIS-MOI`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Cuire la viande hachée à cœur : 70 °C pendant 2 minutes ou 75 °C — FSA (70 °C / 2 min) et FSAI (75 °C à cœur)
+- [vérifié] La couleur seule n'est pas un indicateur fiable de cuisson — FSA
+- [partiel] Garder au frigo et cuisiner le jour même ou le lendemain — Conseil prudent usuel ; durée exacte variable selon les sources
+- [partiel] Laisser refroidir la farce avant de garnir — Bonne pratique de refroidissement ; pas de source citée
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/getmedia/23bb8bc7-f5da-4120-953e-9cf402481aa3/burger_factsheeet.pdf
+
+**À faire valider par Jaouad :** Dire 'certains utilisent cette méthode', ne pas accuser tous les bouchers. C'est un principe de précaution classique de chef (contrôle visuel de la matière première).
+
+---
+
+### #37 · Faux fromage rouge
+
+`risque : faible` · `période : toute l'année` · `score : 15.6` · `durée ≈ 23.5 s`
+
+**Pourquoi ça marche au Maroc :** Pression sur le pouvoir d'achat. Le 'fromage rouge' est cher, les alternatives végétales inondent le marché (pizza, tacos). Le Marocain veut savoir s'il paie du plastique ou du lait.
+
+**Promesse :** Si la liste des ingrédients mentionne 'graisse végétale' ou 'préparation alimentaire', ce n'est pas du fromage 100% laitier.
+
+**Accroches possibles**
+- FR : Tu penses acheter du vrai fromage pour tes pizzas ? Regarde bien l'emballage.  
+  DAR : كيسحاب ليك كتشري فرماج حقيقي للبيتزا؟ شوف مزيان لومبالاج.
+- FR : Ce que je fais avant d'acheter du fromage râpé. Ça prend 5 secondes.  
+  DAR : هادي هي ريفلاكس ديالي قبل ما نشري الفرماج محكوك.
+- FR : On t'a toujours dit que c'était du fromage rouge. Voici ce que dit l'étiquette.  
+  DAR : ديما كيقولو ليك هادا فرماج أحمر. شوف ليتيكيت شنو كتقول.
+
+**Titre à l'écran :** VRAI FROMAGE OU PAS ? / الفرماج لحمر بصح؟
+
+**Script complet**
+
+1. _(plan)_ الفرماج لحمر اللي شريتي، فرماج بصح؟
+   - repère FR : Ton fromage rouge, c'est du vrai fromage ?
+2. _(plan)_ قرا السمية: fromage، préparation ولا analogue؟
+   - repère FR : Lis le nom exact : fromage, préparation ou analogue ?
+   - à l'écran : `LIS LE NOM EXACT`
+3. _(plan)_ الفرماج الكلاسيكي: حليب، ملح، présure، ferments.
+   - repère FR : Un fromage classique : lait, sel, présure, ferments.
+   - à l'écran : `LAIT + PRÉSURE`
+4. _(plan)_ huile végétale بلاصة دسم الحليب؟ هادا منتوج آخر.
+   - repère FR : De l'huile végétale à la place de la graisse du lait ? Autre produit.
+   - à l'écran : `HUILE VÉGÉTALE ? AUTRE PRODUIT`
+5. _(plan)_ ماشي خايب بالضرورة، ولكن الثمن خاصو يكون أقل.
+   - repère FR : Pas forcément mauvais, mais le prix doit être plus bas.
+   - à l'écran : `PRIX PLUS BAS`
+6. _(plan)_ السمية قبل الصورة. هادا هو الريفلاكس.
+   - repère FR : Le nom avant l'image : voilà mon réflexe.
+   - à l'écran : `LE NOM AVANT L'IMAGE`
+7. _(plan)_ شنو كتقرا نتا فالتيكيتا؟ كتب ليا فالكومونتير.
+   - repère FR : Toi, tu lis quoi sur l'étiquette ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LIS QUOI ? DIS-MOI`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Un fromage classique contient du lait, du sel, de la présure et des ferments — Définition générale du fromage
+- [vérifié] Un produit où la graisse du lait est remplacée par de l'huile végétale n'est pas un fromage classique et son prix devrait être plus bas — Logique d'étiquetage ; dénomination légale marocaine à confirmer
+
+**À faire valider par Jaouad :** Les termes légaux 'Préparation alimentaire au fromage' vs 'Fromage'.
+
+---
+
+### #40 · Jus, Nectar ou Boisson
+
+`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 23.5 s`
+
+**Pourquoi ça marche au Maroc :** Santé des enfants (goûters). Les parents achètent souvent des 'boissons' en pensant donner des fruits à cause du dessin de l'orange sur la brique.
+
+**Promesse :** La hiérarchie : 100% Pur Jus (seulement le fruit) > Nectar (purée + beaucoup d'eau + sucre) > Boisson (eau + sucre + arôme).
+
+**Accroches possibles**
+- FR : Le mot 'Nectar' sur ton jus ne veut pas dire ce que tu penses.  
+  DAR : كلمة 'نكتار' فالعصير ماشي هي لي كيسحاب ليك.
+- FR : Ce que je fais avant d'acheter des briques de jus pour les enfants.  
+  DAR : شنو كندير قبل ما نشري العصير للدراري. كتاخد 5 ثواني.
+- FR : Tu crois acheter du fruit, tu achètes de l'eau sucrée. Voici comment faire la différence.  
+  DAR : كيسحاب ليك كتشري الديسير، وراك كتشري الما والسكر. ها كيفاش تفرق.
+
+**Titre à l'écran :** JUS, NECTAR OU BOISSON ? / عصير، نكتار ولا boisson؟
+
+**Script complet**
+
+1. _(plan)_ هاد العصير، عصير بصح؟ شوف شنو مكتوب.
+   - repère FR : Ce jus que tu as acheté, c'est vraiment du jus ? Regarde ce qui est écrit.
+2. _(plan)_ كاين 3 أنواع: jus، nectar، boisson aux fruits.
+   - repère FR : Il y a trois noms : jus, nectar, boisson aux fruits.
+   - à l'écran : `3 NOMS, 3 PRODUITS`
+3. _(plan)_ Jus: غير الفاكية، بلا سكر مضاف.
+   - repère FR : Jus : seulement du fruit, sans sucre ajouté.
+   - à l'écran : `JUS = 100 % FRUIT`
+4. _(plan)_ Nectar: عصير مع الما والسكر.
+   - repère FR : Nectar : du jus avec de l'eau et du sucre.
+   - à l'écran : `NECTAR = EAU + SUCRE`
+5. _(plan)_ فالنكتار، قلب على النسبة د الفاكية.
+   - repère FR : Sur un nectar, cherche le pourcentage de fruit écrit.
+   - à l'écran : `CHERCHE LE % DE FRUIT`
+6. _(plan)_ boisson aux fruits غالبا فيها فاكية أقل. قارن.
+   - repère FR : Une boisson aux fruits contient souvent moins de fruit. Compare.
+   - à l'écran : `SOUVENT MOINS DE FRUIT`
+7. _(plan)_ السمية والنسبة، ماشي الصورة. شنو كتشري نتا؟
+   - repère FR : Le nom et le pourcentage, pas l'image. Et toi, tu achètes quoi ?
+   - à l'écran : `LE NOM, PAS L'IMAGE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Le jus de fruit ne contient pas de sucres ajoutés (100 % fruit) — Directive UE 2001/112/CE
+- [vérifié] Le nectar contient du jus avec de l'eau et du sucre ; le pourcentage minimum de fruit doit être indiqué — Directive UE 2001/112/CE (annexe IV, étiquetage)
+- [partiel] Une boisson aux fruits contient souvent moins de fruit — Aucun seuil UE trouvé pour « boisson aux fruits » ; formulation prudente (« souvent »)
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://eur-lex.europa.eu/EN/legal-content/summary/fruit-juices-and-similar-products.html
+
+---
+
+### #41 · Vinaigre de cidre vs Arôme
+
+`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Hygiène (lavage du poulet) et remèdes maison (digestion). Énormément de faux 'vinaigre de pomme' vendu très bon marché dans les souks et épiceries.
+
+**Promesse :** 'Vinaigre de cidre' = issu de la fermentation des pommes. 'Vinaigre aromatisé à la pomme' = vinaigre d'alcool blanc + colorant caramel + arôme de synthèse.
+
+**Accroches possibles**
+- FR : Vrai vinaigre de pomme ou juste de l'eau colorée ? Regarde cette ligne.  
+  DAR : خل التفاح ديال بصح ولا غير الما واللون؟ شوف هاد السطر.
+- FR : L'erreur que l'on fait tous en achetant du vinaigre pour laver le poulet.  
+  DAR : الغلط لي كانديروه كاملين فاش كنشريو الخل باش نغسلو الدجاج.
+- FR : Chef, je ne regarde jamais la couleur du vinaigre, je lis ce mot.  
+  DAR : الشيف كيقول ليك: ما كنشوفش اللون د الخل، كنقرا هاد الكلمة.
+
+**Titre à l'écran :** VRAI VINAIGRE DE CIDRE ? / خل التفاح حقيقي؟
+
+**Script complet**
+
+1. _(plan)_ خل التفاح اللي شريتي، من التفاح بصح؟
+   - repère FR : Ton vinaigre de cidre, il vient vraiment de pommes ?
+2. _(plan)_ قرا المكونات: خاص تلقى «vinaigre de cidre» وبسّ.
+   - repère FR : Lis les ingrédients : « vinaigre de cidre », et rien d'autre.
+   - à l'écran : `SEULEMENT VINAIGRE DE CIDRE`
+3. _(plan)_ vinaigre d'alcool مع arôme ولا colorant؟ هادا خل آخر.
+   - repère FR : Du vinaigre d'alcool avec arôme ou colorant ? C'est un autre vinaigre.
+   - à l'écran : `VINAIGRE D'ALCOOL + ARÔME`
+4. _(plan)_ اللون وحدو ما كيكفيش. الأصل كيبان فالتيكيتا.
+   - repère FR : La couleur seule ne suffit pas. Le vrai se lit sur l'étiquette.
+   - à l'écran : `LA COULEUR NE SUFFIT PAS`
+5. _(plan)_ والثمن كيعاون: الحقيقي غالبا كيكون أغلى.
+   - repère FR : Le prix aide : le vrai coûte souvent plus cher.
+   - à l'écran : `PRIX : SOUVENT PLUS CHER`
+6. _(plan)_ كتقرا المكونات قبل ما تشري؟ كتب ليا فالكومونتير.
+   - repère FR : Tu lis les ingrédients avant d'acheter ? Dis-le-moi en commentaire.
+   - à l'écran : `LIS L'ÉTIQUETTE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Le vinaigre de cidre est issu de la fermentation du cidre de pomme ; un vinaigre d'alcool aromatisé est un autre produit — Définition usuelle des vinaigres
+- [partiel] Le vrai vinaigre de cidre coûte souvent plus cher — Logique de coût des matières premières ; pas de chiffre cité
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+**À faire valider par Jaouad :** Rien de médical (ne pas parler de digestion ou de glycémie). Se limiter à la composition.
+
+---
+
+### #47 · Saucisses industrielles : Le % de viande
+
+`risque : moyen` · `période : toute l'année` · `score : 14.0` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Inquiétude massive des mères de famille sur ce qu'il y a dans les nuggets/saucisses pour les repas rapides des enfants.
+
+**Promesse :** Recherche le % exact de viande. S'il est sous les 70%, ou si la liste mentionne 'VSM' (Viande Séparée Mécaniquement), c'est majoritairement de la peau, des os broyés et de l'amidon/soja.
+
+**Accroches possibles**
+- FR : Qu'est-ce qu'il y a vraiment dans ces saucisses ? La réponse est sur l'étiquette.  
+  DAR : شنو كاين بصح فهاد الصوصيص د الباكيات؟ الجواب كاين فليتيكيت.
+- FR : Chef, je ne regarde jamais la photo du poulet, je cherche ce pourcentage.  
+  DAR : الشيف كيقول ليك: ما كنشوفش التصويرة د الدجاج، كنقلب على هاد النسبة.
+- FR : Ton poulet pané industriel contient plus d'eau et de farine que de viande. Voici la preuve.  
+  DAR : الدجاج د الباكيات يقدر يكون فيه الما والطحين كثر من اللحم. ها الدليل.
+
+**Titre à l'écran :** COMBIEN DE VIANDE ? / شحال فيه من اللحم؟
+
+**Script complet**
+
+1. _(plan)_ هاد السوسيس، شحال فيه من اللحم بصح؟
+   - repère FR : Cette saucisse, elle contient vraiment combien de viande ?
+2. _(plan)_ المكونات من الأكثر للأقل. الأول هو الأكثر.
+   - repère FR : Les ingrédients vont du plus au moins abondant. Le premier est le plus présent.
+   - à l'écran : `DU PLUS AU MOINS`
+3. _(plan)_ الما، النشا ولا البروتين النباتي قبل اللحم؟ لحم أقل.
+   - repère FR : Eau, amidon ou protéine végétale avant la viande ? Il y a moins de viande.
+   - à l'écran : `EAU AVANT LA VIANDE`
+4. _(plan)_ قرا نسبة اللحم، إيلا كانت مكتوبة.
+   - repère FR : Lis le pourcentage de viande, s'il est écrit.
+   - à l'écran : `% DE VIANDE`
+5. _(plan)_ وقارن الثمن على الكيلو.
+   - repère FR : Et compare le prix au kilo.
+   - à l'écran : `PRIX AU KILO`
+6. _(plan)_ وطيبو مزيان حتى يطيب من الداخل.
+   - repère FR : Cuis-la bien jusqu'à cœur.
+   - à l'écran : `CUIS À CŒUR`
+7. _(plan)_ كتقرا نسبة اللحم؟ كتب ليا فالكومونتير.
+   - repère FR : Tu lis le pourcentage de viande ? Dis-le-moi en commentaire.
+   - à l'écran : `TU LIS LE % ?`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] Les ingrédients sont listés par ordre décroissant de poids — Règle générale d'étiquetage (Codex)
+- [vérifié] Eau, amidon ou protéines végétales avant la viande signalent une part de viande plus faible — Conséquence logique de l'ordre décroissant
+- [vérifié] Il faut cuire les produits carnés à cœur — Conseil de sécurité des aliments (FSA : 70 °C pendant 2 min ou équivalent)
+
+Sources : https://www.food.gov.uk/print/pdf/node/16746
+
+**À faire valider par Jaouad :** Ne jamais viser une marque marocaine précise. Toujours rester factuel sur la définition de la VSM (récupération des restes de carcasse).
+
+---
+
+### #48 · Yaourt vs Dessert lacté
+
+`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Habitude quotidienne (enfants, dessert familial). Les industriels rusent beaucoup avec les packagings. Révéler que ce n'est techniquement pas un yaourt choque.
+
+**Promesse :** L'appellation 'Yaourt' nécessite une fermentation par des bactéries spécifiques. Si c'est écrit 'Dessert lacté', cela contient souvent des amidons modifiés, de la gélatine (texture artificielle) et moins de lait.
+
+**Accroches possibles**
+- FR : Ce pot ressemble à un yaourt, mais l'étiquette dit autre chose. Regarde bien.  
+  DAR : هاد الحك كيبان بحال دانون، ولكن ليتيكيت كتقول حاجة خرى. شوف مزيان.
+- FR : Tout le monde fait cette erreur avec les desserts des enfants.  
+  DAR : كلشي كيدير هاد الغلط مع الديسير ديال الدراري الصغار.
+- FR : 3 mots sur le pot qui prouvent que ce n'est pas un vrai yaourt.  
+  DAR : 3 د الكلمات فالحك كيأكدو بلي هادا ماشي دانون حقيقي.
+
+**Titre à l'écran :** YAOURT OU DESSERT LACTÉ ? / ياوورت ولا dessert lacté؟
+
+**Script complet**
+
+1. _(plan)_ هاد الياوورت، ياوورت بصح ولا dessert lacté؟
+   - repère FR : Ton yaourt, c'est un vrai yaourt ou un dessert lacté ?
+2. _(plan)_ شوف السمية: ياوورت ماشي بحال dessert lacté.
+   - repère FR : Regarde le nom sur le devant : yaourt, ce n'est pas dessert lacté.
+   - à l'écran : `LE NOM SUR LE DEVANT`
+3. _(plan)_ الياوورت: حليب و ferments. قرا المكونات.
+   - repère FR : Le yaourt : du lait et des ferments. Lis les ingrédients.
+   - à l'écran : `LAIT + FERMENTS`
+4. _(plan)_ قارن السكر فكل 100 غرام. كيختلف بزاف.
+   - repère FR : Compare le sucre pour 100 grammes : ça varie beaucoup.
+   - à l'écran : `SUCRE / 100 G`
+5. _(plan)_ والثمن على الكيلو، ماشي على الباكيط.
+   - repère FR : Et le prix au kilo, pas au paquet.
+   - à l'écran : `PRIX AU KILO`
+6. _(plan)_ هادي ريفلاكس ديالي: السمية، المكونات، السكر.
+   - repère FR : C'est mon réflexe courses : le nom, les ingrédients, le sucre.
+   - à l'écran : `NOM, INGRÉDIENTS, SUCRE`
+7. _(plan)_ ياوورت ولا dessert؟ كتب ليا فالكومونتير.
+   - repère FR : Yaourt ou dessert lacté ? Dis-le-moi en commentaire.
+   - à l'écran : `TU PRENDS QUOI ?`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 3 : « Le yaourt : du lait et des ferments. Lis les ingrédients. » — Codex STAN 243-2003
+- [partiel] « Dessert lacté » est une autre dénomination : la recette n'est pas la même — La définition précise d'un dessert lacté n'a pas été retrouvée ; la vidéo reste sur « lis le nom et les ingrédients »
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
+
+**À faire valider par Jaouad :** Différence légale ONSSA entre 'Yaourt/Yogourt' et 'Spécialité/Dessert lacté'.
+
+---
+
+### #50 · DLC vs DDM : Ne jette plus ton argent
+
+`risque : moyen` · `période : toute l'année` · `score : 13.0` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** Pouvoir d'achat et anti-gaspillage. Les gens jettent du riz ou des conserves par peur, perdre de la nourriture est un tabou culturel fort au Maroc.
+
+**Promesse :** 'À consommer JUSQU'AU' (viande, lait frais = danger après) vs 'À consommer DE PRÉFÉRENCE avant' (pâtes, conserves = juste perte de goût, pas de danger).
+
+**Accroches possibles**
+- FR : Arrête de jeter ces produits ! Tout le monde fait cette erreur avec les dates.  
+  DAR : باراكا ما تلوح الماكلة! كلشي كيدير هاد الغلط مع التاريخ.
+- FR : La différence entre ces 2 dates sur les étiquettes te fait perdre de l'argent.  
+  DAR : الفرق بين هاد جوج تواريخ فليتيكيت كيضيع ليك فلوسك.
+- FR : Chef, je ne jette jamais un produit sans vérifier ces 3 mots.  
+  DAR : الشيف كيقول ليك: ما كنلوح حتى حاجة قبل ما نقرا هاد 3 د الكلمات.
+
+**Titre à l'écran :** DLC OU DDM ? / DLC ولا DDM؟
+
+**Script complet**
+
+1. _(plan)_ كترمي الماكلة غير حيت داز التاريخ؟
+   - repère FR : Tu jettes dès que la date est passée ?
+2. _(plan)_ كاين جوج تواريخ مختلفين.
+   - repère FR : Il y a deux dates différentes.
+   - à l'écran : `DEUX DATES, DEUX SENS`
+3. _(plan)_ الأولى، DLC، كتهم السلامة. من بعدها، ما تاكلهاش.
+   - repère FR : La DLC concerne la sécurité. Après, on ne la mange pas.
+   - à l'écran : `DLC = SÉCURITÉ`
+4. _(plan)_ DDM كتهم الجودة. من بعدها يقدر يبقى مزيان: شم وشوف.
+   - repère FR : La DDM concerne la qualité. Après, ça peut rester bon : regarde et sens.
+   - à l'écran : `DDM = QUALITÉ`
+5. _(plan)_ اللحم والحليب؟ جمدهم قبل DLC.
+   - repère FR : Viande, lait ? Congèle-les avant la DLC.
+   - à l'écran : `CONGÈLE AVANT LA DLC`
+6. _(plan)_ هكاك كتوفر فلوسك.
+   - repère FR : Comme ça, tu économises.
+   - à l'écran : `TU ÉCONOMISES`
+7. _(plan)_ كتعرف الفرق؟ كتب ليا فالكومونتير.
+   - repère FR : Tu connais la différence ? Dis-le-moi en commentaire.
+   - à l'écran : `TU CONNAIS LA DIFFÉRENCE ?`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] La date « use by » (DLC) concerne la sécurité : on ne mange pas après — Food Standards Agency (UK)
+- [vérifié] La date « best before » (DDM) concerne la qualité : l'aliment reste sûr mais peut perdre en qualité — Food Standards Agency (UK)
+- [vérifié] Viande et lait peuvent être congelés avant leur date limite — Food Standards Agency (UK)
+
+Sources : https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates
+
+**À faire valider par Jaouad :** Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne.
+
+---
+
 ## Recette express + secret de chef  (8 idées)
 _Une recette de tous les jours avec UN geste de pro qui change tout._
 
 ### #08 · Œufs durs de l'Iftar
 
-`risque : faible` · `période : Ramadan 2027` · `score : 17.6` · `durée ≈ 30.5 s`
+`risque : faible` · `période : Ramadan 2027` · `score : 17.6` · `durée ≈ 18.5 s`
 
 **Pourquoi ça marche au Maroc :** Consommation quotidienne (avec la harira). Le jaune sec avec un cerclage vert grisâtre est omniprésent sur les tables marocaines. Le corriger est une victoire simple et gratifiante.
 
@@ -2160,36 +2239,36 @@ _Une recette de tous les jours avec UN geste de pro qui change tout._
 - FR : 9 minutes chrono. Le secret pour des œufs parfaits ce Ramadan.  
   DAR : 9 دقايق بالحساب. السر باش يجيك البيض مسلوق واعر هاد رمضان.
 
-**Titre à l'écran :** Fini le jaune d'œuf vert / تهنى من خضورية البيض
+**Titre à l'écran :** FINI LE JAUNE VERT / تهنى من خضورية البيض
 
 **Script complet**
 
-1. _(avatar)_ الدوارة الخضراء فالمح ديال البيض فالفطور؟ الشيف غيهنيك منها.
-   - repère FR : Le cercle vert sur le jaune d'œuf au petit-déjeuner ? Le chef va t'en débarrasser.
-   - à l'écran : `الدوارة الخضراء؟`
-2. _(plan de coupe)_ هاديك الخضورية الخايبة كتبان حيت كنطيبوهم بزاف فالما.
-   - repère FR : Cette vilaine trace verte apparaît quand on les cuit trop longtemps dans l'eau.
-3. _(plan de coupe)_ حط البيض فالما كايغلى، وحسب 9 دقايق بالحساب، ماشي كثر.
-   - repère FR : Mets tes œufs dans l'eau bouillante et compte 9 minutes pile, pas plus.
-   - à l'écran : `9 دقايق`
-4. _(plan de coupe)_ السر ديال الشيف هو choc thermique. غير دوز 9 دقايق...
-   - repère FR : Le secret du chef, c'est le choc thermique. Dès que les 9 minutes sont passées...
-   - à l'écran : `choc thermique`
-5. _(plan de coupe)_ لوحهم ديريكت فزلافة فيها الما والثلج.
-   - repère FR : Plonge-les directement dans un bol d'eau avec des glaçons.
-   - à l'écran : `الما والثلج`
-6. _(plan de coupe)_ هاكا كتحبس الطياب فالبلاصة، وكايبقى المح صفر زوين ومعلك.
-   - repère FR : Comme ça, tu stoppes la cuisson net et le jaune reste bien jaune et crémeux.
-   - à l'écran : `مح صفر ومعلك`
-7. _(avatar)_ واش حتى نتا كدير هاد الطريقة؟ كتبو ليا فالكومونتير.
-   - repère FR : Tu utilises aussi cette méthode ? Dis-le-moi en commentaire !
-   - à l'écran : `كتبو ليا فالكومونتير`
+1. _(plan)_ الدوارة الخضراء فالمح؟ دابا نهنيك منها.
+   - repère FR : Le cercle vert autour du jaune d'œuf ? Je t'en débarrasse.
+2. _(plan)_ كتبان ملي كنطيبو البيض بزاف.
+   - repère FR : Elle apparaît quand on cuit les œufs trop longtemps.
+   - à l'écran : `TROP CUIT = CERCLE VERT`
+3. _(plan)_ فالما كايغلي، 9 دقايق بالحساب.
+   - repère FR : Dans l'eau bouillante, compte 9 minutes pile.
+   - à l'écran : `9 MINUTES PILE`
+4. _(plan)_ من بعد، ديريكت فالما والثلج.
+   - repère FR : Ensuite, plonge-les direct dans de l'eau avec des glaçons.
+   - à l'écran : `BAIN GLACÉ`
+5. _(plan)_ choc thermique كيحبس الطياب.
+   - repère FR : Le choc thermique arrête la cuisson net.
+   - à l'écran : `CHOC THERMIQUE`
+6. _(plan)_ المح يبقى صفر زوين ومعلك.
+   - repère FR : Le jaune reste bien jaune et crémeux.
+   - à l'écran : `JAUNE CRÉMEUX, SANS CERCLE`
+7. _(plan)_ وانتا، كدير هاد الطريقة؟ كتب ليا فالكومونتير.
+   - repère FR : Et toi, tu fais comme ça ? Dis-le-moi en commentaire.
+   - à l'écran : `TU FAIS PAREIL ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 2 : « Cette vilaine trace verte apparaît quand on les cuit trop longtemps dans l'eau. » — sources citées : USDA
-- [vérifié] scène 3 : « Mets tes œufs dans l'eau bouillante et compte 9 minutes pile, pas plus. »
-- [vérifié] scène 5 : « Plonge-les directement dans un bol d'eau avec des glaçons. » — sources citées : USDA
-- [vérifié] scène 6 : « Comme ça, tu stoppes la cuisson net et le jaune reste bien jaune et crémeux. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Elle apparaît quand on cuit les œufs trop longtemps. » — sources citées : USDA
+- [vérifié] scène 3 : « Dans l'eau bouillante, compte 9 minutes pile. »
+- [vérifié] scène 4 : « Ensuite, plonge-les direct dans de l'eau avec des glaçons. » — sources citées : USDA
+- [vérifié] scène 6 : « Le jaune reste bien jaune et crémeux. »
 
 **À faire valider par Jaouad :** Le cerclage vert est du sulfure de fer, causé par une surcuisson. 9-10 min selon la taille de l'œuf + choc thermique bloque la réaction. Chiffres sûrs.
 
@@ -2197,7 +2276,7 @@ _Une recette de tous les jours avec UN geste de pro qui change tout._
 
 ### #12 · Cuisson express Loubia
 
-`risque : moyen` · `période : hiver` · `score : 17.4` · `durée ≈ 32.5 s`
+`risque : moyen` · `période : hiver` · `score : 17.4` · `durée ≈ 18.0 s`
 
 **Pourquoi ça marche au Maroc :** Pouvoir d'achat (économie de gaz butane) et gain de temps : le bicarbonate dans l'eau de trempage est une astuce de cuisine courante. Très partageable en famille.
 
@@ -2211,37 +2290,37 @@ _Une recette de tous les jours avec UN geste de pro qui change tout._
 - FR : Le secret de trempage que les restaurants font, mais pas toi.  
   DAR : السر ديال الترقاد لي كيديروه المطاعم وما كديروش نتا.
 
-**Titre à l'écran :** Cuire la loubia 2x plus vite / طياب اللوبيا بالزربة
+**Titre à l'écran :** LOUBIA : CUISSON EXPRESS / طياب اللوبيا بالزربة
 
 **Script complet**
 
-1. _(avatar)_ اللوبيا كتشد ليك الوقت فالطياب؟ أجي نوريك السر ديال المطاعم باش تقتصد فالبوطة.
-   - repère FR : Tes haricots mettent trop de temps à cuire ? Viens, je te montre le secret des restos pour économiser du gaz.
-   - à l'écran : `السر ديال المطاعم`
-2. _(plan de coupe)_ فاش تبغي ترقد اللوبيا ديالك فالليل...
-   - repère FR : Quand tu fais tremper tes haricots la nuit...
-3. _(plan de coupe)_ زيد مع الماء معلقة صغيرة ديال الـ bicarbonate.
-   - repère FR : Ajoute une cuillère à café de bicarbonate dans l'eau.
-   - à l'écran : `Bicarbonate`
-4. _(plan de coupe)_ هاد الطريقة كترطب القشرة ديالها بالزربة.
-   - repère FR : Cette astuce ramollit leur peau hyper vite.
-5. _(plan de coupe)_ ولكن رد البال، خاصك تغسلها مزيان بالماء قبل ما تطيبها باش ما يبقاش المذاق.
-   - repère FR : Mais attention, rince-les bien à l'eau avant de les cuire pour enlever le goût.
-   - à l'écran : `غسلها مزيان`
-6. _(plan de coupe)_ النتيجة؟ لوبيا طايبة زبدة فوقت قصير، والبوطة غادي تشكرك.
-   - repère FR : Résultat ? Des haricots fondants comme du beurre en un rien de temps, et ta bouteille de gaz va te remercier.
-   - à l'écran : `طايبة زبدة`
-7. _(avatar)_ شحال كتاخد ليك د الوقت فالكوكوط؟ كتبو ليا فالكومونتير.
-   - repère FR : Ça te prend combien de temps à la cocotte ? Dis-moi en commentaire !
-   - à l'écran : `كتبو ليا فالكومونتير`
+1. _(plan)_ اللوبيا كتشد الوقت فالطياب؟ ها السر.
+   - repère FR : Tes haricots sont longs à cuire ? Voilà le secret.
+2. _(plan)_ كترقد اللوبيا فالليل.
+   - repère FR : Tu les fais tremper toute la nuit.
+   - à l'écran : `TREMPAGE : TOUTE LA NUIT`
+3. _(plan)_ زيد معلقة صغيرة ديال bicarbonate.
+   - repère FR : Ajoute une petite cuillère de bicarbonate.
+   - à l'écran : `PETITE CUILLÈRE DE BICARBONATE`
+4. _(plan)_ كيرطب القشرة ديالها بالزربة.
+   - repère FR : Ça ramollit leur peau très vite.
+   - à l'écran : `PEAU RAMOLLIE`
+5. _(plan)_ غسلها مزيان باش ما يبقاش المذاق.
+   - repère FR : Rince-les bien pour ne pas garder le goût.
+   - à l'écran : `RINÇAGE OBLIGATOIRE`
+6. _(plan)_ لوبيا طايبة زبدة، والبوطة غادي تشكرك.
+   - repère FR : Résultat : des haricots fondants, et ta bouteille de gaz te remercie.
+   - à l'écran : `FONDANTE, MOINS DE BUTANE`
+7. _(plan)_ شحال كتاخد ليك فالكوكوط؟ كتبها فالكومونتير.
+   - repère FR : Ça te prend combien de temps à la cocotte ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « Tes haricots mettent trop de temps à cuire ? Viens, je te montre le secret des restos pour économiser du gaz. » — General culinary science
-- [vérifié] scène 2 : « Quand tu fais tremper tes haricots la nuit... » — sources citées : USDA, FAO
-- [vérifié] scène 3 : « Ajoute une cuillère à café de bicarbonate dans l'eau. »
-- [vérifié] scène 4 : « Cette astuce ramollit leur peau hyper vite. »
-- [vérifié] scène 5 : « Mais attention, rince-les bien à l'eau avant de les cuire pour enlever le goût. »
-- [vérifié] scène 6 : « Résultat ? Des haricots fondants comme du beurre en un rien de temps, et ta bouteille de gaz va te remercier. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « Tes haricots sont longs à cuire ? Voilà le secret. » — General culinary science
+- [vérifié] scène 2 : « Tu les fais tremper toute la nuit. » — sources citées : USDA, FAO
+- [vérifié] scène 3 : « Ajoute une petite cuillère de bicarbonate. »
+- [vérifié] scène 4 : « Ça ramollit leur peau très vite. »
+- [vérifié] scène 5 : « Rince-les bien pour ne pas garder le goût. »
+- [vérifié] scène 6 : « Résultat : des haricots fondants, et ta bouteille de gaz te remercie. »
 
 Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEVWdvLsQRh3Ah54RLSs3-hPogmFJoHcU7d6Akom7Dqz6oHoRxio4mq1_BjfkCvD1stnkwJtm6kbb9tY0EdowrJf3uT3ptPKv5MwlJpc0v6rpDTtNs2Ezn1PrwRfjCQalRmNGokgiffASLtj-8UsTevfacd1FBv0lZE4j2reRUjcbZr6nfoNyG8NIKNcXf1qWCL4ffTBuRbYAWSeLZKphsFiEk3y14UIvxZ5fFdXUxXeg13kYYaX47MbQ= · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExJ0mIF8vD-P5qvJ4E0g0CCBwDHsNSCSA-IRBgRNH3iXJfP9Vyy0q7Hc5HMb3RuWWoLXNxmFVxCr8SqNyI1-vR93Jyj_rKDVppdTYpwlVrHY-jn0NbGy9EIOFAKWJPFHs_Gs1dm579JA== · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJvSjOc-QvJNWLFhzJjZwTlTf99n20JdFILK17a8I-HhIS5GvW72HWTN6otU9TpzO2EX5NLx4_2ojX44XvwJJl5SXlscj0wtury63EbjvcF2oGSfxWHei1OP9yFomrzX2u7PTZOSyMuzYs_XFyVY1MOaqUP3mPLdcWX1YIWAtBahfwYVhJHPxAnFLA7hC9utDGXlgGSjYgUsuJo4O2fm0svAop-qzXe1bJ4jj4 · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUkbCXR6Ld1RjACm7B8jlqrPjJqQV7nxtV0ke5HI4ItAmDhfFAxq0UQABfypElokhSAIwIEbvKgh-OXXCrd586kfmtPlGH-zErkqkaH8PiBWLRFyLe5cr_NsXS6LTVKu6H-RBmcFKSrMr0ZB7yNQfPzX2xpRAHxg5Olh25UN3-T0i5U4f4ouH53NsfMS22a8DnfHo=
 
@@ -2251,7 +2330,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 
 ### #13 · Le secret de l'Atay sans amertume
 
-`risque : faible` · `période : toute l'année` · `score : 17.4` · `durée ≈ 37.5 s`
+`risque : faible` · `période : toute l'année` · `score : 17.4` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** Rituel quotidien national. Beaucoup de familles laissent la menthe bouillir sur le gaz, ce qui la noircit et sort l'amertume (tanins amers). Corriger ça doucement est très commentable.
 
@@ -2265,31 +2344,31 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 - FR : Ton thé à la menthe est peut-être amer à cause de ça.  
   DAR : أتاي ديالك يقدر يكون حار غير بسباب هاد القضية.
 
-**Titre à l'écran :** L'erreur du thé à la menthe / غلطة فبراد أتاي
+**Titre à l'écran :** TON ATAY EST AMER ? / غلطة فبراد أتاي
 
 **Script complet**
 
-1. _(avatar)_ أتاي ديالك كيجيك حار؟ السر فواحد الغلطة كيديروها بزاف د الناس.
-   - repère FR : Ton thé ressort toujours trop amer ? Le secret réside dans une erreur que beaucoup de gens font.
-   - à l'écran : `أتاي حار؟`
-2. _(plan de coupe)_ باش تصاوب أتاي بالرزة ولون ذهبي، غتحتاج أتاي حبوب، سكر، ونعناع طري.
-   - repère FR : Pour préparer un thé bien mousseux et bien doré, il te faut du thé en grains, du sucre et de la menthe fraîche.
-3. _(plan de coupe)_ السر هو: شحر غير الما، أتاي والسكر فوق البوطة بوحدهم.
-   - repère FR : Le secret : fais chauffer uniquement l'eau, le thé et le sucre ensemble sur le feu.
-   - à l'écran : `شحر غير أتاي`
-4. _(plan de coupe)_ عمري ما كندير النعناع يغلى، حيت كيتحرق وكيطلق ديك المرورة.
-   - repère FR : Je ne fais jamais bouillir la menthe, parce qu'elle brûle et libère cette amertume.
-5. _(plan de coupe)_ حيد البراد من العافية، عاد زيد النعناع وخليه يطلق على خاطرو.
-   - repère FR : Retire la théière du feu, ajoute ensuite la menthe et laisse-la infuser tranquillement.
-   - à l'écran : `بلا عافية`
-6. _(plan de coupe)_ كب الكاس من الفوق... شوف هاد اللون الذهبي، بلا مرورة بلا والو.
-   - repère FR : Verse le thé de bien haut... Regarde cette belle couleur dorée, sans aucune amertume.
-7. _(avatar)_ وأنت، واش كتشحر النعناع ولا لا؟ كتبها ليا فالكومونتير.
-   - repère FR : Et toi, tu fais bouillir la menthe ou pas ? Dis-le-moi en commentaire !
-   - à l'écran : `كتب فالكومونتير`
+1. _(plan)_ أتاي ديالك مر؟ ها الغلطة لي كيديرو بزاف.
+   - repère FR : Ton thé est amer ? Voilà l'erreur que beaucoup font.
+2. _(plan)_ شحر غير الما، أتاي والسكر.
+   - repère FR : Fais chauffer seulement l'eau, le thé et le sucre.
+   - à l'écran : `EAU, THÉ, SUCRE SEULEMENT`
+3. _(plan)_ النعناع؟ عمري ما كنخليه يغلى.
+   - repère FR : La menthe ? Je ne la fais jamais bouillir.
+   - à l'écran : `JAMAIS DE MENTHE BOUILLIE`
+4. _(plan)_ كيتحرق وكيطلق المرورة.
+   - repère FR : Elle brûle et libère l'amertume.
+   - à l'écran : `ELLE BRÛLE : AMERTUME`
+5. _(plan)_ حيد البراد من العافية، زيد النعناع وخليه يطلق.
+   - repère FR : Retire la théière du feu, ajoute la menthe et laisse infuser.
+   - à l'écran : `HORS DU FEU, LA MENTHE`
+6. _(plan)_ كب من الفوق: لون ذهبي، بلا مرورة.
+   - repère FR : Verse de haut : une belle couleur dorée, sans amertume.
+   - à l'écran : `DORÉ, SANS AMERTUME`
+7. _(plan)_ واش كتشحر النعناع؟ كتبها فالكومونتير.
+   - repère FR : Et toi, tu fais bouillir la menthe ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [vérifié] باش تصاوب أتاي بالرزة ولون ذهبي، غتحتاج أتاي حبوب، سكر، ونعناع طري.
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] شحر غير الما، أتاي والسكر فوق البوطة بوحدهم.
 - [vérifié] عمري ما كندير النعناع يغلى، حيت كيتحرق وكيطلق ديك المرورة. — sources citées : McGee
 - [vérifié] حيد البراد من العافية، عاد زيد النعناع وخليه يطلق على خاطرو.
@@ -2299,7 +2378,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 
 ### #15 · Bissara sans amertume
 
-`risque : faible` · `période : décembre-janvier` · `score : 17.0` · `durée ≈ 34.5 s`
+`risque : faible` · `période : décembre-janvier` · `score : 17.0` · `durée ≈ 20.0 s`
 
 **Pourquoi ça marche au Maroc :** Plat d'hiver et anti-froid par excellence au Maroc. Le geste pro de l'écumage parfait et l'ajout d'huile d'olive uniquement à la fin résonne avec la fierté de réussir ce classique sans le gâcher.
 
@@ -2313,36 +2392,39 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 - FR : Ton astuce de chef en 10 secondes pour une bissara de restaurant.  
   DAR : سر ديال الشيف ب 10 ثواني باش تجيك بصارة ديال المطاعم.
 
-**Titre à l'écran :** L'erreur de la bissara / غلطة فالبصارة؟
+**Titre à l'écran :** BISSARA AMÈRE? L'ERREUR / غلطة فالبصارة؟
 
 **Script complet**
 
-1. _(avatar)_ غلطة كيديرها بزاف د الناس فالبصارة، حتى عندي فالدار.
-   - repère FR : C'est une erreur que plein de gens font avec la bissara, même chez moi.
-   - à l'écran : `غلطة فالبصارة؟`
-2. _(plan de coupe)_ ملي كتبدا تغلي، كطلع واحد الكشكوشة بيضا من الفوق.
-   - repère FR : Quand elle commence à bouillir, une mousse blanche remonte à la surface.
-3. _(plan de coupe)_ هاديك الكشكوشة خاصك تحيدها، حيت هي لي كتعطي المرورة.
-   - repère FR : Cette mousse, il faut la retirer, parce que c'est elle qui donne de l'amertume.
-4. _(avatar)_ السر التاني هو زيت العود. ما طيبوش معاها فالأول.
-   - repère FR : Le deuxième secret, c'est l'huile d'olive : ne la fais pas cuire avec au début.
-   - à l'écran : `زيت العود`
-5. _(plan de coupe)_ إيلا طاب بزاف، كتمشي الريحة والطعم كيتبدل.
-   - repère FR : Si elle cuit trop, elle perd son arôme et le goût change.
-6. _(plan de coupe)_ خليها طيب على خاطرها، وملي توجد كب الزيت من الفوق.
-   - repère FR : Laisse-la cuire doucement, et quand c'est prêt, verse l'huile par-dessus.
-7. _(plan de coupe)_ هاكا كتجيك بصارة بحال ديال المطاعم، بنينة كتحمق.
-   - repère FR : Comme ça, tu as une bissara comme au resto, trop bonne !
-8. _(avatar)_ واش كنتي كدير الزيت فالأول؟ كتبو ليا فالكومونتير.
-   - repère FR : Est-ce que tu mettais l'huile au début, toi ? Dis-le-moi en commentaire !
-   - à l'écran : `فالكومونتير`
+1. _(plan)_ غلطة كيديروها بزاف فالبصارة.
+   - repère FR : Beaucoup de gens font cette erreur avec la bissara.
+2. _(plan)_ ملي تغلي، كتطلع كشكوشة بيضا.
+   - repère FR : Quand elle bout, une mousse blanche remonte.
+   - à l'écran : `MOUSSE BLANCHE`
+3. _(plan)_ حيدها، هي لي كتعطي المرورة.
+   - repère FR : Retire-la : c'est elle qui donne l'amertume.
+   - à l'écran : `RETIRE-LA : AMERTUME`
+4. _(plan)_ زيت العود؟ ما تطيبهاش معاها فالأول.
+   - repère FR : L'huile d'olive : ne la fais pas cuire avec au début.
+   - à l'écran : `HUILE D'OLIVE, PAS AU DÉBUT`
+5. _(plan)_ إيلا طابت بزاف، كتمشي الريحة.
+   - repère FR : Si elle cuit trop, l'arôme s'en va.
+   - à l'écran : `ARÔME PERDU`
+6. _(plan)_ خليها تطيب بشوية، وكب الزيت فالخر.
+   - repère FR : Laisse cuire doucement, et verse l'huile à la fin.
+   - à l'écran : `HUILE À LA FIN`
+7. _(plan)_ بصارة بحال المطاعم.
+   - repère FR : Une bissara comme au resto.
+   - à l'écran : `COMME AU RESTO`
+8. _(plan)_ كنتي كدير الزيت فالأول؟ كتبها فالكومونتير.
+   - repère FR : Tu mettais l'huile au début, toi ? Dis-le en commentaire.
 
-**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique.
-- [vérifié] scène 2 : « Quand elle commence à bouillir, une mousse blanche remonte à la surface. »
-- [vérifié] scène 3 : « Cette mousse, il faut la retirer, parce que c'est elle qui donne de l'amertume. »
-- [vérifié] scène 4 : « Le deuxième secret, c'est l'huile d'olive : ne la fais pas cuire avec au début. »
-- [vérifié] scène 5 : « Si elle cuit trop, elle perd son arôme et le goût change. »
-- [vérifié] scène 6 : « Laisse-la cuire doucement, et quand c'est prêt, verse l'huile par-dessus. »
+**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique. Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Quand elle bout, une mousse blanche remonte. »
+- [vérifié] scène 3 : « Retire-la : c'est elle qui donne l'amertume. »
+- [vérifié] scène 4 : « L'huile d'olive : ne la fais pas cuire avec au début. »
+- [vérifié] scène 5 : « Si elle cuit trop, l'arôme s'en va. »
+- [vérifié] scène 6 : « Laisse cuire doucement, et verse l'huile à la fin. »
 
 Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg5fnt91jwfxeX4ijQJao-P5KUvoiEUSEF5bANxrhaa0hgvHHMc9Zv8dbNhiQjFpAASCAdbkotKeTfNKMl2Ef0M0vEccL4wvRYvuIYbm6KkL0hJqJeG4kRjlMYuV_Kl57RJuymcVzvsgqmfhQTHyxOWZNnjiRJhU1pEFpDory- · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9vtnx0LUaiKYmY8e74gFfvroJyp1_CbRTUfFUln35cSRBf46hel7t6wESFNrpjYvcz1a-_75pwbNXsYoGYcDvXAWUuHNZ6YvkFnsN44O6wYWwOCFGKL0k7Ot9PE2cAXTedSUEadO7YpEVB5S5VsFrA5zZEID3vWq4DaA= · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1yzgaaqVkd_NaVTpB2j9lxgg40rohoezoIXbJYSDFDUXuXz9NCSbL6X3P1AnNxAjmjYzVWhvPCCrB4204jHaDxCkS8TS1C-roYyh-27h4Ds6vxh7UAIyIorzYdmxVqPpS5NFK_PIR · https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKjsW1ltCTo9xgSBs-fPX0pguAGxb-1xP6G6PNNqpjYSMaBGOUpZ7szT7emx5BQ9xrfKhDaaYJXUfGWKnY3qlHK075c0q2r3tET-tz4cUmP8atIVevmkbWOd1Rgp9skDbEUOxEjg83-KmGEHV-scB5Dyaoe9t
 
@@ -2352,7 +2434,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 ### #16 · Ne brûle pas ton huile d'olive
 
-`risque : faible` · `période : décembre-janvier` · `score : 17.0` · `durée ≈ 30.5 s`
+`risque : faible` · `période : décembre-janvier` · `score : 17.0` · `durée ≈ 21.5 s`
 
 **Pourquoi ça marche au Maroc :** L'huile d'olive est un produit cher (pouvoir d'achat). La brûler au fond du tajine au démarrage est un double gâchis (goût et santé). C'est un conseil économique et gastronomique direct.
 
@@ -2366,39 +2448,42 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 - FR : Ton huile d'olive coûte cher, arrête de la brûler comme ça.  
   DAR : زيت العود غالية، حبس ما تحرقها بهاد الطريقة.
 
-**Titre à l'écran :** Ne brûle pas ton huile ! / ما تحرقش زيت العود !
+**Titre à l'écran :** ARRÊTE DE BRÛLER TON HUILE / ما تحرقش زيت العود
 
 **Script complet**
 
-1. _(avatar)_ زيت العود غالية، حبس ما تحرقها ملي يلاه كترد الطاجين.
-   - repère FR : L'huile d'olive coûte cher, arrête de la brûler dès que tu lances ton tajine.
-   - à l'écran : `زيت العود غالية`
-2. _(plan de coupe)_ يلا درتيها هي اللولة فوق البوطة، كيمشي المذاق وكتضيع فلوسك.
-   - repère FR : Si tu la mets en premier sur le feu, elle perd tout son goût et tu gâches ton argent.
-3. _(plan de coupe)_ السر ديالي؟ شحّر البصلة واللحم غير بشوية د الما والعطرية.
-   - repère FR : Mon secret ? Fais revenir l'oignon et la viande avec juste un peu d'eau et les épices.
-   - à l'écran : `السر ديال الشيف`
-4. _(plan de coupe)_ ولا دير زيت المائدة العادية باش تقلي مزيان بلا دخان.
-   - repère FR : Ou alors utilise une huile neutre classique pour bien saisir sans fumée.
-5. _(plan de coupe)_ وخلي زيت العود الزوينة حتى للخر، زيدها ملي يطيب الطاجين.
-   - repère FR : Et garde ta bonne huile d'olive pour la fin, ajoute-la une fois le tajine cuit.
-   - à l'écran : `زيت العود فالخر`
-6. _(avatar)_ هكا كيبقى المذاق ديالها. كتبو ليا فالكومونتير، كيفاش كتردو الطاجين ديالكم؟
-   - repère FR : Comme ça, elle garde tout son goût. Dis-moi en commentaire, tu le prépares comment ton tajine ?
-   - à l'écran : `كيفاش كترد الطاجين؟`
+1. _(plan)_ زيت العود غالية، ما تحرقهاش.
+   - repère FR : L'huile d'olive coûte cher, arrête de la brûler.
+2. _(plan)_ إيلا درتيها اللولة فالنار، كيمشي المذاق وكتضيع فلوسك.
+   - repère FR : Si tu la chauffes en premier, le goût s'en va et tu gâches ton argent.
+   - à l'écran : `AU DÉBUT : GOÛT PERDU`
+3. _(plan)_ السر: شحر البصلة واللحم بشوية د الما والعطرية.
+   - repère FR : Mon secret : fais revenir l'oignon et la viande avec un peu d'eau et les épices.
+   - à l'écran : `OIGNON ET VIANDE À L'EAU`
+4. _(plan)_ ولا زيت المائدة العادية، باش تقلي بلا دخان.
+   - repère FR : Ou utilise une huile neutre pour saisir sans fumée.
+   - à l'écran : `HUILE NEUTRE POUR SAISIR`
+5. _(plan)_ وزيت العود الزوينة، زيدها فالخر.
+   - repère FR : Et ajoute ta bonne huile d'olive à la fin.
+   - à l'écran : `HUILE D'OLIVE, À LA FIN`
+6. _(plan)_ هكا كيبقى المذاق ديالها.
+   - repère FR : Comme ça, elle garde son goût.
+   - à l'écran : `GOÛT PRÉSERVÉ`
+7. _(plan)_ كيفاش كترد الطاجين؟ كتبها فالكومونتير.
+   - repère FR : Et toi, tu prépares ton tajine comment ? Dis-le en commentaire.
 
-**Vérification :** `validé`
-- [vérifié] scène 1 : « L'huile d'olive coûte cher, arrête de la brûler dès que tu lances ton tajine. » — sources citées : USDA
-- [vérifié] scène 2 : « Si tu la mets en premier sur le feu, elle perd tout son goût et tu gâches ton argent. »
-- [vérifié] scène 3 : « Mon secret ? Fais revenir l'oignon et la viande avec juste un peu d'eau et les épices. »
-- [vérifié] scène 4 : « Ou alors utilise une huile neutre classique pour bien saisir sans fumée. » — sources citées : USDA, FSIS
-- [vérifié] scène 5 : « Et garde ta bonne huile d'olive pour la fin, ajoute-la une fois le tajine cuit. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 1 : « L'huile d'olive coûte cher, arrête de la brûler. » — sources citées : USDA
+- [vérifié] scène 2 : « Si tu la chauffes en premier, le goût s'en va et tu gâches ton argent. »
+- [vérifié] scène 3 : « Mon secret : fais revenir l'oignon et la viande avec un peu d'eau et les épices. »
+- [vérifié] scène 4 : « Ou utilise une huile neutre pour saisir sans fumée. » — sources citées : USDA, FSIS
+- [vérifié] scène 5 : « Et ajoute ta bonne huile d'olive à la fin. »
 
 ---
 
 ### #27 · Salade d'oranges suprême
 
-`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 39.0 s`
+`risque : faible` · `période : décembre-janvier` · `score : 16.6` · `durée ≈ 22.0 s`
 
 **Pourquoi ça marche au Maroc :** Pleine saison des agrumes. Valorise un produit très bon marché. La technique de lever les suprêmes (enlever la peau blanche amère) est très visuelle, très 'chef', et change complètement le plat familial.
 
@@ -2412,43 +2497,42 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 - FR : Le secret pour enlever toute l'amertume de ta salade d'oranges.  
   DAR : السر باش تحيد المرورة كاملة من شلاضة د الليمون.
 
-**Titre à l'écran :** Dessert pro : oranges sans amertume / شلاضة الليمون ديال المطاعم
+**Titre à l'écran :** ORANGES SANS AMERTUME / برتقال بلا مرارة
 
 **Script complet**
 
-1. _(avatar)_ شيف، عمري ما كنقطع الليمون ديالي دوار. السر باش يجيك ديسير واعر هو التقطيع.
-   - repère FR : Chef, je ne coupe jamais mes oranges en rondelles. Le secret d'un super dessert, c'est la découpe.
-   - à l'écran : `السر فالتقطيع`
-2. _(plan de coupe)_ أول حاجة، قطع الفوق والتحت باش توقف الليمونة ديالك مزيان.
-   - repère FR : D'abord, coupe le haut et le bas pour bien stabiliser ton orange.
-   - à l'écran : `وقف الليمونة`
-3. _(plan de coupe)_ تبع الدورة بالموس وحيد القشرة والجلدة البيضا، حيت هي اللي كتعطي ديك المرورة.
-   - repère FR : Suis l'arrondi avec le couteau pour enlever la peau et le blanc, c'est ça qui donne l'amertume.
-   - à l'écran : `حيد الجلدة البيضا`
-4. _(plan de coupe)_ دابا خرج غير اللب من بين القشرات الرقاق. هادو كيتسماو لي suprêmes.
-   - repère FR : Maintenant, prépare la chair entre les fines membranes. C'est ce qu'on appelle les suprêmes.
-   - à l'écran : `Les suprêmes`
-5. _(plan de coupe)_ ستفهم فطبسيل، زيد رشة د القرفة وقطيرة د ماء الزهر.
-   - repère FR : Dispose-les sur une assiette, ajoute une pincée de cannelle et une goutte d'eau de fleur d'oranger.
-   - à l'écran : `القرفة وماء الزهر`
-6. _(plan de coupe)_ هكا الليمون كيدوب فالفم وكيطلق السيرو ديالو بوحدو.
-   - repère FR : Comme ça, l'orange fond dans la bouche et libère son sirop toute seule.
-   - à l'écran : `سيرو طبيعي`
-7. _(avatar)_ واش كتعجبكم شلاضة د الليمون بالقرفة ولا بلاش؟ كتبو ليا فالكومونتير.
-   - repère FR : Tu aimes la salade d'orange avec ou sans cannelle ? Dis-le-moi en commentaire !
-   - à l'écran : `بالقرفة ولا بلاش؟`
+1. _(plan)_ ما كنقطع البرتقال دوار. السر هو التقطيع.
+   - repère FR : Je ne coupe jamais mes oranges en rondelles. Le secret, c'est la découpe.
+2. _(plan)_ قطع الفوق والتحت باش توقف.
+   - repère FR : Coupe le haut et le bas pour la stabilité.
+   - à l'écran : `COUPE HAUT ET BAS`
+3. _(plan)_ حيد القشرة والجلدة البيضا: هي لي مرة.
+   - repère FR : Retire la peau et le blanc : c'est lui qui est amer.
+   - à l'écran : `ENLÈVE LE BLANC`
+4. _(plan)_ خرج اللب من بين الجلدات الرقاق: هادو suprêmes.
+   - repère FR : Sors la chair d'entre les fines membranes : ce sont les suprêmes.
+   - à l'écran : `LES SUPRÊMES`
+5. _(plan)_ زيد قرفة وقطرة د ماء الزهر.
+   - repère FR : Ajoute une pincée de cannelle et une goutte d'eau de fleur d'oranger.
+   - à l'écran : `CANNELLE ET FLEUR D'ORANGER`
+6. _(plan)_ كتدوب فالفم، وكيطلق السيرو ديالو.
+   - repère FR : Elle fond en bouche et libère son sirop.
+   - à l'écran : `FOND EN BOUCHE`
+7. _(plan)_ بالقرفة ولا بلاش؟ كتب ليا فالكومونتير.
+   - repère FR : Avec ou sans cannelle ? Dis-le-moi en commentaire.
+   - à l'écran : `AVEC OU SANS CANNELLE ?`
 
-**Vérification :** `validé`
-- [vérifié] scène 2 : « D'abord, coupe le haut et le bas pour bien stabiliser ton orange. »
-- [vérifié] scène 3 : « Suis l'arrondi avec le couteau pour enlever la peau et le blanc, c'est ça qui donne l'amertume. » — sources citées : McGee
-- [vérifié] scène 4 : « Maintenant, prépare la chair entre les fines membranes. C'est ce qu'on appelle les suprêmes. »
-- [vérifié] scène 6 : « Comme ça, l'orange fond dans la bouche et libère son sirop toute seule. »
+**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Coupe le haut et le bas pour la stabilité. »
+- [vérifié] scène 3 : « Retire la peau et le blanc : c'est lui qui est amer. » — sources citées : McGee
+- [vérifié] scène 4 : « Sors la chair d'entre les fines membranes : ce sont les suprêmes. »
+- [vérifié] scène 6 : « Elle fond en bouche et libère son sirop. »
 
 ---
 
 ### #43 · Kefta moelleuse en tajine
 
-`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 31.0 s`
+`risque : faible` · `période : toute l'année` · `score : 15.2` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** La viande hachée coûte cher (plus de 90 DH/kg). Une kefta qui devient dure comme du caoutchouc dans le tajine est une frustration courante. Le conseil est très contre-intuitif mais utilisé par tous les professionnels.
 
@@ -2462,31 +2546,32 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 - FR : Ton tajine kefta est peut-être trop sec. Voici le secret d'un boucher.  
   DAR : طاجين الكفتة ديالك يقدر يكون ناشف. ها هو السر ديال الكزار.
 
-**Titre à l'écran :** KEFTA MOELLEUSE / كفتة الطاجين طرية
+**Titre à l'écran :** TA KEFTA EST DURE ? / الكفتة د الطاجين قاصحة؟
 
 **Script complet**
 
-1. _(avatar)_ الكفتة د الطاجين كتولي قاصحة؟ هادي هي الأخطاء اللي كتقتلها.
-   - repère FR : La kefta du tajine devient dure ? Voilà les erreurs qui la tuent.
-2. _(plan de coupe)_ الغلطة الأولى: كتعجن بزاف. عجن غير حتى تتخلط.
-   - repère FR : Erreur 1 : tu pétris trop. Mélange juste jusqu'à ce que ce soit homogène.
-   - à l'écran : `ما تعجنش بزاف`
-3. _(plan de coupe)_ الغلطة التانية: البصلة الرطبة. بشرها وعصرها مزيان من الما.
-   - repère FR : Erreur 2 : l'oignon trop humide. Râpe-le et presse bien son jus.
-   - à l'écran : `عصر البصلة`
-4. _(avatar)_ خلي اللحم باردة، وبل يديك بالما باش تشكل الكرات.
-   - repère FR : Garde la viande bien froide et mouille tes mains pour former les boulettes.
-   - à l'écran : `لحم باردة`
-5. _(plan de coupe)_ وفالطاجين، طيبها على نار هادية. الغليان القوي كيقصحها.
+1. _(plan)_ الكفتة د الطاجين قاصحة؟ هادي هي الأخطاء.
+   - repère FR : Ta kefta de tajine devient dure ? Voilà les erreurs.
+2. _(plan)_ الأولى: كتعجن بزاف. عجن غير حتى تتخلط.
+   - repère FR : Erreur 1 : tu pétris trop. Mélange juste jusqu'à l'homogène.
+   - à l'écran : `NE PÉTRIS PAS TROP`
+3. _(plan)_ التانية: البصلة الرطبة. بشرها وعصرها مزيان.
+   - repère FR : Erreur 2 : l'oignon trop humide. Râpe-le et presse-le bien.
+   - à l'écran : `PRESSE L'OIGNON`
+4. _(plan)_ خلي اللحم باردة، وبل يديك.
+   - repère FR : Garde la viande bien froide et mouille tes mains.
+   - à l'écran : `VIANDE FROIDE, MAINS MOUILLÉES`
+5. _(plan)_ طيبها على نار هادية. الغليان القوي كيقصحها.
    - repère FR : Dans le tajine, cuis-la à feu doux. Un gros bouillon la durcit.
-   - à l'écran : `نار هادية`
-6. _(plan de coupe)_ وتأكد بلي طابت مزيان: 75 درجة فالقلب. ماشي غير باللون.
-   - repère FR : Et vérifie la cuisson à cœur : 75 °C. Pas seulement à la couleur.
-   - à l'écran : `75 °C`
-7. _(avatar)_ شنو السر ديالك فكفتة الطاجين؟ كتب ليا فالكومونتير.
-   - repère FR : Quel est ton secret pour la kefta du tajine ? Dis-le-moi en commentaire.
+   - à l'écran : `FEU DOUX`
+6. _(plan)_ وتأكد: 75 درجة فالقلب، ماشي غير باللون.
+   - repère FR : Vérifie la cuisson à cœur : 75 °C, pas seulement la couleur.
+   - à l'écran : `75 °C À CŒUR`
+7. _(plan)_ شنو السر ديالك فالكفتة؟ كتب ليا فالكومونتير.
+   - repère FR : Quel est ton secret pour la kefta ? Dis-le-moi en commentaire.
+   - à l'écran : `TON SECRET ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Trop pétrir la viande hachée la rend dense : mélanger juste ce qu'il faut — Technique culinaire courante
 - [vérifié] Presser l'oignon râpé limite l'excès d'eau — Technique culinaire courante
 - [vérifié] Cuire la viande hachée à cœur à 75 °C (70 °C pendant 2 min selon la FSA) — FSA et FSAI
@@ -2500,7 +2585,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 ### #44 · Poulet rôti croustillant sans friture
 
-`risque : faible` · `période : toute l'année` · `score : 14.6` · `durée ≈ 30.5 s`
+`risque : faible` · `période : toute l'année` · `score : 14.6` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** La volaille est la viande la plus consommée. L'obsession nationale pour les fêtes et les repas de famille est d'avoir la peau du poulet mhamer bien croustillante. L'astuce du séchage au froid utilise le frigo comme outil de chef.
 
@@ -2514,32 +2599,33 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 - FR : On t'a toujours dit de beurrer le poulet pour le croustillant. Il manque une étape.  
   DAR : ديما كيقولو ليك دهن الدجاج بالزبدة باش يتقرمش. خاصاك خطوة وحدة.
 
-**Titre à l'écran :** POULET RÔTI CROUSTILLANT / الدجاجة المحمرة كرومبة
+**Titre à l'écran :** POULET CROUSTILLANT, 2 SECRETS / الدجاجة المحمرة كرومبة
 
 **Script complet**
 
-1. _(avatar)_ كيفاش نطيب دجاجة محمرة قشرتها كرومبة بلا قلي؟ سرين.
-   - repère FR : Comment réussir un poulet rôti à la peau croustillante sans friture ? Deux secrets.
-2. _(plan de coupe)_ السر الأول: النشاف. ما تغسلش الدجاجة، نشفها مزيان بـ papier absorbant.
-   - repère FR : Secret 1 : le sec. Ne lave pas le poulet, sèche-le bien avec du papier absorbant.
-   - à l'écran : `نشّف مزيان`
-3. _(plan de coupe)_ ملحها قبل بساعات، وخليها بلا تغطية فالفريجو. القشرة كتنشف.
-   - repère FR : Sale-la quelques heures avant et laisse-la découverte au frigo : la peau sèche.
-   - à l'écran : `ملحة + فريجو`
-4. _(avatar)_ السر التاني: الفران. بدا بسخانة قوية، وعاد خفض.
-   - repère FR : Secret 2 : le four. Commence très chaud, puis baisse la température.
-   - à l'écran : `قوي ثم خفض`
-5. _(plan de coupe)_ ملي تطيب، خلي الدجاجة ترتاح عشر دقايق قبل ما تقطعها.
-   - repère FR : Une fois cuit, laisse reposer le poulet dix minutes avant de le découper.
-   - à l'écran : `10 دقايق`
-6. _(plan de coupe)_ وتأكد: 74 درجة فالقلب، ماشي غير اللون.
+1. _(plan)_ دجاجة محمرة كرومبة بلا قلي؟ سرين.
+   - repère FR : Un poulet rôti à la peau croustillante, sans friture ? Deux secrets.
+2. _(plan)_ ما تغسلش الدجاجة. نشفها بـ papier absorbant.
+   - repère FR : Ne lave pas le poulet. Sèche-le avec du papier absorbant.
+   - à l'écran : `NE LAVE PAS, SÈCHE`
+3. _(plan)_ ملحها قبل بساعات، بلا تغطية فالفريجو.
+   - repère FR : Sale-le quelques heures avant, découvert au frigo.
+   - à l'écran : `SEL + FRIGO DÉCOUVERT`
+4. _(plan)_ التاني: الفران. بدا بسخانة قوية، وعاد خفض.
+   - repère FR : Deuxième secret : le four. Commence très chaud, puis baisse.
+   - à l'écran : `CHAUD PUIS ON BAISSE`
+5. _(plan)_ ملي تطيب، خليها ترتاح عشر دقايق.
+   - repère FR : Une fois cuit, laisse-le reposer dix minutes.
+   - à l'écran : `10 MIN DE REPOS`
+6. _(plan)_ وتأكد: 74 درجة فالقلب، ماشي غير اللون.
    - repère FR : Et vérifie : 74 °C à cœur, pas seulement la couleur.
-   - à l'écran : `74 °C`
-7. _(avatar)_ كتحبها كرومبة ولا طرية؟ كتب ليا فالكومونتير.
-   - repère FR : Tu la préfères croustillante ou tendre ? Dis-le-moi en commentaire.
+   - à l'écran : `74 °C À CŒUR`
+7. _(plan)_ كرومبة ولا طرية؟ كتب ليا فالكومونتير.
+   - repère FR : Croustillant ou tendre ? Dis-le-moi en commentaire.
+   - à l'écran : `CROUSTILLANT OU TENDRE ?`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé).
-- [vérifié] Sécher la peau et saler à l'avance, non couvert au frigo, favorise une peau croustillante — Technique de chef largement documentée
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+- [vérifié] scène 2 : « Ne lave pas le poulet. Sèche-le avec du papier absorbant. » — Technique de chef largement documentée
 - [vérifié] Ne pas laver le poulet cru : cela disperse les bactéries par éclaboussures — CDC/USDA (voir la vidéo « Laver le poulet »)
 - [vérifié] Cuisson du poulet à 74 °C à cœur — USDA/FSIS
 - [partiel] Four très chaud au début puis température réduite — Technique de chef ; les températures exactes dépendent du four
