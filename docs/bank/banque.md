@@ -1792,6 +1792,8 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Promesse :** Si l'étiquette dit 'Mélange d'épices pour X' ou que les ingrédients mentionnent sel/farine/amidon en premier, tu paies un diluant au prix fort.
 
+**Statut :** En production (brouillon, 6 déc.)
+
 **Peur ciblée :** Fraude et authenticité · **vague :** 2 · Avant le Ramadan
 
 **Plan réel à filmer (1 plan) :** Filme le dos d'un sachet « mélange d'épices » : la liste des ingrédients doit être lisible.

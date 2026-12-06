@@ -42,7 +42,7 @@ main{max-width:860px;margin:0 auto;padding:12px}
 .valider{margin-top:10px;background:#fff6e0;border:1px solid #f0dca8;border-radius:10px;padding:8px 10px;font-size:14px}
 .btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
 button.copy{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer}
-.peur{background:#e8eefc;color:#2a4a9b}.vague{background:#f3e6f6;color:#6b2a86}
+.statut{background:#1f7a4d;color:#fff;font-weight:700}.peur{background:#e8eefc;color:#2a4a9b}.vague{background:#f3e6f6;color:#6b2a86}
 .preuve{margin-top:10px;background:#e9f6ef;border:1px solid #bfe3cf;border-radius:10px;padding:8px 10px;font-size:14px}
 .epingle{margin-top:10px;background:#eef2ff;border:1px solid #cfd8f6;border-radius:10px;padding:8px 10px;font-size:14px}
 .empty{text-align:center;color:var(--mute);padding:30px}
@@ -84,6 +84,7 @@ function card(e){
   const t=el('div','t'); t.append(el('span','n','#'+String(e.rank).padStart(2,'0')), document.createTextNode(i.working_title));
   const tags=el('div','tags');
   tags.append(el('span','tag',i.series_fr||i.series), el('span','tag risk-'+i.claim_risk,'risque '+(RISK[i.claim_risk]||i.claim_risk)), el('span','tag',i.publish_window||'toute l’année'));
+  if(i.statut) tags.append(el('span','tag statut','🎬 '+i.statut));
   if(i.peur) tags.append(el('span','tag peur',i.peur));
   if(i.vague) tags.append(el('span','tag vague',VAGUE[i.vague]));
   const weak=((s.factcheck||{}).claims||[]).filter(x=>['partly','unsupported','risky','false'].includes(x.status)).length;

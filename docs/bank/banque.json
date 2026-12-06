@@ -1651,7 +1651,8 @@
       "commentaire_epingle": "Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves.",
       "peur": "Fraude et authenticité",
       "preuve_reelle": "Filme le dos d'un sachet « mélange d'épices » : la liste des ingrédients doit être lisible.",
-      "vague": 2
+      "vague": 2,
+      "statut": "En production (brouillon, 6 déc.)"
     },
     "script": {
       "title": "Épices moulues : Sel et Farine cachés",

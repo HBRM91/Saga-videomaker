@@ -274,6 +274,8 @@ def _entry_md(e: dict) -> list[str]:
     L = [f"### #{e['rank']:02d} · {i['working_title']}", "",
          f"`risque : {RISK_FR.get(i.get('claim_risk'), i.get('claim_risk'))}` · `période : {window_fr(i.get('publish_window'))}` · `score : {i['score']}`" + (f" · `durée ≈ {scr.est_seconds(s)} s`" if s else ""), "",
          f"**Pourquoi ça marche au Maroc :** {i.get('why_it_works', '')}", "", f"**Promesse :** {i.get('angle', '')}", ""]
+    if i.get("statut"):
+        L += [f"**Statut :** {i['statut']}", ""]
     if i.get("peur"):
         L += [f"**Peur ciblée :** {i['peur']}" + (f" · **vague :** {VAGUE_FR.get(i.get('vague'), '')}" if i.get("vague") else ""), ""]
     if i.get("preuve_reelle"):
@@ -367,7 +369,7 @@ def site_json(bundle: Path, out: Path) -> int:
                                        for c in (fc.get("claims") or [])]
         recs.append({"rank": e["rank"], "idea": {k: i.get(k) for k in ("id", "series", "series_fr", "working_title", "angle", "why_it_works", "hooks",
                                                                           "claim_risk", "verify", "publish_window", "score", "peur", "preuve_reelle",
-                                                                          "commentaire_epingle", "vague")}, "script": keep})
+                                                                          "commentaire_epingle", "vague", "statut")}, "script": keep})
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in recs) + "\n]\n", encoding="utf-8")
     return len(recs)
