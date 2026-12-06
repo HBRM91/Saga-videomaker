@@ -16,6 +16,14 @@ clip costs more than the whole prompt-writing effort. Spend thinking, and cheap 
   If you cannot say in one phrase what must be visible, the shot is too vague.
 - Reuse before generating: look in `assets/broll/` (`visuals.broll.provider: local` picks the best match) and in older projects' `clips/`.
 
+### 1b. Produit pertinent et reconnaissable (règle, 6 déc. 2026)
+Colonne obligatoire de la shot sheet : `produit réel + emballage` visible dans le plan. Un emballage générique (sachet doré, boîte blanche) est un défaut:
+le spectateur ne comprend pas de quel produit on parle (cas réel: vidéo n°10, « mélange d'épices » montré par un sachet doré sans rapport avec les épices).
+- Épices: pot en verre ou sachet kraft transparent avec la poudre visible, graines entières à côté (cumin, poivre), cuillère en bois, étal de souk avec cônes d'épices.
+- Même logique pour chaque idée: l'huile = bouteille/bidon d'huile, le miel = pot de miel avec cuillère, le lait = brique, etc.
+- Pour un emballage lisible (étiquette, liste d'ingrédients): image fixe d'abord ou vraie photo de référence, puis `image_to_video`; sinon prévoir le vrai plan filmé par Jaouad (`preuve_reelle`).
+- Contrôle d'image: le produit est reconnaissable sans sous-titre, c'est le bon produit, c'est un emballage plausible du marché marocain.
+
 ## 2. Prompt formula (30 to 45 words)
 `[shot size, camera]` + `[subject with exact vessel / material / count]` + `[ONE slow action, present tense]` + `[style bible detail]` + `[light]`.
 - Subject first, camera second. The model weights the start of the prompt most.
