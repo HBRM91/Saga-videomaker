@@ -42,6 +42,9 @@ main{max-width:860px;margin:0 auto;padding:12px}
 .valider{margin-top:10px;background:#fff6e0;border:1px solid #f0dca8;border-radius:10px;padding:8px 10px;font-size:14px}
 .btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
 button.copy{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer}
+.peur{background:#e8eefc;color:#2a4a9b}.vague{background:#f3e6f6;color:#6b2a86}
+.preuve{margin-top:10px;background:#e9f6ef;border:1px solid #bfe3cf;border-radius:10px;padding:8px 10px;font-size:14px}
+.epingle{margin-top:10px;background:#eef2ff;border:1px solid #cfd8f6;border-radius:10px;padding:8px 10px;font-size:14px}
 .empty{text-align:center;color:var(--mute);padding:30px}
 </style>
 </head>
@@ -53,19 +56,22 @@ button.copy{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid va
     <select id="fs"><option value="">Toutes les séries</option></select>
     <select id="fr"><option value="">Tous les risques</option><option value="low">Risque faible</option><option value="medium">Risque moyen</option><option value="high">Risque élevé</option></select>
     <select id="fw"><option value="">Toutes les périodes</option></select>
+    <select id="fv"><option value="">Toutes les vagues</option><option value="1">1 · À tourner maintenant</option><option value="2">2 · Avant le Ramadan</option><option value="3">3 · Avant l’Aïd al-Adha</option><option value="4">4 · En réserve</option></select>
+    <select id="fp"><option value="">Toutes les peurs</option></select>
   </div>
   <div class="count" id="count"></div>
 </header>
 <main>
-  <div class="intro"><b>À lire d'abord :</b> ce sont des <b>brouillons</b>. Jaouad valide le contenu et reformule avec ses mots avant d'enregistrer (darija mélangé de français). Chaque phrase a été vérifiée par recherche web ; les sources sont indiquées. Le badge ⚠ marque les points à vérifier en priorité. Températures en °C, aucun prix inventé.</div>
+  <div class="intro"><b>Mis à jour (étude de marché, 6 déc. 2026) :</b> accroches sans question, fin = partage WhatsApp, une peur ciblée et un plan réel à filmer par idée, ordre de tournage en 4 vagues.<br><b>À lire d'abord :</b> ce sont des <b>brouillons</b>. Jaouad valide le contenu et reformule avec ses mots avant d'enregistrer (darija mélangé de français). Chaque phrase a été vérifiée par recherche web ; les sources sont indiquées. Le badge ⚠ marque les points à vérifier en priorité. Températures en °C, aucun prix inventé.</div>
   <div id="list"></div>
 </main>
 <script>
 const $ = s => document.querySelector(s);
 let DATA = [];
 const RISK = {low:'faible', medium:'moyen', high:'élevé'};
-const ROLE = {hook:'Accroche', step:'Étape', result:'Résultat', limit:'Limite du test', cta:'Question finale'};
+const ROLE = {hook:'Accroche', step:'Étape', result:'Résultat', limit:'Limite du test', cta:'Fin : partage WhatsApp'};
 const VERD = {pass:'validé', revise:'à revoir (corrigé)', block:'à ne pas utiliser en l’état'};
+const VAGUE = {1:'vague 1 · maintenant',2:'vague 2 · avant Ramadan',3:'vague 3 · avant l’Aïd',4:'vague 4 · réserve'};
 const STAT = {supported:'vérifié', partly:'partiel', unsupported:'non étayé', false:'croyance fausse', risky:'pratique risquée'};
 
 function el(tag, cls, text){const e=document.createElement(tag); if(cls) e.className=cls; if(text!==undefined) e.textContent=text; return e;}
@@ -78,12 +84,15 @@ function card(e){
   const t=el('div','t'); t.append(el('span','n','#'+String(e.rank).padStart(2,'0')), document.createTextNode(i.working_title));
   const tags=el('div','tags');
   tags.append(el('span','tag',i.series_fr||i.series), el('span','tag risk-'+i.claim_risk,'risque '+(RISK[i.claim_risk]||i.claim_risk)), el('span','tag',i.publish_window||'toute l’année'));
+  if(i.peur) tags.append(el('span','tag peur',i.peur));
+  if(i.vague) tags.append(el('span','tag vague',VAGUE[i.vague]));
   const weak=((s.factcheck||{}).claims||[]).filter(x=>['partly','unsupported','risky','false'].includes(x.status)).length;
   if(weak) tags.append(el('span','tag risk-medium','⚠ '+weak+' point'+(weak>1?'s':'')+' à vérifier'));
-  const hk=(i.hooks||[])[0]||{}; const hook=el('div','hook'); hook.append(document.createTextNode(hk.fr||'')); const ar=el('span','ar',hk.ary||''); hook.append(ar);
+  const ht=s.hook_title||{}; const hk={fr:(ht.fr||''), ary:(ht.ary||'')}; const hook=el('div','hook'); hook.append(document.createTextNode(hk.fr||'')); const ar=el('span','ar',hk.ary||''); hook.append(ar);
   h.append(t,tags,hook); h.onclick=()=>c.classList.toggle('open');
   const b=el('div','body');
   b.append(el('div','why','Pourquoi ça marche au Maroc : '+(i.why_it_works||'')));
+  if(i.preuve_reelle) b.append(el('div','preuve','Plan réel à filmer (1 plan) : '+i.preuve_reelle));
   (s.scenes||[]).forEach((sc,k)=>{
     const d=el('div','scene');
     d.append(el('div','lab',(k+1)+' · '+(ROLE[sc.role]||sc.role)+(sc.visual==='avatar'?' · avatar à l’écran':' · plan')));
@@ -101,6 +110,7 @@ function card(e){
     if(fc.sources&&fc.sources.length){const ul=el('ul'); fc.sources.slice(0,4).forEach(u=>{const li=el('li'); const a=el('a','',u); a.href=u; a.target='_blank'; a.rel='noopener'; li.append(a); ul.append(li);}); f.append(el('div','','Sources :'),ul);}
     b.append(f);
   }
+  if(i.commentaire_epingle) b.append(el('div','epingle','Commentaire à épingler : '+i.commentaire_epingle));
   if(i.verify) b.append(el('div','valider','À faire valider par Jaouad : '+i.verify));
   const btns=el('div','btns'); const cp=el('button','copy','Copier le script (darija)'); cp.type='button';
   cp.onclick=async()=>{const txt=(s.scenes||[]).map((sc,k)=>(k+1)+'. '+stripTags(sc.text)).join('\n\n'); try{await navigator.clipboard.writeText(txt); cp.textContent='Copié ✓';}catch(_){cp.textContent='Copie bloquée : sélectionne le texte';} setTimeout(()=>cp.textContent='Copier le script (darija)',2000);};
@@ -110,11 +120,11 @@ function card(e){
 }
 
 function render(){
-  const q=$('#q').value.trim().toLowerCase(), fs=$('#fs').value, fr=$('#fr').value, fw=$('#fw').value;
+  const q=$('#q').value.trim().toLowerCase(), fs=$('#fs').value, fr=$('#fr').value, fw=$('#fw').value, fv=$('#fv').value, fp=$('#fp').value;
   const list=$('#list'); list.textContent=''; let n=0;
   DATA.forEach(e=>{
     const i=e.idea;
-    if(fs&&i.series!==fs) return; if(fr&&i.claim_risk!==fr) return; if(fw&&(i.publish_window||'')!==fw) return;
+    if(fs&&i.series!==fs) return; if(fr&&i.claim_risk!==fr) return; if(fw&&(i.publish_window||'')!==fw) return; if(fv&&String(i.vague)!==fv) return; if(fp&&i.peur!==fp) return;
     if(q&&!e._card._text.includes(q)) return;
     list.append(e._card); n++;
   });
@@ -127,8 +137,9 @@ fetch('banque.json').then(r=>r.json()).then(d=>{
   const series=[...new Map(d.map(e=>[e.idea.series,e.idea.series_fr||e.idea.series]))];
   series.forEach(([k,v])=>{const o=el('option','',v); o.value=k; $('#fs').append(o);});
   [...new Set(d.map(e=>e.idea.publish_window||''))].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fw').append(o);});
+  [...new Set(d.map(e=>e.idea.peur||''))].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fp').append(o);});
   d.forEach(e=>e._card=card(e));
-  ['q','fs','fr','fw'].forEach(id=>$('#'+id).addEventListener('input',render));
+  ['q','fs','fr','fw','fv','fp'].forEach(id=>$('#'+id).addEventListener('input',render));
   render();
 }).catch(()=>{$('#list').textContent='Impossible de charger les données.';});
 </script>

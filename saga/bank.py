@@ -280,7 +280,7 @@ def _entry_md(e: dict) -> list[str]:
         L += [f"**Plan réel à filmer (1 plan) :** {i['preuve_reelle']}", ""]
     hooks = i.get("hooks") or []
     if hooks:
-        L.append("**Accroches possibles**")
+        L.append("**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**")
         for h in hooks:
             L.append(f"- FR : {h.get('fr', '')}  \n  DAR : {h.get('ary', '')}")
         L.append("")

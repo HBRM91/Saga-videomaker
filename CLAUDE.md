@@ -21,6 +21,7 @@ Never call a paid text API (Gemini/OpenRouter chat) for text the session can wri
 **Étude de marché (6 déc. 2026)** : `docs/ETUDE_MARCHE.md` (Maroc, France, Maghreb) et `docs/STRATEGY.md` § 12. Accroches = affirmation ou objet, pas de question; une preuve par vidéo (étiquette réelle ou source officielle); aucune promesse de santé, aucun régime viral, aucune marque nommée sans fait prouvé; les images IA ne servent jamais de preuve; fin de vidéo: partage WhatsApp.
 
 ## Rules that must not be broken
+- **Le site de lecture (`docs/bank/site/`) se met à jour EN PREMIER, toujours** (demande de l'utilisateur, 6 déc. 2026): toute modification de la banque, des scripts ou de la stratégie commence par régénérer `docs/bank/site/banque.json` (`bank.site_json`) et `index.html`, puis le reste (md/csv, docs, commit). Vérifier le rendu (Playwright) avant de répondre.
 - Never publish or approve a script that the fact-checker marked `block`. High-risk series (`vrai_faux`) always need a human.
 - The avatar is AI-generated: every post pack must keep the AI-disclosure checklist.
 - Captions: Arabic needs libass + RTL handling. `captions.chunk_markup` emits RTL words in REVERSE block order on purpose

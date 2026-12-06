@@ -106,7 +106,7 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 
 **Plan réel à filmer (1 plan) :** Filme le verre d'eau froide avec les filaments (plan réel du test).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton safran coûte une fortune, mais est-il vrai ? Fais ce test de 10 secondes.  
   DAR : الزعفران ديالك غالي، ولكن واش حر؟ جرب هاد التيست ف 10 ثواني.
 - FR : Chef, comment on reconnaît le vrai safran ? Un verre d'eau suffit.  
@@ -163,7 +163,7 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 
 **Plan réel à filmer (1 plan) :** Filme la douara lavée, coupée, rangée dans une boîte fermée.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tes tripes pour la Tkalia peuvent vite tourner. Voici comment les protéger en 10 secondes.  
   DAR : الكرشة ديال التقلية تقدر تخسر بالزربة. ها كيفاش تحميها ف 10 ثواني.
 - FR : Tout le monde fait cette erreur en laissant les abats dehors le jour de l'Aïd.  
@@ -218,7 +218,7 @@ _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huil
 
 **Plan réel à filmer (1 plan) :** Filme un foie frais (lisse, rouge foncé) chez le boucher, avec son accord.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton foie de mouton a peut-être un problème. Voici comment le vérifier en 10 secondes.  
   DAR : الكبدة دالحولي يقدر يكون فيها مشكل. ها كيفاش تقلبها ف 10 ثواني.
 - FR : Ce que je fais AVANT de préparer le boulfaf. Ça prend 5 secondes.  
@@ -281,7 +281,7 @@ Sources : https://medias24.com/2023/06/21/aid-al-adha-2023-voici-les-conseils-de
 
 **Plan réel à filmer (1 plan) :** Filme le verre d'eau chaude qui mousse avec la levure.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ne gâche pas ta pâte à gâteau. Fais ce test avec ta levure.  
   DAR : ما تضيعش العجينة ديالك. دير هاد التيست للخميرة.
 - FR : Chef, mes gâteaux ne gonflent jamais. Voici pourquoi.  
@@ -338,7 +338,7 @@ Sources : https://www.recipetineats.com/baking-basics-how-to-check-your-baking-p
 
 **Plan réel à filmer (1 plan) :** Filme deux bâtons de cannelle côte à côte (couches fines / couche épaisse).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On t'a toujours vendu la mauvaise cannelle. Voici comment reconnaître la vraie.  
   DAR : ديما كيبيعو ليك القرفة غالطة. ها كيفاش تعرف الحرة.
 - FR : Ton bâton de cannelle est trop dur ? C'est mauvais signe.  
@@ -398,7 +398,7 @@ _Je tranche une croyance de cuisine ou de conservation très répandue au Maroc.
 
 **Plan réel à filmer (1 plan) :** Filme ton verre de thé et le pot de miel que tu utilises (étiquette lisible).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Mettre ton miel pur dans un thé brûlant ? Vrai ou faux bon réflexe ?  
   DAR : دير العسل الحر فأتاي طايب؟ واش هادي فكرة مزيانة؟
 - FR : Tu as payé ton miel très cher ? Arrête de faire ça avec.  
@@ -456,7 +456,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 **Plan réel à filmer (1 plan) :** Filme ta harira répartie dans de petites boîtes.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Laisser la harira refroidir toute la nuit dehors : vraie ou fausse bonne idée ?  
   DAR : نخليو الحريرية تبرد ليلة كاملة فالكوزينة : واش فكرة مزيانة ولا لا؟
 - FR : Tout le monde fait cette erreur avec les restes de soupe, même chez moi.  
@@ -516,7 +516,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 **Plan réel à filmer (1 plan) :** Filme ton frigo : l'étage du bas, la viande dans une boîte fermée.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On t'a toujours dit de sortir la viande de l'Aïd le matin et de la laisser sur le comptoir. Voilà ce que dit la science.  
   DAR : ديما كيقولو ليك خرج اللحم الصباح وخليه فوق البوطاجي. شوف العلم شنو كيقول.
 - FR : Tout le monde fait cette erreur avec la viande congelée, même chez moi à la maison.  
@@ -576,7 +576,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 **Plan réel à filmer (1 plan) :** Filme une bouteille avec le logo ONSSA et le prix lisible.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Chef, on m'a dit de mettre l'huile d'olive au frigo pour savoir si elle est vraie.  
   DAR : شيف، قالو ليا ندير الزيت البلدية فالثلاجة باش نعرفها واش حرة.
 - FR : Le test du frigo pour l'huile d'olive ? Je te dis pourquoi ça ne suffit pas.  
@@ -635,7 +635,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 **Plan réel à filmer (1 plan) :** Filme un pot de miel cristallisé puis passé au bain-marie.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On t'a toujours dit que le miel qui durcit est un faux miel. Faux.  
   DAR : كيقولو ليك العسل لي كيجمد راه مخلط بالسكر. هادي معلومة غالطة.
 - FR : Ton miel a figé dans le placard ? Ne le jette pas, regarde ça.  
@@ -696,7 +696,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 **Plan réel à filmer (1 plan) :** Filme la boîte fermée où tu ranges la chebakia.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Mettre la chebakia au frigo pour la garder croquante ? Mauvaise idée.  
   DAR : واش كتدير الشباكية فالثلاجة باش تبقى مقرمشة؟ فكرة خايبة.
 - FR : Tout le monde fait cette erreur pour conserver la chebakia.  
@@ -753,7 +753,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Plan réel à filmer (1 plan) :** Filme l'huile usagée filtrée dans un bocal fermé.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ajouter de l'huile propre dans ton vieux bain de friture : bonne ou mauvaise idée ?  
   DAR : تزيد الزيت جديدة على زيت القلي القديمة : واش فكرة مزيانة؟
 - FR : L'erreur que tout le monde fait pour économiser l'huile de la Chebakia.  
@@ -813,7 +813,7 @@ Sources : https://www.kingarthurbaking.com/blog/2023/03/30/how-to-reuse-and-disc
 
 **Plan réel à filmer (1 plan) :** Filme les tranches de pain mises en sac pour le congélateur.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Vrai ou faux : mettre le pain au frigo pour le garder plus longtemps.  
   DAR : واش بصح الخبز كيبقى مزيان إلا درتيه فالثلاجة؟
 - FR : Ton pain devient dur dès le lendemain ? Regarde où tu le ranges.  
@@ -873,7 +873,7 @@ Sources : https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-
 
 **Plan réel à filmer (1 plan) :** Filme la liste d'ingrédients d'une brique de lait UHT (« lait » seulement).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Le lait en brique se garde des mois car il est plein de conservateurs. Vrai ou faux ?  
   DAR : الحليب ديال الكارطونة كيبقى شهور حيت فيه مواد حافظة. واش بصح؟
 - FR : Beaucoup ont peur de boire ce lait au Maroc. Voilà la vérité.  
@@ -931,7 +931,7 @@ Sources : https://www.tetrapak.com/en-gb/insights/food-categories/dairy/uht-faq 
 
 **Plan réel à filmer (1 plan) :** Filme la viande répartie en petites portions dans des sacs.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On ne peut jamais recongeler un aliment décongelé. Vrai ou Faux ?  
   DAR : ما نقدرووش نردعو اللحم للفريكو يلا ديكونجلا. واش بصح؟
 - FR : Tu as sorti trop de viande du congélateur ? Voici l'astuce pour ne pas jeter.  
@@ -995,7 +995,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 **Plan réel à filmer (1 plan) :** Filme tes mains qui aplatissent le sac zip (1 plan réel de 2 s).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton congélateur va craquer à l'Aïd. Voici ce que je fais au restaurant avec la viande.  
   DAR : الفريكو ديالك غيطرطق فالعيد. شوف شنو كندير فالريسطو مع اللحم.
 - FR : Tout le monde fait cette erreur en mettant la viande au frigo en grosse boule.  
@@ -1049,7 +1049,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 **Plan réel à filmer (1 plan) :** Filme ta bouteille d'huile (verre foncé) rangée à l'ombre.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton bidon d'huile d'olive de 5 litres est peut-être mal conservé. Voici pourquoi.  
   DAR : البيدوزة د 5 لتر د الزيت البلدية تقدر تخسر ليك. الشيف كيقول ليك علاش.
 - FR : Ce que je fais AVANT d'entamer mon stock d'huile d'olive de l'année.  
@@ -1104,7 +1104,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 **Plan réel à filmer (1 plan) :** Filme tes croûtons qui sortent du four.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Le gaspillage du pain pendant le Ramadan... Chez moi, ça n'arrive jamais.  
   DAR : الضياع ديال الخبز في رمضان... عندي فالدار هادشي ما كيطراش.
 - FR : Ce que les chefs font avec le pain de la veille.  
@@ -1160,7 +1160,7 @@ _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade.
 
 **Plan réel à filmer (1 plan) :** Filme le bac à glaçons rempli de jus d'orange.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce produit de chez nous, tout le monde en jette la meilleure partie.  
   DAR : هاد المنتوج ديالنا، كلشي كيلوح أحسن حاجة فيه. الشيف كيقول ليك علاش.
 - FR : Chef, je ne jette JAMAIS la peau de mes oranges de Berkane.  
@@ -1215,7 +1215,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Plan réel à filmer (1 plan) :** Filme l'intérieur de ton frigo rangé (viande crue en bas).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Chef, je ne mets JAMAIS la viande crue en haut du frigo.  
   DAR : الشيفان عمرهم يحطو اللحم خضر فالفوق ديال الثلاجة.
 - FR : Tout le monde fait cette erreur en rangeant ses courses au frigo.  
@@ -1273,7 +1273,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Plan réel à filmer (1 plan) :** Filme ton frigo : le plus ancien devant, une date écrite sur un pot ouvert.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce que je fais AVANT de ranger mes placards. Ça s'appelle le FIFO.  
   DAR : شنو كندير قبل ما نستف البلاكار ديالي. سر من أسرار الشيفان.
 - FR : Le secret des restaurants pour ne jamais rien jeter de leur stock.  
@@ -1328,7 +1328,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Plan réel à filmer (1 plan) :** Filme deux planches de couleurs différentes sur ton plan de travail.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Pourquoi les chefs utilisent des planches rouges, vertes ou blanches ?  
   DAR : علاش الشيفان كيخدمو بكرادات فلوينات مبدلين؟
 - FR : Tout le monde fait cette erreur en coupant le poulet, même chez moi à la maison.  
@@ -1391,7 +1391,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 **Plan réel à filmer (1 plan) :** Filme des graines de cumin entières frottées entre tes mains.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Chef, je n'achète jamais de cumin déjà moulu. Voici pourquoi.  
   DAR : أنا كشيف، عمري كنشري الكامون مطحون. هادي هي الأسباب.
 - FR : Le test de 3 secondes au souk pour savoir si le cumin est du vrai 'beldi'.  
@@ -1451,7 +1451,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 **Plan réel à filmer (1 plan) :** Filme des dattes à la peau collée à la chair, puis le sac zippé au congélateur.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tu achètes tes dattes avant Ramadan ? Fais ça pour ne pas les perdre.  
   DAR : كتشري التمر قبل رمضان؟ دير هادشي باش ما يضيعش ليك.
 - FR : L'erreur que tout le monde fait en stockant les dattes à la maison.  
@@ -1507,7 +1507,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 **Plan réel à filmer (1 plan) :** Filme deux clémentines de même taille posées sur une petite balance.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Clémentines : l'erreur que tout le monde fait en les choisissant au marché.  
   DAR : المندرين: الغلطة لي كيديرها كلشي فاش كيعزلوه فالسوق.
 - FR : Ce que je fais toujours avant d'acheter mes agrumes en hiver.  
@@ -1561,7 +1561,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 **Plan réel à filmer (1 plan) :** Filme un pot d'amlou dont l'huile remonte, puis ta cuillère qui remue depuis le fond.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton Amlou a une couche d'huile sur le dessus ? C'est une excellente nouvelle.  
   DAR : أملو ديالك فيه طبقة ديال الزيت الفوق؟ هادي حاجة مزيانة بزاف.
 - FR : Si ton Amlou reste parfaitement lisse et solide, pose-toi des questions.  
@@ -1619,7 +1619,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 **Plan réel à filmer (1 plan) :** Filme ton barbecue allumé dehors, à l'air libre.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce produit de chez nous est indispensable, mais beaucoup l'achètent mal au marché.  
   DAR : هاد المنتوج ديالنا ضروري، ولكن بزاف كيشريوه غالط فالسوق.
 - FR : Ton charbon donne peut-être un goût chimique à ta viande. Voici comment le savoir.  
@@ -1680,7 +1680,7 @@ _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fa
 
 **Plan réel à filmer (1 plan) :** Filme la mention « extra vierge » et la date sur une vraie bouteille (étiquette en gros plan).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Chef, je ne regarde jamais le prix de l'huile d'olive avant de vérifier ces 2 mots.  
   DAR : الشيف كيقول ليك: ما تشريش زيت العود من السوبيرمارشي قبل ما تشوف هاد جوج كلمات.
 - FR : Ton huile d'olive de supermarché est peut-être de qualité inférieure. Voici comment le savoir en 5 secondes.  
@@ -1738,7 +1738,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme l'étiquette d'une plaquette « matière grasse végétale » (ingrédients lisibles).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : 3 mots sur l'étiquette qui prouvent que ce n'est pas du beurre.  
   DAR : 3 د الكلمات فاللوبلاج كيبينو بلي هادي ماشي زبدة.
 - FR : N'utilise pas ça pour ton sellou. Je ne le regarde même plus.  
@@ -1796,7 +1796,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme le dos d'un sachet « mélange d'épices » : la liste des ingrédients doit être lisible.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Avant d'acheter tes épices moulues en sachet, regarde le premier ingrédient.  
   DAR : قبل ما تشري العطرية مطحونة فالساشي، شوف أول مكون.
 - FR : Ton poivre ou ton cumin sont peut-être coupés avec de la farine. Voici comment le lire.  
@@ -1856,7 +1856,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme les symboles verre-fourchette et flocon sur un vrai sac de congélation.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce que je fais AVANT d'acheter mes sacs de congélation pour l'Aïd. Ça prend 5 secondes.  
   DAR : شنو كندير قبل ما نشري ميكات الفريكو للعيد. كتاخد 5 ثواني.
 - FR : Ton sac plastique est peut-être toxique pour la viande. Voici comment le savoir en 10 secondes.  
@@ -1915,7 +1915,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme le dos d'une bouteille d'argan : « amandons torréfiés » et le logo ONSSA ou IGP.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tu vas acheter de l'huile d'Argan ? Fais ça pour ne pas payer de l'huile de table au prix fort.  
   DAR : غتشري زيت أركان؟ دير هادي باش ما تخلصش زيت المائدة بالثمن الغالي.
 - FR : Ce produit de chez nous, beaucoup se font avoir. Voici comment bien le choisir.  
@@ -1970,7 +1970,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme la boîte de concentré : la mention « double concentré » et le Brix en gros plan.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce que je fais AVANT d'acheter de la tomate en boîte pour la harira.  
   DAR : شنو كندير قبل ما نشري مطيشة د الحك للحريرة. كتاخد 5 ثواني.
 - FR : Tu paies peut-être pour de l'eau ! Voici la différence entre sauce et vrai concentré.  
@@ -2028,7 +2028,7 @@ Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T
 
 **Plan réel à filmer (1 plan) :** Filme la liste d'ingrédients d'une tablette : « beurre de cacao » ou « huile végétale ».
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton chocolat n'en est peut-être pas un. Voici comment le savoir en 10 secondes.  
   DAR : الشكلاط ديالك يقدر يكون ماشي شكلاط. ها كيفاش تعرف ف 10 ثواني.
 - FR : Chef, je ne regarde jamais le pourcentage de cacao en premier.  
@@ -2085,7 +2085,7 @@ Sources : https://en.wikipedia.org/wiki/Compound_chocolate · https://www.valrho
 
 **Plan réel à filmer (1 plan) :** Filme la boîte de thon : poids net et poids égoutté en gros plan.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tu achètes du thon ou de l'huile ? Regarde ce petit chiffre sur la boîte.  
   DAR : كتشري الطون ولا الزيت؟ شوف هاد الرقم الصغير فالطاسة.
 - FR : L'erreur qui te fait perdre de l'argent avec le thon en boîte.  
@@ -2140,7 +2140,7 @@ Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/ca
 
 **Plan réel à filmer (1 plan) :** Filme la viande hachée devant le boucher (rouge, sans odeur forte).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Je n'achète jamais la viande hachée déjà épicée. Voici pourquoi.  
   DAR : عمري ما كنشري الكفتة متبلة من عند الڭزار. ها علاش.
 - FR : L'erreur que tout le monde fait en achetant la kefta pour les briouates.  
@@ -2201,7 +2201,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 **Plan réel à filmer (1 plan) :** Filme le nom exact (« fromage », « préparation », « analogue ») sur l'emballage.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tu penses acheter du vrai fromage pour tes pizzas ? Regarde bien l'emballage.  
   DAR : كيسحاب ليك كتشري فرماج حقيقي للبيتزا؟ شوف مزيان لومبالاج.
 - FR : Ce que je fais avant d'acheter du fromage râpé. Ça prend 5 secondes.  
@@ -2256,7 +2256,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 **Plan réel à filmer (1 plan) :** Filme l'avant et le dos d'une bouteille : le nom de vente et le % de fruit.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Le mot 'Nectar' sur ton jus ne veut pas dire ce que tu penses.  
   DAR : كلمة 'نكتار' فالعصير ماشي هي لي كيسحاب ليك.
 - FR : Ce que je fais avant d'acheter des briques de jus pour les enfants.  
@@ -2314,7 +2314,7 @@ Sources : https://eur-lex.europa.eu/EN/legal-content/summary/fruit-juices-and-si
 
 **Plan réel à filmer (1 plan) :** Filme la liste d'ingrédients d'un flacon : « vinaigre de cidre » et rien d'autre.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Vrai vinaigre de pomme ou juste de l'eau colorée ? Regarde cette ligne.  
   DAR : خل التفاح ديال بصح ولا غير الما واللون؟ شوف هاد السطر.
 - FR : L'erreur que l'on fait tous en achetant du vinaigre pour laver le poulet.  
@@ -2368,7 +2368,7 @@ Sources : https://eur-lex.europa.eu/EN/legal-content/summary/fruit-juices-and-si
 
 **Plan réel à filmer (1 plan) :** Filme la liste d'ingrédients d'un paquet de saucisses : l'ordre et le % de viande.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Qu'est-ce qu'il y a vraiment dans ces saucisses ? La réponse est sur l'étiquette.  
   DAR : شنو كاين بصح فهاد الصوصيص د الباكيات؟ الجواب كاين فليتيكيت.
 - FR : Chef, je ne regarde jamais la photo du poulet, je cherche ce pourcentage.  
@@ -2426,7 +2426,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 
 **Plan réel à filmer (1 plan) :** Filme deux pots côte à côte : le nom de vente et le sucre pour 100 g.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ce pot ressemble à un yaourt, mais l'étiquette dit autre chose. Regarde bien.  
   DAR : هاد الحك كيبان بحال دانون، ولكن ليتيكيت كتقول حاجة خرى. شوف مزيان.
 - FR : Tout le monde fait cette erreur avec les desserts des enfants.  
@@ -2485,7 +2485,7 @@ Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
 
 **Plan réel à filmer (1 plan) :** Filme les mentions « À consommer jusqu'au » et « À consommer de préférence avant » sur deux emballages.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Arrête de jeter ces produits ! Tout le monde fait cette erreur avec les dates.  
   DAR : باراكا ما تلوح الماكلة! كلشي كيدير هاد الغلط مع التاريخ.
 - FR : La différence entre ces 2 dates sur les étiquettes te fait perdre de l'argent.  
@@ -2546,7 +2546,7 @@ _Une recette de tous les jours avec UN geste de pro qui change tout._
 
 **Plan réel à filmer (1 plan) :** Filme un œuf coupé en deux, jaune crémeux sans cercle vert.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Le cercle vert autour du jaune d'œuf au ftour ? Voici comment l'éviter.  
   DAR : الدوارة الخضراء فالمح ديال البيض فالفطور؟ ها كيفاش تهنى منها.
 - FR : Tout le monde rate la cuisson des œufs durs. La technique de chef.  
@@ -2603,7 +2603,7 @@ _Une recette de tous les jours avec UN geste de pro qui change tout._
 
 **Plan réel à filmer (1 plan) :** Filme la cuillère de bicarbonate dans l'eau de trempage.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On t'a toujours dit que la loubia prend des heures à cuire. Voilà l'astuce de chef.  
   DAR : ديما كيقولو ليك اللوبيا كتشد الوقت فالطياب. هادي هي الفكرة د الشيف.
 - FR : Ce que je fais pour cuire les haricots deux fois plus vite.  
@@ -2664,7 +2664,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 
 **Plan réel à filmer (1 plan) :** Filme le thé versé de haut dans le verre (couleur dorée).
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : On t'a toujours dit de faire bouillir la menthe dans ton thé. C'est une erreur.  
   DAR : ديما كيقولو ليك خلي النعناع يغلى فبراد أتاي. هادي غلطة.
 - FR : Chef, je ne mets JAMAIS ma menthe sur le feu.  
@@ -2719,7 +2719,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH
 
 **Plan réel à filmer (1 plan) :** Filme la mousse blanche retirée avec l'écumoire.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tout le monde fait cette erreur avec la bissara, même chez moi à la maison.  
   DAR : غلطة كيديرها بزاف د الناس فالبصارة، حتى عندي فالدار.
 - FR : Chef, je n'ajoute jamais l'huile d'olive au début dans ma bissara.  
@@ -2782,7 +2782,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 **Plan réel à filmer (1 plan) :** Filme l'huile d'olive versée à la fin, sur le plat prêt.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : L'erreur qui détruit ton huile d'olive quand tu commences un tajine.  
   DAR : الغلطة لي كتخرج على زيت العود ملي يلاه كترد الطاجين.
 - FR : Ce que je fais TOUJOURS avant de mettre l'huile d'olive dans le tajine.  
@@ -2838,7 +2838,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 **Plan réel à filmer (1 plan) :** Filme les suprêmes d'orange sortis d'entre les membranes.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Comment faire un dessert de restaurant avec 3 oranges de Berkane.  
   DAR : كيفاش توجد ديسير ديال المطاعم غير ب 3 ليمونات ديال بركان.
 - FR : Chef, je ne coupe jamais mes oranges en rondelles.  
@@ -2893,7 +2893,7 @@ Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG
 
 **Plan réel à filmer (1 plan) :** Filme l'oignon râpé pressé dans un torchon.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tout le monde fait cette erreur qui rend la kefta dure dans le tajine.  
   DAR : غلطة كيديرها بزاف د الناس كتخلي الكفتة قاصحة فالطاجين.
 - FR : Ce que je fais AVANT de rouler ma viande hachée. Ça change tout.  
@@ -2952,7 +2952,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 **Plan réel à filmer (1 plan) :** Filme le poulet séché au papier absorbant, puis sa peau dorée à la sortie du four.
 
-**Accroches possibles**
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Ton poulet rôti est peut-être mou. Voici comment le rendre croustillant en 1 geste.  
   DAR : الدجاج محمر ديالك كيجيك رطب بزاف؟ ها كيفاش يولي مقرمش بحركة وحدة.
 - FR : Ce que je fais AVANT de mettre le poulet au four. Le secret des traiteurs.  
