@@ -187,6 +187,9 @@ def lint_fr(msg: str) -> str:
 WINDOW_ORDER = ["evergreen", "décembre-janvier", "avant ramadan", "ramadan", "aïd el-fitr", "avant l'aïd", "été", "rentrée", "automne"]
 
 
+VAGUE_FR = {1: "1 · À tourner maintenant (saison)", 2: "2 · Avant le Ramadan", 3: "3 · Avant l'Aïd al-Adha", 4: "4 · En réserve (toute l'année)"}
+
+
 def _window_key(w: str) -> int:
     w = (w or "").lower()
     for i, k in enumerate(WINDOW_ORDER):
@@ -212,12 +215,12 @@ def export(items: list[dict], outdir: Path) -> dict:
     # CSV overview
     with open(outdir / "banque.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["n°", "titre", "série", "risque", "période de publication", "score", "accroche FR", "accroche darija", "fact-check", "durée estimée (s)", "à valider"])
+        w.writerow(["n°", "titre", "série", "risque", "période de publication", "score", "accroche FR", "accroche darija", "fact-check", "durée estimée (s)", "à valider", "peur ciblée", "vague de tournage"])
         for e in ent:
             i, s = e["idea"], e["script"]
             h = (i.get("hooks") or [{}])[0]
             w.writerow([e["rank"], i["working_title"], ser[i["series"]]["name_fr"], RISK_FR.get(i.get("claim_risk"), i.get("claim_risk")), window_fr(i.get("publish_window")), i["score"], h.get("fr", ""),
-                        h.get("ary", ""), (s or {}).get("factcheck", {}).get("verdict", "—") if s else "ÉCHEC", scr.est_seconds(s) if s else "", i.get("verify", "")])
+                        h.get("ary", ""), (s or {}).get("factcheck", {}).get("verdict", "—") if s else "ÉCHEC", scr.est_seconds(s) if s else "", i.get("verify", ""), i.get("peur", ""), VAGUE_FR.get(i.get("vague"), "")])
     # Markdown for Jaouad (French)
     L = ["# Banque de 50 idées virales + scripts complets", "",
          f"Chef Jaouad · public marocain · généré le {dt.date.today():%d/%m/%Y}. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**", "",
@@ -229,6 +232,8 @@ def export(items: list[dict], outdir: Path) -> dict:
          "- **Vérification** : chaque phrase a été vérifiée par recherche web ; les sources sont listées. `validé` = OK · `à revoir (corrigé)` = corrigé, à relire · `bloqué` = ne pas utiliser en l'état.",
          "- Toutes les températures sont en °C, les unités métriques, les prix en dirhams (aucun prix n'est inventé).",
          "- Il peut **reformuler avec ses propres mots** : c'est son avis d'expert qui prime.",
+         "- **Étude de marché (6 déc. 2026)** : les accroches sont des **affirmations ou des phrases entre guillemets** (jamais une question) ; chaque idée cible **une peur** (artificiel, santé, fraude, gaspillage…) et propose **un plan réel à filmer** (étiquette, produit, geste) : les images IA ne servent jamais de preuve.",
+         "- **Fin de vidéo = partage WhatsApp** ; la question qui engageait la discussion est devenue le **commentaire à épingler**.",
          f"- **Origine des vérifications** : {sum(1 for e in ent if e['script'] and 'Rédigé et vérifié par Claude' not in ((e['script'].get('factcheck') or {}).get('note') or ''))} scripts ont passé le vérificateur automatique ; "
          f"{sum(1 for e in ent if e['script'] and 'Rédigé et vérifié par Claude' in ((e['script'].get('factcheck') or {}).get('note') or ''))} ont été rédigés et vérifiés à la main par recherche web (le crédit du service automatique s'est épuisé en cours de route). "
          "Les sources sont listées dans chaque fiche.",
@@ -239,10 +244,20 @@ def export(items: list[dict], outdir: Path) -> dict:
         by_w.setdefault(window_fr(e["idea"].get("publish_window")), []).append(e["rank"])
     for w_, nums in sorted(by_w.items(), key=lambda kv: _window_key(kv[0])):
         L.append(f"| {w_} | {', '.join('#%02d' % n for n in nums)} |")
-    L += ["", "## Les 10 premières à tourner (meilleur score)", ""]
-    for e in ent[:10]:
-        L.append(f"- **#{e['rank']:02d}** {e['idea']['working_title']}  _({ser[e['idea']['series']]['name_fr']}, {e['idea'].get('publish_window', '')})_")
-    L.append("")
+    L += ["", "## Ordre de tournage conseillé", ""]
+    for v, lab in VAGUE_FR.items():
+        mine = [e for e in ent if e["idea"].get("vague") == v]
+        if not mine:
+            continue
+        L += [f"**{lab}**", ""]
+        for e in mine:
+            L.append(f"- **#{e['rank']:02d}** {e['idea']['working_title']}  _({ser[e['idea']['series']]['name_fr']} · {e['idea'].get('peur', '')})_")
+        L.append("")
+    if not any(e["idea"].get("vague") for e in ent):      # banks without waves: best score first
+        L += ["_(par score décroissant)_", ""]
+        for e in ent[:10]:
+            L.append(f"- **#{e['rank']:02d}** {e['idea']['working_title']}  _({ser[e['idea']['series']]['name_fr']}, {e['idea'].get('publish_window', '')})_")
+        L.append("")
     for key, sdef in ser.items():
         mine = [e for e in ent if e["idea"]["series"] == key]
         if not mine:
@@ -259,6 +274,10 @@ def _entry_md(e: dict) -> list[str]:
     L = [f"### #{e['rank']:02d} · {i['working_title']}", "",
          f"`risque : {RISK_FR.get(i.get('claim_risk'), i.get('claim_risk'))}` · `période : {window_fr(i.get('publish_window'))}` · `score : {i['score']}`" + (f" · `durée ≈ {scr.est_seconds(s)} s`" if s else ""), "",
          f"**Pourquoi ça marche au Maroc :** {i.get('why_it_works', '')}", "", f"**Promesse :** {i.get('angle', '')}", ""]
+    if i.get("peur"):
+        L += [f"**Peur ciblée :** {i['peur']}" + (f" · **vague :** {VAGUE_FR.get(i.get('vague'), '')}" if i.get("vague") else ""), ""]
+    if i.get("preuve_reelle"):
+        L += [f"**Plan réel à filmer (1 plan) :** {i['preuve_reelle']}", ""]
     hooks = i.get("hooks") or []
     if hooks:
         L.append("**Accroches possibles**")
@@ -293,6 +312,8 @@ def _entry_md(e: dict) -> list[str]:
         L += ["", f"À ajouter en description : {fc['required_disclaimer']}"]
     if fc.get("sources"):
         L += ["", "Sources : " + " · ".join(fc["sources"][:4])]
+    if i.get("commentaire_epingle"):
+        L += ["", f"**Commentaire à épingler :** {i['commentaire_epingle']}"]
     if i.get("verify"):
         L += ["", f"**À faire valider par Jaouad :** {i['verify']}"]
     w = (s.get("lint") or {}).get("warnings") or []
@@ -345,7 +366,8 @@ def site_json(bundle: Path, out: Path) -> int:
         keep["factcheck"]["claims"] = [{"status": c.get("status"), "claim": _claim_fr(c, s.get("fr_reference") or []), "note": note_fr(c.get("note"))}
                                        for c in (fc.get("claims") or [])]
         recs.append({"rank": e["rank"], "idea": {k: i.get(k) for k in ("id", "series", "series_fr", "working_title", "angle", "why_it_works", "hooks",
-                                                                          "claim_risk", "verify", "publish_window", "score")}, "script": keep})
+                                                                          "claim_risk", "verify", "publish_window", "score", "peur", "preuve_reelle",
+                                                                          "commentaire_epingle", "vague")}, "script": keep})
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in recs) + "\n]\n", encoding="utf-8")
     return len(recs)

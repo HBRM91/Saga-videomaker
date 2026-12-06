@@ -124,6 +124,13 @@ def _check_bank(bank):
         assert sum(len(scr.words(sc["text"])) for sc in s["scenes"]) <= 48
         assert len(s["fr_reference"]) == len(s["scenes"])
         assert (s["hook_title"].get("fr") or "").strip() and (s["hook_title"].get("ary") or "").strip()
+        # market study (6 Dec 2026): statement hooks, WhatsApp-share ending, fear + real shot + pinned comment per idea
+        assert "?" not in s["hook_title"]["fr"] and "؟" not in s["hook_title"]["ary"], e["rank"]
+        assert "?" not in s["fr_reference"][0] and "؟" not in s["scenes"][0]["text"], e["rank"]
+        assert "?" not in s["fr_reference"][-1] and "؟" not in s["scenes"][-1]["text"], e["rank"]
+        i = e["idea"]
+        assert i["peur"] and i["preuve_reelle"].startswith("Filme") and i["commentaire_epingle"] and i["vague"] in (1, 2, 3, 4), e["rank"]
+        assert any(k in s["fr_reference"][-1] for k in ("Envoie", "envoie", "Partage")), e["rank"]
 
 
 def test_load_bank_in_french_uses_the_french_reference_lines():

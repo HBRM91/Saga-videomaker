@@ -43,21 +43,25 @@
       "score": 18.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-le-miel-dans-le-the-brulant-3"
+      "project": "2026-12-02_vrai-faux-le-miel-dans-le-the-brulant-3",
+      "commentaire_epingle": "Et toi, tu mets du miel dans ton thé ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme ton verre de thé et le pot de miel que tu utilises (étiquette lisible).",
+      "vague": 1
     },
     "script": {
       "title": "Vrai Faux : Le miel dans le thé brûlant",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "THÉ BRÛLANT, MIEL POISON ?",
-        "ary": "العسل فأتاي طايب؟"
+        "fr": "« MIEL + THÉ BRÛLANT = POISON »",
+        "ary": "« العسل + أتاي طايب = سم »"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "واش العسل فأتاي طايب كيولي سم؟",
+          "text": "كيقولو العسل فأتاي طايب كيولي سم.",
           "on_screen": "",
           "broll_prompt": "Slow push-in on a small ornate glass of steaming Moroccan mint tea on a hammered silver tray, one thin stream of golden honey falling from a wooden dipper into the glass, soft daylight from the left."
         },
@@ -99,8 +103,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وانتا، كتزيد العسل فأتاي؟ كتب ليا فالكومونتير.",
-          "on_screen": "DIS-LE-MOI EN COMMENTAIRE",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Slow push-in on two small Moroccan tea glasses with mint sprigs on a hammered silver tray beside a silver teapot, a wisp of steam rising gently, warm soft daylight from the left, cream tiles."
         }
       ],
@@ -124,13 +128,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Le miel dans un thé brûlant, ça devient un poison ?",
+        "On dit que le miel dans un thé brûlant devient un poison.",
         "Non. Ce n'est pas un poison. C'est une croyance.",
         "La forte chaleur réduit un peu l'arôme et certaines enzymes.",
         "Tu veux garder le goût ? Laisse le thé tiédir un peu.",
         "Et ensuite seulement, ajoute le miel.",
         "Le miel reste du sucre naturel, ce n'est pas un médicament.",
-        "Et toi, tu mets du miel dans ton thé ? Dis-le-moi en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -211,7 +215,11 @@
       "score": 18.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_congelation-a-plat-de-la-viande"
+      "project": "2026-12-02_congelation-a-plat-de-la-viande",
+      "commentaire_epingle": "Et ton congélateur, il est prêt pour l'Aïd ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme tes mains qui aplatissent le sac zip (1 plan réel de 2 s).",
+      "vague": 3
     },
     "script": {
       "title": "Congélation à plat de la viande",
@@ -260,8 +268,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وفريكوك، واجد للعيد؟ كتب ليا فالكومونتير.",
-          "on_screen": "PRÊT POUR L'AÏD ?",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Static close-up of a tidy open freezer drawer with flat clear bags of frozen meat stacked in neat rows, a small amount of cold mist drifting out, cool white light, light-wood kitchen behind."
         }
       ],
@@ -297,7 +305,7 @@
         "Le réflexe : la viande dans un sac zip, et tu l'aplatis.",
         "Le froid entre vite jusqu'au cœur. Ça gèle plus rapidement.",
         "Les sacs plats se rangent comme des livres : tu gagnes de la place.",
-        "Et ton congélateur, il est prêt pour l'Aïd ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -381,21 +389,25 @@
       "score": 18.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_huile-d-olive-vierge-ou-extra-vierge-2"
+      "project": "2026-12-02_huile-d-olive-vierge-ou-extra-vierge-2",
+      "commentaire_epingle": "Et toi, tu achètes de l'extra vierge ou de la vierge ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la mention « extra vierge » et la date sur une vraie bouteille (étiquette en gros plan).",
+      "vague": 1
     },
     "script": {
       "title": "Huile d'olive : Vierge ou Extra Vierge",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "VIERGE OU EXTRA VIERGE ?",
-        "ary": "Vierge ولا Extra Vierge؟"
+        "fr": "VIERGE ≠ EXTRA VIERGE",
+        "ary": "Vierge ماشي Extra Vierge"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "Vierge و Extra Vierge، بحال بحال؟ لا.",
+          "text": "Vierge و Extra Vierge، ماشي بحال بحال.",
           "on_screen": "",
           "broll_prompt": "Static close-up of two unlabeled glass bowls of olive oil side by side on a light-wood counter, one slightly greener than the other, soft daylight from a window on the left, cream tiles behind."
         },
@@ -437,8 +449,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وانتا، Extra Vierge ولا Vierge؟ كتب ليا.",
-          "on_screen": "TOI, LAQUELLE ?",
+          "text": "قبل ما يشريو، صيفطها لعائلتك.",
+          "on_screen": "AVANT D'ACHETER, ENVOIE",
           "broll_prompt": "Static top-down shot of two unlabeled glass bowls of olive oil, one golden-green and one slightly paler, on a light-wood counter with a few olives scattered beside them, soft daylight from the left."
         }
       ],
@@ -462,13 +474,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Vierge et extra vierge, c'est pareil ? Non.",
+        "Vierge et extra vierge, ce n'est pas pareil.",
         "La différence, c'est la qualité et l'acidité, pas la façon de presser.",
         "Extra vierge : 0,8 % d'acidité au maximum.",
         "Vierge : jusqu'à 2 %. Bonne pour cuisiner.",
         "Mon réflexe : lis la mention et vérifie la date.",
         "Et choisis une bouteille foncée, à l'abri de la lumière.",
-        "Et toi, tu achètes de l'extra vierge ou de la vierge ? Dis-le-moi en commentaire."
+        "Avant qu'ils n'achètent, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -549,21 +561,25 @@
       "score": 18.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_le-stockage-des-gros-bidons-d-huile"
+      "project": "2026-12-02_le-stockage-des-gros-bidons-d-huile",
+      "commentaire_epingle": "Et toi, comment tu stockes ton huile ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme ta bouteille d'huile (verre foncé) rangée à l'ombre.",
+      "vague": 1
     },
     "script": {
       "title": "Le stockage des gros bidons d'huile",
       "series": "coulisses_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "HUILE EN PLASTIQUE TRANSPARENT ?",
-        "ary": "الزيت فالبلاستيك شفاف؟"
+        "fr": "BIDON TRANSPARENT : MAUVAISE IDÉE",
+        "ary": "بيدوزة شفافة: غلط"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الزيت البلدية فبيدوزة د البلاستيك شفاف؟ غلط.",
+          "text": "الزيت البلدية فبيدوزة د البلاستيك شفاف: غلط.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a large clear plastic jerrican filled with golden olive oil standing on a light-wood kitchen counter, bright sunlight shining straight through the oil, unlabeled, cream tiles behind."
         },
@@ -598,8 +614,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. وانتوما، كيفاش كتخزنو الزيت؟ كتبو ليا.",
-          "on_screen": "TU LA STOCKES COMMENT ?",
+          "text": "قبل ما يشريو، صيفطها لعائلتك.",
+          "on_screen": "AVANT D'ACHETER, ENVOIE",
           "broll_prompt": "Slow push-in on a row of dark glass unlabeled olive oil bottles on a wooden pantry shelf in soft shaded light, a small bowl of olives beside them, blank surfaces, no text."
         }
       ],
@@ -624,12 +640,12 @@
         "stockage huile maroc"
       ],
       "fr_reference": [
-        "L'huile d'olive de l'année dans un bidon en plastique transparent ? Mauvaise idée.",
+        "L'huile d'olive de l'année dans un bidon en plastique transparent : mauvaise idée.",
         "La lumière et la chaleur abîment l'huile et lui font perdre son goût.",
         "Au restaurant, dès qu'on reçoit un gros stock, on le répartit tout de suite.",
         "On utilise du verre foncé ou de l'inox pour bloquer la lumière.",
         "Et on le range au frais et à l'ombre, loin de la chaleur du feu.",
-        "C'est mon réflexe. Et toi, comment tu stockes ton huile ? Dis-le-moi en commentaire."
+        "Avant qu'ils n'achètent, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -718,7 +734,11 @@
       "score": 18.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_beurre-vs-margarine-pour-sellou"
+      "project": "2026-12-02_beurre-vs-margarine-pour-sellou",
+      "commentaire_epingle": "Et toi, tu prépares ton sellou comment ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme l'étiquette d'une plaquette « matière grasse végétale » (ingrédients lisibles).",
+      "vague": 1
     },
     "script": {
       "title": "Beurre vs Margarine pour Sellou",
@@ -774,8 +794,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. وانتوما، كيفاش كتصايبو السلو؟",
-          "on_screen": "TON SELLOU, COMMENT ?",
+          "text": "هادا ريفلاكس ديالي. شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Top-down shot of one hand sprinkling roasted almonds over a bowl of sellou on a light-wood table, soft daylight from the left, a wooden spoon beside the bowl, no text."
         }
       ],
@@ -806,7 +826,7 @@
         "Le vrai beurre : l'ingrédient principal, c'est la crème pasteurisée ou le lait.",
         "Comme ça, tu ne paies pas de la margarine au prix du beurre.",
         "Et ton sellou garde un goût authentique.",
-        "C'est mon réflexe courses. Et toi, tu prépares ton sellou comment ?"
+        "C'est mon réflexe. Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -896,7 +916,11 @@
       "score": 17.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_achat-cumin-beldi"
+      "project": "2026-12-02_achat-cumin-beldi",
+      "commentaire_epingle": "Et toi, tu l'achètes où, ton cumin ?",
+      "peur": "Fraude et authenticité",
+      "preuve_reelle": "Filme des graines de cumin entières frottées entre tes mains.",
+      "vague": 4
     },
     "script": {
       "title": "Achat Cumin Beldi",
@@ -952,8 +976,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "منين كتشري الكامون ديالك؟ كتب ليا.",
-          "on_screen": "TU L'ACHÈTES OÙ ?",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a wooden bowl of whole cumin seeds beside a small brass mortar and pestle on a light-wood counter, cream tiles behind, soft daylight from the left, no text."
         }
       ],
@@ -990,7 +1014,7 @@
         "Frotte quelques graines entre tes mains. Si l'odeur est forte, c'est bon signe.",
         "C'est juste un indice de fraîcheur. Demande toujours d'où il vient.",
         "À la maison, mouds seulement la quantité dont tu as besoin.",
-        "Et toi, tu l'achètes où, ton cumin ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1090,7 +1114,11 @@
       "score": 17.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_gaspillage-khobz-ramadan"
+      "project": "2026-12-02_gaspillage-khobz-ramadan",
+      "commentaire_epingle": "Et toi, tu fais quoi avec ton reste de pain ?",
+      "peur": "Anti-gaspillage",
+      "preuve_reelle": "Filme tes croûtons qui sortent du four.",
+      "vague": 2
     },
     "script": {
       "title": "Gaspillage Khobz Ramadan",
@@ -1104,7 +1132,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "ضياع الخبز؟ عندي فالكوزينة ما كيطراش.",
+          "text": "فالكوزينة ديالي، الخبز عمرو كيتلاح.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a plain round Moroccan khobz loaf on a wooden cutting board, one hand resting on it, soft daylight from the left, light-wood counter, cream tiles behind, no text."
         },
@@ -1146,8 +1174,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وانتوما، شنو كديرو بالخبز اللي كيشيط؟ كتبو ليا.",
-          "on_screen": "TU FAIS QUOI ?",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a small basket holding a few slices of khobz on a light-wood counter, a golden crouton resting beside it, soft daylight from the left, cream tiles behind, no text."
         }
       ],
@@ -1172,13 +1200,13 @@
         "congeler pain frais"
       ],
       "fr_reference": [
-        "Le pain gaspillé ? Dans ma cuisine, ça n'arrive jamais.",
+        "Dans ma cuisine, le pain ne se jette jamais.",
         "Le secret : on n'attend pas que le pain durcisse.",
         "On le coupe et on le congèle quand il est encore frais.",
         "Ou alors, on le coupe tout de suite en petits dés.",
         "Un filet d'huile d'olive, et direction le four.",
         "Et voilà des croûtons pour ta harira. Zéro gaspillage, food cost maîtrisé.",
-        "Et toi, tu fais quoi avec ton reste de pain ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1256,7 +1284,11 @@
       "score": 17.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_ufs-durs-parfaits-pour-le-ftour"
+      "project": "2026-12-02_ufs-durs-parfaits-pour-le-ftour",
+      "commentaire_epingle": "Et toi, tu fais comme ça ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme un œuf coupé en deux, jaune crémeux sans cercle vert.",
+      "vague": 2
     },
     "script": {
       "title": "Œufs durs parfaits pour le ftour",
@@ -1270,7 +1302,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الدوارة الخضراء فالمح؟ دابا نهنيك منها.",
+          "text": "الدوارة الخضراء فالمح: دابا نهنيك منها.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a halved hard-boiled egg with a grayish-green ring around the yolk resting on a rustic wooden board, soft daylight from the left, light-wood counter behind, no text."
         },
@@ -1312,8 +1344,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وانتا، كدير هاد الطريقة؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU FAIS PAREIL ?",
+          "text": "صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a small plate of halved boiled eggs with bright yellow yolks, a pinch of salt and cumin beside them on a light-wood table, soft daylight from the left, no text."
         }
       ],
@@ -1344,13 +1376,13 @@
         "ramadan"
       ],
       "fr_reference": [
-        "Le cercle vert autour du jaune d'œuf ? Je t'en débarrasse.",
+        "Le cercle vert autour du jaune d'œuf : je t'en débarrasse.",
         "Elle apparaît quand on cuit les œufs trop longtemps.",
         "Dans l'eau bouillante, compte 9 minutes pile.",
         "Ensuite, plonge-les direct dans de l'eau avec des glaçons.",
         "Le choc thermique arrête la cuisson net.",
         "Le jaune reste bien jaune et crémeux.",
-        "Et toi, tu fais comme ça ? Dis-le-moi en commentaire."
+        "Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1434,21 +1466,25 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_safran-le-test-de-l-eau-froide"
+      "project": "2026-12-02_safran-le-test-de-l-eau-froide",
+      "commentaire_epingle": "Et ton safran, il a passé le test ?",
+      "peur": "Fraude et authenticité",
+      "preuve_reelle": "Filme le verre d'eau froide avec les filaments (plan réel du test).",
+      "vague": 2
     },
     "script": {
       "title": "Safran : le test de l'eau froide",
       "series": "test_du_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "TON SAFRAN EST-IL VRAI ?",
-        "ary": "واش الزعفران ديالك حر؟"
+        "fr": "SAFRAN CHER ≠ SAFRAN PUR",
+        "ary": "زعفران غالي ≠ زعفران حر"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الزعفران غالي. ولكن واش حر بصح؟",
+          "text": "الزعفران الغالي ماشي دايما حر.",
           "on_screen": "",
           "broll_prompt": "Static macro close-up of a small pile of deep red saffron threads on a light-wood counter next to a clear empty glass, soft daylight from the left, shallow depth of field, no text."
         },
@@ -1490,8 +1526,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "والزعفران ديالك، داز التيست؟ كتب ليا.",
-          "on_screen": "TON SAFRAN A PASSÉ ?",
+          "text": "قبل ما يشريو، صيفطها لعائلتك.",
+          "on_screen": "AVANT D'ACHETER, ENVOIE",
           "broll_prompt": "Static close-up of a clear glass of water with a few red saffron threads and a faint golden tint, a small unlabeled jar blurred behind it, soft daylight from the left, no text."
         }
       ],
@@ -1521,13 +1557,13 @@
         "AOP Taliouine"
       ],
       "fr_reference": [
-        "Ton safran coûte cher, mais est-il vraiment pur ?",
+        "Un safran cher n'est pas forcément pur.",
         "Mets quelques filaments dans un verre d'eau froide.",
         "Le vrai donne une couleur jaune petit à petit, et le filament reste rouge.",
         "S'il lâche vite une couleur rouge, c'est sûrement du colorant.",
         "Ce test donne juste une idée, pas une analyse.",
         "La vraie garantie, c'est le label AOP Taliouine.",
-        "Et ton safran, il a passé le test ? Dis-le-moi en commentaire."
+        "Avant qu'ils n'achètent, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1611,15 +1647,19 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_epices-moulues-sel-et-farine-caches"
+      "project": "2026-12-02_epices-moulues-sel-et-farine-caches",
+      "commentaire_epingle": "Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves.",
+      "peur": "Fraude et authenticité",
+      "preuve_reelle": "Filme le dos d'un sachet « mélange d'épices » : la liste des ingrédients doit être lisible.",
+      "vague": 2
     },
     "script": {
       "title": "Épices moulues : Sel et Farine cachés",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "FARINE DANS TES ÉPICES ?",
-        "ary": "العطرية مخلطة بالطحين؟"
+        "fr": "ÉPICES : LIS LA LISTE",
+        "ary": "العطرية: قرا اللائحة"
       },
       "scenes": [
         {
@@ -1667,8 +1707,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "قلب العطرية لي عندك، وكتب ليا شنو لقيتي.",
-          "on_screen": "DIS-MOI CE QUE TU TROUVES",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a light-wood kitchen shelf holding several plain unlabeled glass jars of ground spices in warm colors, soft daylight from the left, blank jar surfaces, cream tiles behind, no text."
         }
       ],
@@ -1699,7 +1739,7 @@
         "Le sel ou l'amidon en premier ?",
         "Alors tu paies du sel au prix des épices.",
         "Mon réflexe : j'achète les épices pures et je les mélange moi-même.",
-        "Vérifie les épices chez toi et dis-moi en commentaire ce que tu trouves."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1800,21 +1840,25 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-harira-chaude-au-frigo"
+      "project": "2026-12-02_vrai-faux-harira-chaude-au-frigo",
+      "commentaire_epingle": "Et toi, tu la laissais dehors toute la nuit ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme ta harira répartie dans de petites boîtes.",
+      "vague": 2
     },
     "script": {
       "title": "Vrai Faux : Harira chaude au frigo",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "HARIRA DEHORS TOUTE LA NUIT?",
-        "ary": "الحريرة تبات برا؟"
+        "fr": "« HARIRA DEHORS TOUTE LA NUIT »",
+        "ary": "« الحريرة تبات برا »"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الحريرة تبات برا باش تبرد؟ صحيح ولا غلط؟",
+          "text": "كيقولو الحريرة تقدر تبات برا.",
           "on_screen": "",
           "broll_prompt": "Static locked-off medium shot of a large dented steel pot of harira soup with a thin curl of steam, standing alone on a dark kitchen counter at night, one warm lamp glowing softly beside it, no people, no text, no logos."
         },
@@ -1856,8 +1900,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "واش حتى نتا كتخليها تبات برا؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Static locked-off shot of an empty terracotta bowl with a wooden spoon beside a small pot of harira on a light-wood counter, gentle steam rising, soft daylight from the left, no people, no text, no logos."
         }
       ],
@@ -1886,13 +1930,13 @@
         "bactéries plat chaud"
       ],
       "fr_reference": [
-        "La harira qui passe la nuit dehors pour refroidir : vrai ou faux ?",
+        "On dit que la harira peut passer la nuit dehors.",
         "Faux ! C'est le meilleur moyen de faire pousser des bactéries.",
         "Règle des 2 heures : jamais plus de deux heures dehors.",
         "Répartis la harira dans de petites boîtes, elle refroidit vite.",
         "Mets-la au frigo quand elle est encore tiède.",
         "Ton frigo ne va pas s'abîmer.",
-        "Et toi, tu la laissais dehors toute la nuit ? Dis-le en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -1981,7 +2025,11 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_cuisson-express-loubia-bicarbonate"
+      "project": "2026-12-02_cuisson-express-loubia-bicarbonate",
+      "commentaire_epingle": "Ça te prend combien de temps à la cocotte ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme la cuillère de bicarbonate dans l'eau de trempage.",
+      "vague": 2
     },
     "script": {
       "title": "Cuisson express Loubia bicarbonate",
@@ -1995,7 +2043,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "اللوبيا كتشد الوقت فالطياب؟ ها السر.",
+          "text": "السر باش اللوبيا تطيب بسرعة.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a ceramic bowl of dry white beans on a light-wood counter, one hand slowly lifting a wooden spoon through them, soft daylight from a window on the left, no face, no text, no logos."
         },
@@ -2037,8 +2085,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شحال كتاخد ليك فالكوكوط؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Static locked-off shot of a steel pressure cooker on a gas hob with a low blue flame beneath it, a wooden spoon on the light-wood counter beside it, soft daylight from the left, no people, no text, no logos."
         }
       ],
@@ -2063,13 +2111,13 @@
         "recette loubia marocaine"
       ],
       "fr_reference": [
-        "Tes haricots sont longs à cuire ? Voilà le secret.",
+        "Le secret des haricots qui cuisent vite.",
         "Tu les fais tremper toute la nuit.",
         "Ajoute une petite cuillère de bicarbonate.",
         "Ça ramollit leur peau très vite.",
         "Rince-les bien pour ne pas garder le goût.",
         "Résultat : des haricots fondants, et ta bouteille de gaz te remercie.",
-        "Ça te prend combien de temps à la cocotte ? Dis-le en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -2170,21 +2218,25 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_le-secret-de-l-atay-sans-amertume"
+      "project": "2026-12-02_le-secret-de-l-atay-sans-amertume",
+      "commentaire_epingle": "Et toi, tu fais bouillir la menthe ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme le thé versé de haut dans le verre (couleur dorée).",
+      "vague": 4
     },
     "script": {
       "title": "Le secret de l'Atay sans amertume",
       "series": "recette_express",
       "language": "ary",
       "hook_title": {
-        "fr": "TON ATAY EST AMER ?",
-        "ary": "غلطة فبراد أتاي"
+        "fr": "ATAY AMER : L'ERREUR",
+        "ary": "أتاي مر: الغلطة"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "أتاي ديالك مر؟ ها الغلطة لي كيديرو بزاف.",
+          "text": "إلا كان أتاي ديالك مر، هادي هي الغلطة لي كيديرو بزاف.",
           "on_screen": "",
           "broll_prompt": "Slow push-in on a silver Moroccan teapot on a low gas flame, steam wisping from its spout, an ornate tea glass beside it on a hammered silver tray, soft daylight from the left, no people, no text, no logos."
         },
@@ -2226,8 +2278,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "واش كتشحر النعناع؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a hand holding a tea glass of golden mint tea with a green sprig, steam curling, hammered silver tray in soft focus, soft daylight from the left, no face, no text, no logos."
         }
       ],
@@ -2252,13 +2304,13 @@
         "infusion menthe fraiche"
       ],
       "fr_reference": [
-        "Ton thé est amer ? Voilà l'erreur que beaucoup font.",
+        "Si ton thé est amer, voilà l'erreur que beaucoup font.",
         "Fais chauffer seulement l'eau, le thé et le sucre.",
         "La menthe ? Je ne la fais jamais bouillir.",
         "Elle brûle et libère l'amertume.",
         "Retire la théière du feu, ajoute la menthe et laisse infuser.",
         "Verse de haut : une belle couleur dorée, sans amertume.",
-        "Et toi, tu fais bouillir la menthe ? Dis-le en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -2341,15 +2393,19 @@
       "score": 17.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_decongelation-sur-le-potager"
+      "project": "2026-12-02_decongelation-sur-le-potager",
+      "commentaire_epingle": "Tu décongèles ta viande comment ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme ton frigo : l'étage du bas, la viande dans une boîte fermée.",
+      "vague": 3
     },
     "script": {
       "title": "Décongélation sur le potager",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "DÉCONGELER SUR LE COMPTOIR ?",
-        "ary": "غلطة كيديرها كولشي"
+        "fr": "VIANDE SUR LE COMPTOIR : ERREUR",
+        "ary": "اللحم فوق البوطاجي: غلطة"
       },
       "scenes": [
         {
@@ -2397,8 +2453,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كيفاش كتديكونجلي اللحم؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Static close-up of two hands slowly closing a bright refrigerator door with a covered dish of meat visible on the lower shelf, soft kitchen light, no faces, no text, no logos."
         }
       ],
@@ -2430,7 +2486,7 @@
         "À la température de la cuisine, les bactéries se multiplient vite.",
         "La règle : on décongèle au frigo, sur l'étage du bas.",
         "Le frigo reste à 4 °C, et la viande reste saine.",
-        "Tu décongèles ta viande comment ? Dis-le en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -2519,15 +2575,19 @@
       "score": 17.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_bissara-sans-amertume-2"
+      "project": "2026-12-02_bissara-sans-amertume-2",
+      "commentaire_epingle": "Tu mettais l'huile au début, toi ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme la mousse blanche retirée avec l'écumoire.",
+      "vague": 4
     },
     "script": {
       "title": "Bissara sans amertume",
       "series": "recette_express",
       "language": "ary",
       "hook_title": {
-        "fr": "BISSARA AMÈRE? L'ERREUR",
-        "ary": "غلطة فالبصارة؟"
+        "fr": "BISSARA : L'ERREUR À ÉVITER",
+        "ary": "البصارة: الغلطة لي خاص تتفاداها"
       },
       "scenes": [
         {
@@ -2582,8 +2642,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كنتي كدير الزيت فالأول؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Static close-up of a hand slowly dragging a piece of flatbread through a golden swirl of olive oil on creamy bissara in a terracotta bowl, soft daylight from the left, no face, no text, no logos."
         }
       ],
@@ -2615,7 +2675,7 @@
         "Si elle cuit trop, l'arôme s'en va.",
         "Laisse cuire doucement, et verse l'huile à la fin.",
         "Une bissara comme au resto.",
-        "Tu mettais l'huile au début, toi ? Dis-le en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -2708,7 +2768,11 @@
       "score": 17.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_ne-brule-pas-ton-huile-d-olive"
+      "project": "2026-12-02_ne-brule-pas-ton-huile-d-olive",
+      "commentaire_epingle": "Et toi, tu prépares ton tajine comment ?",
+      "peur": "Anti-gaspillage",
+      "preuve_reelle": "Filme l'huile d'olive versée à la fin, sur le plat prêt.",
+      "vague": 4
     },
     "script": {
       "title": "Ne brûle pas ton huile d'olive",
@@ -2764,8 +2828,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كيفاش كترد الطاجين؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a hand lifting the conical lid off a terracotta tajine base, steam rising slowly, light-wood counter, soft daylight from the left, no face, no text, no logos."
         }
       ],
@@ -2796,7 +2860,7 @@
         "Ou utilise une huile neutre pour saisir sans fumée.",
         "Et ajoute ta bonne huile d'olive à la fin.",
         "Comme ça, elle garde son goût.",
-        "Et toi, tu prépares ton tajine comment ? Dis-le en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -2885,7 +2949,11 @@
       "score": 17.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_choix-des-sacs-de-congelation-2"
+      "project": "2026-12-02_choix-des-sacs-de-congelation-2",
+      "commentaire_epingle": "Tu regardes ces symboles ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme les symboles verre-fourchette et flocon sur un vrai sac de congélation.",
+      "vague": 3
     },
     "script": {
       "title": "Choix des sacs de congélation",
@@ -2893,7 +2961,7 @@
       "language": "ary",
       "hook_title": {
         "fr": "SAC NOIR OU BLEU, STOP",
-        "ary": "الميكة الكحلة؟ حبس!"
+        "ary": "الميكة الكحلة: حبس!"
       },
       "scenes": [
         {
@@ -2941,8 +3009,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. واش كتقلب على الرموز؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "هادا ريفلاكس ديالي. شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static locked-off shot of a hand sliding a flat clear zip freezer bag of minced meat into a white freezer drawer, cold white light, no face, no text, no logos."
         }
       ],
@@ -2978,7 +3046,7 @@
         "Mon réflexe : le symbole verre et fourchette.",
         "Et le symbole flocon : le sac résiste jusqu'à -18 °C.",
         "C'est un peu plus cher, mais la viande reste saine.",
-        "C'est mon réflexe. Tu regardes ces symboles ? Dis-le en commentaire."
+        "C'est mon réflexe. Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3073,15 +3141,19 @@
       "score": 17.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_la-chaine-du-froid-des-abats-2"
+      "project": "2026-12-02_la-chaine-du-froid-des-abats-2",
+      "commentaire_epingle": "Qui s'occupe de la douara chez toi ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme la douara lavée, coupée, rangée dans une boîte fermée.",
+      "vague": 3
     },
     "script": {
       "title": "La chaîne du froid des abats",
       "series": "test_du_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "DOUARA DEHORS ? ERREUR !",
-        "ary": "الدوارة برا؟ غلطة"
+        "fr": "DOUARA DEHORS : ERREUR",
+        "ary": "الدوارة برا: غلطة"
       },
       "scenes": [
         {
@@ -3122,8 +3194,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. شكون كيتكلف بالدوارة عندكم؟ كتبها.",
-          "on_screen": "",
+          "text": "هادا ريفلاكس ديالي. شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a hand slowly sliding a sealed unlabeled clear container of offal into a white freezer drawer, light frost at the edges, cold white light from above, no face, no text, no logos."
         }
       ],
@@ -3158,7 +3230,7 @@
         "Deux heures dehors, maximum. Après, les bactéries se multiplient.",
         "Lave-la, coupe-la, mets-la dans une boîte bien fermée.",
         "Direction le frigo à 4 °C, ou le congélateur à -18 °C.",
-        "C'est mon réflexe. Qui s'occupe de la douara chez toi ? Dis-le en commentaire."
+        "C'est mon réflexe. Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3248,21 +3320,25 @@
       "score": 16.9,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-le-test-du-frigo-pour-l-huile"
+      "project": "2026-12-02_vrai-faux-le-test-du-frigo-pour-l-huile",
+      "commentaire_epingle": "Et toi, tu achètes où ton huile d'olive ?",
+      "peur": "Fraude et authenticité",
+      "preuve_reelle": "Filme une bouteille avec le logo ONSSA et le prix lisible.",
+      "vague": 1
     },
     "script": {
       "title": "Vrai Faux : Le test du frigo pour l'huile d'olive",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "TEST DU FRIGO FIABLE?",
-        "ary": "تيست الثلاجة واش مضمون؟"
+        "fr": "TEST DU FRIGO : INSUFFISANT",
+        "ary": "تيست الثلاجة: ما كافيش"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الزيت الحرة كتجمد فالثلاجة؟ التيست بوحدو ما كافيش.",
+          "text": "كيقولو الزيت الحرة كتجمد فالثلاجة. التيست بوحدو ما كافيش.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a small clear glass of golden olive oil standing on a glass shelf inside an open refrigerator, cold white light, a few condensation drops on the glass, no people, no text, no logos."
         },
@@ -3304,8 +3380,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "وأنت، منين كتشري زيت العود؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "قبل ما يشريو، صيفطها لعائلتك.",
+          "on_screen": "AVANT D'ACHETER, ENVOIE",
           "broll_prompt": "Static close-up of a hand dipping a piece of flatbread into a small dish of golden olive oil on a light-wood table, soft daylight from the left, no face, no text, no logos."
         }
       ],
@@ -3330,13 +3406,13 @@
         "ONSSA"
       ],
       "fr_reference": [
-        "La vraie huile d'olive fige au frigo ? Ce test seul ne suffit pas.",
+        "On dit que la vraie huile d'olive fige au frigo. Ce test seul ne suffit pas.",
         "Si elle fige, beaucoup disent qu'elle est pure.",
         "Mais d'autres huiles mélangées peuvent aussi figer.",
         "C'est juste un indice, pas une analyse de labo.",
         "Mon réflexe : l'étiquette, le logo ONSSA et un prix logique.",
         "Ou achète dans un moulin de confiance.",
-        "Et toi, tu achètes où ton huile d'olive ? Dis-le en commentaire."
+        "Avant qu'ils n'achètent, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3432,7 +3508,11 @@
       "score": 16.9,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_inspection-du-foie-kebda-2"
+      "project": "2026-12-02_inspection-du-foie-kebda-2",
+      "commentaire_epingle": "Tu regardes le foie avant de le cuisiner ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme un foie frais (lisse, rouge foncé) chez le boucher, avec son accord.",
+      "vague": 3
     },
     "script": {
       "title": "Inspection du Foie (Kebda)",
@@ -3446,7 +3526,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الكبدة د الحولي: قلب عليها قبل الطياب.",
+          "text": "الكبدة د الحولي: ها كيفاش تقلب عليها قبل الطياب.",
           "on_screen": "",
           "broll_prompt": "Static top-down shot of a raw sheep liver on a white steel tray, glossy dark red surface, clean light-wood counter, soft daylight from the left, no people, no text, no logos."
         },
@@ -3495,8 +3575,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "واش كتقلب على الكبدة قبل الطياب؟ كتبها فالكومونتير.",
-          "on_screen": "",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a whole raw sheep liver hanging from a steel hook against a plain white tiled wall, soft daylight from the left, a slow gentle sway, no people, no text, no logos."
         }
       ],
@@ -3520,14 +3600,14 @@
       "needs_expert_review": true,
       "search_keywords": [],
       "fr_reference": [
-        "Le foie du mouton : sais-tu le vérifier avant de cuisiner ?",
+        "Le foie du mouton : voici comment le vérifier avant de cuisiner.",
         "Il doit être lisse, rouge foncé, sans taches étranges.",
         "Des kystes ? Ce sont peut-être des kystes hydatiques.",
         "Ne les perce pas, et ne le donne pas aux chiens.",
         "C'est un signe, pas un diagnostic : demande au vétérinaire.",
         "Selon l'ONSSA : un ou deux kystes se retirent sans être percés.",
         "S'il y en a beaucoup, on jette tout l'organe.",
-        "Tu regardes le foie avant de le cuisiner ? Dis-le en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3608,21 +3688,25 @@
       "score": 16.8,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_argane-culinaire-le-sceau-onssa-2"
+      "project": "2026-12-02_argane-culinaire-le-sceau-onssa-2",
+      "commentaire_epingle": "Tu lis le dos de la bouteille ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme le dos d'une bouteille d'argan : « amandons torréfiés » et le logo ONSSA ou IGP.",
+      "vague": 1
     },
     "script": {
       "title": "Argane culinaire : Le sceau ONSSA",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "ARGAN OU HUILE DE TABLE ?",
-        "ary": "أركان ولا زيت المائدة؟"
+        "fr": "ARGAN : LIS LE DOS",
+        "ary": "أركان: قرا الظهر"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "غتشري زيت أركان؟ ما تخلصش زيت المائدة بثمن غالي.",
+          "text": "ما تخلصش زيت المائدة بثمن زيت أركان.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a clear glass bottle of amber argan oil with a plain cork stopper and no label, a hand slowly lifting it off a light-wood counter, soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -3657,8 +3741,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "ريفلاكس ديالي فالسوق. واش كتقرا اللور؟ جاوبني فالكومونتير.",
-          "on_screen": "TU LIS LE DOS ?",
+          "text": "قبل ما يشريو، صيفطها لعائلتك.",
+          "on_screen": "AVANT D'ACHETER, ENVOIE",
           "broll_prompt": "Static close-up of an unlabeled amber glass bottle standing on a light-wood shelf beside a small wooden bowl of bread pieces, a hand slowly setting the bottle down, soft daylight from the left, no text, no logos, no brand names."
         }
       ],
@@ -3683,12 +3767,12 @@
         "astuce argan"
       ],
       "fr_reference": [
-        "Tu achètes de l'huile d'argan ? Ne paie pas de l'huile de table au prix fort.",
+        "Ne paie pas de l'huile de table au prix de l'argan.",
         "La couleur dorée ou le joli flacon, ça ne prouve rien.",
         "Lis le dos : il doit y avoir écrit « Amandons torréfiés ».",
         "Cherche le logo ONSSA ou IGP.",
         "Les coopératives, c'est très bien, mais au supermarché ce logo est ta garantie légale.",
-        "Mon réflexe courses. Tu lis le dos de la bouteille ? Dis-le-moi en commentaire."
+        "Avant qu'ils n'achètent, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3778,21 +3862,25 @@
       "score": 16.8,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-le-miel-cristallise-est-un-fau"
+      "project": "2026-12-02_vrai-faux-le-miel-cristallise-est-un-fau",
+      "commentaire_epingle": "Et toi, quel miel as-tu à la maison ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme un pot de miel cristallisé puis passé au bain-marie.",
+      "vague": 1
     },
     "script": {
       "title": "Vrai Faux : Le miel cristallisé est un faux",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "MIEL DURCI : FAUX MIEL ?",
-        "ary": "عسل جامد = مغشوش؟"
+        "fr": "« MIEL DURCI = FAUX MIEL »",
+        "ary": "« عسل جامد = مغشوش »"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "قالو ليك العسل الجامد مغشوش؟ غلط.",
+          "text": "قالو ليك العسل الجامد مغشوش.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a small unlabeled glass jar of thick crystallized golden honey on a light-wood counter, a wooden dipper slowly lifting a pale granular spoonful, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -3834,8 +3922,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "أشنو العسل لي عندك؟ كتب ليا فالكومونتير.",
-          "on_screen": "TON MIEL ?",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Static close-up of a small ornate glass of Moroccan mint tea beside an unlabeled glass jar of golden honey on a hammered silver tray, a wooden dipper resting across the jar, soft daylight from the left, no text, no logos, no brand names."
         }
       ],
@@ -3871,13 +3959,13 @@
         "miel ONSSA"
       ],
       "fr_reference": [
-        "On t'a dit que le miel qui durcit est faux ?",
+        "On t'a dit que le miel qui durcit est faux.",
         "Faux. Le vrai miel durcit, et c'est naturel.",
         "Ça dépend des fleurs : le miel d'agrumes durcit très vite.",
         "Durcir n'est pas un test. Cherche le label ONSSA sur le pot.",
         "Il a durci ? Mets le pot au bain-marie, eau tiède, pas bouillante.",
         "Il redevient liquide sans perdre son goût.",
-        "Et toi, quel miel as-tu à la maison ? Dis-le-moi en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -3975,7 +4063,11 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_concentre-de-tomate-le-brix"
+      "project": "2026-12-02_concentre-de-tomate-le-brix",
+      "commentaire_epingle": "Qu'est-ce qui est écrit sur ta boîte ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la boîte de concentré : la mention « double concentré » et le Brix en gros plan.",
+      "vague": 2
     },
     "script": {
       "title": "Concentré de tomate : Le Brix",
@@ -4031,8 +4123,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو مكتوب فمطيشة لي عندك؟ كتب ليا فالكومونتير.",
-          "on_screen": "TA BOÎTE DIT QUOI ?",
+          "text": "هادا ريفلاكس ديالي. شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of an unlabeled tomato paste tin on a light-wood counter beside a small bowl of harira soup with a lemon wedge, a hand slowly turning the tin, soft daylight from the left, no text, no logos, no brand names."
         }
       ],
@@ -4064,7 +4156,7 @@
         "La matière sèche, le Brix, est souvent de 28 % ou plus.",
         "Tu achètes une pâte dense, pas de l'eau.",
         "Si c'est moins, c'est normal : mets deux cuillères.",
-        "Qu'est-ce qui est écrit sur ta boîte ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4153,21 +4245,25 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_gestion-du-surplus-d-agrumes-costing-2"
+      "project": "2026-12-02_gestion-du-surplus-d-agrumes-costing-2",
+      "commentaire_epingle": "Et toi, que fais-tu des oranges en trop ?",
+      "peur": "Anti-gaspillage",
+      "preuve_reelle": "Filme le bac à glaçons rempli de jus d'orange.",
+      "vague": 4
     },
     "script": {
       "title": "Gestion du surplus d'agrumes (Costing)",
       "series": "coulisses_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "TROP D'ORANGES ?",
-        "ary": "عندك بزاف د البرتقال؟"
+        "fr": "TROP D'ORANGES : RIEN À JETER",
+        "ary": "برتقال بزاف: ما ترمي والو"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "عندك بزاف د البرتقال؟ الشيف ما كيرمي والو.",
+          "text": "برتقال زايد: الشيف ما كيرمي والو.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a pile of fresh whole oranges in a light-wood crate on a counter, a hand slowly picking up one orange, soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -4202,8 +4298,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا هو food cost ديال الشيف. شنو كتدير نتا؟",
-          "on_screen": "TON ASTUCE ?",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static close-up of a small glass jar of orange marmalade with a plain unlabeled lid beside two fresh oranges on a light-wood counter, a hand slowly setting a spoon down, soft daylight, no text, no logos, no brand names."
         }
       ],
@@ -4227,12 +4323,12 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Trop d'oranges qui vont se perdre ? Un chef ne jette rien.",
+        "Des oranges en trop : un chef ne jette rien.",
         "Presse-les et congèle le jus dans un bac à glaçons.",
         "L'écorce ? Râpe seulement la partie orange : le blanc est amer.",
         "Le zeste se congèle bien et parfume gâteaux et tajines.",
         "Des oranges qui ramollissent ? Confiture ou salade à la cannelle.",
-        "C'est le food cost du chef. Et toi, que fais-tu des oranges en trop ?"
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4312,7 +4408,11 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_preparation-ramadan-achat-dattes"
+      "project": "2026-12-02_preparation-ramadan-achat-dattes",
+      "commentaire_epingle": "Et toi, quelles dattes achètes-tu pour le Ramadan ?",
+      "peur": "Fierté du terroir",
+      "preuve_reelle": "Filme des dattes à la peau collée à la chair, puis le sac zippé au congélateur.",
+      "vague": 2
     },
     "script": {
       "title": "Préparation Ramadan : Achat Dattes",
@@ -4326,7 +4426,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "التمر لرمضان؟ هادي غلطة كيديروها بزاف.",
+          "text": "التمر لرمضان: غلطة كيديروها بزاف.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a wooden bowl of plump brown dates on a light-wood table, a hand slowly picking up one date, warm soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -4361,8 +4461,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو التمر لي كتشري لرمضان؟ كتب ليا فالكومونتير.",
-          "on_screen": "TA DATTE PRÉFÉRÉE ?",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Static top-down view of a small ornate glass of Moroccan mint tea beside a white plate of dates on a hammered silver tray, a hand slowly placing one date on the plate, warm soft light, no text, no logos, no brand names."
         }
       ],
@@ -4392,12 +4492,12 @@
         "تمر مجهول"
       ],
       "fr_reference": [
-        "Les dattes pour le Ramadan ? Voici l'erreur que beaucoup font.",
+        "Dattes pour le Ramadan : une erreur très courante.",
         "Choisis les dattes à la peau collée à la chair, pas les gonflées.",
         "Un mois au placard ? Elles peuvent tourner ou attirer les insectes.",
         "Les dattes contiennent peu d'eau : sac zippé, congélateur à -18 °C.",
         "Elles ressortent comme tu les as achetées.",
-        "Et toi, quelles dattes achètes-tu pour le Ramadan ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4493,7 +4593,11 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_choisir-ses-clementines"
+      "project": "2026-12-02_choisir-ses-clementines",
+      "commentaire_epingle": "Tu les choisis au poids ou à l'œil ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme deux clémentines de même taille posées sur une petite balance.",
+      "vague": 4
     },
     "script": {
       "title": "Choisir ses clémentines",
@@ -4542,8 +4646,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "واش كتعزلهم بالوزن ولا بالشوفة؟ كتب ليا فالكومونتير.",
-          "on_screen": "POIDS OU ASPECT ?",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Static top-down view of a white bowl of fresh clementines with two peeled segments beside it on a light-wood table, a hand slowly placing one more clementine in the bowl, soft daylight, no text, no logos, no brand names."
         }
       ],
@@ -4573,7 +4677,7 @@
         "Le vrai secret, comme pour la clémentine de Berkane : le poids, pas l'aspect.",
         "Prends deux fruits de même taille : le plus lourd a souvent plus de jus.",
         "La peau est terne ? Pas grave si le fruit est lourd.",
-        "Tu les choisis au poids ou à l'œil ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4657,7 +4761,11 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_salade-d-oranges-supreme"
+      "project": "2026-12-02_salade-d-oranges-supreme",
+      "commentaire_epingle": "Avec ou sans cannelle ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme les suprêmes d'orange sortis d'entre les membranes.",
+      "vague": 4
     },
     "script": {
       "title": "Salade d'oranges suprême",
@@ -4713,8 +4821,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "بالقرفة ولا بلاش؟ كتب ليا فالكومونتير.",
-          "on_screen": "AVEC OU SANS CANNELLE ?",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Static top-down view of a finished plate of orange segments with cinnamon on a hammered silver tray beside a small glass of Moroccan mint tea, a hand slowly setting a fork down, warm soft light, no text, no logos, no brand names."
         }
       ],
@@ -4745,7 +4853,7 @@
         "Sors la chair d'entre les fines membranes : ce sont les suprêmes.",
         "Ajoute une pincée de cannelle et une goutte d'eau de fleur d'oranger.",
         "Elle fond en bouche et libère son sirop.",
-        "Avec ou sans cannelle ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4827,21 +4935,25 @@
       "score": 16.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_conservation-chebakia-frigo-3"
+      "project": "2026-12-02_conservation-chebakia-frigo-3",
+      "commentaire_epingle": "Et toi, où ranges-tu ta chebakia ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme la boîte fermée où tu ranges la chebakia.",
+      "vague": 2
     },
     "script": {
       "title": "Conservation Chebakia Frigo",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "CHEBAKIA AU FRIGO ?",
-        "ary": "الشباكية فالفريجو؟"
+        "fr": "CHEBAKIA : PAS AU FRIGO",
+        "ary": "الشباكية: ماشي فالفريجو"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الشباكية خاصها الفريجو؟ بزاف كيديرو هاد الغلطة.",
+          "text": "الشباكية فالفريجو: بزاف كيديرو هاد الغلطة.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a plate of golden honey-glazed chebakia pastries with sesame seeds on a light-wood counter, a hand slowly lifting one piece, soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -4876,8 +4988,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "فين كتحط الشباكية؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU LES RANGES OÙ ?",
+          "text": "صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Static close-up of a hammered silver tray with a plate of chebakia and a small glass of Moroccan mint tea, a hand slowly placing one more pastry on the plate, warm soft light, no text, no logos, no brand names."
         }
       ],
@@ -4901,12 +5013,12 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "La chebakia au frigo ? Beaucoup font cette erreur.",
+        "Chebakia au frigo : beaucoup font cette erreur.",
         "Pas nécessaire. Le frigo apporte de l'humidité : elle devient molle ou dure.",
         "Une boîte bien fermée, au frais et au sec, loin du soleil.",
         "C'est l'expérience du chef, chaque maison a sa méthode.",
         "Trop faite ? Congèle-la en sac fermé, décongèle-la dans le sac.",
-        "Et toi, où ranges-tu ta chebakia ? Dis-le-moi en commentaire."
+        "Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -4985,21 +5097,25 @@
       "score": 16.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_chocolat-vs-pate-a-glacer"
+      "project": "2026-12-02_chocolat-vs-pate-a-glacer",
+      "commentaire_epingle": "Mon réflexe courses : lis les ingrédients avant le prix.",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la liste d'ingrédients d'une tablette : « beurre de cacao » ou « huile végétale ».",
+      "vague": 1
     },
     "script": {
       "title": "Chocolat vs Pâte à glacer",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "CHOCOLAT OU PÂTE À GLACER ?",
-        "ary": "شوكولا ولا pâte à glacer؟"
+        "fr": "CHOCOLAT : LIS L'ÉTIQUETTE",
+        "ary": "شوكولا: قرا التيكيتا"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "هاد الشوكولا شوكولا بصح؟ الجواب فالتيكيتا.",
+          "text": "هاد الشوكولا ماشي دايما شوكولا. قرا التيكيتا.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of a plain unwrapped dark chocolate bar on a white slate board, a hand slowly turning it toward the camera, soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -5034,8 +5150,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "ريفلاكس ديالي: قرا المكونات قبل الثمن.",
-          "on_screen": "LIS AVANT LE PRIX",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Static close-up of a hand slowly setting a plain unwrapped chocolate bar into a wicker shopping basket beside a few unlabeled jars, soft daylight from the left, no text, no logos, no brand names."
         }
       ],
@@ -5059,12 +5175,12 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ce chocolat, c'est vraiment du chocolat ? La réponse est sur l'étiquette.",
+        "Ce chocolat n'est pas toujours du chocolat. Lis l'étiquette.",
         "Lis les ingrédients : du beurre de cacao, c'est du vrai chocolat.",
         "De l'huile végétale à la place ? C'est de la pâte à glacer.",
         "Elle n'est pas mauvaise, mais ce n'est pas du vrai chocolat : le prix doit être plus bas.",
         "Le chocolat au beurre de cacao fond bien en bouche.",
-        "Mon réflexe courses : lis les ingrédients avant le prix."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5145,21 +5261,25 @@
       "score": 16.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_thon-en-boite-le-poids-egoutte-2"
+      "project": "2026-12-02_thon-en-boite-le-poids-egoutte-2",
+      "commentaire_epingle": "Tu lis le poids égoutté avant d'acheter ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la boîte de thon : poids net et poids égoutté en gros plan.",
+      "vague": 4
     },
     "script": {
       "title": "Thon en boîte : Le poids égoutté",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "THON OU LIQUIDE ?",
-        "ary": "كتخلص الحوت ولا الما؟"
+        "fr": "THON : TU PAIES LE LIQUIDE",
+        "ary": "الحوت: كتخلص حتى الما"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "كتخلص ثمن الحوت ولا ثمن الما؟",
+          "text": "فعلبة الحوت، كتخلص حتى ثمن الما.",
           "on_screen": "",
           "broll_prompt": "Static locked-off close-up of an open unlabeled tin of tuna in oil on a light-wood counter, a fork slowly lifting a flake of tuna out of the liquid, soft window daylight from the left, no text, no logos, no brand names."
         },
@@ -5201,8 +5321,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتقرا poids égoutté قبل ما تشري؟ كتب ليا.",
-          "on_screen": "TU LIS LE POIDS ?",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Static close-up of a hand slowly placing an unlabeled tuna tin into a wicker shopping basket on a light-wood counter, soft daylight from the left, no text, no logos, no brand names."
         }
       ],
@@ -5221,13 +5341,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Tu paies le poisson ou le liquide ?",
+        "Dans une boîte de thon, tu paies aussi le liquide.",
         "Dans la boîte : le poisson et le liquide.",
         "Le poids net compte aussi le liquide.",
         "Le chiffre qui compte : le poids net égoutté, c'est le poisson.",
         "Compare le prix au kilo de poisson égoutté.",
         "Pas écrit ? Lis le pourcentage de thon dans les ingrédients.",
-        "Tu lis le poids égoutté avant d'acheter ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5300,21 +5420,25 @@
       "score": 16.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-melanger-vieille-et-nouvelle-h"
+      "project": "2026-12-02_vrai-faux-melanger-vieille-et-nouvelle-h",
+      "commentaire_epingle": "Tu réutilises ton huile combien de fois ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme l'huile usagée filtrée dans un bocal fermé.",
+      "vague": 2
     },
     "script": {
       "title": "Vrai Faux : Mélanger vieille et nouvelle huile de friture",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "ON MÉLANGE LES HUILES ?",
-        "ary": "تخلط الزيت القديم والجديد؟"
+        "fr": "HUILE USAGÉE + NEUVE : NON",
+        "ary": "زيت قديم + جديد: لا"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "زيت القلي القديم، واش تخلطو مع الجديد؟",
+          "text": "زيت القلي القديم ما كيتخلطش مع الجديد.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a dark used frying oil in a steel pot with pale golden fresh oil being poured slowly into it from a clear glass jug, on a light-wood counter, soft daylight from the left. No text, no logos, no brand names."
         },
@@ -5356,8 +5480,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شحال من مرة كتعاود تستعمل الزيت؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TOI ? DIS-LE-MOI",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on a steel pan of golden pastries frying in clear oil, small bubbles around them, a wooden spoon resting on the pan edge, warm kitchen light, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -5381,13 +5505,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "L'huile de friture usagée, tu peux la mélanger avec de la neuve ?",
+        "L'huile de friture usagée ne se mélange pas avec de la neuve.",
         "Le mélange abîme vite l'huile neuve.",
         "Huile finie : couleur foncée, mauvaise odeur, mousse, fumée tôt.",
         "Un seul de ces signes ? Change toute l'huile.",
         "Filtre-la quand elle est tiède, avec une passoire.",
         "Range-la dans un bocal fermé, à l'abri de la lumière.",
-        "Tu réutilises ton huile combien de fois ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5465,7 +5589,11 @@
       "score": 16.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_rangement-frigo-comme-un-pro"
+      "project": "2026-12-02_rangement-frigo-comme-un-pro",
+      "commentaire_epingle": "Et toi, comment tu ranges ton frigo ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme l'intérieur de ton frigo rangé (viande crue en bas).",
+      "vague": 4
     },
     "script": {
       "title": "Rangement frigo comme un pro",
@@ -5479,7 +5607,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "كيفاش كنرتب الفريجو بحال الشيف؟ جوج قواعد.",
+          "text": "الفريجو ديالي بحال الشيف: جوج قواعد.",
           "on_screen": "",
           "broll_prompt": "Static locked-off shot of an open white refrigerator interior with neatly arranged glass containers on clean shelves, cool white light, a light-wood floor, no brand markings. No text, no logos, no brand names."
         },
@@ -5521,8 +5649,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كيفاش كترتب نتا الفريجو؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TON FRIGO ? DIS-MOI",
+          "text": "صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a hand closing the door of a white refrigerator on a bright kitchen with cream tiles and a light-wood counter, soft daylight from the left. No text, no logos, no brand names."
         }
       ],
@@ -5546,13 +5674,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Comment je range mon frigo comme un chef ? Deux règles.",
+        "Mon frigo de chef : deux règles.",
         "Règle un : 4 degrés. 5 au maximum.",
         "Règle deux : la viande crue en bas, dans une boîte fermée.",
         "Sinon ça goutte sur les légumes et les plats prêts.",
         "Les légumes et les plats prêts, en haut.",
         "Ne le surcharge pas : l'air froid doit circuler.",
-        "Et toi, comment tu ranges ton frigo ? Dis-le-moi en commentaire."
+        "Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5632,21 +5760,25 @@
       "score": 16.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_le-vrai-amlou-se-separe"
+      "project": "2026-12-02_le-vrai-amlou-se-separe",
+      "commentaire_epingle": "Et toi, tu le manges comment, l'amlou ?",
+      "peur": "Fierté du terroir",
+      "preuve_reelle": "Filme un pot d'amlou dont l'huile remonte, puis ta cuillère qui remue depuis le fond.",
+      "vague": 4
     },
     "script": {
       "title": "Le vrai Amlou se sépare",
       "series": "terroir",
       "language": "ary",
       "hook_title": {
-        "fr": "L'AMLOU QUI SE SÉPARE ?",
-        "ary": "الأملو كيفصل الزيت؟"
+        "fr": "AMLOU : L'HUILE QUI REMONTE",
+        "ary": "الأملو: الزيت كيطلع فوق"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الأملو الزيت طلع فوق؟ غالبا عادي.",
+          "text": "الزيت طلع فوق الأملو: غالبا عادي.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a glass jar of thick brown nut paste with a golden layer of oil pooled on top, light-wood counter, soft daylight from the left, unlabeled jar. No text, no logos, no brand names."
         },
@@ -5688,8 +5820,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كيفاش كتاكل الأملو نتا؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TOI ? DIS-MOI",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Slow push-in on a warm round Moroccan flatbread on a wooden board with a spoon of thick amlou being spread on it, steam rising lightly, soft daylight from the left. No text, no logos, no brand names."
         }
       ],
@@ -5713,13 +5845,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ton amlou a l'huile qui remonte ? Souvent, c'est normal.",
+        "Huile qui remonte dans ton amlou : souvent, c'est normal.",
         "L'amlou traditionnel : amandes, huile d'argan, miel.",
         "L'huile se sépare toute seule, et souvent c'est normal.",
         "Remue bien depuis le fond.",
         "S'il ne se sépare jamais, lis les ingrédients.",
         "Garde-le au frais, loin du soleil.",
-        "Et toi, tu le manges comment, l'amlou ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5795,7 +5927,11 @@
       "score": 16.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_choisir-le-bon-charbon"
+      "project": "2026-12-02_choisir-le-bon-charbon",
+      "commentaire_epingle": "Et toi, tu grilles où pour l'Aïd ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme ton barbecue allumé dehors, à l'air libre.",
+      "vague": 3
     },
     "script": {
       "title": "Choisir le bon charbon",
@@ -5809,7 +5945,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الشواء ديال العيد: عرفتي الخطر اللي فالفحم؟",
+          "text": "الشواء د العيد: الفحم فيه خطر ما كيبانش.",
           "on_screen": "",
           "broll_prompt": "Static close-up of glowing red-orange charcoal in an open metal barbecue grill outdoors, a thin haze of heat above it, grey ash on top, warm low evening light. No text, no logos, no brand names."
         },
@@ -5851,8 +5987,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "فين كتشوي نتا العيد؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TOI ? DIS-MOI",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on skewers of grilled meat on a metal grill outdoors, light smoke curling up, golden evening light, a ceramic plate waiting on a stone table beside it. No text, no logos, no brand names."
         }
       ],
@@ -5876,13 +6012,13 @@
       "needs_expert_review": true,
       "search_keywords": [],
       "fr_reference": [
-        "Le barbecue de l'Aïd : tu connais le danger du charbon ?",
+        "Le barbecue de l'Aïd : le charbon a un danger invisible.",
         "Le charbon dégage un gaz dangereux, invisible et sans odeur : le CO.",
         "Jamais à l'intérieur, même porte ouverte.",
         "Allume-le dehors, à l'air libre.",
         "Jamais d'essence. Utilise des allume-feu.",
         "Et ne le rentre pas avant qu'il soit bien éteint.",
-        "Et toi, tu grilles où pour l'Aïd ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -5961,7 +6097,11 @@
       "score": 15.8,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_achat-viande-hachee-briouates"
+      "project": "2026-12-02_achat-viande-hachee-briouates",
+      "commentaire_epingle": "Et toi, tu l'achètes où ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme la viande hachée devant le boucher (rouge, sans odeur forte).",
+      "vague": 2
     },
     "script": {
       "title": "Achat Viande Hachée Briouates",
@@ -5975,7 +6115,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الكفتة د البريوات، كيفاش تشريها بلا مشاكل؟",
+          "text": "الكفتة د البريوات: ها كيفاش تشريها.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a mound of fresh red minced meat on a white butcher paper over a steel tray, soft cool light from the left, nothing printed on the paper. No text, no logos, no brand names."
         },
@@ -6017,8 +6157,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "فين كتشري الكفتة نتا؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TOI ? DIS-MOI",
+          "text": "صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a plate of golden crisp triangular briouates on a light-wood table, a lemon wedge beside them, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6047,13 +6187,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "La viande hachée de tes briouates : comment l'acheter sans souci ?",
+        "La viande hachée de tes briouates : voici comment l'acheter.",
         "Elle doit être fraîche, rouge, sans odeur forte.",
         "Si tu peux, fais-la hacher devant toi.",
         "À la maison : au frigo, et cuisine-la le jour même ou le lendemain.",
         "Cuis-la à cœur, 75 degrés, pas juste selon la couleur.",
         "Garnis les briouates quand la farce a refroidi.",
-        "Et toi, tu l'achètes où ? Dis-le-moi en commentaire."
+        "Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6139,21 +6279,25 @@
       "score": 15.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_levure-chimique-le-test-de-l-eau-chaude"
+      "project": "2026-12-02_levure-chimique-le-test-de-l-eau-chaude",
+      "commentaire_epingle": "Tu as déjà fait ce test ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme le verre d'eau chaude qui mousse avec la levure.",
+      "vague": 2
     },
     "script": {
       "title": "Levure chimique : le test de l'eau chaude",
       "series": "test_du_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "TA LEVURE EST-ELLE MORTE ?",
-        "ary": "الليفور مازال خدام؟"
+        "fr": "TEST DE LEVURE : 10 SECONDES",
+        "ary": "تيست الليفور: 10 ثواني"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الليفور مازال خدام؟ جربو فـ 10 ثواني.",
+          "text": "جرب الليفور ديالك فـ 10 ثواني.",
           "on_screen": "",
           "broll_prompt": "Static close-up of an open plain metal tin of white baking powder with a small spoon resting on its rim, light-wood counter, soft daylight from the left, blank unlabeled tin. No text, no logos, no brand names."
         },
@@ -6195,8 +6339,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "جربتي هاد التيست؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU AS TESTÉ ? DIS-MOI",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Slow push-in on a golden round sponge cake on a white ceramic plate on a light-wood counter, a dusting of sugar on top, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6215,13 +6359,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ta levure marche encore ? Teste-la en 10 secondes.",
+        "Teste ta levure en 10 secondes.",
         "Prends un petit verre d'eau chaude.",
         "Ajoute une demi-cuillère à café de levure chimique.",
         "Beaucoup de bulles vite, c'est bon. Rien, elle est morte.",
         "C'est juste un indice. Si ça mousse peu, remplace-la.",
         "Et la date ne garantit rien : l'humidité l'abîme.",
-        "Tu as déjà fait ce test ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6294,21 +6438,25 @@
       "score": 15.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_faux-fromage-rouge-2"
+      "project": "2026-12-02_faux-fromage-rouge-2",
+      "commentaire_epingle": "Toi, tu lis quoi sur l'étiquette ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme le nom exact (« fromage », « préparation », « analogue ») sur l'emballage.",
+      "vague": 1
     },
     "script": {
       "title": "Faux fromage rouge",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "VRAI FROMAGE OU PAS ?",
-        "ary": "الفرماج لحمر بصح؟"
+        "fr": "FROMAGE ROUGE : LIS LE NOM",
+        "ary": "الفرماج لحمر: قرا السمية"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الفرماج لحمر اللي شريتي، فرماج بصح؟",
+          "text": "الفرماج لحمر ماشي دايما فرماج.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a whole round red-waxed cheese on a light-wood board with a small steel knife beside it, soft daylight from the left, plain red wax with no markings. No text, no logos, no brand names."
         },
@@ -6350,8 +6498,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو كتقرا نتا فالتيكيتا؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU LIS QUOI ? DIS-MOI",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a round cheese wheel sliced open on a wooden board, a hand lifting one thin slice with a steel knife, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6370,13 +6518,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ton fromage rouge, c'est du vrai fromage ?",
+        "Ton fromage rouge n'est pas toujours du fromage.",
         "Lis le nom exact : fromage, préparation ou analogue ?",
         "Un fromage classique : lait, sel, présure, ferments.",
         "De l'huile végétale à la place de la graisse du lait ? Autre produit.",
         "Pas forcément mauvais, mais le prix doit être plus bas.",
         "Le nom avant l'image : voilà mon réflexe.",
-        "Toi, tu lis quoi sur l'étiquette ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6446,7 +6594,11 @@
       "score": 15.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_le-secret-du-food-cost-la-regle-fifo"
+      "project": "2026-12-02_le-secret-du-food-cost-la-regle-fifo",
+      "commentaire_epingle": "Qu'est-ce que tu gaspilles le plus chez toi ?",
+      "peur": "Anti-gaspillage",
+      "preuve_reelle": "Filme ton frigo : le plus ancien devant, une date écrite sur un pot ouvert.",
+      "vague": 2
     },
     "script": {
       "title": "Le secret du 'Food Cost' : La règle FIFO",
@@ -6460,7 +6612,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "كيفاش الشيف كيقلل الضياع؟ بقاعدة وحدة: FIFO.",
+          "text": "قاعدة وحدة باش تضيع أقل: FIFO.",
           "on_screen": "",
           "broll_prompt": "Static locked-off shot of a tidy professional kitchen shelf with rows of identical plain containers neatly aligned, cool white light, steel shelving, no markings. No text, no logos, no brand names."
         },
@@ -6502,8 +6654,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو أكثر حاجة كتخسر فالدار؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU GASPILLES QUOI ? DIS-MOI",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on a hand placing a ripe tomato from a wooden crate into a steel pan on a light-wood counter, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6522,13 +6674,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Comment le chef gaspille moins ? Une seule règle : FIFO.",
+        "Une seule règle pour gaspiller moins : FIFO.",
         "FIFO : premier entré, premier sorti.",
         "Aux courses, le neuf derrière et l'ancien devant.",
         "Note la date sur ce que tu ouvres.",
         "Comme ça, tu sais ce qu'il faut utiliser en premier.",
         "Chaque semaine, regarde le frigo, cuisine ce qui approche de la fin.",
-        "Qu'est-ce que tu gaspilles le plus chez toi ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6599,21 +6751,25 @@
       "score": 15.4,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_cannelle-le-test-du-baton"
+      "project": "2026-12-02_cannelle-le-test-du-baton",
+      "commentaire_epingle": "Toi, tu utilises laquelle ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme deux bâtons de cannelle côte à côte (couches fines / couche épaisse).",
+      "vague": 2
     },
     "script": {
       "title": "Cannelle : le test du bâton",
       "series": "test_du_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "CEYLAN OU CASSIA ?",
-        "ary": "القرفة: Ceylan ولا cassia؟"
+        "fr": "CANNELLE : CEYLAN OU CASSIA",
+        "ary": "القرفة: Ceylan ولا cassia"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "القرفة ديالك، Ceylan ولا cassia؟ شوف البطونة.",
+          "text": "Ceylan ولا cassia: شوف البطونة.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a small bundle of cinnamon sticks tied with kitchen twine on a dark slate board, light-wood counter, soft daylight from the left. No text, no logos, no brand names."
         },
@@ -6655,8 +6811,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو كتستعمل نتا؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU UTILISES QUOI ? DIS-MOI",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a spoon dusting ground cinnamon over a bowl of rice pudding on a light-wood counter, fine brown powder falling, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6675,13 +6831,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ta cannelle, Ceylan ou cassia ? Regarde le bâton.",
+        "Ceylan ou cassia : regarde le bâton.",
         "Il y a deux types : Ceylan et cassia. La forme montre la différence.",
         "Ceylan : fines couches roulées comme un cigare, elle casse facilement.",
         "Cassia : une couche épaisse, plus foncée, dure.",
         "C'est un indice sur le type, pas sur la qualité.",
         "L'étiquette ne dit pas toujours le type. Cherche « Ceylan ».",
-        "Toi, tu utilises laquelle ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6754,21 +6910,25 @@
       "score": 15.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_jus-nectar-ou-boisson"
+      "project": "2026-12-02_jus-nectar-ou-boisson",
+      "commentaire_epingle": "Le nom et le pourcentage, pas l'image. Et toi, tu achètes quoi ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme l'avant et le dos d'une bouteille : le nom de vente et le % de fruit.",
+      "vague": 1
     },
     "script": {
       "title": "Jus, Nectar ou Boisson",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "JUS, NECTAR OU BOISSON ?",
-        "ary": "عصير، نكتار ولا boisson؟"
+        "fr": "JUS, NECTAR OU BOISSON",
+        "ary": "عصير، نكتار ولا boisson"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "هاد العصير، عصير بصح؟ شوف شنو مكتوب.",
+          "text": "عصير، نكتار، boisson: شوف شنو مكتوب.",
           "on_screen": "",
           "broll_prompt": "Static close-up of three plain unlabeled glass bottles of orange liquid in a row on a light-wood counter, soft daylight from the left, cream tiles behind, blank labels. No text, no logos, no brand names."
         },
@@ -6810,8 +6970,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "السمية والنسبة، ماشي الصورة. شنو كتشري نتا؟",
-          "on_screen": "LE NOM, PAS L'IMAGE",
+          "text": "هادا ريفلاكس ديالي. شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on a tall glass of orange juice with a slice of orange on its rim on a light-wood counter, condensation beading on the glass, soft daylight from the left, cream tiles behind. No text, no logos, no brand names."
         }
       ],
@@ -6835,13 +6995,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ce jus que tu as acheté, c'est vraiment du jus ? Regarde ce qui est écrit.",
+        "Jus, nectar, boisson aux fruits : regarde ce qui est écrit.",
         "Il y a trois noms : jus, nectar, boisson aux fruits.",
         "Jus : seulement du fruit, sans sucre ajouté.",
         "Nectar : du jus avec de l'eau et du sucre.",
         "Sur un nectar, cherche le pourcentage de fruit écrit.",
         "Une boisson aux fruits contient souvent moins de fruit. Compare.",
-        "Le nom et le pourcentage, pas l'image. Et toi, tu achètes quoi ?"
+        "C'est mon réflexe. Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6919,21 +7079,25 @@
       "score": 15.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vinaigre-de-cidre-vs-arome"
+      "project": "2026-12-02_vinaigre-de-cidre-vs-arome",
+      "commentaire_epingle": "Tu lis les ingrédients avant d'acheter ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la liste d'ingrédients d'un flacon : « vinaigre de cidre » et rien d'autre.",
+      "vague": 4
     },
     "script": {
       "title": "Vinaigre de cidre vs Arôme",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "VRAI VINAIGRE DE CIDRE ?",
-        "ary": "خل التفاح حقيقي؟"
+        "fr": "VINAIGRE DE CIDRE : LIS LA LISTE",
+        "ary": "خل التفاح: قرا المكونات"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "خل التفاح اللي شريتي، من التفاح بصح؟",
+          "text": "خل التفاح ماشي دايما من التفاح.",
           "on_screen": "",
           "broll_prompt": "Static close-up of an unlabeled clear glass bottle of amber vinegar standing on a light-wood counter beside two whole green apples, the liquid glowing in soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -6968,8 +7132,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتقرا المكونات قبل ما تشري؟ كتب ليا فالكومونتير.",
-          "on_screen": "LIS L'ÉTIQUETTE",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a hand holding an unlabeled amber vinegar bottle above a wicker basket of fresh green apples on a light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -6988,12 +7152,12 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ton vinaigre de cidre, il vient vraiment de pommes ?",
+        "Un vinaigre de cidre n'est pas toujours fait de pommes.",
         "Lis les ingrédients : « vinaigre de cidre », et rien d'autre.",
         "Du vinaigre d'alcool avec arôme ou colorant ? C'est un autre vinaigre.",
         "La couleur seule ne suffit pas. Le vrai se lit sur l'étiquette.",
         "Le prix aide : le vrai coûte souvent plus cher.",
-        "Tu lis les ingrédients avant d'acheter ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7063,21 +7227,25 @@
       "score": 15.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-conserver-le-pain-au-frigo"
+      "project": "2026-12-02_vrai-faux-conserver-le-pain-au-frigo",
+      "commentaire_epingle": "Et toi, tu congèles ton pain ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme les tranches de pain mises en sac pour le congélateur.",
+      "vague": 4
     },
     "script": {
       "title": "Vrai Faux : Conserver le pain au frigo",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "LE PAIN AU FRIGO ?",
-        "ary": "الخبز فالفريجو؟"
+        "fr": "« LE PAIN SE GARDE AU FRIGO »",
+        "ary": "« الخبز فالفريجو »"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "واش مزيان تحط الخبز فالفريجو؟",
+          "text": "كيقولو الخبز كيتحفظ فالفريجو.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a golden round khobz loaf on a light-wood counter next to an open refrigerator door, cold white light spilling in, one hand slowly lifting the loaf, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -7119,8 +7287,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتجمد الخبز نتا؟ كتب ليا فالكومونتير.",
-          "on_screen": "ET TOI, TU CONGÈLES ?",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Slow push-in on a golden khobz loaf on a wooden board with a bread knife beside it, light-wood counter, cream tiles behind, warm soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -7144,13 +7312,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Tu mets ton pain au frigo pour le garder ? Bonne idée ?",
+        "On dit que le pain se garde au frigo.",
         "Non. Le frigo fait durcir le pain plus vite.",
         "La raison : l'amidon durcit plus vite au froid du frigo.",
         "La solution : tranche le pain et congèle-le dans un sac fermé.",
         "Quand tu en veux, réchauffe les tranches au grille-pain ou à la poêle.",
         "Tu le manges dans deux jours ? Sac en papier, endroit sec.",
-        "Et toi, tu congèles ton pain ? Dis-le-moi en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7229,21 +7397,25 @@
       "score": 15.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_kefta-moelleuse-en-tajine"
+      "project": "2026-12-02_kefta-moelleuse-en-tajine",
+      "commentaire_epingle": "Quel est ton secret pour la kefta ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme l'oignon râpé pressé dans un torchon.",
+      "vague": 4
     },
     "script": {
       "title": "Kefta moelleuse en tajine",
       "series": "recette_express",
       "language": "ary",
       "hook_title": {
-        "fr": "TA KEFTA EST DURE ?",
-        "ary": "الكفتة د الطاجين قاصحة؟"
+        "fr": "KEFTA DURE : LES ERREURS",
+        "ary": "كفتة قاصحة: الأخطاء"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الكفتة د الطاجين قاصحة؟ هادي هي الأخطاء.",
+          "text": "الكفتة د الطاجين قاصحة: هادي هي الأخطاء.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a terracotta tajine base on a light-wood counter holding firm brown kefta meatballs in tomato sauce, a wooden spoon slowly lifting one meatball, soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -7285,8 +7457,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شنو السر ديالك فالكفتة؟ كتب ليا فالكومونتير.",
-          "on_screen": "TON SECRET ?",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Slow push-in on a terracotta tajine base of kefta meatballs in tomato sauce topped with a fresh parsley sprig, light-wood counter, warm soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -7315,13 +7487,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ta kefta de tajine devient dure ? Voilà les erreurs.",
+        "Kefta de tajine dure : voilà les erreurs.",
         "Erreur 1 : tu pétris trop. Mélange juste jusqu'à l'homogène.",
         "Erreur 2 : l'oignon trop humide. Râpe-le et presse-le bien.",
         "Garde la viande bien froide et mouille tes mains.",
         "Dans le tajine, cuis-la à feu doux. Un gros bouillon la durcit.",
         "Vérifie la cuisson à cœur : 75 °C, pas seulement la couleur.",
-        "Quel est ton secret pour la kefta ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7406,7 +7578,11 @@
       "score": 14.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_poulet-roti-croustillant-sans-friture"
+      "project": "2026-12-02_poulet-roti-croustillant-sans-friture",
+      "commentaire_epingle": "Croustillant ou tendre ?",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme le poulet séché au papier absorbant, puis sa peau dorée à la sortie du four.",
+      "vague": 4
     },
     "script": {
       "title": "Poulet rôti croustillant sans friture",
@@ -7420,7 +7596,7 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "دجاجة محمرة كرومبة بلا قلي؟ سرين.",
+          "text": "دجاجة محمرة كرومبة بلا قلي: سرين.",
           "on_screen": "",
           "broll_prompt": "Static medium shot of a whole golden roasted chicken with crisp skin on a white platter on a light-wood counter, one hand slowly lifting a drumstick, soft daylight from a window on the left, no faces, no text, no logos, no brand names."
         },
@@ -7462,8 +7638,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كرومبة ولا طرية؟ كتب ليا فالكومونتير.",
-          "on_screen": "CROUSTILLANT OU TENDRE ?",
+          "text": "صيفطها لشي واحد كيطيب فالدار.",
+          "on_screen": "ENVOIE À CELUI QUI CUISINE",
           "broll_prompt": "Slow push-in on a carving knife slowly slicing the crisp golden skin of a roasted chicken breast on a wooden board, light-wood counter, warm soft daylight from the left, no faces, no text, no logos, no brand names."
         }
       ],
@@ -7492,13 +7668,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Un poulet rôti à la peau croustillante, sans friture ? Deux secrets.",
+        "Un poulet rôti croustillant, sans friture : deux secrets.",
         "Ne lave pas le poulet. Sèche-le avec du papier absorbant.",
         "Sale-le quelques heures avant, découvert au frigo.",
         "Deuxième secret : le four. Commence très chaud, puis baisse.",
         "Une fois cuit, laisse-le reposer dix minutes.",
         "Et vérifie : 74 °C à cœur, pas seulement la couleur.",
-        "Croustillant ou tendre ? Dis-le-moi en commentaire."
+        "Envoie-le à quelqu'un qui cuisine chez toi."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7582,21 +7758,25 @@
       "score": 14.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-le-lait-en-brique-est-plein-de"
+      "project": "2026-12-02_vrai-faux-le-lait-en-brique-est-plein-de",
+      "commentaire_epingle": "Tu achètes du lait en brique ?",
+      "peur": "Rumeur à démentir",
+      "preuve_reelle": "Filme la liste d'ingrédients d'une brique de lait UHT (« lait » seulement).",
+      "vague": 1
     },
     "script": {
       "title": "Vrai Faux : Le lait en brique est plein de conservateurs",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "CONSERVATEURS DANS LE LAIT ?",
-        "ary": "الحليب د البريكة فيه conservateurs؟"
+        "fr": "« LAIT EN BRIQUE = CONSERVATEURS »",
+        "ary": "« الحليب د البريكة = conservateurs »"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الحليب د البريكة فيه conservateurs؟",
+          "text": "كيقولو الحليب د البريكة فيه conservateurs.",
           "on_screen": "",
           "broll_prompt": "Static medium shot of two sealed plain white milk cartons standing on a light-wood counter, blank sides, one hand slowly turning one carton, soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -7638,8 +7818,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتشري الحليب د البريكة؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU EN ACHÈTES ?",
+          "text": "صيفطها لللي مازال كيصدق هادشي.",
+          "on_screen": "ENVOIE À CELUI QUI Y CROIT",
           "broll_prompt": "Slow push-in on a glass of milk beside a sealed plain white carton on a light-wood counter, cream tiles behind, soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -7663,13 +7843,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Le lait en brique contient des conservateurs ?",
+        "On dit que le lait en brique contient des conservateurs.",
         "Non. On n'en ajoute pas. C'est du lait UHT.",
         "Il est chauffé à au moins 135 °C pendant quelques secondes.",
         "Cette chaleur élimine les microbes, l'emballage stérile le protège.",
         "Fermée, pas besoin de frigo. Ouverte, mets-la au frais.",
         "Suis l'étiquette : elle dit combien de temps la garder après ouverture.",
-        "Tu achètes du lait en brique ? Dis-le-moi en commentaire."
+        "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7748,28 +7928,32 @@
       "score": 14.2,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_l-hygiene-des-planches-a-decouper"
+      "project": "2026-12-02_l-hygiene-des-planches-a-decouper",
+      "commentaire_epingle": "Combien de planches as-tu à la maison ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme deux planches de couleurs différentes sur ton plan de travail.",
+      "vague": 4
     },
     "script": {
       "title": "L'hygiène des planches à découper",
       "series": "coulisses_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "TA PLANCHE EST-ELLE PROPRE ?",
-        "ary": "الپلانش ديالك نقية؟"
+        "fr": "MÊME PLANCHE : ERREUR",
+        "ary": "نفس الپلانش: غلطة"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "واش كتقطع كل شي فنفس الپلانش؟",
+          "text": "تقطع كولشي فنفس الپلانش: غلطة.",
           "on_screen": "",
           "broll_prompt": "Static medium shot of a wooden cutting board with a sliced tomato on a light-wood counter, a knife resting beside it, one hand slowly sliding the board forward, soft daylight from a window on the left, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "لا. اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.",
+          "text": "اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.",
           "on_screen": "VIANDE CRUE À PART",
           "broll_prompt": "Top-down shot of two cutting boards side by side on a light-wood counter, raw red meat on the left board and sliced cucumbers on the right, one hand slowly moving a knife, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -7804,8 +7988,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شحال من پلانش عندك؟ كتب ليا فالكومونتير.",
-          "on_screen": "COMBIEN DE PLANCHES ?",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on a neat stack of clean cutting boards leaning against cream tiles above a light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -7829,13 +8013,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Tu coupes tout sur la même planche ?",
-        "Non. La viande crue d'un côté, légumes et fruits de l'autre.",
+        "Tout couper sur la même planche : c'est une erreur.",
+        "La viande crue d'un côté, légumes et fruits de l'autre.",
         "Ou lave-la à l'eau chaude et au savon après la viande.",
         "Pour que les bactéries n'arrivent pas jusqu'à la salade.",
         "Des rainures profondes où ton ongle s'accroche ? Remplace-la.",
         "Une couleur par usage, ça aide. Pas besoin qu'elle soit chère.",
-        "Combien de planches as-tu à la maison ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7915,21 +8099,25 @@
       "score": 14.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_saucisses-industrielles-le-de-viande"
+      "project": "2026-12-02_saucisses-industrielles-le-de-viande",
+      "commentaire_epingle": "Tu lis le pourcentage de viande ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme la liste d'ingrédients d'un paquet de saucisses : l'ordre et le % de viande.",
+      "vague": 4
     },
     "script": {
       "title": "Saucisses industrielles : Le % de viande",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "COMBIEN DE VIANDE ?",
-        "ary": "شحال فيه من اللحم؟"
+        "fr": "SAUCISSE : LIS LA LISTE",
+        "ary": "السوسيس: قرا اللائحة"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "هاد السوسيس، شحال فيه من اللحم بصح؟",
+          "text": "السوسيس: بدا بلائحة المكونات.",
           "on_screen": "",
           "broll_prompt": "Static close-up of three raw unlabeled sausages on a plain white tray on a light-wood counter, one hand slowly sliding the tray forward, soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -7971,8 +8159,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتقرا نسبة اللحم؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU LIS LE % ?",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a plate of cooked sausages, one cut open in the middle, on a light-wood counter, warm soft daylight from the left, no faces, no text, no logos, no brand names."
         }
       ],
@@ -7996,13 +8184,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Cette saucisse, elle contient vraiment combien de viande ?",
+        "Ta saucisse : commence par la liste d'ingrédients.",
         "Les ingrédients vont du plus au moins abondant. Le premier est le plus présent.",
         "Eau, amidon ou protéine végétale avant la viande ? Il y a moins de viande.",
         "Lis le pourcentage de viande, s'il est écrit.",
         "Et compare le prix au kilo.",
         "Cuis-la bien jusqu'à cœur.",
-        "Tu lis le pourcentage de viande ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -8081,21 +8269,25 @@
       "score": 13.6,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_yaourt-vs-dessert-lacte"
+      "project": "2026-12-02_yaourt-vs-dessert-lacte",
+      "commentaire_epingle": "Yaourt ou dessert lacté ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme deux pots côte à côte : le nom de vente et le sucre pour 100 g.",
+      "vague": 1
     },
     "script": {
       "title": "Yaourt vs Dessert lacté",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "YAOURT OU DESSERT LACTÉ ?",
-        "ary": "ياوورت ولا dessert lacté؟"
+        "fr": "YAOURT ≠ DESSERT LACTÉ",
+        "ary": "ياوورت ≠ dessert lacté"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "هاد الياوورت، ياوورت بصح ولا dessert lacté؟",
+          "text": "ياوورت و dessert lacté ماشي بحال بحال.",
           "on_screen": "",
           "broll_prompt": "Static close-up of two plain unlabeled white yogurt cups side by side on a light-wood counter, one hand slowly sliding one cup forward, soft daylight from a window on the left, blank lids, no text, no logos, no brand names."
         },
@@ -8137,8 +8329,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "ياوورت ولا dessert؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU PRENDS QUOI ?",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Static close-up of a small white bowl of plain yogurt with a spoon resting in it and a fresh fig beside it, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -8157,13 +8349,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Ton yaourt, c'est un vrai yaourt ou un dessert lacté ?",
+        "Yaourt et dessert lacté, ce n'est pas la même chose.",
         "Regarde le nom sur le devant : yaourt, ce n'est pas dessert lacté.",
         "Le yaourt : du lait et des ferments. Lis les ingrédients.",
         "Compare le sucre pour 100 grammes : ça varie beaucoup.",
         "Et le prix au kilo, pas au paquet.",
         "C'est mon réflexe courses : le nom, les ingrédients, le sucre.",
-        "Yaourt ou dessert lacté ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -8235,21 +8427,25 @@
       "score": 13.5,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_vrai-faux-recongeler-un-produit-decongel"
+      "project": "2026-12-02_vrai-faux-recongeler-un-produit-decongel",
+      "commentaire_epingle": "En portions ou en bloc ?",
+      "peur": "Sécurité et conservation",
+      "preuve_reelle": "Filme la viande répartie en petites portions dans des sacs.",
+      "vague": 4
     },
     "script": {
       "title": "Vrai Faux : Recongeler un produit décongelé",
       "series": "vrai_faux",
       "language": "ary",
       "hook_title": {
-        "fr": "RECONGELER LA VIANDE ?",
-        "ary": "تجمدها مرة تانية؟"
+        "fr": "RECONGELER LA VIANDE : ÇA DÉPEND",
+        "ary": "تجمد اللحم مرة تانية: كيتعلق"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "اللحم اللي ذاب، تجمدو مرة تانية؟",
+          "text": "تجمد اللحم مرة تانية: كيتعلق بكيفاش ذابت.",
           "on_screen": "",
           "broll_prompt": "Static close-up of a thawed piece of raw red meat in a clear zip bag on a white plate on a light-wood counter, one hand slowly sliding the plate forward, cold soft light, no text, no logos, no brand names."
         },
@@ -8291,8 +8487,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "مقسوم ولا كامل؟ كتب ليا فالكومونتير.",
-          "on_screen": "PORTIONS OU BLOC ?",
+          "text": "شاركها فكروب العائلة.",
+          "on_screen": "GROUPE FAMILLE",
           "broll_prompt": "Slow push-in on a freezer drawer where thin flat clear bags of frozen meat portions stand upright side by side like files, cold light, no labels, no text, no logos, no brand names."
         }
       ],
@@ -8321,13 +8517,13 @@
       "needs_expert_review": true,
       "search_keywords": [],
       "fr_reference": [
-        "La viande décongelée : tu peux la recongeler ?",
+        "Recongeler la viande : ça dépend de la décongélation.",
         "Décongelée au frigo ? Oui, sans la cuire. La qualité baisse un peu.",
         "Décongelée dans l'eau ou au micro-ondes ? Cuis-la avant.",
         "Plus de deux heures hors du frigo ? Jette-la.",
         "Au frigo, un jour ou deux au maximum.",
         "Congèle en petites portions, décongèle seulement ce que tu utilises.",
-        "En portions ou en bloc ? Dis-le-moi en commentaire."
+        "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -8413,21 +8609,25 @@
       "score": 13.0,
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
-      "project": "2026-12-02_dlc-vs-ddm-ne-jette-plus-ton-argent"
+      "project": "2026-12-02_dlc-vs-ddm-ne-jette-plus-ton-argent",
+      "commentaire_epingle": "Tu connais la différence ?",
+      "peur": "Décoder l'étiquette",
+      "preuve_reelle": "Filme les mentions « À consommer jusqu'au » et « À consommer de préférence avant » sur deux emballages.",
+      "vague": 4
     },
     "script": {
       "title": "DLC vs DDM : Ne jette plus ton argent",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "DLC OU DDM ?",
-        "ary": "DLC ولا DDM؟"
+        "fr": "DLC ≠ DDM",
+        "ary": "DLC ≠ DDM"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "كترمي الماكلة غير حيت داز التاريخ؟",
+          "text": "التاريخ داز ماشي دايما تلوح.",
           "on_screen": "",
           "broll_prompt": "Static close-up of one hand slowly tipping a plate of untouched sliced bread and cheese into a kitchen bin, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -8469,8 +8669,8 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "كتعرف الفرق؟ كتب ليا فالكومونتير.",
-          "on_screen": "TU CONNAIS LA DIFFÉRENCE ?",
+          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Slow push-in on a kitchen shelf with several plain unlabeled pantry jars and packs lined up, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         }
       ],
@@ -8494,13 +8694,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Tu jettes dès que la date est passée ?",
+        "Date passée ne veut pas toujours dire poubelle.",
         "Il y a deux dates différentes.",
         "La DLC concerne la sécurité. Après, on ne la mange pas.",
         "La DDM concerne la qualité. Après, ça peut rester bon : regarde et sens.",
         "Viande, lait ? Congèle-les avant la DLC.",
         "Comme ça, tu économises.",
-        "Tu connais la différence ? Dis-le-moi en commentaire."
+        "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
