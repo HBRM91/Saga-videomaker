@@ -393,7 +393,8 @@
       "commentaire_epingle": "Et toi, tu achètes de l'extra vierge ou de la vierge ?",
       "peur": "Décoder l'étiquette",
       "preuve_reelle": "Filme la mention « extra vierge » et la date sur une vraie bouteille (étiquette en gros plan).",
-      "vague": 1
+      "vague": 1,
+      "statut": "En production (brouillon, 8 déc.)"
     },
     "script": {
       "title": "Huile d'olive : Vierge ou Extra Vierge",
@@ -474,13 +475,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Vierge et extra vierge, ce n'est pas pareil.",
-        "La différence, c'est la qualité et l'acidité, pas la façon de presser.",
-        "Extra vierge : 0,8 % d'acidité au maximum.",
+        "Vierge et extra vierge : pas pareil.",
+        "La différence : qualité et acidité.",
+        "Extra vierge : 0,8 % d'acidité maximum.",
         "Vierge : jusqu'à 2 %. Bonne pour cuisiner.",
-        "Mon réflexe : lis la mention et vérifie la date.",
-        "Et choisis une bouteille foncée, à l'abri de la lumière.",
-        "Avant qu'ils n'achètent, envoie-le à ta famille."
+        "Mon réflexe : lis la mention et la date.",
+        "Choisis une bouteille foncée.",
+        "Avant d'acheter, envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -6892,7 +6893,8 @@
       "commentaire_epingle": "Le nom et le pourcentage, pas l'image. Et toi, tu achètes quoi ?",
       "peur": "Décoder l'étiquette",
       "preuve_reelle": "Filme l'avant et le dos d'une bouteille : le nom de vente et le % de fruit.",
-      "vague": 1
+      "vague": 1,
+      "statut": "En production (brouillon, 8 déc.)"
     },
     "script": {
       "title": "Jus, Nectar ou Boisson",
@@ -6973,13 +6975,13 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Jus, nectar, boisson aux fruits : regarde ce qui est écrit.",
-        "Il y a trois noms : jus, nectar, boisson aux fruits.",
-        "Jus : seulement du fruit, sans sucre ajouté.",
-        "Nectar : du jus avec de l'eau et du sucre.",
-        "Sur un nectar, cherche le pourcentage de fruit écrit.",
-        "Une boisson aux fruits contient souvent moins de fruit. Compare.",
-        "C'est mon réflexe. Partage-le dans le groupe de la famille."
+        "Jus, nectar, boisson : lis l'étiquette.",
+        "Trois noms, trois produits différents.",
+        "Jus : que du fruit, sans sucre ajouté.",
+        "Nectar : jus, eau et sucre.",
+        "Sur un nectar, cherche le pourcentage de fruit.",
+        "Une boisson aux fruits : souvent moins de fruit.",
+        "Partage-le dans le groupe famille."
       ],
       "factcheck": {
         "verdict": "pass",
@@ -7740,7 +7742,8 @@
       "commentaire_epingle": "Tu achètes du lait en brique ?",
       "peur": "Rumeur à démentir",
       "preuve_reelle": "Filme la liste d'ingrédients d'une brique de lait UHT (« lait » seulement).",
-      "vague": 1
+      "vague": 1,
+      "statut": "En production (brouillon, 8 déc.)"
     },
     "script": {
       "title": "Vrai Faux : Le lait en brique est plein de conservateurs",
@@ -7821,12 +7824,12 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "On dit que le lait en brique contient des conservateurs.",
-        "Non. On n'en ajoute pas. C'est du lait UHT.",
-        "Il est chauffé à au moins 135 °C pendant quelques secondes.",
-        "Cette chaleur élimine les microbes, l'emballage stérile le protège.",
-        "Fermée, pas besoin de frigo. Ouverte, mets-la au frais.",
-        "Suis l'étiquette : elle dit combien de temps la garder après ouverture.",
+        "« Le lait en brique contient des conservateurs. »",
+        "Faux : c'est du lait UHT, sans conservateur.",
+        "Chauffé à 135 °C minimum.",
+        "Chaleur et emballage stérile protègent.",
+        "Fermée : pas de frigo. Ouverte : au frais.",
+        "Respecte la durée après ouverture.",
         "Envoie-le à celui qui y croit encore."
       ],
       "factcheck": {

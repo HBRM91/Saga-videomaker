@@ -1,6 +1,6 @@
 # Banque de 50 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 06/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -869,6 +869,8 @@ Sources : https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-
 
 **Promesse :** J'explique que le lait UHT qui dure des mois hors frigo ne contient aucun conservateur artificiel, c'est juste de la température.
 
+**Statut :** En production (brouillon, 8 déc.)
+
 **Peur ciblée :** Rumeur à démentir · **vague :** 1 · À tourner maintenant (saison)
 
 **Plan réel à filmer (1 plan) :** Filme la liste d'ingrédients d'une brique de lait UHT (« lait » seulement).
@@ -886,21 +888,21 @@ Sources : https://www.americastestkitchen.com/articles/7819-don%27t-refrigerate-
 **Script complet**
 
 1. _(plan)_ كيقولو الحليب د البريكة فيه conservateurs.
-   - repère FR : On dit que le lait en brique contient des conservateurs.
+   - repère FR : « Le lait en brique contient des conservateurs. »
 2. _(plan)_ لا. ما كيتزادش فيه conservateurs. هادا UHT.
-   - repère FR : Non. On n'en ajoute pas. C'est du lait UHT.
+   - repère FR : Faux : c'est du lait UHT, sans conservateur.
    - à l'écran : `ZÉRO CONSERVATEUR AJOUTÉ`
 3. _(plan)_ كيتسخن لـ 135 درجة على الأقل، لثواني قليلة.
-   - repère FR : Il est chauffé à au moins 135 °C pendant quelques secondes.
+   - repère FR : Chauffé à 135 °C minimum.
    - à l'écran : `135 °C MINIMUM`
 4. _(plan)_ هاد الحرارة كتقتل الجراثيم، والعلبة المعقمة كتحميه.
-   - repère FR : Cette chaleur élimine les microbes, l'emballage stérile le protège.
+   - repère FR : Chaleur et emballage stérile protègent.
    - à l'écran : `CHALEUR + EMBALLAGE STÉRILE`
 5. _(plan)_ مسدودة، ما محتاجاش الفريجو. مفتوحة، ديرها فالفريجو.
-   - repère FR : Fermée, pas besoin de frigo. Ouverte, mets-la au frais.
+   - repère FR : Fermée : pas de frigo. Ouverte : au frais.
    - à l'écran : `OUVERTE = AU FRIGO`
 6. _(plan)_ تبع التيكيتا: شحال تخليها من بعد الفتح.
-   - repère FR : Suis l'étiquette : elle dit combien de temps la garder après ouverture.
+   - repère FR : Respecte la durée après ouverture.
    - à l'écran : `SUIS L'ÉTIQUETTE`
 7. _(plan)_ صيفطها لللي مازال كيصدق هادشي.
    - repère FR : Envoie-le à celui qui y croit encore.
@@ -1676,6 +1678,8 @@ _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fa
 
 **Promesse :** Si la bouteille dit juste 'Huile d'olive' ou 'Vierge' sans 'Extra', ce n'est pas la première pression à froid optimale.
 
+**Statut :** En production (brouillon, 8 déc.)
+
 **Peur ciblée :** Décoder l'étiquette · **vague :** 1 · À tourner maintenant (saison)
 
 **Plan réel à filmer (1 plan) :** Filme la mention « extra vierge » et la date sur une vraie bouteille (étiquette en gros plan).
@@ -1693,30 +1697,30 @@ _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fa
 **Script complet**
 
 1. _(plan)_ Vierge و Extra Vierge، ماشي بحال بحال.
-   - repère FR : Vierge et extra vierge, ce n'est pas pareil.
+   - repère FR : Vierge et extra vierge : pas pareil.
 2. _(plan)_ الفرق: الجودة والحموضة، ماشي طريقة العصر.
-   - repère FR : La différence, c'est la qualité et l'acidité, pas la façon de presser.
+   - repère FR : La différence : qualité et acidité.
    - à l'écran : `QUALITÉ + ACIDITÉ`
 3. _(plan)_ Extra Vierge: الحموضة 0.8 فالمية فالأكثر.
-   - repère FR : Extra vierge : 0,8 % d'acidité au maximum.
+   - repère FR : Extra vierge : 0,8 % d'acidité maximum.
    - à l'écran : `EXTRA : 0,8 % MAX`
 4. _(plan)_ Vierge: حتى 2 فالمية. مزيانة للطيب.
    - repère FR : Vierge : jusqu'à 2 %. Bonne pour cuisiner.
    - à l'écran : `VIERGE : 2 % MAX`
 5. _(plan)_ الريفلاكس: قرا الكلمة، وشوف التاريخ.
-   - repère FR : Mon réflexe : lis la mention et vérifie la date.
+   - repère FR : Mon réflexe : lis la mention et la date.
    - à l'écran : `LIS LA MENTION`
 6. _(plan)_ وختار قنينة غامقة، بعيدة على الضو.
-   - repère FR : Et choisis une bouteille foncée, à l'abri de la lumière.
+   - repère FR : Choisis une bouteille foncée.
    - à l'écran : `BOUTEILLE FONCÉE`
 7. _(plan)_ قبل ما يشريو، صيفطها لعائلتك.
-   - repère FR : Avant qu'ils n'achètent, envoie-le à ta famille.
+   - repère FR : Avant d'acheter, envoie-le à ta famille.
    - à l'écran : `AVANT D'ACHETER, ENVOIE`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
 - [vérifié] Extra vierge : acidité libre maximale 0,8 g/100 g ; vierge : 2,0 g/100 g — Norme commerciale du Conseil oléicole international (COI)
 - [vérifié] Toutes les huiles « vierges » sont extraites mécaniquement ; la différence porte sur l'acidité et la qualité sensorielle — COI / Codex : la mention n'indique pas une méthode de pression différente
-- [vérifié] scène 6 : « Et choisis une bouteille foncée, à l'abri de la lumière. » — Conseil de conservation courant
+- [vérifié] scène 6 : « Choisis une bouteille foncée. » — Conseil de conservation courant
 
 Sources : https://www.internationaloliveoil.org/wp-content/uploads/2026/07/COI-T.15NC-No.-3Rev.-22-_TRADE-STANDARD-REV-22_EN.pdf · https://internationaloliveoil.org/glossary/6309-extra-virgin-olive-oil · https://www.internationaloliveoil.org/?p=711831
 
@@ -2254,6 +2258,8 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 **Promesse :** La hiérarchie : 100% Pur Jus (seulement le fruit) > Nectar (purée + beaucoup d'eau + sucre) > Boisson (eau + sucre + arôme).
 
+**Statut :** En production (brouillon, 8 déc.)
+
 **Peur ciblée :** Décoder l'étiquette · **vague :** 1 · À tourner maintenant (saison)
 
 **Plan réel à filmer (1 plan) :** Filme l'avant et le dos d'une bouteille : le nom de vente et le % de fruit.
@@ -2271,24 +2277,24 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 **Script complet**
 
 1. _(plan)_ عصير، نكتار، boisson: شوف شنو مكتوب.
-   - repère FR : Jus, nectar, boisson aux fruits : regarde ce qui est écrit.
+   - repère FR : Jus, nectar, boisson : lis l'étiquette.
 2. _(plan)_ كاين 3 أنواع: jus، nectar، boisson aux fruits.
-   - repère FR : Il y a trois noms : jus, nectar, boisson aux fruits.
+   - repère FR : Trois noms, trois produits différents.
    - à l'écran : `3 NOMS, 3 PRODUITS`
 3. _(plan)_ Jus: غير الفاكية، بلا سكر مضاف.
-   - repère FR : Jus : seulement du fruit, sans sucre ajouté.
+   - repère FR : Jus : que du fruit, sans sucre ajouté.
    - à l'écran : `JUS = 100 % FRUIT`
 4. _(plan)_ Nectar: عصير مع الما والسكر.
-   - repère FR : Nectar : du jus avec de l'eau et du sucre.
+   - repère FR : Nectar : jus, eau et sucre.
    - à l'écran : `NECTAR = EAU + SUCRE`
 5. _(plan)_ فالنكتار، قلب على النسبة د الفاكية.
-   - repère FR : Sur un nectar, cherche le pourcentage de fruit écrit.
+   - repère FR : Sur un nectar, cherche le pourcentage de fruit.
    - à l'écran : `CHERCHE LE % DE FRUIT`
 6. _(plan)_ boisson aux fruits غالبا فيها فاكية أقل. قارن.
-   - repère FR : Une boisson aux fruits contient souvent moins de fruit. Compare.
+   - repère FR : Une boisson aux fruits : souvent moins de fruit.
    - à l'écran : `SOUVENT MOINS DE FRUIT`
 7. _(plan)_ هادا ريفلاكس ديالي. شاركها فكروب العائلة.
-   - repère FR : C'est mon réflexe. Partage-le dans le groupe de la famille.
+   - repère FR : Partage-le dans le groupe famille.
    - à l'écran : `GROUPE FAMILLE`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
