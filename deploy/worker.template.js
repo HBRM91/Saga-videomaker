@@ -54,6 +54,7 @@ export default {
     const key = url.pathname === "/" ? "index.html" : url.pathname.slice(1);
     const f = FILES[key];
     if (!f) return new Response("Introuvable", { status: 404, headers: HEAD });
-    return new Response(f.body, { headers: { ...HEAD, "content-type": f.type } });
+    const body = f.b64 ? Uint8Array.from(atob(f.b64), c => c.charCodeAt(0)) : f.body;
+    return new Response(body, { headers: { ...HEAD, "content-type": f.type } });
   },
 };
