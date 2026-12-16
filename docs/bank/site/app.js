@@ -22,7 +22,7 @@ const tabbar=el('nav','tabbar'); tabbar.setAttribute('aria-label','Accès rapide
 const menuTab=el('button',''); menuTab.type='button'; menuTab.append(iconEl('menu'),el('span','','Menu')); menuTab.onclick=()=>setDrawer(true); tabbar.append(menuTab);
 document.body.append(tabbar);
 const READY={};
-const JAOUAD_SECTIONS=['aujourdhui','banque','sources','reels'];
+const JAOUAD_SECTIONS=['aujourdhui','banque','sources','commentaires','reels'];
 window.ROLE=null;
 const defaultSection=()=>(ROLE==='jaouad'||matchMedia('(max-width: 819px)').matches)?'aujourdhui':'banque';
 const allowed=id=>ROLE!=='jaouad'||JAOUAD_SECTIONS.includes(id);

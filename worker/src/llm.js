@@ -6,7 +6,7 @@ export class ProviderError extends Error {
 // Table de routage (spec §7). Toute tâche à affirmations factuelles passe par Claude.
 export const ROUTES = {
   hooks: 'openai', legende: 'openai', reponse_commentaire: 'openai', aujourdhui: 'openai',
-  post_linkedin: 'claude', analyse_stats: 'claude', semaine: 'claude', libre: 'claude',
+  post_linkedin: 'claude', analyse_stats: 'claude', semaine: 'claude', veille: 'claude', libre: 'claude',
 };
 export const routeFor = (task, { factual = false } = {}) => (factual ? 'claude' : ROUTES[task] || null);
 

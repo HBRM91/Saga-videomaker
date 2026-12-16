@@ -7,6 +7,7 @@
     ['legende', 'file-text', 'Légende', 'De quelle vidéo ?'],
     ['post_linkedin', 'briefcase', 'Post LinkedIn', 'Sujet et source…'],
     ['reponse_commentaire', 'message-square', 'Répondre à un commentaire', 'Colle le commentaire…'],
+    ['veille', 'radar', 'Idées d’actualité', 'Colle l’alerte ou l’actualité…'],
     ['semaine', 'calendar-days', 'Plan de la semaine', 'Ta semaine : combien de jours pour filmer ?'],
     ['analyse_stats', 'list-checks', 'Analyser des chiffres', 'Colle les chiffres de tes publications…'],
   ];
@@ -90,11 +91,7 @@
 
   function runAction(a, box) {
     if (a.type === 'set_status') { SUIVI.set(String(a.rank), { s: a.s }); toast('Statut mis à jour : ' + stLabel(a.s)); }
-    else if (a.type === 'add_reserve') {
-      let l = []; try { l = JSON.parse(localStorage.getItem('studio.reserve_ajout') || '[]'); } catch (_) {}
-      l.push({ id: 'ia-' + (l.length + 1), titre: a.titre, serie: 'reflexe', peur: 'Idée du copilote', preuve: 'À définir avec Jaouad : quel plan réel filmer ?', a_verifier: 'Source officielle à trouver avant d’écrire.', linkedin: 'À définir', vague: 1 });
-      localStorage.setItem('studio.reserve_ajout', JSON.stringify(l)); toast('Idée ajoutée à la réserve');
-    }
+    else if (a.type === 'add_reserve') { addReserve(a.titre); toast('Idée ajoutée à la réserve'); }
     else if (a.type === 'open_in_editor') { if (role() === 'jaouad') toast('L’éditeur est réservé à l’ordinateur.', 'err'); else { location.hash = '#editeur'; close(); } }
     else if (a.type === 'open_source') window.open(a.url, '_blank', 'noopener,noreferrer');
     box.remove();
@@ -194,6 +191,7 @@
 
   window.COPILOT = {
     open, close,
+    async ask({ task, message, idea }) { state.task = task || null; if (Number.isInteger(idea)) state.ctx.rank = idea; await open(); submit(message); },
     setContext(c) { state.ctx = { label: c.label || '', rank: Number.isInteger(c.rank) ? c.rank : null, auto: false }; paintHead(); },
     _state: state,
   };

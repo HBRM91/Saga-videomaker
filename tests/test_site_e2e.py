@@ -73,7 +73,7 @@ def test_dark_theme_follows_system_and_toggle(browser, base_url):
 def test_no_letter_icons_in_nav(browser, base_url):
     ctx, page, _ = open_page(browser, base_url, 1280, 800)
     links = page.query_selector_all("#nav a")
-    assert len(links) == 11
+    assert len(links) == 14
     for a in links:
         assert a.query_selector("svg.ic"), a.inner_text()
     assert page.query_selector(".logo") is None
@@ -82,7 +82,7 @@ def test_no_letter_icons_in_nav(browser, base_url):
 
 def test_every_tab_mounts_without_errors(browser, base_url):
     ctx, page, errors = open_page(browser, base_url, 1280, 800)
-    for sid in ("sources", "linkedin", "reels", "podcast", "marque", "atelier", "editeur", "outils", "plan"):
+    for sid in ("sources", "commentaires", "veille", "statistiques", "linkedin", "reels", "podcast", "marque", "atelier", "editeur", "outils", "plan"):
         page.click(f'#nav a[href="#{sid}"]')
         page.wait_for_selector(f"#{sid}.on")
         page.wait_for_function(f"document.querySelector('#{sid}').children.length > 0")
@@ -198,7 +198,7 @@ def test_role_jaouad_reduces_navigation(browser, base_url):
     page.goto(base_url + "/index.html")
     page.wait_for_selector("#aujourdhui.on")
     visible = [a.get_attribute("href") for a in page.query_selector_all("#nav a") if a.is_visible()]
-    assert visible == ["#aujourdhui", "#banque", "#sources", "#reels"]
+    assert visible == ["#aujourdhui", "#banque", "#sources", "#commentaires", "#reels"]
     page.goto(base_url + "/index.html#editeur")
     page.wait_for_selector("#aujourdhui.on")
     ctx.close()
@@ -308,4 +308,86 @@ def test_copilot_mobile_tab_and_jaouad_suggestions(browser, base_url):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
     box = page.eval_on_selector("#cp", "e => { const r = e.getBoundingClientRect(); return [r.width, r.height]; }")
     assert box[0] >= 389 and box[1] >= 843
+    ctx.close()
+
+
+# ---------- Statistiques, commentaires, veille, cartes ----------
+def plain_page(browser, base_url, hash_, role="operateur", w=1280, h=800, chat=None):
+    ctx, page, errors, sent = copilot_page(browser, base_url, role=role, w=w, h=h, chat=chat)
+    page.goto(base_url + "/index.html#" + hash_)
+    page.wait_for_selector(f"#{hash_}.on")
+    return ctx, page, errors, sent
+
+
+def test_statistiques_import_and_interpretation(browser, base_url):
+    ctx, page, errors, sent = plain_page(browser, base_url, "statistiques")
+    page.wait_for_selector("#statistiques textarea")
+    page.fill("#statistiques textarea", "Video title,Total views,Total shares,Total favorites\nA #1,100,5,2\nB #2,200,9,3\n")
+    page.click("#statistiques .btn.pri")
+    page.wait_for_selector("#stats-out [role=status]")
+    assert "Pas assez de données" in page.inner_text("#stats-out")
+    sample = page.evaluate("AL.SAMPLE_CSV")
+    page.fill("#statistiques textarea", sample)
+    page.click("#statistiques .btn.pri")
+    page.wait_for_selector("#stats-out .stats-table")
+    txt = page.inner_text("#stats-out")
+    assert "TikTok" in txt and "Par série" in txt and "Par peur" in txt
+    page.click("text=Interpréter avec le copilote")
+    page.wait_for_selector("#cp.open")
+    page.wait_for_selector("#cp .cp-msg.bot .cp-acts")
+    assert sent[0]["task"] == "analyse_stats" and "Par série" in sent[0]["message"]
+    assert errors == []
+    ctx.close()
+
+
+def test_commentaires_sort_and_draft(browser, base_url):
+    ctx, page, errors, sent = plain_page(browser, base_url, "commentaires", role="jaouad")
+    page.fill("#commentaires textarea", "Comment conserver le safran longtemps ?\nComment bien conserver le safran ?\nMerci chef\nAbonne-toi https://spam.co\nC’est faux, vous mentez")
+    page.click("#commentaires .btn.pri")
+    page.wait_for_selector("#com-out")
+    txt = page.inner_text("#com-out")
+    assert "Questions qui reviennent" in txt and "2 fois" in txt and "Spam probable" in txt and "Critiques" in txt
+    page.click("#com-out .box:has-text('Questions qui reviennent') .btn.sm")
+    assert page.evaluate("JSON.parse(localStorage.getItem('studio.reserve_ajout'))[0].titre").startswith("Comment conserver")
+    page.locator("#com-out .box:has-text('Questions (') .btn.sm").first.click()
+    page.wait_for_selector("#cp.open")
+    assert sent[0]["task"] == "reponse_commentaire"
+    assert errors == []
+    ctx.close()
+
+
+def test_veille_requires_official_source_then_asks(browser, base_url):
+    ctx, page, errors, sent = plain_page(browser, base_url, "veille")
+    assert "Ramadan" in page.inner_text("#veille")
+    page.fill("#veille textarea", "Rappel d’un lot de produit laitier.")
+    page.click("#veille .btn.pri")
+    assert "lien officiel" in page.inner_text("#veille [role=status]")
+    assert sent == []
+    page.fill("#veille input[type=url]", "https://www.onssa.gov.ma/alerte")
+    page.click("#veille .btn.pri")
+    page.wait_for_selector("#cp .cp-msg.bot")
+    assert sent[0]["task"] == "veille" and sent[0]["message"].startswith("Source : https://www.onssa.gov.ma/alerte")
+    assert errors == []
+    ctx.close()
+
+
+def test_carte_whatsapp_blocked_without_source_and_downloadable_with_source(browser, base_url):
+    ctx, page, errors, _ = plain_page(browser, base_url, "banque")
+    page.wait_for_selector("#list .card")
+    ranks = page.evaluate("BANQUE.then(b => ({ok: b.find(e => CARD.canShare(e)).rank, no: b.find(e => !CARD.canShare(e)).rank}))")
+    page.evaluate(f"BANQUE.then(b => CARTE.open(b.find(e => e.rank === {ranks['no']})))")
+    page.wait_for_selector(".carte-ov")
+    assert "ne peut pas être partagée" in page.inner_text(".carte-ov [role=status]")
+    assert page.is_disabled(".carte-ov .btn.pri")
+    page.click(".carte-ov .btn.ghost")
+    page.evaluate(f"BANQUE.then(b => CARTE.open(b.find(e => e.rank === {ranks['ok']})))")
+    page.wait_for_selector(".carte-ov")
+    page.wait_for_function("document.querySelector('.carte-ov [role=status]').textContent.startsWith('Prête')")
+    with page.expect_download() as dl:
+        page.click(".carte-ov .btn:not(.pri):not(.ghost)")
+    assert dl.value.suggested_filename.startswith("carte-chef-jaouad-")
+    page.fill(".carte-ov textarea", "Ce miel guérit tout")
+    page.wait_for_function("document.querySelector('.carte-ov [role=status]').textContent.startsWith('À corriger')")
+    assert page.is_disabled(".carte-ov .btn.pri")
+    assert errors == []
     ctx.close()

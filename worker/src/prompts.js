@@ -1,6 +1,6 @@
 // Tâches figées de l'assistant. Le paquet de contexte est construit ICI, côté serveur : le navigateur n'envoie que
 // l'identifiant de tâche, le texte de l'utilisateur et, au besoin, le rang de l'idée concernée.
-export const TASK_IDS = ['hooks', 'legende', 'post_linkedin', 'reponse_commentaire', 'semaine', 'analyse_stats', 'aujourdhui', 'libre'];
+export const TASK_IDS = ['hooks', 'legende', 'post_linkedin', 'reponse_commentaire', 'semaine', 'analyse_stats', 'aujourdhui', 'veille', 'libre'];
 export const JAOUAD_TASKS = ['libre', 'reponse_commentaire', 'legende', 'aujourdhui'];
 
 const INSTRUCTIONS = {
@@ -11,6 +11,7 @@ const INSTRUCTIONS = {
   semaine: 'Propose le plan de la semaine : 3 vidéos à tourner dans l’ordre, avec pour chacune la raison du choix, la preuve réelle à filmer et le jour conseillé. Appuie-toi uniquement sur la banque et le suivi fournis.',
   analyse_stats: 'Interprète les chiffres cités sans en inventer. Distingue ce que les données montrent de ce qu’elles ne prouvent pas. Si moins de 8 publications sont fournies, réponds « pas assez de données » et dis quoi collecter.',
   aujourdhui: 'Dis à Jaouad, en 3 phrases courtes et chaleureuses, quelle vidéo tourner aujourd’hui et pourquoi, à partir de la banque et du suivi fournis.',
+  veille: 'À partir de l’alerte ou de l’actualité citée, propose 3 idées de vidéos réflexe à publier en 24 à 48 h. Pour chacune : un titre, une accroche affirmative (jamais une question), la preuve réelle que Jaouad peut filmer, et la source officielle à lire avant d’écrire. Parle de la CATÉGORIE de produit et du geste à faire, jamais d’une marque ni d’un producteur, sans faire peur. Si la source de l’alerte n’est pas indiquée dans le texte cité, écris « source à trouver » et ne rien affirmer.',
   libre: 'Réponds à la question de façon utile et brève. Si la réponse contient un fait sur la réglementation ou la santé, cite la source enregistrée ou écris « aucune source enregistrée ».',
 };
 
@@ -59,7 +60,7 @@ export function buildMessages({ task, input, files, idea, suivi, role, history =
     ideaBlock,
   ].filter(Boolean).join('\n\n');
 
-  const user = INSTRUCTIONS[task] + '\n\n' + (task === 'reponse_commentaire' || task === 'analyse_stats' ? quote(input) : input);
+  const user = INSTRUCTIONS[task] + '\n\n' + (['reponse_commentaire', 'analyse_stats', 'veille'].includes(task) ? quote(input) : input);
   const messages = [...history.slice(-6).map(m => ({ role: m.role, content: m.content })), { role: 'user', content: user }];
   return { system, messages, sources };
 }

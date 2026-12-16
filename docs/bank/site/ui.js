@@ -13,6 +13,11 @@
     const t = document.createElement('div'); t.className = 'toast' + (kind ? ' ' + kind : ''); t.textContent = msg; box.append(t);
     setTimeout(() => t.remove(), 3200);
   };
+  window.addReserve = titre => {
+    let l = []; try { l = JSON.parse(localStorage.getItem('studio.reserve_ajout') || '[]'); } catch (_) {}
+    l.push({ id: 'ia-' + (l.length + 1), titre: String(titre).slice(0, 120), serie: 'reflexe', peur: 'Idée du copilote', preuve: 'À définir avec Jaouad : quel plan réel filmer ?', a_verifier: 'Source officielle à trouver avant d’écrire.', linkedin: 'À définir', vague: 1 });
+    localStorage.setItem('studio.reserve_ajout', JSON.stringify(l));
+  };
   window.THEME = {
     get() { return localStorage.getItem('studio.theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); },
     set(v) {

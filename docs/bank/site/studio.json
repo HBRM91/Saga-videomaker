@@ -1757,6 +1757,109 @@
    "vague": 1
   }
  ],
+ "veille": {
+  "note": "Dates des fêtes religieuses : estimations astronomiques, à confirmer par l'annonce officielle du début du mois. Rien n'est affirmé sans source : une idée de veille reste une idée tant que sa source n'est pas trouvée.",
+  "saisons": [
+   {
+    "id": "ramadan-2027",
+    "titre": "Ramadan",
+    "debut": "2027-02-08",
+    "fin": "2027-03-08",
+    "approx": true,
+    "avance_jours": 28,
+    "vague": 2,
+    "angles": [
+     "Lire l'étiquette des dattes, du miel et des huiles avant les achats du mois.",
+     "Conserver les denrées achetées en quantité : température, humidité, emballage ouvert.",
+     "Le geste de la rupture du jeûne en cuisine pro : hygiène et chaîne du froid."
+    ]
+   },
+   {
+    "id": "aid-fitr-2027",
+    "titre": "Aïd al-Fitr",
+    "debut": "2027-03-09",
+    "fin": "2027-03-11",
+    "approx": true,
+    "avance_jours": 14,
+    "vague": 3,
+    "angles": [
+     "Pâtisseries maison : dates, matières grasses et conservation.",
+     "Acheter des produits en vrac : ce qu'on demande au vendeur."
+    ]
+   },
+   {
+    "id": "aid-adha-2027",
+    "titre": "Aïd al-Adha",
+    "debut": "2027-05-16",
+    "fin": "2027-05-19",
+    "approx": true,
+    "avance_jours": 21,
+    "vague": 3,
+    "angles": [
+     "Chaîne du froid de la viande : combien de temps, à quelle température (°C).",
+     "Hygiène du barbecue et des ustensiles : séparer cru et cuit."
+    ]
+   },
+   {
+    "id": "chaleur-2027",
+    "titre": "Été et fortes chaleurs",
+    "debut": "2027-06-21",
+    "fin": "2027-09-21",
+    "approx": true,
+    "avance_jours": 21,
+    "vague": 4,
+    "angles": [
+     "Lait, œufs, produits frais : combien de temps hors du frigo en été.",
+     "Huile et miel au soleil : où les ranger à la maison."
+    ]
+   },
+   {
+    "id": "rentree-2027",
+    "titre": "Rentrée scolaire",
+    "debut": "2027-09-01",
+    "fin": "2027-09-30",
+    "approx": true,
+    "avance_jours": 14,
+    "vague": 4,
+    "angles": [
+     "Boîtes de goûter : lire les allergènes sur l'étiquette.",
+     "Dates sur les emballages : « à consommer jusqu'au » ou « de préférence avant »."
+    ]
+   }
+  ],
+  "sources_a_surveiller": [
+   {
+    "nom": "ONSSA : communiqués et alertes",
+    "url": "https://www.onssa.gov.ma",
+    "type": "officiel (Maroc)",
+    "verifie": "Lien répond le 16 déc. 2026"
+   },
+   {
+    "nom": "Ministère de la Santé et de la Protection sociale (Maroc)",
+    "url": "https://www.sante.gov.ma",
+    "type": "officiel (Maroc)",
+    "verifie": "Lien répond le 16 déc. 2026"
+   },
+   {
+    "nom": "RASFF Window : alertes alimentaires de l'Union européenne",
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/search",
+    "type": "officiel (UE)",
+    "verifie": "Lien répond le 16 déc. 2026"
+   },
+   {
+    "nom": "ANSES : avis et alertes (France)",
+    "url": "https://www.anses.fr",
+    "type": "officiel (France)",
+    "verifie": "Lien répond le 16 déc. 2026"
+   }
+  ],
+  "regles_reaction": [
+   "Une alerte nomme souvent une marque : la vidéo parle de la CATÉGORIE de produit et du geste à faire, jamais de la marque.",
+   "Pas de peur : dis ce qu'on vérifie (étiquette, lot, date) et où lire l'information officielle.",
+   "Aucune vidéo sans lien vers la source officielle de l'alerte, lu par Jaouad avant publication.",
+   "Délai cible : 24 à 48 h. Si la source n'est pas lisible ou datée, on ne publie pas."
+  ]
+ },
  "banque_titres": {
   "1": "Vrai Faux : Le miel dans le thé brûlant",
   "2": "Congélation à plat",

@@ -33,6 +33,10 @@ def texts(data: dict) -> list[tuple[str, str]]:
         out.append((f"podcast-{e['n']}", " ".join([e["titre"], *e["plan"], *e["clips"]])))
     for r in data.get("idees_reserve", []):
         out.append((r["id"], " ".join([r["titre"], r["preuve"], r["a_verifier"], r["linkedin"]])))
+    v = data.get("veille", {})
+    for x in v.get("saisons", []):
+        out.append((x["id"], " ".join([x["titre"], *x["angles"]])))
+    out.append(("veille-regles", " ".join(v.get("regles_reaction", []))))
     return out
 
 
@@ -81,6 +85,14 @@ def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
     for ref in data.get("references_officielles", []):
         if not ref["url"].startswith("https://"):
             errs.append(f"référence sans https : {ref['nom']}")
+    for x in data.get("veille", {}).get("saisons", []):
+        if not (re.fullmatch(r"\d{4}-\d{2}-\d{2}", x["debut"]) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", x["fin"]) and x["debut"] <= x["fin"]):
+            errs.append(f"{x['id']}: dates invalides")
+        if x.get("vague") not in (1, 2, 3, 4) or not x.get("angles"):
+            errs.append(f"{x['id']}: vague ou angles manquants")
+    for src in data.get("veille", {}).get("sources_a_surveiller", []):
+        if not src["url"].startswith("https://"):
+            errs.append(f"veille sans https : {src['nom']}")
     if bank_ranks is not None:
         for x in [*data["linkedin"]["posts"], *data["reels_vie"]]:
             if x.get("banque") and x["banque"] not in bank_ranks:

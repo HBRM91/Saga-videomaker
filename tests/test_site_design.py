@@ -70,7 +70,7 @@ EMOJI = re.compile("[←-⇿⏩-⏿■-➿⬀-⯿\U0001F000-\U0001FFFF＋]")
 
 
 def test_no_emoji_or_glyph_icons_in_ui_sources():
-    for name in ("index.html", "app.js", "banque.js", "sources.js", "studio.js", "editor.js", "ui.js", "api.js", "shell.css", "jaouad.js", "jaouad-logic.js", "jaouad.css", "copilot.js", "copilot.css"):
+    for name in ("index.html", "app.js", "banque.js", "sources.js", "studio.js", "editor.js", "ui.js", "api.js", "shell.css", "jaouad.js", "jaouad-logic.js", "jaouad.css", "copilot.js", "copilot.css", "analytics.js", "analytics-logic.js", "commentaires.js", "commentaires-logic.js", "veille.js", "cartes.js", "cartes-logic.js"):
         p = SITE / name
         if p.exists():
             hits = EMOJI.findall(p.read_text(encoding="utf-8"))

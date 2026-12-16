@@ -82,5 +82,12 @@ ul.clean{margin:6px 0 6px 18px;padding:0}ul.clean li{margin:3px 0;font-size:14px
 .stat-row{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 12px}
 .type-official{background:var(--ok-bg);color:var(--ok)}.type-science{background:var(--info-bg);color:var(--info)}.type-industrie{background:var(--warn-bg);color:var(--warn)}.type-presse{background:var(--violet-bg);color:var(--violet)}.type-redirection{background:var(--bad-bg);color:var(--bad)}.type-autre{background:var(--line);color:var(--mute)}
 .src{padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px;word-break:break-word}.src a{color:var(--accent)}
-#sources .box,#dash .box{margin:10px 0}#sources h3{margin:0 0 6px;font-size:16px}#sources .src{padding:7px 0;border-top:1px solid var(--line);font-size:14px}#sources .src:first-of-type{border-top:0}#sources input[type=search]{width:100%;max-width:420px;margin:4px 0;padding:8px;border:1px solid var(--line);border-radius:8px}
+#sources .box,#dash .box,#statistiques .box,#commentaires .box,#veille .box{margin:10px 0}#sources h3{margin:0 0 6px;font-size:16px}#sources .src{padding:7px 0;border-top:1px solid var(--line);font-size:14px}#sources .src:first-of-type{border-top:0}#sources input[type=search]{width:100%;max-width:420px;margin:4px 0;padding:8px;border:1px solid var(--line);border-radius:8px}
 #sources .filters{display:flex;gap:8px;flex-wrap:wrap}.kpi.on{outline:2px solid var(--acc,var(--warn))}
+.stats-table{width:100%;border-collapse:collapse;font-size:14px}
+.stats-table th,.stats-table td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.stats-table th{color:var(--mute);font-weight:600;font-size:12.5px}
+.carte-ov{position:fixed;inset:0;z-index:80;background:rgb(0 0 0 / .55);display:grid;place-items:center;padding:12px;overflow:auto}
+.carte-box{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px;width:min(520px,100%);display:grid;gap:10px}
+.carte-box h3{margin:0}.carte-cv{width:100%;aspect-ratio:1;border-radius:12px;border:1px solid var(--line)}
+#veille input[type=url],#statistiques input[type=file],#statistiques textarea,#commentaires textarea,#veille textarea{width:100%;box-sizing:border-box;margin-bottom:8px}

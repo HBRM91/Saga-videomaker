@@ -7,10 +7,10 @@ const ok = j => ({ ok: true, status: 200, json: async () => j });
 
 test('table de routage', () => {
   for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui']) assert.equal(routeFor(t), 'openai');
-  for (const t of ['post_linkedin', 'analyse_stats', 'semaine', 'libre']) assert.equal(routeFor(t), 'claude');
+  for (const t of ['post_linkedin', 'analyse_stats', 'semaine', 'veille', 'libre']) assert.equal(routeFor(t), 'claude');
   assert.equal(routeFor('hooks', { factual: true }), 'claude');
   assert.equal(routeFor('inconnu'), null);
-  assert.equal(Object.keys(ROUTES).length, 8);
+  assert.equal(Object.keys(ROUTES).length, 9);
 });
 
 test('sans clé : pas de fournisseur', () => {
