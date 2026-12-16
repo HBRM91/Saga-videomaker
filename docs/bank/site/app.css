@@ -91,3 +91,7 @@ ul.clean{margin:6px 0 6px 18px;padding:0}ul.clean li{margin:3px 0;font-size:14px
 .carte-box{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px;width:min(520px,100%);display:grid;gap:10px}
 .carte-box h3{margin:0}.carte-cv{width:100%;aspect-ratio:1;border-radius:12px;border:1px solid var(--line)}
 #veille input[type=url],#statistiques input[type=file],#statistiques textarea,#commentaires textarea,#veille textarea{width:100%;box-sizing:border-box;margin-bottom:8px}
+
+.tag.cat{background:var(--acc-soft);color:var(--accent);font-weight:600}
+.kw{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kwc{font:inherit;font-size:12px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer}.kwc:hover{border-color:var(--accent)}
+.catrow{display:flex;gap:6px;flex-wrap:wrap}.catchip{font:inherit;font-size:13px;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer}.catchip b{color:var(--accent);margin-right:2px}.catchip.on{outline:2px solid var(--gold)}

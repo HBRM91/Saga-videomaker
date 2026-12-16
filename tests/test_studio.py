@@ -30,11 +30,24 @@ def test_volumes():
 
 def test_reserve_and_references():
     d = _data()
-    assert len(d["idees_reserve"]) >= 30 and len(d["references_officielles"]) >= 6
+    assert len(d["idees_reserve"]) >= 130 and len(d["references_officielles"]) >= 6
     assert all(r["preuve"].startswith("Filme") and r["a_verifier"] for r in d["idees_reserve"])
     assert all(x["url"].startswith("https://") for x in d["references_officielles"])
     bad = json.loads(json.dumps(d))
     bad["idees_reserve"][0]["titre"] = "Pourquoi ce piège ?"
+    assert studio.validate(bad, _ranks())
+
+
+def test_reserve_is_classified_by_keyword_categories():
+    d = _data()
+    cats = d["categories_reserve"]
+    assert len(cats) == 14 and len(set(cats)) == 14
+    assert all(r["categorie"] in cats and 2 <= len(r["mots_cles"]) <= 6 for r in d["idees_reserve"])
+    assert {r["categorie"] for r in d["idees_reserve"]} == set(cats)
+    assert len({r["titre"] for r in d["idees_reserve"]}) == len(d["idees_reserve"])
+    assert set(d["classement_banque"]) == {str(k) for k in _ranks()}
+    bad = json.loads(json.dumps(d))
+    bad["idees_reserve"][5]["categorie"] = "Inconnue"
     assert studio.validate(bad, _ranks())
 
 

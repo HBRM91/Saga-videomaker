@@ -7,6 +7,9 @@ const VAGUE = {1:'vague 1 · maintenant',2:'vague 2 · avant Ramadan',3:'vague 3
 const STAT = {supported:'vérifié', partly:'partiel', unsupported:'non étayé', false:'croyance fausse', risky:'pratique risquée'};
 const ST = Object.fromEntries(SUIVI.STATES), STN = SUIVI.STATES.map(s=>s[0]);
 function stripTags(t){return (t||'').replace(/\[[a-z ]+\]\s*/gi,'').trim();}
+const catOf = e => e.categorie || ((D&&D.classement_banque)||{})[String(e.rank)] || '';
+const kwOf = e => (e.mots_cles||[]);
+function kwChips(e){const w=el('div','kw'); kwOf(e).forEach(k=>{const b=el('button','kwc',k); b.type='button'; b.onclick=ev=>{ev.stopPropagation(); const q=document.getElementById('q'); q.value=k; q.dispatchEvent(new Event('input',{bubbles:true})); q.scrollIntoView({behavior:'smooth',block:'center'});}; w.append(b);}); return w;}
 const keyOf = e => e.rank!==undefined ? String(e.rank) : e.id;
 function stateOf(e){const s=SUIVI.get()[keyOf(e)]; if(s&&s.s) return s.s; return e.rank!==undefined&&e.idea.statut?'monte':'idee';}
 
@@ -44,6 +47,7 @@ function card(e){
   const stTag=el('span','tag s-'+stateOf(e),ST[stateOf(e)]); stTag.className='tag s-'+stateOf(e); e._stTag=stTag;
   tags.append(stTag, el('span','tag',i.series_fr||i.series), el('span','tag risk-'+i.claim_risk,'risque '+(RISK[i.claim_risk]||i.claim_risk)), el('span','tag',i.publish_window||'toute l’année'));
   if(i.statut) tags.append(el('span','tag statut',i.statut));
+  if(catOf(e)) tags.append(el('span','tag cat',catOf(e)));
   if(i.peur) tags.append(el('span','tag peur',i.peur));
   if(i.vague) tags.append(el('span','tag vague',VAGUE[i.vague]));
   const nsrc=((s.factcheck||{}).sources||[]).length; if(!nsrc) tags.append(el('span','tag risk-high','sans source'));
@@ -81,7 +85,7 @@ function card(e){
   ed.onclick=()=>{window.EDITOR_SEED={title:i.working_title,hook:ht.fr||'',scenes:(s.scenes||[]).map(x=>x.on_screen||'').filter(Boolean),lines:fr}; location.hash='#editeur'; if(window.EDITOR_SEED_APPLY) EDITOR_SEED_APPLY();};
   btns.append(ed,copyBtn('Prompt : améliorer le script',()=>'Tu es l’assistant éditorial de Chef Jaouad. Améliore et vérifie ce script réflexe (48 mots max, accroche sans question, preuve réelle, fin partage WhatsApp) :\n\n'+fr.join('\n')+'\n\nSource à vérifier : '+((s.factcheck||{}).sources||[]).slice(0,2).join(', ')));
   b.append(btns);
-  c.append(h,b); c._text=(i.working_title+' '+(i.angle||'')+' '+(i.why_it_works||'')+' '+(hk.fr||'')+' '+(hk.ary||'')+' '+(s.scenes||[]).map(x=>x.text).join(' ')).toLowerCase();
+  c.append(h,b); c._text=(catOf(e)+' '+i.working_title+' '+(i.angle||'')+' '+(i.why_it_works||'')+' '+(hk.fr||'')+' '+(hk.ary||'')+' '+(s.scenes||[]).map(x=>x.text).join(' ')).toLowerCase();
   return c;
 }
 
@@ -89,15 +93,16 @@ function rcard(r){
   const c=el('div','card'); const h=el('button','head'); h.type='button';
   const t=el('div','t'); t.append(el('span','n',r.id.toUpperCase()), document.createTextNode(r.titre));
   const tags=el('div','tags'); const stTag=el('span','tag s-'+stateOf(r),ST[stateOf(r)]); r._stTag=stTag;
-  tags.append(stTag, el('span','tag',(D.series&&D.series[r.serie])||r.serie), el('span','tag peur',r.peur), el('span','tag vague',VAGUE[r.vague]), el('span','tag risk-medium','à scripter et sourcer'));
+  tags.append(stTag, el('span','tag cat',catOf(r)), el('span','tag',(D.series&&D.series[r.serie])||r.serie), el('span','tag peur',r.peur), el('span','tag vague',VAGUE[r.vague]), el('span','tag risk-medium','à scripter et sourcer'));
   h.append(t,tags); h.onclick=()=>c.classList.toggle('open');
   const b=el('div','body');
   b.append(suiviBox(r.id,'idee',()=>{const v=stateOf(r); stTag.textContent=ST[v]; stTag.className='tag s-'+v; dash();}));
+  if(kwOf(r).length) b.append(kwChips(r));
   b.append(el('div','preuve','Plan réel à filmer : '+r.preuve), el('div','valider','Source à trouver avant d’écrire : '+r.a_verifier), el('div','epingle','Angle LinkedIn : '+r.linkedin));
   const bt=el('div','btns');
   bt.append(copyBtn('Prompt : écrire et sourcer le script',()=>buildPrompt(D,'script',{sujet:r.titre,peur:r.peur},'ÉTAPE 1 : cherche d’abord les sources officielles (autorité sanitaire, règlement, source professionnelle) pour : '+r.a_verifier+'\nN’écris AUCUNE affirmation sans source. Si la source manque, dis-le au lieu d’inventer.\nPlan réel prévu : '+r.preuve)),
     copyBtn('Prompt : post LinkedIn',()=>buildPrompt(D,'linkedin',{sujet:r.titre,angle:r.linkedin,source:'à rechercher : '+r.a_verifier})));
-  b.append(bt); c.append(h,b); c._text=(r.titre+' '+r.peur+' '+r.preuve+' '+r.a_verifier+' '+r.linkedin).toLowerCase();
+  b.append(bt); c.append(h,b); c._text=(r.titre+' '+catOf(r)+' '+kwOf(r).join(' ')+' '+r.peur+' '+r.preuve+' '+r.a_verifier+' '+r.linkedin).toLowerCase();
   return c;
 }
 
@@ -112,6 +117,9 @@ function dash(){
   const pr=el('div','box'); pr.append(el('h4','','Avancement par vague'));
   nv.forEach((arr,ix)=>{const d=arr.filter(done).length; const line=el('div','hint',VAGUE[ix+1]+' : '+d+' / '+arr.length+' prêtes (brouillon monté ou plus)'); const bar=el('div','bars'); const i1=el('i'); i1.style.cssText='width:'+pct(d,arr.length)+'%;background:var(--ok)'; bar.append(i1); pr.append(line,bar);});
   box.append(pr);
+  const cats=(D.categories_reserve||[]).map(c=>[c,items.filter(e=>catOf(e)===c).length]).filter(x=>x[1]);
+  if(cats.length){const cb=el('div','box'); cb.append(el('h4','','Par catégorie de mots-clés')); const row=el('div','catrow'); const fcSel=$('#fc');
+    cats.forEach(([c,n])=>{const b=el('button','catchip'+(fcSel.value===c?' on':'')); b.type='button'; b.append(el('b','',String(n)),document.createTextNode(' '+c)); b.onclick=()=>{fcSel.value=fcSel.value===c?'':c; render(); dash();}; row.append(b);}); cb.append(row); box.append(cb);}
   const nxt=items.filter(e=>['idee','a_tourner'].includes(stateOf(e))).sort((a,b)=>((a.idea||a).vague-(b.idea||b).vague)||(((b.idea||{}).score||0)-((a.idea||{}).score||0)))[0];
   if(nxt){const n=el('div','next'); n.append(withIcon(el('span',''),'clapperboard','Prochaine à tourner : '),el('b','',(nxt.idea?nxt.idea.working_title:nxt.titre)+' ('+VAGUE[(nxt.idea||nxt).vague]+')')); const bt=el('button','btn sm','Ouvrir'); bt.type='button'; bt.onclick=()=>{ (nxt._card||nxt._rcard).classList.add('open'); (nxt._card||nxt._rcard).scrollIntoView({behavior:'smooth',block:'center'});}; n.append(bt); box.append(n);}
   const act=el('div','btns'); const ex=el('button','btn sm','Exporter le suivi'); ex.type='button'; ex.onclick=()=>{const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(SUIVI.get(),null,1)],{type:'application/json'})); a.download='suivi_banque.json'; a.click();};
@@ -119,11 +127,11 @@ function dash(){
 }
 
 function render(){
-  const q=$('#q').value.trim().toLowerCase(), fs=$('#fs').value, fr=$('#fr').value, fw=$('#fw').value, fv=$('#fv').value, fp=$('#fp').value, fst=$('#fst').value, so=$('#so').value;
+  const q=$('#q').value.trim().toLowerCase(), fs=$('#fs').value, fr=$('#fr').value, fw=$('#fw').value, fv=$('#fv').value, fp=$('#fp').value, fc=$('#fc').value, fst=$('#fst').value, so=$('#so').value;
   const list=$('#list'); list.textContent=''; let n=0; const items=view==='bank'?DATA:RES;
   const get=e=>e.idea||e;
   let arr=items.filter(e=>{const i=get(e);
-    if(fs&&i.series!==fs&&i.serie!==fs) return false; if(fr&&i.claim_risk!==fr) return false; if(fw&&(i.publish_window||'')!==fw) return false; if(fv&&String(i.vague)!==fv) return false; if(fp&&i.peur!==fp) return false; if(fst&&stateOf(e)!==fst) return false;
+    if(fs&&i.series!==fs&&i.serie!==fs) return false; if(fr&&i.claim_risk!==fr) return false; if(fw&&(i.publish_window||'')!==fw) return false; if(fv&&String(i.vague)!==fv) return false; if(fp&&i.peur!==fp) return false; if(fc&&catOf(e)!==fc) return false; if(fst&&stateOf(e)!==fst) return false;
     const c=e._card||e._rcard; if(q&&!c._text.includes(q)) return false; return true;});
   if(so==='vague') arr.sort((a,b)=>(get(a).vague-get(b).vague)||((get(b).score||0)-(get(a).score||0)));
   else if(so==='risk') arr.sort((a,b)=>(RISKN[get(a).claim_risk]??3)-(RISKN[get(b).claim_risk]??3));
@@ -141,9 +149,10 @@ MOUNT.banque=async function(){
     series.forEach(([k,v])=>{const o=el('option','',v); o.value=k; $('#fs').append(o);});
     [...new Set(DATA.map(e=>e.idea.publish_window||''))].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fw').append(o);});
     [...new Set([...DATA.map(e=>e.idea.peur||''),...RES.map(r=>r.peur)])].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fp').append(o);});
+    (D.categories_reserve||[]).forEach(c=>{const o=el('option','',c); o.value=c; $('#fc').append(o);});
     SUIVI.STATES.forEach(([v,l])=>$('#fst').append(new Option(l,v)));
     DATA.forEach(e=>e._card=card(e)); RES.forEach(r=>r._rcard=rcard(r));
-    ['q','fs','fr','fw','fv','fp','fst','so'].forEach(id=>$('#'+id).addEventListener('input',()=>{window._fst=$('#fst').value; render(); dash();}));
+    ['q','fs','fr','fw','fv','fp','fc','fst','so'].forEach(id=>$('#'+id).addEventListener('input',()=>{window._fst=$('#fst').value; render(); dash();}));
     document.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{view=b.dataset.v; document.querySelectorAll('.subtabs button').forEach(x=>x.classList.toggle('on',x===b)); $('#fst').value=''; window._fst=''; render(); dash();});
     render(); dash(); document.addEventListener('suivi:sync',()=>{render(); dash();});
   }catch(err){$('#list').textContent='Impossible de charger les données.';}

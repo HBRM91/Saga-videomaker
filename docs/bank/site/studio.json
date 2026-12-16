@@ -1464,7 +1464,14 @@
    "preuve": "Filme deux emballages avec les deux mentions de date, marques masquées.",
    "a_verifier": "Définition officielle des deux types de date et équivalent marocain.",
    "linkedin": "Carrousel : les deux dates et ce qu'elles changent en cuisine pro",
-   "vague": 1
+   "vague": 1,
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "DLC",
+    "DDM",
+    "date",
+    "étiquette"
+   ]
   },
   {
    "id": "rs-02",
@@ -1474,7 +1481,13 @@
    "preuve": "Filme la liste d'ingrédients avec les allergènes mis en évidence.",
    "a_verifier": "Règle d'étiquetage des allergènes (UE et Maroc).",
    "linkedin": "Post : l'étiquette protège les personnes allergiques",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "allergènes",
+    "étiquette",
+    "liste d'ingrédients"
+   ]
   },
   {
    "id": "rs-03",
@@ -1484,7 +1497,13 @@
    "preuve": "Filme la ligne « sel » d'un tableau nutritionnel, marque masquée.",
    "a_verifier": "Définition du sel et du sodium sur l'étiquette ; repères officiels de consommation, si cités.",
    "linkedin": "Post : lire la ligne sel avant de saler",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "sel",
+    "tableau nutritionnel",
+    "produits transformés"
+   ]
   },
   {
    "id": "rs-04",
@@ -1494,7 +1513,13 @@
    "preuve": "Filme une liste d'ingrédients avec le sucre sous un autre nom.",
    "a_verifier": "Liste officielle des termes désignant des sucres.",
    "linkedin": "Carrousel : cinq noms du sucre",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "sucre",
+    "noms du sucre",
+    "étiquette"
+   ]
   },
   {
    "id": "rs-05",
@@ -1504,7 +1529,13 @@
    "preuve": "Filme la liste d'ingrédients d'un produit « sans conservateur ».",
    "a_verifier": "Définitions réglementaires de « conservateur » et « additif ».",
    "linkedin": "Post vrai/faux pour les équipes achats",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "conservateur",
+    "additifs",
+    "étiquette"
+   ]
   },
   {
    "id": "rs-06",
@@ -1514,7 +1545,13 @@
    "preuve": "Filme des sachets étiquetés avec dates dans un congélateur rangé.",
    "a_verifier": "Durées et règles de congélation d'une source sanitaire officielle.",
    "linkedin": "Carrousel : congélation du Ramadan",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "congélation",
+    "Ramadan",
+    "portions"
+   ]
   },
   {
    "id": "rs-07",
@@ -1524,7 +1561,13 @@
    "preuve": "Filme le poulet qui décongèle au frigo, sur une assiette, en bas.",
    "a_verifier": "Méthodes de décongélation sûres d'une autorité sanitaire.",
    "linkedin": "Post : trois méthodes sûres, une à éviter",
-   "vague": 1
+   "vague": 1,
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "poulet",
+    "décongélation",
+    "frigo"
+   ]
   },
   {
    "id": "rs-08",
@@ -1534,7 +1577,13 @@
    "preuve": "Filme le dessus d'une boîte d'œufs et la date.",
    "a_verifier": "Recommandations sanitaires de conservation des œufs en climat chaud.",
    "linkedin": "Post : lire la mention de l'emballage",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "œufs",
+    "frigo",
+    "emballage"
+   ]
   },
   {
    "id": "rs-09",
@@ -1544,7 +1593,13 @@
    "preuve": "Filme un plat de riz refroidi rapidement en petites portions.",
    "a_verifier": "Risque lié au riz cuit et délai de refroidissement selon une source officielle.",
    "linkedin": "Post : refroidir vite, ranger vite",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "riz",
+    "restes",
+    "température ambiante"
+   ]
   },
   {
    "id": "rs-10",
@@ -1554,7 +1609,13 @@
    "preuve": "Filme un récipient étiqueté avec la date de préparation.",
    "a_verifier": "Durée de conservation des plats cuisinés d'une source officielle.",
    "linkedin": "Post : étiqueter ses restes comme en cuisine pro",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "tajine",
+    "restes",
+    "frigo"
+   ]
   },
   {
    "id": "rs-11",
@@ -1564,7 +1625,13 @@
    "preuve": "Filme un pot de miel cristallisé et la liste d'ingrédients (« miel »).",
    "a_verifier": "Explication de la cristallisation par une source apicole ou sanitaire.",
    "linkedin": "Post : le test maison ne prouve rien, l'étiquette si",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "miel",
+    "cristallisation",
+    "conservation"
+   ]
   },
   {
    "id": "rs-12",
@@ -1574,7 +1641,13 @@
    "preuve": "Filme l'étiquette d'un safran (origine, date, lot), marque masquée.",
    "a_verifier": "Règles d'indication d'origine et appellation du safran marocain.",
    "linkedin": "Post : le terroir se prouve par l'étiquette",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "safran",
+    "origine",
+    "prix"
+   ]
   },
   {
    "id": "rs-13",
@@ -1584,7 +1657,13 @@
    "preuve": "Filme deux flacons, mention « alimentaire » et « cosmétique », marques masquées.",
    "a_verifier": "Distinction réglementaire des deux usages et étiquetage.",
    "linkedin": "Post : vérifier la mention d'usage",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "argan",
+    "alimentaire",
+    "cosmétique"
+   ]
   },
   {
    "id": "rs-14",
@@ -1594,7 +1673,13 @@
    "preuve": "Filme une boîte de dattes fermée et un bocal à l'abri de l'humidité.",
    "a_verifier": "Conseils de conservation d'une source sanitaire ou professionnelle.",
    "linkedin": "Post : acheter et stocker les dattes",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "dattes",
+    "Ramadan",
+    "conservation"
+   ]
   },
   {
    "id": "rs-15",
@@ -1604,7 +1689,13 @@
    "preuve": "Filme des boîtes hermétiques avec date de fabrication.",
    "a_verifier": "Durées de conservation des pâtisseries maison, source professionnelle.",
    "linkedin": "Post : étiqueter ses préparations",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "chebakia",
+    "sellou",
+    "conservation"
+   ]
   },
   {
    "id": "rs-16",
@@ -1614,7 +1705,13 @@
    "preuve": "Filme une marmite répartie en petits récipients.",
    "a_verifier": "Règle de refroidissement rapide d'une source sanitaire.",
    "linkedin": "Post : la règle des deux heures, si une source la confirme",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "harira",
+    "soupe",
+    "refroidir"
+   ]
   },
   {
    "id": "rs-17",
@@ -1624,7 +1721,13 @@
    "preuve": "Filme une boîte de conserve normale et l'étiquette de date.",
    "a_verifier": "Conduite à tenir devant une conserve bombée selon une autorité sanitaire.",
    "linkedin": "Post : un signal qui ne se discute pas",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "conserve",
+    "boîte bombée",
+    "sécurité"
+   ]
   },
   {
    "id": "rs-18",
@@ -1634,7 +1737,13 @@
    "preuve": "Filme deux boîtes retournées, mention du liquide de couverture, marques masquées.",
    "a_verifier": "Dénomination de vente et poids net égoutté.",
    "linkedin": "Post : poids net et poids égoutté",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "thon",
+    "huile",
+    "au naturel"
+   ]
   },
   {
    "id": "rs-19",
@@ -1644,7 +1753,13 @@
    "preuve": "Filme deux pots, nom de vente en gros plan, marques masquées.",
    "a_verifier": "Dénominations réglementaires du yaourt et des desserts lactés.",
    "linkedin": "Infographie : trois noms de vente",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "yaourt",
+    "dessert lacté",
+    "nom de vente"
+   ]
   },
   {
    "id": "rs-20",
@@ -1654,7 +1769,13 @@
    "preuve": "Filme l'emballage d'un fromage fondu, nom de vente et ingrédients.",
    "a_verifier": "Dénominations réglementaires des fromages et préparations fromagères.",
    "linkedin": "Post : le nom de vente avant la photo",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "fromage fondu",
+    "nom de vente",
+    "fromage"
+   ]
   },
   {
    "id": "rs-21",
@@ -1664,7 +1785,13 @@
    "preuve": "Filme la sonde dans un steak haché cuit.",
    "a_verifier": "Température de cuisson recommandée et conservation de la viande hachée.",
    "linkedin": "Post : la sonde, outil de pro",
-   "vague": 1
+   "vague": 1,
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "viande hachée",
+    "cuisson à cœur",
+    "achat"
+   ]
   },
   {
    "id": "rs-22",
@@ -1674,7 +1801,13 @@
    "preuve": "Filme des légumes lavés sous l'eau avant d'être épluchés.",
    "a_verifier": "Conseil d'hygiène d'une autorité sanitaire.",
    "linkedin": "Post : un geste simple",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "légumes",
+    "lavage",
+    "épluchage"
+   ]
   },
   {
    "id": "rs-23",
@@ -1684,7 +1817,13 @@
    "preuve": "Filme un poisson entier à l'étal avec l'accord du vendeur.",
    "a_verifier": "Critères officiels de fraîcheur du poisson.",
    "linkedin": "Post : acheter au marché en confiance",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "poisson frais",
+    "fraîcheur",
+    "signes"
+   ]
   },
   {
    "id": "rs-24",
@@ -1694,7 +1833,13 @@
    "preuve": "Filme les brochettes et la sonde.",
    "a_verifier": "Température de cuisson sûre pour les viandes grillées.",
    "linkedin": "Post : le chef et le barbecue",
-   "vague": 3
+   "vague": 3,
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "grillades",
+    "Aïd",
+    "cuisson à cœur"
+   ]
   },
   {
    "id": "rs-25",
@@ -1704,7 +1849,12 @@
    "preuve": "Filme une boîte de concentré et sa liste d'ingrédients, marque masquée.",
    "a_verifier": "Dénominations et teneur en extrait sec, si réglementées.",
    "linkedin": "Post : lire la teneur en tomate",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "concentré de tomate",
+    "liste d'ingrédients"
+   ]
   },
   {
    "id": "rs-26",
@@ -1714,7 +1864,13 @@
    "preuve": "Filme une bouteille rangée dans un placard frais.",
    "a_verifier": "Conseil de stockage d'une source officielle.",
    "linkedin": "Post : le stockage compte aussi",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "eau en bouteille",
+    "soleil",
+    "stockage"
+   ]
   },
   {
    "id": "rs-27",
@@ -1724,7 +1880,13 @@
    "preuve": "Filme deux emballages côte à côte, marques masquées.",
    "a_verifier": "Aucune affirmation : méthode de lecture.",
    "linkedin": "Carrousel : comparer sans juger",
-   "vague": 1
+   "vague": 1,
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "comparer",
+    "catégorie",
+    "étiquette"
+   ]
   },
   {
    "id": "rs-28",
@@ -1734,7 +1896,13 @@
    "preuve": "Filme une brique de lait pasteurisé et la mention de traitement.",
    "a_verifier": "Position officielle sur la consommation du lait cru et l'ébullition.",
    "linkedin": "Post prudent : toujours citer la source officielle",
-   "vague": 2
+   "vague": 2,
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "lait cru",
+    "lait pasteurisé",
+    "souk"
+   ]
   },
   {
    "id": "rs-29",
@@ -1744,7 +1912,13 @@
    "preuve": "Filme des bocaux fermés, étiquetés avec la date d'ouverture.",
    "a_verifier": "Conseil de conservation d'une source professionnelle.",
    "linkedin": "Post : étiqueter comme en cuisine pro",
-   "vague": 4
+   "vague": 4,
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "épices",
+    "conservation",
+    "boîte"
+   ]
   },
   {
    "id": "rs-30",
@@ -1754,7 +1928,1713 @@
    "preuve": "Filme trois planches étiquetées.",
    "a_verifier": "Principe de séparation cru/cuit d'une autorité sanitaire.",
    "linkedin": "Post : la planche rouge ne sert qu'au cru",
+   "vague": 1,
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "planche à découper",
+    "hygiène",
+    "contamination croisée"
+   ]
+  },
+  {
+   "id": "rs-31",
+   "titre": "Paprika et piment doux : la couleur ne dit pas la qualité",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "paprika",
+    "piment doux",
+    "colorant",
+    "épices moulues"
+   ],
+   "preuve": "Filme trois poudres rouges en pots transparents côte à côte, marques masquées, puis la ligne de composition de chacune.",
+   "a_verifier": "Mention des colorants dans les épices moulues et critères officiels de qualité du paprika (ONSSA, règlement UE).",
+   "linkedin": "Carrousel : lire la composition d'une poudre colorée",
+   "vague": 4
+  },
+  {
+   "id": "rs-32",
+   "titre": "Curcuma : la poudre jaune et sa liste d'ingrédients",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "curcuma",
+    "colorant",
+    "épice pure",
+    "liste d'ingrédients"
+   ],
+   "preuve": "Filme un sachet de poudre jaune ouvert et sa liste d'ingrédients, marque masquée.",
+   "a_verifier": "Mentions obligatoires pour une épice pure et pour un mélange ; règles sur les colorants.",
+   "linkedin": "Post : une épice pure n'a qu'un seul ingrédient",
+   "vague": 4
+  },
+  {
+   "id": "rs-33",
+   "titre": "Ras el hanout : un mélange, pas une épice",
+   "serie": "terroir",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "ras el hanout",
+    "mélange d'épices",
+    "composition",
+    "allergènes"
+   ],
+   "preuve": "Filme la liste d'ingrédients de deux mélanges différents, marques masquées, avec les épices entières posées à côté.",
+   "a_verifier": "Composition libre ou encadrée du ras el hanout ; allergènes possibles dans les mélanges d'épices.",
+   "linkedin": "Post : deux ras el hanout, deux compositions",
+   "vague": 4
+  },
+  {
+   "id": "rs-34",
+   "titre": "Cumin entier ou moulu : broyer au moment d'utiliser",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "cumin",
+    "épices entières",
+    "mortier",
+    "arôme"
+   ],
+   "preuve": "Filme des graines de cumin entières broyées au mortier, puis la même quantité de poudre du commerce, mêmes cadrages.",
+   "a_verifier": "Source professionnelle sur la perte d'arôme des épices moulues et la conservation conseillée.",
+   "linkedin": "Post : acheter entier, moudre à la demande",
+   "vague": 4
+  },
+  {
+   "id": "rs-35",
+   "titre": "Harissa maison : la couvrir d'huile et garder la cuillère propre",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "harissa",
+    "piment",
+    "bocal",
+    "huile"
+   ],
+   "preuve": "Filme un bocal de harissa maison recouvert d'huile et le geste de remettre l'huile après chaque usage, avec une cuillère propre.",
+   "a_verifier": "Recommandation de l'autorité sanitaire sur la conservation des préparations maison sous huile.",
+   "linkedin": "Carrousel : conserver une préparation maison au frigo",
+   "vague": 4
+  },
+  {
+   "id": "rs-36",
+   "titre": "Herbes fraîches : ranger la botte pour qu'elle dure",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "coriandre",
+    "persil",
+    "herbes fraîches",
+    "frigo"
+   ],
+   "preuve": "Filme trois rangements de la même botte (verre d'eau, papier absorbant, boîte) au jour 1 puis au jour 5, même cadrage.",
+   "a_verifier": "Aucune promesse chiffrée sans test filmé ; conseils de conservation d'une source professionnelle.",
+   "linkedin": "Post : le test de trois rangements, résultat filmé",
+   "vague": 2
+  },
+  {
+   "id": "rs-37",
+   "titre": "Ail en pâte ou ail frais : lire la liste avant de choisir",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "ail",
+    "pâte d'ail",
+    "additifs",
+    "bocal"
+   ],
+   "preuve": "Filme le dos d'un bocal de pâte d'ail et une tête d'ail entière, marque masquée.",
+   "a_verifier": "Additifs fréquents dans les pâtes d'ail en bocal et leur rôle indiqué sur l'étiquette.",
+   "linkedin": "Post : une pâte d'ail, quatre lignes à lire",
+   "vague": 4
+  },
+  {
+   "id": "rs-38",
+   "titre": "Sel fin, sel gros, fleur de sel : trois usages en cuisine",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Épices et aromates",
+   "mots_cles": [
+    "sel",
+    "sel fin",
+    "sel gros",
+    "assaisonner"
+   ],
+   "preuve": "Filme trois sels dans trois bols avec le même geste de salage au-dessus d'une assiette.",
+   "a_verifier": "Définitions officielles du sel de table, du sel marin et de la fleur de sel ; mention du sel iodé sur l'étiquette.",
+   "linkedin": "Post : trois sels, trois gestes",
+   "vague": 4
+  },
+  {
+   "id": "rs-39",
+   "titre": "Huile de table, huile d'olive, huile de mélange : le nom de vente",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "huile",
+    "nom de vente",
+    "mélange",
+    "olive"
+   ],
+   "preuve": "Filme trois bouteilles génériques (verte, jaune, transparente) et la ligne de dénomination de vente en gros plan, marques masquées.",
+   "a_verifier": "Dénominations légales (huile d'olive vierge, huile d'olive, huile végétale) et règles de mélange (Maroc, UE).",
+   "linkedin": "Carrousel : trois noms de vente, trois produits différents",
+   "vague": 4
+  },
+  {
+   "id": "rs-40",
+   "titre": "Huile de friture : les signes qu'il faut la changer",
+   "serie": "coulisses_chef",
+   "peur": "Sécurité et conservation",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "huile de friture",
+    "filtrer",
+    "fumée",
+    "restaurant"
+   ],
+   "preuve": "Filme le filtrage d'une huile de friture usagée dans une passoire fine, puis sa couleur à côté d'une huile neuve.",
+   "a_verifier": "Repères professionnels de changement d'huile (guide d'hygiène de la restauration ; composés polaires).",
+   "linkedin": "Post : comment une cuisine pro décide de changer l'huile",
+   "vague": 2
+  },
+  {
+   "id": "rs-41",
+   "titre": "Smen : le beurre fermenté du terroir, lire la mention",
+   "serie": "terroir",
+   "peur": "Fraude et authenticité",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "smen",
+    "beurre fermenté",
+    "terroir",
+    "étiquette"
+   ],
+   "preuve": "Filme un pot de smen traditionnel, la mention de composition et la texture au couteau.",
+   "a_verifier": "Définition du smen traditionnel et des produits industriels ; règle sur la mention « beurre ».",
+   "linkedin": "Post : smen artisanal et smen industriel, ce que dit la mention",
+   "vague": 4
+  },
+  {
+   "id": "rs-42",
+   "titre": "Bouteille d'huile : le verre sombre ou le plastique clair",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "huile d'olive",
+    "bouteille",
+    "lumière",
+    "emballage"
+   ],
+   "preuve": "Filme trois bouteilles d'huile (verre sombre, verre clair, plastique) près d'une fenêtre, puis le rayon d'un magasin.",
+   "a_verifier": "Recommandations du Conseil oléicole international sur l'emballage et la lumière.",
+   "linkedin": "Post : l'emballage compte autant que l'huile",
+   "vague": 4
+  },
+  {
+   "id": "rs-43",
+   "titre": "Huile « végétale » : la plante est nommée sur l'étiquette",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "huile végétale",
+    "composition",
+    "tournesol",
+    "étiquette"
+   ],
+   "preuve": "Filme l'étiquette d'une huile végétale générique avec la mention de la plante en gros plan.",
+   "a_verifier": "Obligation de nommer l'origine végétale sur l'étiquette (règlement UE 1169/2011 et norme marocaine équivalente).",
+   "linkedin": "Post : « végétale » veut dire une plante précise",
+   "vague": 4
+  },
+  {
+   "id": "rs-44",
+   "titre": "Le thermomètre de friture évite l'huile qui fume",
+   "serie": "coulisses_chef",
+   "peur": "Gestes de pro",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "thermomètre",
+    "friture",
+    "°C",
+    "huile"
+   ],
+   "preuve": "Filme un thermomètre plongé dans l'huile, cadran lisible en °C, avant l'ajout des aliments.",
+   "a_verifier": "Plage de température de friture recommandée par une source professionnelle ; point de fumée selon l'huile.",
+   "linkedin": "Post : l'outil à 10 dirhams qui change la friture",
+   "vague": 2
+  },
+  {
+   "id": "rs-45",
+   "titre": "Beurre doux, demi-sel, salé : le sel dans la plaquette",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Huiles et matières grasses",
+   "mots_cles": [
+    "beurre",
+    "sel",
+    "plaquette",
+    "pâtisserie"
+   ],
+   "preuve": "Filme trois plaquettes de beurre, marques masquées, avec les mentions de sel en gros plan.",
+   "a_verifier": "Teneur en sel et dénominations par type de beurre.",
+   "linkedin": "Carrousel : choisir son beurre pour la pâtisserie",
+   "vague": 4
+  },
+  {
+   "id": "rs-46",
+   "titre": "Poulet entier : lire la mention de l'établissement et la date",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "poulet",
+    "étiquette",
+    "abattoir",
+    "traçabilité"
+   ],
+   "preuve": "Filme un poulet entier emballé avec la mention de l'établissement et la date en gros plan, marque masquée.",
+   "a_verifier": "Mentions obligatoires d'étiquetage des volailles (ONSSA, estampille sanitaire).",
+   "linkedin": "Post : trois lignes à lire sur un poulet",
+   "vague": 4
+  },
+  {
+   "id": "rs-47",
+   "titre": "L'estampille sanitaire sur la viande : où la lire",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "estampille",
+    "ONSSA",
+    "viande",
+    "traçabilité"
+   ],
+   "preuve": "Filme une carcasse ou un emballage avec l'estampille sanitaire bien visible.",
+   "a_verifier": "Forme et sens de l'estampille sanitaire marocaine (ONSSA).",
+   "linkedin": "Post : l'estampille, la preuve que la viande est contrôlée",
+   "vague": 4
+  },
+  {
+   "id": "rs-48",
+   "titre": "Le poids du poulet avant et après cuisson",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "poulet",
+    "poids",
+    "eau",
+    "prix"
+   ],
+   "preuve": "Filme un poulet pesé cru puis cuit sur la même balance, affichage lisible.",
+   "a_verifier": "Règles sur l'eau ajoutée dans les volailles et mention éventuelle ; aucun chiffre sans pesée filmée.",
+   "linkedin": "Post : combien de poulet reste dans l'assiette",
+   "vague": 4
+  },
+  {
+   "id": "rs-49",
+   "titre": "Cuire la volaille à cœur : la sonde dans la cuisse",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "thermomètre à sonde",
+    "cuisson à cœur",
+    "volaille",
+    "°C"
+   ],
+   "preuve": "Filme la sonde plantée dans la cuisse, cadran lisible en °C, sans toucher l'os.",
+   "a_verifier": "Température à cœur recommandée par l'autorité sanitaire (ONSSA ou référence internationale) en °C.",
+   "linkedin": "Carrousel : un geste, une cuisson sûre",
    "vague": 1
+  },
+  {
+   "id": "rs-50",
+   "titre": "Marinade sur le plan de travail : le froid et le temps",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "marinade",
+    "plan de travail",
+    "frigo",
+    "viande"
+   ],
+   "preuve": "Filme deux bacs de viande en marinade, l'un au frigo, l'autre sur le plan, avec un minuteur visible.",
+   "a_verifier": "Règle de chaîne du froid pour la viande marinée (durée maximale à température ambiante).",
+   "linkedin": "Post : la marinade se fait au frigo",
+   "vague": 4
+  },
+  {
+   "id": "rs-51",
+   "titre": "Viande rouge : la couleur change à l'air, l'étiquette reste la référence",
+   "serie": "reflexe",
+   "peur": "Rumeur à démentir",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "viande rouge",
+    "couleur",
+    "emballage",
+    "DLC"
+   ],
+   "preuve": "Filme une barquette sous film puis la même viande à l'air, gros plan sur la couleur et la DLC.",
+   "a_verifier": "Explication technique de la couleur de la viande et critères d'altération réels (odeur, texture, date).",
+   "linkedin": "Post : la couleur ne suffit pas pour juger de la fraîcheur",
+   "vague": 4
+  },
+  {
+   "id": "rs-52",
+   "titre": "Viande décongelée vendue au comptoir : la mention sur l'étiquette",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "viande congelée",
+    "décongelé",
+    "étiquette",
+    "fraîcheur"
+   ],
+   "preuve": "Filme l'étiquette d'une viande décongelée et la vitrine du magasin.",
+   "a_verifier": "Obligation d'indiquer « décongelé » sur l'étiquette (règle UE ; équivalent marocain).",
+   "linkedin": "Post : un mot sur l'étiquette qui change l'achat",
+   "vague": 4
+  },
+  {
+   "id": "rs-53",
+   "titre": "Gésiers, cœurs et foies de volaille : acheter et nettoyer",
+   "serie": "terroir",
+   "peur": "Sécurité et conservation",
+   "categorie": "Viandes et volailles",
+   "mots_cles": [
+    "abats",
+    "volaille",
+    "nettoyage",
+    "achat"
+   ],
+   "preuve": "Filme le rinçage et le parage d'abats de volaille sur une planche dédiée, avec des gants.",
+   "a_verifier": "Règles d'hygiène pour les abats crus ; durée de conservation au frigo.",
+   "linkedin": "Carrousel : nettoyer les abats sans contaminer la cuisine",
+   "vague": 4
+  },
+  {
+   "id": "rs-54",
+   "titre": "Sardines en conserve : huile, tomate ou eau, lire la liste",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "sardines",
+    "conserve",
+    "huile",
+    "liste d'ingrédients"
+   ],
+   "preuve": "Filme trois boîtes génériques de sardines et la liste d'ingrédients de chacune en gros plan.",
+   "a_verifier": "Dénominations légales et mentions de l'huile ou de la sauce sur les conserves de poisson.",
+   "linkedin": "Post : trois boîtes de sardines, trois listes",
+   "vague": 4
+  },
+  {
+   "id": "rs-55",
+   "titre": "Poisson congelé : la glace autour du filet et le poids net",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "poisson congelé",
+    "glaçage",
+    "poids net",
+    "filet"
+   ],
+   "preuve": "Filme un filet congelé avec sa glace, puis son poids après décongélation sur une balance.",
+   "a_verifier": "Glaçage et poids net égoutté sur l'emballage (règle d'étiquetage).",
+   "linkedin": "Post : payer de la glace au prix du poisson",
+   "vague": 4
+  },
+  {
+   "id": "rs-56",
+   "titre": "Crevettes : cuites, crues, décortiquées, la mention sur l'emballage",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "crevettes",
+    "surgelé",
+    "décortiquées",
+    "étiquette"
+   ],
+   "preuve": "Filme un sachet de crevettes surgelées avec la mention de l'état et la liste d'ingrédients, marque masquée.",
+   "a_verifier": "Mentions obligatoires sur les crustacés surgelés ; allergène crustacés.",
+   "linkedin": "Post : lire l'état des crevettes avant de cuisiner",
+   "vague": 4
+  },
+  {
+   "id": "rs-57",
+   "titre": "Le poisson et sa zone de pêche : lire la mention",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "poisson",
+    "zone de pêche",
+    "origine",
+    "étiquette"
+   ],
+   "preuve": "Filme l'étiquette de zone de pêche sur une caisse ou un emballage de poisson.",
+   "a_verifier": "Mentions de zone de capture obligatoires sur le poisson (Maroc, UE).",
+   "linkedin": "Post : d'où vient le poisson du jour",
+   "vague": 4
+  },
+  {
+   "id": "rs-58",
+   "titre": "Surimi : de quoi est fait le bâtonnet",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "surimi",
+    "bâtonnet",
+    "liste d'ingrédients",
+    "poisson"
+   ],
+   "preuve": "Filme l'emballage d'un surimi générique et la liste d'ingrédients lisible en gros plan.",
+   "a_verifier": "Teneur en poisson indiquée sur l'étiquette et dénomination légale du surimi.",
+   "linkedin": "Post : lire la part de poisson d'un surimi",
+   "vague": 4
+  },
+  {
+   "id": "rs-59",
+   "titre": "Poisson mariné à la chermoula : le temps au frigo",
+   "serie": "terroir",
+   "peur": "Sécurité et conservation",
+   "categorie": "Poissons et fruits de mer",
+   "mots_cles": [
+    "chermoula",
+    "marinade",
+    "poisson",
+    "frigo"
+   ],
+   "preuve": "Filme le poisson mariné dans un bac couvert au frigo, thermomètre de frigo visible, horodatage sur le film.",
+   "a_verifier": "Temps de marinade et de conservation du poisson cru mariné (autorité sanitaire).",
+   "linkedin": "Post : la chermoula se prépare, le poisson se garde au froid",
+   "vague": 4
+  },
+  {
+   "id": "rs-60",
+   "titre": "Œuf frais : le test du verre d'eau, ce qu'il montre",
+   "serie": "test_du_chef",
+   "peur": "Sécurité et conservation",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "œuf",
+    "test de l'eau",
+    "fraîcheur",
+    "verre"
+   ],
+   "preuve": "Filme un œuf plongé dans un verre d'eau, puis le même œuf cassé sur une assiette.",
+   "a_verifier": "Fiabilité du test de l'eau (source professionnelle ou autorité sanitaire) ; jamais le seul critère.",
+   "linkedin": "Post : un test simple, ses limites",
+   "vague": 4
+  },
+  {
+   "id": "rs-61",
+   "titre": "Œufs : le code imprimé sur la coquille",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "œuf",
+    "code",
+    "coquille",
+    "élevage"
+   ],
+   "preuve": "Filme la coquille d'un œuf marqué et la boîte, avec le code en gros plan.",
+   "a_verifier": "Marquage obligatoire des œufs au Maroc et code UE (0 à 3).",
+   "linkedin": "Carrousel : lire le code d'un œuf",
+   "vague": 4
+  },
+  {
+   "id": "rs-62",
+   "titre": "Brique de lait UHT ouverte : écrire la date d'ouverture",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "lait UHT",
+    "brique ouverte",
+    "frigo",
+    "durée"
+   ],
+   "preuve": "Filme une brique ouverte et la date d'ouverture écrite au feutre sur le côté.",
+   "a_verifier": "Durée de conservation après ouverture indiquée par le fabricant.",
+   "linkedin": "Post : un feutre suffit pour ne pas se tromper",
+   "vague": 4
+  },
+  {
+   "id": "rs-63",
+   "titre": "Lben et raib : conserver les laits fermentés du terroir",
+   "serie": "terroir",
+   "peur": "Sécurité et conservation",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "lben",
+    "raib",
+    "lait fermenté",
+    "conservation"
+   ],
+   "preuve": "Filme un bol de lben et un pot de raib, textures et dates en gros plan.",
+   "a_verifier": "Statut sanitaire du lben artisanal et industriel ; durée de conservation.",
+   "linkedin": "Post : lben du souk et lben industriel, ce qui diffère",
+   "vague": 4
+  },
+  {
+   "id": "rs-64",
+   "titre": "Jben : la date et l'emballage du fromage frais",
+   "serie": "terroir",
+   "peur": "Sécurité et conservation",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "jben",
+    "fromage frais",
+    "DLC",
+    "emballage"
+   ],
+   "preuve": "Filme un jben du marché et un fromage frais emballé, étiquettes de date en gros plan.",
+   "a_verifier": "Règles de vente du fromage frais non emballé ; durée de conservation.",
+   "linkedin": "Post : le fromage frais se juge à la date",
+   "vague": 4
+  },
+  {
+   "id": "rs-65",
+   "titre": "Crème fraîche ou crème végétale : le nom de vente",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "crème",
+    "crème végétale",
+    "nom de vente",
+    "pâtisserie"
+   ],
+   "preuve": "Filme deux briques de crème, marques masquées, avec la ligne de dénomination de vente en gros plan.",
+   "a_verifier": "Dénominations légales « crème » et « spécialité végétale ».",
+   "linkedin": "Post : crème ou spécialité végétale, un mot qui change tout",
+   "vague": 4
+  },
+  {
+   "id": "rs-66",
+   "titre": "Mayonnaise maison : œuf cru, froid et été",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Lait, œufs et fromages",
+   "mots_cles": [
+    "mayonnaise",
+    "œuf cru",
+    "chaîne du froid",
+    "été"
+   ],
+   "preuve": "Filme la préparation d'une mayonnaise maison puis son rangement immédiat au frigo, thermomètre visible.",
+   "a_verifier": "Recommandation de l'autorité sanitaire sur les préparations à base d'œuf cru.",
+   "linkedin": "Post : la mayonnaise maison se range tout de suite au froid",
+   "vague": 4
+  },
+  {
+   "id": "rs-67",
+   "titre": "Semoule fine, moyenne, grosse : trois sacs, trois usages",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "semoule",
+    "couscous",
+    "taille du grain",
+    "usage"
+   ],
+   "preuve": "Filme trois semoules dans trois bols et les plats préparés avec chacune (couscous, msemen, harcha).",
+   "a_verifier": "Dénominations officielles de la semoule de blé dur ; usages culinaires.",
+   "linkedin": "Carrousel : quelle semoule pour quel plat",
+   "vague": 4
+  },
+  {
+   "id": "rs-68",
+   "titre": "Farine T45, T55, T65 : le numéro, c'est le type",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "farine",
+    "type de farine",
+    "T55",
+    "pâtisserie"
+   ],
+   "preuve": "Filme trois sacs de farine génériques, le numéro de type entouré, et trois pâtes préparées.",
+   "a_verifier": "Définition du type de farine (taux de cendres) et équivalent marocain.",
+   "linkedin": "Post : lire un numéro de farine",
+   "vague": 4
+  },
+  {
+   "id": "rs-69",
+   "titre": "Couscous précuit ou roulé à la main : lire l'emballage",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "couscous",
+    "précuit",
+    "roulé à la main",
+    "étiquette"
+   ],
+   "preuve": "Filme un paquet de couscous précuit avec sa composition, puis un couscous roulé à la main.",
+   "a_verifier": "Dénomination et composition légales du couscous.",
+   "linkedin": "Post : deux couscous, deux étiquettes",
+   "vague": 4
+  },
+  {
+   "id": "rs-70",
+   "titre": "Légumes secs : le trempage de la veille",
+   "serie": "recette_express",
+   "peur": "Gestes de pro",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "légumes secs",
+    "trempage",
+    "pois chiches",
+    "Ramadan"
+   ],
+   "preuve": "Filme des pois chiches secs puis trempés toute une nuit, même bol, même cadrage.",
+   "a_verifier": "Durées de trempage et de cuisson d'une source professionnelle ; pas de chiffres sans test filmé.",
+   "linkedin": "Post : préparer la veille pour cuire vite",
+   "vague": 2
+  },
+  {
+   "id": "rs-71",
+   "titre": "Riz basmati, long grain, rond : le bon riz pour le bon plat",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "riz",
+    "basmati",
+    "grain long",
+    "cuisson"
+   ],
+   "preuve": "Filme trois riz crus dans trois bols et trois plats typiques.",
+   "a_verifier": "Définition du riz basmati (origine, indication géographique).",
+   "linkedin": "Carrousel : choisir son riz",
+   "vague": 4
+  },
+  {
+   "id": "rs-72",
+   "titre": "Pain complet ou pain brun : lire la liste de farine",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "pain complet",
+    "farine complète",
+    "colorant",
+    "boulangerie"
+   ],
+   "preuve": "Filme un pain complet coupé et la liste d'ingrédients de son emballage ou l'affiche de la boulangerie.",
+   "a_verifier": "Définition du pain complet ; colorants éventuels dans les pains bruns.",
+   "linkedin": "Post : complet ou seulement brun",
+   "vague": 4
+  },
+  {
+   "id": "rs-73",
+   "titre": "Pâte à msemen ou baghrir : laisser reposer",
+   "serie": "recette_express",
+   "peur": "Gestes de pro",
+   "categorie": "Pain, céréales et légumineuses",
+   "mots_cles": [
+    "msemen",
+    "baghrir",
+    "pâte",
+    "repos"
+   ],
+   "preuve": "Filme la pâte en repos sous un torchon avec un minuteur visible, puis le feuilletage.",
+   "a_verifier": "Technique d'une source culinaire professionnelle ; aucune affirmation chiffrée sans test.",
+   "linkedin": "Post : le repos de la pâte, un geste qui change le résultat",
+   "vague": 4
+  },
+  {
+   "id": "rs-74",
+   "titre": "Tomates de saison, de serre, de plein champ : le choix au marché",
+   "serie": "terroir",
+   "peur": "Bon choix et budget",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "tomate",
+    "saison",
+    "serre",
+    "marché"
+   ],
+   "preuve": "Filme deux tomates (marché, supermarché) coupées, intérieur en gros plan.",
+   "a_verifier": "Calendrier de saison des tomates au Maroc (source agricole officielle).",
+   "linkedin": "Post : acheter la tomate de saison",
+   "vague": 4
+  },
+  {
+   "id": "rs-75",
+   "titre": "Pastèque et melon : choisir sans les couper",
+   "serie": "terroir",
+   "peur": "Bon choix et budget",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "pastèque",
+    "melon",
+    "choisir",
+    "été"
+   ],
+   "preuve": "Filme les gestes de choix (poids, son, tache de contact) sur trois pastèques.",
+   "a_verifier": "Critères de maturité d'une source horticole ; aucune superstition.",
+   "linkedin": "Post : trois gestes pour choisir une pastèque",
+   "vague": 4
+  },
+  {
+   "id": "rs-76",
+   "titre": "Pommes de terre vertes ou germées : que faire",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "pomme de terre",
+    "vert",
+    "germes",
+    "solanine"
+   ],
+   "preuve": "Filme une pomme de terre verte et une germée côte à côte, puis le geste d'enlever les parties abîmées.",
+   "a_verifier": "Recommandation sanitaire sur les pommes de terre vertes ou germées (autorité sanitaire).",
+   "linkedin": "Post : les pommes de terre se rangent à l'abri de la lumière",
+   "vague": 4
+  },
+  {
+   "id": "rs-77",
+   "titre": "Avocat, banane, mangue : mûrir à la maison",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "avocat",
+    "mangue",
+    "maturation",
+    "sac en papier"
+   ],
+   "preuve": "Filme un fruit encore dur dans un sac en papier, puis le même fruit plusieurs jours après, même cadrage.",
+   "a_verifier": "Mécanisme de maturation (éthylène) et conseil d'une source horticole.",
+   "linkedin": "Post : un sac en papier, trois fruits mûrs",
+   "vague": 4
+  },
+  {
+   "id": "rs-78",
+   "titre": "Citrons confits : le bocal, le sel, la stérilisation",
+   "serie": "terroir",
+   "peur": "Sécurité et conservation",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "citron confit",
+    "bocal",
+    "sel",
+    "conservation"
+   ],
+   "preuve": "Filme la préparation du bocal : citrons, sel, bocal stérilisé à l'eau bouillante.",
+   "a_verifier": "Règles de stérilisation et de conservation des conserves maison (autorité sanitaire).",
+   "linkedin": "Carrousel : réussir ses citrons confits en toute sécurité",
+   "vague": 2
+  },
+  {
+   "id": "rs-79",
+   "titre": "Olives de table : la saumure et la mention sur le bocal",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "olives",
+    "saumure",
+    "bocal",
+    "vert"
+   ],
+   "preuve": "Filme un bocal d'olives générique avec la mention de saumure, puis des olives en vrac.",
+   "a_verifier": "Mentions obligatoires (poids net égoutté, additifs éventuels dans les olives noires de table).",
+   "linkedin": "Post : lire un bocal d'olives",
+   "vague": 4
+  },
+  {
+   "id": "rs-80",
+   "titre": "Fruits secs : lire la ligne du sucre ajouté",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Fruits et légumes",
+   "mots_cles": [
+    "fruits secs",
+    "sucre ajouté",
+    "dattes",
+    "raisins"
+   ],
+   "preuve": "Filme trois sachets de fruits secs avec la ligne de sucre ajouté ou la liste d'ingrédients en gros plan.",
+   "a_verifier": "Teneur en sucres de l'étiquette ; mention de sucre ajouté.",
+   "linkedin": "Post : trois sachets de fruits secs, trois listes",
+   "vague": 4
+  },
+  {
+   "id": "rs-81",
+   "titre": "Miel pur ou mélange : lire la mention d'origine",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "miel",
+    "pur",
+    "sirop",
+    "mélange"
+   ],
+   "preuve": "Filme l'étiquette d'un miel générique et un pot de miel du marché, couleur et texture en gros plan.",
+   "a_verifier": "Dénomination légale du miel et mention de mélange d'origines ; aucune accusation de fraude sans analyse.",
+   "linkedin": "Post : le miel, ce que dit l'étiquette",
+   "vague": 4
+  },
+  {
+   "id": "rs-82",
+   "titre": "Test maison du miel à l'eau : ce qu'il prouve",
+   "serie": "vrai_faux",
+   "peur": "Rumeur à démentir",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "miel",
+    "test maison",
+    "eau",
+    "rumeur"
+   ],
+   "preuve": "Filme le test maison (une cuillère de miel dans un verre d'eau) sans conclure, avec la mention qu'un laboratoire seul tranche.",
+   "a_verifier": "Fiabilité des tests maison du miel (source officielle ou apicole).",
+   "linkedin": "Post : un test de cuisine ne remplace pas un labo",
+   "vague": 4
+  },
+  {
+   "id": "rs-83",
+   "titre": "Sucre glace, semoule, cassonade : trois usages",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "sucre glace",
+    "cassonade",
+    "pâtisserie",
+    "sellou"
+   ],
+   "preuve": "Filme trois sucres en bol et trois préparations où chacun sert.",
+   "a_verifier": "Définitions des types de sucre à partir de l'étiquette.",
+   "linkedin": "Carrousel : quel sucre pour quel gâteau",
+   "vague": 4
+  },
+  {
+   "id": "rs-84",
+   "titre": "Levure boulangère sèche ou fraîche : la conversion",
+   "serie": "recette_express",
+   "peur": "Gestes de pro",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "levure",
+    "boulangère",
+    "conversion",
+    "pain"
+   ],
+   "preuve": "Filme deux levures pesées sur une balance, avec l'équivalence écrite par le fabricant.",
+   "a_verifier": "Équivalence indiquée par un fabricant ou une source professionnelle.",
+   "linkedin": "Post : peser la levure, pas l'estimer",
+   "vague": 4
+  },
+  {
+   "id": "rs-85",
+   "titre": "Colorant dans les gâteaux : repérer le code E",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "colorant",
+    "code E",
+    "gâteaux",
+    "additifs"
+   ],
+   "preuve": "Filme un paquet de décors en sucre et la ligne de colorants avec le code E visible, marque masquée.",
+   "a_verifier": "Liste des colorants autorisés et mention obligatoire sur l'étiquette.",
+   "linkedin": "Post : lire les colorants d'un décor de gâteau",
+   "vague": 4
+  },
+  {
+   "id": "rs-86",
+   "titre": "Pâte d'amande : la part d'amandes indiquée",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "pâte d'amande",
+    "amande",
+    "arôme",
+    "sellou"
+   ],
+   "preuve": "Filme l'étiquette d'une pâte d'amande générique avec le pourcentage d'amandes en gros plan.",
+   "a_verifier": "Teneur minimale en amande de la pâte d'amande (règle légale).",
+   "linkedin": "Post : combien d'amandes dans une pâte d'amande",
+   "vague": 4
+  },
+  {
+   "id": "rs-87",
+   "titre": "Gâteaux de pâtisserie : la date de fabrication",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Sucre, miel et pâtisserie",
+   "mots_cles": [
+    "gâteaux",
+    "date de fabrication",
+    "pâtisserie",
+    "vitrine"
+   ],
+   "preuve": "Filme une vitrine de pâtisserie et l'étiquette d'une boîte de gâteaux avec la date.",
+   "a_verifier": "Obligation de date de fabrication ou de DLC sur les gâteaux de pâtisserie.",
+   "linkedin": "Post : la date d'une boîte de gâteaux",
+   "vague": 4
+  },
+  {
+   "id": "rs-88",
+   "titre": "Thé vert en vrac ou en sachet : regarder la feuille",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "thé vert",
+    "vrac",
+    "sachet",
+    "menthe"
+   ],
+   "preuve": "Filme un thé en vrac et un sachet ouvert, feuilles en gros plan.",
+   "a_verifier": "Étiquetage de l'origine du thé ; critères d'aspect (feuilles entières ou poussière) d'une source professionnelle.",
+   "linkedin": "Post : deux thés, deux feuilles",
+   "vague": 4
+  },
+  {
+   "id": "rs-89",
+   "titre": "Menthe fraîche ou séchée pour l'atay",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "menthe",
+    "atay",
+    "séchée",
+    "thé"
+   ],
+   "preuve": "Filme la même théière avec de la menthe fraîche puis séchée, gestes seulement.",
+   "a_verifier": "Aucune affirmation de goût sans dégustation filmée.",
+   "linkedin": "Post : fraîche ou séchée, le geste change",
+   "vague": 4
+  },
+  {
+   "id": "rs-90",
+   "titre": "Eau minérale, eau de source, eau de table : trois mentions",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "eau minérale",
+    "eau de source",
+    "étiquette",
+    "bouteille"
+   ],
+   "preuve": "Filme trois étiquettes d'eau génériques, mention de nom de vente en gros plan.",
+   "a_verifier": "Dénominations légales : eau minérale naturelle, eau de source, eau de table.",
+   "linkedin": "Carrousel : trois mentions, trois eaux",
+   "vague": 4
+  },
+  {
+   "id": "rs-91",
+   "titre": "Soda : la ligne « sucres » en morceaux de sucre",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "soda",
+    "sucre",
+    "morceaux de sucre",
+    "boisson"
+   ],
+   "preuve": "Filme une canette générique et des morceaux de sucre alignés selon la ligne « sucres » du tableau nutritionnel.",
+   "a_verifier": "Teneur en sucres de l'étiquette et conversion en grammes de sucre (à calculer et vérifier).",
+   "linkedin": "Post : lire le sucre d'une boisson",
+   "vague": 4
+  },
+  {
+   "id": "rs-92",
+   "titre": "Jus pressé du marché : le verre, le froid, la minute",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "jus pressé",
+    "orange",
+    "glace",
+    "hygiène"
+   ],
+   "preuve": "Filme un presse-agrumes, le verre de service et le bac de glace propre.",
+   "a_verifier": "Règles d'hygiène du jus pressé minute et durée de conservation.",
+   "linkedin": "Post : le jus pressé, les gestes à regarder",
+   "vague": 4
+  },
+  {
+   "id": "rs-93",
+   "titre": "Boisson énergisante : lire la ligne caféine et l'avertissement",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "boisson énergisante",
+    "caféine",
+    "étiquette",
+    "mention"
+   ],
+   "preuve": "Filme une canette générique avec la ligne de caféine et l'avertissement en gros plan.",
+   "a_verifier": "Réglementation sur les mentions d'avertissement et la teneur en caféine (UE et Maroc).",
+   "linkedin": "Post : la ligne d'avertissement sur une boisson énergisante",
+   "vague": 4
+  },
+  {
+   "id": "rs-94",
+   "titre": "Café en grains ou moulu : fermer le pot",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Boissons, thé et eau",
+   "mots_cles": [
+    "café",
+    "moulu",
+    "grains",
+    "conservation"
+   ],
+   "preuve": "Filme du café en grains et du café moulu dans deux pots, l'un ouvert, l'autre fermé.",
+   "a_verifier": "Conseil de conservation d'une source professionnelle.",
+   "linkedin": "Post : un pot fermé, un arôme gardé",
+   "vague": 4
+  },
+  {
+   "id": "rs-95",
+   "titre": "Boîte de conserve : lire le code de lot et la date",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "conserve",
+    "lot",
+    "date",
+    "boîte"
+   ],
+   "preuve": "Filme le fond d'une boîte et le code gravé, en gros plan.",
+   "a_verifier": "Mention obligatoire du lot et de la date sur les conserves.",
+   "linkedin": "Carrousel : lire le code d'une boîte",
+   "vague": 4
+  },
+  {
+   "id": "rs-96",
+   "titre": "Pois chiches et haricots en boîte : rincer à la passoire",
+   "serie": "reflexe",
+   "peur": "Gestes de pro",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "pois chiches",
+    "boîte",
+    "liquide de conserve",
+    "rinçage"
+   ],
+   "preuve": "Filme une boîte ouverte, son liquide, puis le rinçage à la passoire.",
+   "a_verifier": "Source nutritionnelle ou professionnelle sur le liquide de conserve (sel).",
+   "linkedin": "Post : un geste de dix secondes avant de cuisiner",
+   "vague": 4
+  },
+  {
+   "id": "rs-97",
+   "titre": "Bocal ouvert : le liquide doit couvrir les aliments",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "bocal",
+    "saumure",
+    "frigo",
+    "ouvert"
+   ],
+   "preuve": "Filme un bocal d'olives ouvert avec le liquide couvrant les aliments et la date au feutre.",
+   "a_verifier": "Conseil du fabricant sur la conservation après ouverture.",
+   "linkedin": "Post : le liquide protège le bocal",
+   "vague": 4
+  },
+  {
+   "id": "rs-98",
+   "titre": "Harissa en tube, en boîte, en bocal : lire la liste",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "harissa",
+    "tube",
+    "piment",
+    "liste d'ingrédients"
+   ],
+   "preuve": "Filme trois harissas génériques avec leurs listes (piment, huile, additifs) en gros plan.",
+   "a_verifier": "Teneur en piment et additifs sur l'étiquette ; dénominations.",
+   "linkedin": "Carrousel : trois harissas, trois listes",
+   "vague": 4
+  },
+  {
+   "id": "rs-99",
+   "titre": "Sauce tomate en bocal : sucre, sel et pourcentage de tomate",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "sauce tomate",
+    "sucre",
+    "sel",
+    "bocal"
+   ],
+   "preuve": "Filme l'étiquette d'une sauce tomate générique avec la ligne de pourcentage de tomates en gros plan.",
+   "a_verifier": "Teneur minimale en tomates et mention du pourcentage sur l'étiquette.",
+   "linkedin": "Post : combien de tomates dans une sauce tomate",
+   "vague": 4
+  },
+  {
+   "id": "rs-100",
+   "titre": "Bouillon cube : la liste dans l'ordre",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "bouillon",
+    "cube",
+    "sel",
+    "exhausteur"
+   ],
+   "preuve": "Filme un cube générique et sa liste d'ingrédients avec le sel en première ligne.",
+   "a_verifier": "Liste d'ingrédients par ordre décroissant ; teneur en sel.",
+   "linkedin": "Post : le sel en tête d'un bouillon cube",
+   "vague": 4
+  },
+  {
+   "id": "rs-101",
+   "titre": "Produits en vrac : demander l'origine et la date",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Conserves et épicerie",
+   "mots_cles": [
+    "vrac",
+    "origine",
+    "date",
+    "souk"
+   ],
+   "preuve": "Filme un étal de vrac et le geste de demander la provenance au vendeur.",
+   "a_verifier": "Obligations d'information du consommateur pour la vente en vrac.",
+   "linkedin": "Post : trois questions à poser pour du vrac",
+   "vague": 4
+  },
+  {
+   "id": "rs-102",
+   "titre": "Gâteaux secs de l'Aïd : la boîte hermétique et le papier",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "gâteaux secs",
+    "Aïd",
+    "boîte hermétique",
+    "conservation"
+   ],
+   "preuve": "Filme des gâteaux rangés en couches séparées par du papier dans une boîte hermétique, étiquette de date.",
+   "a_verifier": "Durée de conservation indiquée par une source professionnelle ; pas de promesse chiffrée sans source.",
+   "linkedin": "Carrousel : ranger les gâteaux de l'Aïd",
+   "vague": 2
+  },
+  {
+   "id": "rs-103",
+   "titre": "Plats du ftour : les deux heures à température ambiante",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "ftour",
+    "restes",
+    "température ambiante",
+    "deux heures"
+   ],
+   "preuve": "Filme une table de ftour et un minuteur de cuisine posé près des plats chauds.",
+   "a_verifier": "Règle des deux heures de l'autorité sanitaire (à confirmer pour le Maroc).",
+   "linkedin": "Post : la règle des deux heures à table",
+   "vague": 2
+  },
+  {
+   "id": "rs-104",
+   "titre": "Dattes du Ramadan : trois variétés et leur étiquette d'origine",
+   "serie": "terroir",
+   "peur": "Fraude et authenticité",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "dattes",
+    "variétés",
+    "Ramadan",
+    "origine"
+   ],
+   "preuve": "Filme trois variétés de dattes en vrac avec l'étiquette d'origine visible.",
+   "a_verifier": "Différences de variétés et mention d'origine ; indication géographique si elle existe.",
+   "linkedin": "Carrousel : trois dattes, trois origines",
+   "vague": 2
+  },
+  {
+   "id": "rs-105",
+   "titre": "Briouates et pastilla : congeler avant de frire",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "briouates",
+    "congélation",
+    "friture",
+    "Ramadan"
+   ],
+   "preuve": "Filme des briouates alignées sur un plateau pour la congélation à plat, puis la mise en sac.",
+   "a_verifier": "Conseil professionnel sur la congélation de pâtes farcies ; pas de chiffres sans test.",
+   "linkedin": "Post : préparer les briouates avant le mois de Ramadan",
+   "vague": 2
+  },
+  {
+   "id": "rs-106",
+   "titre": "Liste de courses du Ramadan : une page par semaine",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "courses",
+    "Ramadan",
+    "liste",
+    "budget"
+   ],
+   "preuve": "Filme une liste de courses papier posée sur le plan de travail, puis un caddie avec des produits génériques.",
+   "a_verifier": "Aucun chiffre de budget sans source (HCP ou enquête officielle).",
+   "linkedin": "Post : une liste par semaine, moins de gaspillage",
+   "vague": 2
+  },
+  {
+   "id": "rs-107",
+   "titre": "Viande de l'Aïd al-Adha : portions et congélation",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "Aïd al-Adha",
+    "mouton",
+    "viande",
+    "congélation"
+   ],
+   "preuve": "Filme le découpage en portions et l'emballage en sacs étiquetés.",
+   "a_verifier": "Recommandations de l'autorité sanitaire (ONSSA) pour la conservation de la viande de l'Aïd.",
+   "linkedin": "Carrousel : organiser la viande de l'Aïd",
+   "vague": 3
+  },
+  {
+   "id": "rs-108",
+   "titre": "Abats du mouton le jour de l'Aïd : cuire ou congeler vite",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "abats",
+    "mouton",
+    "Aïd",
+    "foie"
+   ],
+   "preuve": "Filme les abats en bac, rangés dans un frigo ou sur de la glace, thermomètre visible.",
+   "a_verifier": "Délai de consommation des abats frais selon l'autorité sanitaire.",
+   "linkedin": "Post : les abats d'abord, parce qu'ils se gardent peu",
+   "vague": 3
+  },
+  {
+   "id": "rs-109",
+   "titre": "Marché du Ramadan : repérer la date de fabrication",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Ramadan et fêtes",
+   "mots_cles": [
+    "marché",
+    "Ramadan",
+    "date",
+    "pâtisserie"
+   ],
+   "preuve": "Filme un étal de pâtisseries et l'étiquette de date si elle est présente.",
+   "a_verifier": "Mentions obligatoires sur les denrées préemballées et en vrac.",
+   "linkedin": "Post : une étiquette de date sur un étal",
+   "vague": 2
+  },
+  {
+   "id": "rs-110",
+   "titre": "Thermomètre de frigo : la température affichée",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "frigo",
+    "thermomètre",
+    "°C",
+    "chaîne du froid"
+   ],
+   "preuve": "Filme un thermomètre posé dans le frigo, cadran lisible, porte fermée puis ouverte.",
+   "a_verifier": "Température maximale recommandée du frigo (ONSSA, autorité sanitaire) en °C.",
+   "linkedin": "Post : un thermomètre de frigo coûte quelques dirhams",
+   "vague": 1
+  },
+  {
+   "id": "rs-111",
+   "titre": "Se laver les mains en cuisine pro : le geste complet",
+   "serie": "coulisses_chef",
+   "peur": "Gestes de pro",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "mains",
+    "lavage",
+    "savon",
+    "hygiène"
+   ],
+   "preuve": "Filme le lavage complet des mains avec un chronomètre visible.",
+   "a_verifier": "Durée de lavage recommandée par l'OMS ou l'autorité sanitaire.",
+   "linkedin": "Post : le geste qui ouvre chaque service",
+   "vague": 1
+  },
+  {
+   "id": "rs-112",
+   "titre": "Torchon et éponge : changer et laver souvent",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "torchon",
+    "éponge",
+    "hygiène",
+    "cuisine"
+   ],
+   "preuve": "Filme un torchon et une éponge posés sur l'évier, puis un panier de linge dédié.",
+   "a_verifier": "Source sanitaire sur la fréquence de lavage des torchons et des éponges.",
+   "linkedin": "Post : le torchon se change",
+   "vague": 4
+  },
+  {
+   "id": "rs-113",
+   "titre": "Couteau : l'affûtage avant d'acheter un nouveau",
+   "serie": "coulisses_chef",
+   "peur": "Gestes de pro",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "couteau",
+    "affûtage",
+    "sécurité",
+    "matériel"
+   ],
+   "preuve": "Filme l'affûtage d'un couteau sur pierre puis un test de coupe sur une tomate.",
+   "a_verifier": "Aucune affirmation chiffrée sans test filmé.",
+   "linkedin": "Post : un couteau bien affûté coupe plus sûr",
+   "vague": 4
+  },
+  {
+   "id": "rs-114",
+   "titre": "Restes en bac hermétique : étiqueter la date",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "restes",
+    "bac",
+    "étiquette",
+    "date"
+   ],
+   "preuve": "Filme le geste d'écrire la date et le contenu sur un ruban collé sur un bac.",
+   "a_verifier": "Durée maximale de conservation des restes cuits au frigo (ONSSA, règle UE).",
+   "linkedin": "Post : un ruban, un feutre, plus de restes oubliés",
+   "vague": 1
+  },
+  {
+   "id": "rs-115",
+   "titre": "Plastique, verre, inox : quel contenant au micro-ondes et au four",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "micro-ondes",
+    "verre",
+    "plastique",
+    "contenant"
+   ],
+   "preuve": "Filme les symboles au fond de plusieurs contenants en gros plan (micro-ondes, four, congélateur).",
+   "a_verifier": "Signification des symboles alimentaires et mentions « utilisable au micro-ondes ».",
+   "linkedin": "Carrousel : lire les symboles d'un contenant",
+   "vague": 4
+  },
+  {
+   "id": "rs-116",
+   "titre": "Poêle antiadhésive rayée : savoir quand la remplacer",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "poêle",
+    "antiadhésif",
+    "rayure",
+    "matériel"
+   ],
+   "preuve": "Filme une poêle rayée et une poêle neuve, gros plan sur la surface.",
+   "a_verifier": "Recommandation du fabricant ou de l'autorité sanitaire sur les poêles abîmées.",
+   "linkedin": "Post : changer une poêle abîmée",
+   "vague": 4
+  },
+  {
+   "id": "rs-117",
+   "titre": "Glacière : garder le froid pendant les courses",
+   "serie": "reflexe",
+   "peur": "Sécurité et conservation",
+   "categorie": "Hygiène, froid et matériel",
+   "mots_cles": [
+    "glacière",
+    "trajet",
+    "froid",
+    "courses"
+   ],
+   "preuve": "Filme une glacière avec pains de glace et un thermomètre, produits génériques.",
+   "a_verifier": "Conseils de chaîne du froid pour le transport des denrées (durée).",
+   "linkedin": "Post : la glacière, un outil de chaîne du froid",
+   "vague": 4
+  },
+  {
+   "id": "rs-118",
+   "titre": "Liste d'ingrédients : l'ordre décroissant",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "ingrédients",
+    "ordre",
+    "étiquette",
+    "liste"
+   ],
+   "preuve": "Filme une étiquette générique avec le doigt qui suit les ingrédients du premier au dernier.",
+   "a_verifier": "Règle de l'ordre décroissant des ingrédients (règlement UE 1169/2011 et norme marocaine).",
+   "linkedin": "Carrousel : lire une liste d'ingrédients dans l'ordre",
+   "vague": 1
+  },
+  {
+   "id": "rs-119",
+   "titre": "Code E : un additif n'est pas un danger, c'est un code",
+   "serie": "reflexe",
+   "peur": "Rumeur à démentir",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "additifs",
+    "code E",
+    "conservateur",
+    "étiquette"
+   ],
+   "preuve": "Filme une liste d'ingrédients avec un code E surligné et une liste officielle affichée à l'écran.",
+   "a_verifier": "Liste officielle des additifs autorisés (Maroc, UE) et leur rôle ; aucun jugement sanitaire sans source.",
+   "linkedin": "Post : un code E, un rôle, une liste officielle",
+   "vague": 4
+  },
+  {
+   "id": "rs-120",
+   "titre": "« Fabriqué » ou « conditionné au Maroc » : deux mentions différentes",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "origine",
+    "fabriqué",
+    "conditionné",
+    "étiquette"
+   ],
+   "preuve": "Filme deux étiquettes génériques avec les mentions « fabriqué » et « conditionné » en gros plan.",
+   "a_verifier": "Distinction légale entre le pays d'origine et le lieu de conditionnement.",
+   "linkedin": "Post : deux mots, deux origines",
+   "vague": 4
+  },
+  {
+   "id": "rs-121",
+   "titre": "Poids net, poids égoutté, poids brut : trois mentions",
+   "serie": "reflexe",
+   "peur": "Décoder l'étiquette",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "poids net",
+    "égoutté",
+    "poids brut",
+    "prix au kilo"
+   ],
+   "preuve": "Filme une boîte avec la mention du poids net et un poids égoutté mesuré sur la balance.",
+   "a_verifier": "Définitions des poids et mention du prix au kilo.",
+   "linkedin": "Carrousel : trois poids sur une boîte",
+   "vague": 4
+  },
+  {
+   "id": "rs-122",
+   "titre": "Prix au kilo : comparer deux emballages",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "prix au kilo",
+    "comparer",
+    "emballage",
+    "courses"
+   ],
+   "preuve": "Filme l'étiquette de rayon avec prix et prix au kilo, deux produits côte à côte.",
+   "a_verifier": "Obligation d'affichage du prix au kilo au Maroc.",
+   "linkedin": "Post : comparer au kilo, pas au paquet",
+   "vague": 1
+  },
+  {
+   "id": "rs-123",
+   "titre": "Labels officiels : bio, indication géographique, terroir",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "label",
+    "bio",
+    "indication géographique",
+    "terroir"
+   ],
+   "preuve": "Filme trois logos de labels officiels et le registre officiel affiché à l'écran.",
+   "a_verifier": "Labels officiels marocains (SDOQ) : liste, définition, contrôle.",
+   "linkedin": "Carrousel : trois labels officiels, ce qu'ils garantissent",
+   "vague": 4
+  },
+  {
+   "id": "rs-124",
+   "titre": "« Maison » ou « artisanal » : ce que le mot n'impose pas",
+   "serie": "reflexe",
+   "peur": "Fraude et authenticité",
+   "categorie": "Étiquettes et réglementation",
+   "mots_cles": [
+    "maison",
+    "artisanal",
+    "mention",
+    "étiquette"
+   ],
+   "preuve": "Filme un produit étiqueté « maison » et sa liste d'ingrédients complète.",
+   "a_verifier": "Encadrement légal des mentions « maison » et « artisanal ».",
+   "linkedin": "Post : un mot sur l'emballage, une liste à lire",
+   "vague": 4
+  },
+  {
+   "id": "rs-125",
+   "titre": "Épluchures propres : les cuire en bouillon",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "épluchures",
+    "bouillon",
+    "anti-gaspillage",
+    "légumes"
+   ],
+   "preuve": "Filme un sac d'épluchures propres et la marmite de bouillon.",
+   "a_verifier": "Règles d'hygiène sur l'utilisation des épluchures ; aucune promesse santé.",
+   "linkedin": "Post : un bouillon à partir des épluchures",
+   "vague": 4
+  },
+  {
+   "id": "rs-126",
+   "titre": "Congélateur : l'inventaire du dimanche",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "congélateur",
+    "inventaire",
+    "stock",
+    "rotation"
+   ],
+   "preuve": "Filme le congélateur ouvert et la liste papier collée sur la porte.",
+   "a_verifier": "Durée maximale de congélation par catégorie (autorité sanitaire).",
+   "linkedin": "Post : un inventaire de cinq minutes",
+   "vague": 1
+  },
+  {
+   "id": "rs-127",
+   "titre": "Gros format ou petit format : le prix au kilo décide",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "gros format",
+    "petit format",
+    "prix au kilo",
+    "gaspillage"
+   ],
+   "preuve": "Filme deux formats génériques avec le prix au kilo à l'étiquette.",
+   "a_verifier": "Aucun chiffre sans étiquette filmée.",
+   "linkedin": "Post : acheter en gros, seulement si on consomme",
+   "vague": 4
+  },
+  {
+   "id": "rs-128",
+   "titre": "Cuisiner une fois, manger trois repas",
+   "serie": "coulisses_chef",
+   "peur": "Anti-gaspillage",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "menu",
+    "semaine",
+    "restes",
+    "préparation"
+   ],
+   "preuve": "Filme le plan de cuisson du dimanche et trois repas dérivés du même plat.",
+   "a_verifier": "Conservation des plats cuits (ONSSA, règle UE).",
+   "linkedin": "Carrousel : un plat, trois repas",
+   "vague": 4
+  },
+  {
+   "id": "rs-129",
+   "titre": "Produits à date courte en solde : bien acheter",
+   "serie": "reflexe",
+   "peur": "Bon choix et budget",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "date courte",
+    "solde",
+    "DLC",
+    "magasin"
+   ],
+   "preuve": "Filme un rayon de produits à date courte avec l'étiquette de réduction.",
+   "a_verifier": "Règle de vente des produits proches de la DLC ; différence DLC et DDM.",
+   "linkedin": "Post : acheter court, consommer vite",
+   "vague": 4
+  },
+  {
+   "id": "rs-130",
+   "titre": "Légumes irréguliers au marché : les trier sans les jeter",
+   "serie": "reflexe",
+   "peur": "Anti-gaspillage",
+   "categorie": "Budget et anti-gaspillage",
+   "mots_cles": [
+    "légumes",
+    "calibre",
+    "marché",
+    "gaspillage"
+   ],
+   "preuve": "Filme un étal de légumes irréguliers et un cuisinier qui les trie.",
+   "a_verifier": "Critères officiels de qualité des fruits et légumes frais ; aucune norme sans source.",
+   "linkedin": "Post : l'aspect n'est pas la qualité",
+   "vague": 4
   }
  ],
  "veille": {
@@ -1859,6 +3739,74 @@
    "Aucune vidéo sans lien vers la source officielle de l'alerte, lu par Jaouad avant publication.",
    "Délai cible : 24 à 48 h. Si la source n'est pas lisible ou datée, on ne publie pas."
   ]
+ },
+ "categories_reserve": [
+  "Épices et aromates",
+  "Huiles et matières grasses",
+  "Viandes et volailles",
+  "Poissons et fruits de mer",
+  "Lait, œufs et fromages",
+  "Pain, céréales et légumineuses",
+  "Fruits et légumes",
+  "Sucre, miel et pâtisserie",
+  "Boissons, thé et eau",
+  "Conserves et épicerie",
+  "Ramadan et fêtes",
+  "Hygiène, froid et matériel",
+  "Étiquettes et réglementation",
+  "Budget et anti-gaspillage"
+ ],
+ "classement_banque": {
+  "1": "Sucre, miel et pâtisserie",
+  "2": "Hygiène, froid et matériel",
+  "3": "Huiles et matières grasses",
+  "4": "Huiles et matières grasses",
+  "5": "Huiles et matières grasses",
+  "6": "Épices et aromates",
+  "7": "Budget et anti-gaspillage",
+  "8": "Ramadan et fêtes",
+  "9": "Épices et aromates",
+  "10": "Épices et aromates",
+  "11": "Ramadan et fêtes",
+  "12": "Pain, céréales et légumineuses",
+  "13": "Boissons, thé et eau",
+  "14": "Hygiène, froid et matériel",
+  "15": "Pain, céréales et légumineuses",
+  "16": "Huiles et matières grasses",
+  "17": "Hygiène, froid et matériel",
+  "18": "Viandes et volailles",
+  "19": "Huiles et matières grasses",
+  "20": "Viandes et volailles",
+  "21": "Huiles et matières grasses",
+  "22": "Sucre, miel et pâtisserie",
+  "23": "Conserves et épicerie",
+  "24": "Budget et anti-gaspillage",
+  "25": "Ramadan et fêtes",
+  "26": "Fruits et légumes",
+  "27": "Fruits et légumes",
+  "28": "Ramadan et fêtes",
+  "29": "Sucre, miel et pâtisserie",
+  "30": "Poissons et fruits de mer",
+  "31": "Huiles et matières grasses",
+  "32": "Hygiène, froid et matériel",
+  "33": "Conserves et épicerie",
+  "34": "Hygiène, froid et matériel",
+  "35": "Viandes et volailles",
+  "36": "Pain, céréales et légumineuses",
+  "37": "Lait, œufs et fromages",
+  "38": "Budget et anti-gaspillage",
+  "39": "Épices et aromates",
+  "40": "Boissons, thé et eau",
+  "41": "Conserves et épicerie",
+  "42": "Pain, céréales et légumineuses",
+  "43": "Viandes et volailles",
+  "44": "Viandes et volailles",
+  "45": "Lait, œufs et fromages",
+  "46": "Hygiène, froid et matériel",
+  "47": "Viandes et volailles",
+  "48": "Lait, œufs et fromages",
+  "49": "Hygiène, froid et matériel",
+  "50": "Étiquettes et réglementation"
  },
  "banque_titres": {
   "1": "Vrai Faux : Le miel dans le thé brûlant",

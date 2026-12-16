@@ -32,7 +32,7 @@ def texts(data: dict) -> list[tuple[str, str]]:
     for e in data["podcast"]["episodes"]:
         out.append((f"podcast-{e['n']}", " ".join([e["titre"], *e["plan"], *e["clips"]])))
     for r in data.get("idees_reserve", []):
-        out.append((r["id"], " ".join([r["titre"], r["preuve"], r["a_verifier"], r["linkedin"]])))
+        out.append((r["id"], " ".join([r["titre"], r["preuve"], r["a_verifier"], r["linkedin"], *r.get("mots_cles", [])])))
     v = data.get("veille", {})
     for x in v.get("saisons", []):
         out.append((x["id"], " ".join([x["titre"], *x["angles"]])))
@@ -82,6 +82,15 @@ def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
             errs.append(f"{r['id']}: série, vague ou titre invalide")
         if not r.get("a_verifier") or not r.get("preuve", "").startswith("Filme"):
             errs.append(f"{r['id']}: « a_verifier » ou « preuve » (Filme…) manquant")
+    cats = data.get("categories_reserve", [])
+    for r in data.get("idees_reserve", []):
+        if r.get("categorie") not in cats or not (2 <= len(r.get("mots_cles", [])) <= 6):
+            errs.append(f"{r['id']}: catégorie inconnue ou mots-clés (2 à 6) manquants")
+    for rank, cat in data.get("classement_banque", {}).items():
+        if cat not in cats:
+            errs.append(f"banque n°{rank}: catégorie inconnue")
+    if bank_ranks is not None and data.get("classement_banque") and {int(k) for k in data["classement_banque"]} != set(bank_ranks):
+        errs.append("classement_banque : tous les rangs de la banque doivent être classés")
     for ref in data.get("references_officielles", []):
         if not ref["url"].startswith("https://"):
             errs.append(f"référence sans https : {ref['nom']}")
@@ -100,6 +109,22 @@ def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
     return errs
 
 
+def reserve_markdown(data: dict) -> str:
+    """Lecture à plat de la réserve, classée par catégorie de mots-clés (même contenu que l'onglet Banque > Réserve)."""
+    lines = ["# Réserve d'idées par catégorie de mots-clés", "",
+             f"{len(data['idees_reserve'])} sujets à scripter, tous à sourcer avant d'écrire (colonne « À vérifier »). "
+             "Généré par `saga studio` depuis `docs/studio/studio.json` : ne pas modifier à la main.", ""]
+    for cat in data["categories_reserve"]:
+        items = [r for r in data["idees_reserve"] if r["categorie"] == cat]
+        kws = sorted({k.lower() for r in items for k in r["mots_cles"]})
+        lines += [f"## {cat} ({len(items)})", "", "Mots-clés : " + ", ".join(kws), ""]
+        for r in items:
+            lines += [f"- **{r['id'].upper()} · {r['titre']}** (vague {r['vague']}, {r['peur']}) — mots-clés : {', '.join(r['mots_cles'])}",
+                      f"  - Plan réel : {r['preuve']}", f"  - À vérifier : {r['a_verifier']}", f"  - LinkedIn : {r['linkedin']}"]
+        lines.append("")
+    return "\n".join(lines)
+
+
 def export(out: Path = SITE, source: Path = SOURCE, bank: Path = BANK) -> dict:
     data = load(source)
     titles = {}
@@ -116,5 +141,7 @@ def export(out: Path = SITE, source: Path = SOURCE, bank: Path = BANK) -> dict:
     data["banque_titres"] = {str(k): v for k, v in titles.items()}
     Path(out).mkdir(parents=True, exist_ok=True)
     (Path(out) / "studio.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if Path(out).name == "site":
+        (Path(out).parent / "reserve_par_categorie.md").write_text(reserve_markdown(data), encoding="utf-8")
     return {"posts": len(data["linkedin"]["posts"]), "reels": len(data["reels_vie"]),
             "episodes": len(data["podcast"]["episodes"]), "reserve": len(data.get("idees_reserve", [])), "references": len(data.get("references_officielles", [])), "outils": len(data["outils"]), "dir": str(out)}
