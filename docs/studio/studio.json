@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "titre": "Studio Chef Jaouad",
+    "maj": "2026-12-16",
+    "note": "Brouillons à valider par Jaouad. Tout est en français : c'est lui qui relit et reformule avec ses mots. Aucun chiffre de marché inventé : les repères chiffrés viennent des scripts déjà vérifiés de la banque."
+  },
+
+  "marque": {
+    "promesse": "Le chef qui lit l'étiquette à ta place.",
+    "mission": "Rendre Jaouad connu et crédible : l'expert qui explique ce qu'il faut vérifier avant d'acheter, de cuisiner et de conserver. Une idée, une preuve, un geste, par contenu.",
+    "piliers": [
+      {"nom": "Le réflexe étiquette", "part": "40 %", "desc": "Lire une étiquette, une liste d'ingrédients, une date, en 20 secondes.", "reseaux": "TikTok · Reels · Shorts · LinkedIn"},
+      {"nom": "Vrai ou faux de cuisine", "part": "20 %", "desc": "Un verdict net sur une croyance répandue, avec source. Validation humaine obligatoire.", "reseaux": "TikTok · Reels · Podcast"},
+      {"nom": "Coulisses du métier", "part": "20 %", "desc": "Cuisine pro, réception des marchandises, chaîne du froid, coût matière : ce que le client ne voit pas.", "reseaux": "Reels · LinkedIn · Podcast"},
+      {"nom": "Terroir du Maroc", "part": "10 %", "desc": "Origine, saison, comment bien acheter un produit du terroir. Rencontres avec des producteurs.", "reseaux": "Reels · LinkedIn · Podcast"},
+      {"nom": "Transparence et IA", "part": "10 %", "desc": "Comment les vidéos sont faites, ce qui est généré par IA, ce qui est filmé par Jaouad.", "reseaux": "LinkedIn · Podcast"}
+    ],
+    "couleurs": [
+      {"nom": "Bordeaux", "hex": "#7b1e3a", "usage": "Titres, bandeaux, boutons principaux"},
+      {"nom": "Or safran", "hex": "#c8962b", "usage": "Numéros, accents, mot-clé mis en avant"},
+      {"nom": "Crème", "hex": "#faf7f2", "usage": "Fonds clairs, cartes, couvertures"},
+      {"nom": "Encre", "hex": "#1f2328", "usage": "Texte courant"},
+      {"nom": "Jaune étiquette", "hex": "#ffd23f", "usage": "Mot-clé géant à l'écran (fond jaune, texte sombre)"},
+      {"nom": "Vert validé", "hex": "#1f7a4d", "usage": "Verdict « vrai », statut validé"}
+    ],
+    "typographies": [
+      {"nom": "Noto Sans Arabic", "usage": "Darija en lettres arabes (sous-titres, couvertures)"},
+      {"nom": "Noto Sans / Inter", "usage": "Français : titres en gras, corps en normal"}
+    ],
+    "ton": {
+      "fais": [
+        "Parler comme un grand frère du métier : calme, direct, un peu malicieux.",
+        "Une idée, une preuve, un geste concret par contenu.",
+        "Dire la limite d'un test maison : c'est un indice, pas une analyse de laboratoire.",
+        "Citer la source officielle ou montrer l'étiquette réelle.",
+        "Terminer par une action simple : envoyer à la famille, vérifier chez soi."
+      ],
+      "evite": [
+        "Aucune promesse de santé (guérit, détox, immunité, régime miracle).",
+        "Aucune marque nommée pour la critiquer ; on parle de catégories de produits.",
+        "Aucun chiffre ou étude que l'on ne peut pas sourcer.",
+        "Aucune accusation d'une profession (bouchers, commerçants, producteurs).",
+        "Pas d'accroche en question : une affirmation ou un objet."
+      ]
+    },
+    "formules": {
+      "signatures": ["Mon réflexe : …", "Retourne le sachet.", "Lis l'étiquette avant de payer.", "Envoie-le à ta famille."],
+      "accroches": [
+        "Ton {produit} est peut-être {problème}.",
+        "« {mention} » sur l'étiquette : voilà ce que ça veut dire.",
+        "{Chiffre} secondes pour vérifier {produit}.",
+        "{Produit} : trois noms, trois produits différents.",
+        "Ce que je fais avant d'acheter {produit}."
+      ],
+      "fins": ["Envoie-le à ta famille.", "Partage-le dans le groupe famille.", "Envoie-le à celui qui y croit encore.", "Garde-le pour tes prochaines courses."]
+    },
+    "hashtags": {
+      "marque": ["#LeRéflexeDuChef", "#ChefJaouad"],
+      "thèmes": ["#étiquette", "#Maroc", "#cuisine", "#sécuritéalimentaire", "#terroir"],
+      "linkedin": ["#SécuritéAlimentaire", "#AgroAlimentaire", "#Maroc", "#Restauration"]
+    },
+    "avant_publication": [
+      "Le contenu a été relu et reformulé par Jaouad avec ses mots.",
+      "Chaque affirmation chiffrée a une source (champ « sources » de la banque).",
+      "Unités marocaines : °C, g/kg, ml/L, dirhams. Aucun °F, oz, lb.",
+      "Aucune marque, aucun logo, aucun texte lisible sur un emballage montré.",
+      "Les images IA ne servent jamais de preuve : une vraie étiquette ou une source officielle apparaît.",
+      "Étiquette « contenu généré par IA » activée sur la plateforme si des images ou une voix sont générées.",
+      "Fin de vidéo : action de partage (WhatsApp) ; commentaire épinglé prêt.",
+      "Vrai/faux : validation humaine explicite avant publication."
+    ],
+    "gestion_de_crise": [
+      "Une erreur factuelle est signalée : vérifier la source, corriger dans l'heure, épingler un commentaire de correction, republier si besoin.",
+      "Une marque se reconnaît dans un contenu : retirer le plan, remercier, vérifier qu'aucune marque n'est identifiable.",
+      "Commentaires agressifs : répondre une fois avec la source, ne pas débattre, signaler si insulte."
+    ]
+  },
+
+  "linkedin": {
+    "positionnement": "Sur LinkedIn, Jaouad n'est pas un « créateur de contenu » : c'est l'expert qui relie cuisine professionnelle, normes agro-alimentaires et consommateurs. Le public à convaincre : restaurateurs, agro-industriels, coopératives, écoles hôtelières, journalistes food, institutions. Objectif : être invité, cité, et recruté pour des collaborations, des formations et des tournages.",
+    "profil": {
+      "titres": [
+        "Chef pro & expert normes agro-alimentaires | Je lis l'étiquette à ta place",
+        "Chef de cuisine · Expert agro-industrie (hygiène, étiquetage, conservation) · Créateur du « Réflexe du Chef »",
+        "Sécurité alimentaire expliquée en 30 secondes · Chef & expert agro-industrie · Maroc"
+      ],
+      "a_propos": "Chef de cuisine professionnel et expert agro-industrie. Mon métier : que ce que l'on achète, cuisine et conserve soit sûr et honnête. Hygiène et sécurité alimentaire, étiquetage, conservation, coût matière, valorisation du terroir marocain.\n\nSur mes réseaux, je transforme ces normes en réflexes de 20 secondes : lire une étiquette, vérifier une date, ranger son frigo. Je cite mes sources, je dis les limites d'un test, et je signale ce qui est généré par IA.\n\nJe cherche : producteurs et coopératives à rencontrer, écoles hôtelières, restaurateurs, journalistes et institutions pour des contenus utiles au consommateur marocain.\n\n[Jaouad : ajoute ici ton chiffre réel d'années d'expérience et un fait vérifiable de ton parcours.]",
+      "mis_en_avant": [
+        "Épingler la meilleure vidéo « réflexe étiquette » (hébergée sur YouTube Shorts ou en natif).",
+        "Épingler le post de présentation (post n°1).",
+        "Ajouter le lien du podcast dès le premier épisode.",
+        "Ajouter un lien de contact professionnel (adresse e-mail dédiée) pour les collaborations."
+      ],
+      "visuels": [
+        "Photo : Jaouad en veste de cuisine, regard caméra, lumière naturelle, fond cuisine ou marché.",
+        "Bannière bordeaux et crème : « Le chef qui lit l'étiquette à ta place » + @jaouads.recipes.",
+        "Pas d'image IA pour la photo de profil : la confiance passe par le vrai visage."
+      ],
+      "checklist": [
+        "Titre avec les mots que l'on cherche : chef, agro-alimentaire, sécurité alimentaire, étiquetage.",
+        "Lieu : Maroc. Langue du profil : français ; section « À propos » avec une phrase en anglais.",
+        "Compétences : HACCP, sécurité alimentaire, étiquetage, restauration, formation.",
+        "Recommandations : demander 3 recommandations à d'anciens collègues ou clients.",
+        "URL personnalisée du profil."
+      ]
+    },
+    "reseau": {
+      "segments": [
+        {"nom": "Écoles hôtelières et centres de formation", "pourquoi": "Jaouad devient intervenant ou invité ; les étudiants relaient ses contenus.", "approche": "Proposer une intervention d'une heure : « Lire l'étiquette comme un professionnel ». Offrir un support clair et un quiz.", "message": "Bonjour [Prénom], je suis chef et expert en normes agro-alimentaires. Je prépare une intervention courte sur la lecture des étiquettes pour les futurs professionnels. Seriez-vous ouvert à un échange de 15 minutes ?"},
+        {"nom": "Coopératives et producteurs du terroir", "pourquoi": "Contenus de rencontre, authenticité, accès aux coulisses (huile, miel, épices, safran, argan, dattes).", "approche": "Proposer une visite filmée (avec accord écrit) et un contenu qui montre le savoir-faire sans promettre de bénéfices santé.", "message": "Bonjour [Prénom], je suis chef et je fais des vidéos pédagogiques sur le choix des produits du terroir. J'aimerais visiter votre site et filmer votre savoir-faire, avec votre accord. Pouvons-nous en parler ?"},
+        {"nom": "Restaurateurs et chefs", "pourquoi": "Légitimité entre pairs, partages, invitations au podcast.", "approche": "Commenter leurs publications avec une valeur ajoutée (un point d'hygiène, un repère de conservation), puis inviter.", "message": "Bonjour [Prénom], j'apprécie votre travail sur [sujet]. Je lance un podcast sur les coulisses de la cuisine et la sécurité alimentaire. Seriez-vous partant pour un épisode ?"},
+        {"nom": "Industrie agro-alimentaire et qualité", "pourquoi": "Réseau professionnel, missions de conseil, formations internes.", "approche": "Publier des analyses de normes et d'étiquetage ; proposer des ateliers qualité pour équipes de cuisine.", "message": "Bonjour [Prénom], je partage des repères simples sur l'étiquetage et la sécurité alimentaire destinés au grand public. Je serais heureux d'échanger avec vous sur vos retours terrain."},
+        {"nom": "Journalistes et médias food et consommation", "pourquoi": "Citations, interviews, visibilité hors réseaux sociaux.", "approche": "Envoyer une courte proposition de sujet avec une source officielle et une donnée vérifiable.", "message": "Bonjour [Prénom], je suis chef et expert en sécurité alimentaire. Je peux vous éclairer sur [sujet de saison : Ramadan, Aïd, chaleur] avec des repères sourcés. Un échange vous serait-il utile ?"},
+        {"nom": "Associations de consommateurs et institutions", "pourquoi": "Crédibilité, relais d'information, campagnes communes.", "approche": "Proposer une courte série de conseils validés avec leurs équipes, sous leur contrôle éditorial.", "message": "Bonjour [Prénom], je produis des contenus pédagogiques sur la lecture des étiquettes. Je serais heureux de les faire relire par votre équipe et de collaborer sur une série d'information."},
+        {"nom": "Créateurs food marocains et diaspora", "pourquoi": "Collaborations croisées, audience complémentaire (recettes de leur côté, vérification du mien).", "approche": "Duo : leur recette, mon « réflexe du chef » sur un ingrédient clé.", "message": "Salut [Prénom], ta recette de [plat] est top. J'ai une idée de duo : toi la recette, moi le réflexe du chef sur l'ingrédient clé. Tu serais partant ?"}
+      ],
+      "routine_quotidienne": [
+        "10 minutes : commenter 5 publications de personnes du réseau cible avec une vraie valeur ajoutée (pas de « bravo » seul).",
+        "5 minutes : envoyer quelques invitations ciblées avec un mot personnalisé (modèles ci-dessus), sans en envoyer en masse.",
+        "5 minutes : répondre à tous les commentaires de ses propres posts, dans l'heure.",
+        "Une fois par semaine : remercier publiquement une personne ou une structure qui a aidé."
+      ],
+      "regles": [
+        "Jamais de message de vente dans la première invitation.",
+        "Ne jamais citer ni critiquer une marque ou une personne nommément.",
+        "Toujours demander l'accord écrit avant de filmer ou citer un tiers.",
+        "Un message personnalisé vaut mieux que cent invitations génériques."
+      ]
+    },
+    "posts": [
+      {"id": "li-01", "titre": "Présentation : le chef qui lit l'étiquette", "jour": "Mardi", "format": "Texte + photo", "accroche": "Je lis l'étiquette à votre place. Voici pourquoi.", "corps": "Je suis chef de cuisine et expert en normes agro-alimentaires.\n\nDans mon métier, une étiquette n'est pas un décor : c'est un document qui dit ce qu'il y a dans le produit, dans quel ordre, jusqu'à quand, et comment le conserver.\n\nPourtant, la plupart d'entre nous l'ignorent en faisant les courses.\n\nAlors j'ai décidé de la lire à voix haute. Chaque semaine : une vidéo de 20 secondes, un produit, un réflexe. Pas de peur, pas de régime à la mode, pas de marque pointée du doigt. Des repères vérifiables, des sources, et les limites quand un test maison ne prouve rien.\n\nSi vous travaillez dans la restauration, l'agro-alimentaire ou la formation, j'aimerais échanger avec vous.", "cta": "Dites-moi en commentaire le produit dont vous aimeriez que je lise l'étiquette en premier.", "hashtags": ["#SécuritéAlimentaire", "#AgroAlimentaire", "#Maroc"], "visuel": "Photo de Jaouad en cuisine, une étiquette à la main (sans marque lisible).", "banque": null, "verification": "Aucune affirmation chiffrée. Relire la phrase « expert » avec les diplômes et années réels."},
+      {"id": "li-02", "titre": "La liste d'ingrédients suit l'ordre du poids", "jour": "Jeudi", "format": "Carrousel 6 pages", "accroche": "Le premier ingrédient de la liste est le plus abondant du produit.", "corps": "En Europe, la réglementation impose de lister les ingrédients par ordre décroissant de poids au moment de la fabrication. Le premier ingrédient est donc celui dont il y a le plus.\n\nCe que j'en fais en pratique :\n1. Je retourne le produit.\n2. Je lis les trois premiers ingrédients.\n3. Si le sel, le sucre ou un amidon arrive avant l'ingrédient que je voulais acheter, je m'interroge.\n\nUne exception existe pour certains mélanges d'épices sans épice dominante, listés « en proportion variable ». Ce n'est donc pas une preuve de fraude, c'est un signal à lire avec attention.\n\nÀ vérifier pour le marché marocain : la règle applicable côté ONSSA.", "cta": "Envoyez ce carrousel à la personne qui fait les courses chez vous.", "hashtags": ["#Étiquetage", "#SécuritéAlimentaire", "#Consommateur"], "visuel": "Carrousel : 1 titre, 2 la règle, 3 exemple de lecture, 4 l'exception, 5 mon réflexe, 6 appel à partager.", "banque": 10, "verification": "Source : règlement européen 1169/2011 (article 18). À confirmer côté ONSSA avant publication."},
+      {"id": "li-03", "titre": "74 °C à cœur : le seul chiffre qui compte", "jour": "Mardi", "format": "Vidéo 30 s + texte", "accroche": "On ne lave pas le poulet cru. On le cuit à 74 °C à cœur.", "corps": "Laver le poulet cru envoie des éclaboussures chargées de bactéries sur le plan de travail, la vaisselle et les légumes.\n\nCe qui rend le poulet sûr, ce n'est pas l'eau : c'est la cuisson. Une température de 74 °C à cœur, mesurée avec une sonde.\n\nEn cuisine professionnelle, on ne devine pas : on mesure. Une sonde coûte peu et remplace des années d'à-peu-près.\n\nMa routine : sécher avec du papier absorbant, se laver les mains, nettoyer le plan de travail, cuire, mesurer.", "cta": "Quel geste de sécurité vos équipes appliquent-elles toujours ? Je les compare dans les commentaires.", "hashtags": ["#HACCP", "#SécuritéAlimentaire", "#Restauration"], "visuel": "Vidéo courte : sonde plantée dans le poulet, 74 °C affiché.", "banque": null, "verification": "Repère déjà vérifié dans la fiche « Pour Jaouad » (poulet cru). Garder la formulation prudente."},
+      {"id": "li-04", "titre": "Coût matière : un chef calcule avant de cuisiner", "jour": "Jeudi", "format": "Texte + photo d'un tableau", "accroche": "Un plat ne se prépare pas avant d'avoir été calculé.", "corps": "Dans un restaurant, chaque plat a une fiche technique : les quantités, le prix de chaque ingrédient, le coût total, puis le prix de vente.\n\nLe coût matière est la part du prix de vente qui sert à acheter les ingrédients. Chaque établissement vise son propre repère, selon son concept, ses charges et son service.\n\nCe calcul change tout :\n• on repère l'ingrédient qui coûte trop cher,\n• on réduit les pertes,\n• on explique à un client pourquoi un plat a un prix.\n\nJe prépare une série qui montre ce calcul en 20 secondes avec les prix du jour.", "cta": "Si vous gérez une cuisine, quel est votre plus gros poste de perte ? Je prendrai les réponses pour la série.", "hashtags": ["#Restauration", "#CoûtMatière", "#Cuisine"], "visuel": "Photo d'une fiche technique remplie à la main, sans prix réels d'un fournisseur nommé.", "banque": null, "verification": "Aucun chiffre ni pourcentage cité ; l'ajouter seulement avec la valeur propre à Jaouad."},
+      {"id": "li-05", "titre": "Lait en brique : pas de conservateur, un procédé", "jour": "Mardi", "format": "Vidéo + texte", "accroche": "« Le lait en brique contient des conservateurs. » C'est faux.", "corps": "Le lait UHT est chauffé à 135 °C minimum, puis conditionné dans un emballage stérile. C'est ce couple chaleur et emballage qui le conserve, pas un additif.\n\nFermée, la brique se garde sans frigo. Ouverte, elle va au frais et se consomme dans la durée indiquée sur l'emballage.\n\nPourquoi ce message est important : tant qu'une croyance simple circule en famille, une explication de 20 secondes vaut mieux qu'un long article.\n\nSource et détails dans la vidéo.", "cta": "Quel mythe alimentaire entendez-vous le plus souvent à table ? Je les ajoute à ma liste.", "hashtags": ["#SécuritéAlimentaire", "#Lait", "#VraiOuFaux"], "visuel": "Extrait de la vidéo n°45 (version validée par Jaouad).", "banque": 45, "verification": "Vrai/faux : validation humaine requise. Source citée dans la fiche de la banque."},
+      {"id": "li-06", "titre": "Huile d'olive : lire la mention, pas la photo", "jour": "Jeudi", "format": "Carrousel 5 pages", "accroche": "Vierge et extra vierge : deux mentions, deux niveaux de qualité.", "corps": "Sur une bouteille d'huile d'olive, la mention compte plus que l'image.\n\nL'extra vierge doit respecter une acidité maximale de 0,8 % ; la vierge peut aller jusqu'à 2 %. L'acidité est un critère de qualité parmi d'autres, ce n'est pas un signal de goût à lui seul.\n\nMon réflexe : lire la mention, regarder la date, choisir une bouteille foncée qui protège l'huile de la lumière.\n\nLa vierge reste très bonne pour cuisiner.", "cta": "Envoyez ce carrousel à quelqu'un qui achète de l'huile en vrac.", "hashtags": ["#HuileDOlive", "#Terroir", "#Étiquetage"], "visuel": "Carrousel avec plan réel de bouteilles foncées (sans marque).", "banque": 3, "verification": "Seuils d'acidité à confirmer côté ONSSA avant publication (note « verify » de la banque)."},
+      {"id": "li-07", "titre": "Jus, nectar, boisson : trois mots, trois produits", "jour": "Mardi", "format": "Infographie", "accroche": "Sur une bouteille, le nom de vente décide de tout.", "corps": "Jus, nectar, boisson aux fruits : ces mots ne désignent pas le même produit.\n\n• Jus : que du fruit, sans sucre ajouté.\n• Nectar : un mélange de jus, d'eau et de sucre.\n• Boisson aux fruits : souvent moins de fruit.\n\nCe que je regarde en premier : le nom de vente et le pourcentage de fruit sur l'étiquette, pas la photo d'orange sur le devant.\n\nSource disponible dans la fiche de la banque.", "cta": "Partagez l'infographie avec votre équipe achats si vous fournissez une cantine ou un petit-déjeuner.", "hashtags": ["#Étiquetage", "#Consommateur", "#AgroAlimentaire"], "visuel": "Infographie 3 colonnes, couleurs de la marque, sans bouteille de marque.", "banque": 40, "verification": "Une seule source dans la banque : en ajouter une seconde (réglementation locale) avant de publier."},
+      {"id": "li-08", "titre": "La chaîne du froid, en 4 gestes", "jour": "Jeudi", "format": "Vidéo 40 s", "accroche": "Un frigo bien rangé protège ce que l'on mange.", "corps": "En cuisine professionnelle, la chaîne du froid se joue sur quatre gestes :\n1. Réceptionner les produits frais, vérifier la température et la date.\n2. Ranger vite : le frais au frigo, pas sur le plan de travail.\n3. Séparer : cru en bas, cuit et prêt à manger en haut.\n4. Contrôler : un thermomètre dans le frigo, relevé chaque jour.\n\nLa même logique fonctionne à la maison, avec un thermomètre à quelques dirhams.", "cta": "Ranger le cru en bas : quelle autre habitude voulez-vous que je filme ?", "hashtags": ["#ChaîneDuFroid", "#HACCP", "#SécuritéAlimentaire"], "visuel": "Vidéo : étagères d'un frigo, flèches cru/cuit.", "banque": null, "verification": "Repères généraux de sécurité alimentaire ; ne pas donner de températures précises sans source officielle locale."},
+      {"id": "li-09", "titre": "Terroir : demander l'origine, la date, le lot", "jour": "Mardi", "format": "Texte + photo de marché", "accroche": "Acheter local ne suffit pas : il faut pouvoir poser trois questions.", "corps": "Quand j'achète un produit du terroir, je cherche trois informations :\n\n1. L'origine : d'où vient-il exactement ?\n2. La date : de quand est-il ?\n3. Le lot : peut-on retrouver sa trace ?\n\nUn producteur sérieux répond sans gêne. Un vendeur pressé change de sujet.\n\nCe n'est pas une accusation : c'est une habitude de professionnel. Elle protège le consommateur et valorise les producteurs qui travaillent bien.\n\nJe cherche des coopératives qui veulent montrer leur savoir-faire.", "cta": "Coopératives et producteurs : écrivez-moi en message privé.", "hashtags": ["#Terroir", "#Maroc", "#ProduitsLocaux"], "visuel": "Photo réelle d'un étal de marché, visages floutés si besoin.", "banque": null, "verification": "Contenu de principe, sans fait chiffré."},
+      {"id": "li-10", "titre": "Comment mes vidéos sont faites (et ce que l'IA ne fait pas)", "jour": "Jeudi", "format": "Texte long", "accroche": "L'IA ne lit pas les étiquettes à ma place. Elle m'aide à les montrer.", "corps": "Je suis transparent sur ma méthode :\n\n• Les idées viennent de mon métier et des questions que l'on me pose.\n• Les scripts sont vérifiés avec des sources avant d'être enregistrés.\n• Ma voix est la mienne, enregistrée par moi.\n• Les plans d'illustration (usine, cuisine, produits génériques) sont générés par IA et signalés comme tels.\n• Les preuves, elles, sont réelles : une étiquette filmée, une source officielle.\n\nL'IA accélère la production. Elle ne remplace ni l'expertise, ni la relecture, ni la responsabilité.\n\nSi vous travaillez avec l'IA dans l'alimentaire, je suis curieux de vos garde-fous.", "cta": "Quels garde-fous mettez-vous en place dans vos contenus ?", "hashtags": ["#IA", "#Transparence", "#CréationDeContenu"], "visuel": "Schéma simple : idée > source > voix > montage > publication, avec les étapes « IA » en or.", "banque": null, "verification": "Décrit le processus réel du projet (CLAUDE.md) : relire avec Jaouad avant publication."},
+      {"id": "li-11", "titre": "Bilan des premières semaines", "jour": "Mardi", "format": "Texte + capture", "accroche": "Voici ce que j'ai appris en publiant mes premières vidéos.", "corps": "Après [nombre] vidéos, voici trois leçons :\n\n1. La clarté de la promesse compte plus que la perfection du montage.\n2. Les gens partagent ce qui les protège : ce que je dis passe par WhatsApp en famille.\n3. Une preuve réelle vaut dix explications : une étiquette filmée de près convainc plus qu'un plan magnifique.\n\nProchaine étape : un podcast et des rencontres avec des producteurs.\n\nMerci à celles et ceux qui commentent et corrigent.", "cta": "Quelle vidéo vous a le plus servi ? Je la pousse en priorité.", "hashtags": ["#CréationDeContenu", "#Maroc", "#SécuritéAlimentaire"], "visuel": "Capture des statistiques réelles (floutée si besoin).", "banque": null, "verification": "Remplacer [nombre] par le chiffre réel ; ne citer que des statistiques réelles tirées de TikTok Studio."},
+      {"id": "li-12", "titre": "Appel à collaboration", "jour": "Jeudi", "format": "Texte + photo", "accroche": "Je cherche trois types de partenaires pour 2027.", "corps": "En 2027, je veux aller plus loin que les vidéos :\n\n1. Des coopératives et producteurs prêts à montrer leur savoir-faire.\n2. Des écoles hôtelières et centres de formation pour des interventions.\n3. Des restaurateurs et chefs pour mon podcast sur les coulisses de la cuisine.\n\nMon engagement : contenus sourcés, accord écrit avant de filmer, jamais de promesse de santé, transparence sur l'IA.\n\nSi cela vous parle, un message suffit.", "cta": "Écrivez-moi en message privé avec « Collaboration » en objet.", "hashtags": ["#Collaboration", "#Terroir", "#Restauration"], "visuel": "Photo de Jaouad avec un producteur ou en cuisine.", "banque": null, "verification": "Aucune donnée chiffrée."}
+    ],
+    "carrousels": [
+      {"titre": "Lire une étiquette en 20 secondes", "pages": ["Titre : Lis l'étiquette en 20 secondes", "1. Le nom de vente : ce que le produit est vraiment", "2. Les 3 premiers ingrédients : l'ordre du poids", "3. La date : limite de consommation ou durabilité minimale", "4. Le mode de conservation : avant et après ouverture", "5. Mon réflexe + Envoie-le à ta famille"]},
+      {"titre": "Les 5 réflexes de la cuisine pro à la maison", "pages": ["Titre : 5 réflexes de chef pour ta cuisine", "1. Sécher le poulet, ne pas le laver", "2. Cuisson : la sonde à 74 °C à cœur", "3. Cru en bas, cuit en haut", "4. Une planche, un usage", "5. Se laver les mains avant tout"]},
+      {"titre": "Ramadan : acheter et conserver en sécurité", "pages": ["Titre : Courses du Ramadan : les 5 vérifications", "1. La date, avant le prix", "2. Les mentions de conservation", "3. Le froid : rentrer vite à la maison", "4. Congeler en petites portions", "5. Ne pas recongeler un produit décongelé"]}
+    ],
+    "newsletter": {
+      "nom": "Le Réflexe du Chef (hebdomadaire)",
+      "structure": ["Le réflexe de la semaine (3 lignes)", "Une étiquette décryptée (image)", "Une source officielle à garder", "Le meilleur commentaire reçu", "Une question pour la semaine prochaine"],
+      "pourquoi": "Construire une liste de lecteurs qui n'appartient à aucune plateforme et préparer le podcast."
+    },
+    "rythme": "3 publications par semaine (mardi, jeudi, + une vidéo ou un carrousel le samedi), commentaires quotidiens, 1 newsletter par semaine."
+  },
+
+  "reels_vie": [
+    {"id": "rv-01", "titre": "Je lis trois étiquettes au rayon", "accroche": "Trois produits, trois listes d'ingrédients : voilà ce que je regarde.", "plans": ["Gros plan du dos de trois emballages, la main cache la marque.", "Doigt qui suit les trois premiers ingrédients.", "Jaouad face caméra : « Mon réflexe : les trois premiers. »"], "lieu": "Supermarché", "duree": "20-25 s", "materiel": "Téléphone, stabilisateur léger", "vague": 1, "banque": null, "preuve": "Une vraie étiquette lisible, sans marque visible"},
+    {"id": "rv-02", "titre": "Au marché : trois questions au vendeur", "accroche": "Origine, date, lot : trois questions qui ne coûtent rien.", "plans": ["Plan large du marché.", "Jaouad pose les trois questions (avec accord du vendeur).", "Texte à l'écran : Origine · Date · Lot."], "lieu": "Marché", "duree": "25 s", "materiel": "Téléphone, micro cravate", "vague": 1, "banque": null, "preuve": "Réponse réelle du vendeur, filmée avec son accord"},
+    {"id": "rv-03", "titre": "Ma cuisine avant le service : 3 gestes", "accroche": "Avant le premier plat, trois gestes que je ne saute jamais.", "plans": ["Lavage des mains.", "Thermomètre du frigo, relevé noté.", "Plan de travail nettoyé."], "lieu": "Cuisine professionnelle", "duree": "20 s", "materiel": "Téléphone, trépied", "vague": 1, "banque": null, "preuve": "Relevé de température réel"},
+    {"id": "rv-04", "titre": "Mon frigo : cru en bas, cuit en haut", "accroche": "Voilà comment je range mon frigo.", "plans": ["Étagères ouvertes, flèche cru/cuit.", "Main qui range une viande emballée en bas.", "Texte : Cru en bas."], "lieu": "Maison", "duree": "18 s", "materiel": "Téléphone", "vague": 1, "banque": null, "preuve": "Frigo réel de Jaouad"},
+    {"id": "rv-05", "titre": "La sonde : 74 °C à cœur", "accroche": "La seule façon de savoir : la sonde.", "plans": ["Sonde plantée au cœur du poulet.", "Écran : 74 °C.", "Jaouad : « Mon réflexe : je mesure. »"], "lieu": "Cuisine", "duree": "20 s", "materiel": "Thermomètre à sonde", "vague": 1, "banque": null, "preuve": "Afficheur de la sonde"},
+    {"id": "rv-06", "titre": "Réception des marchandises : date et température", "accroche": "À la livraison, je vérifie deux choses avant de signer.", "plans": ["Caisse de produits frais, thermomètre.", "Date sur l'emballage en gros plan.", "Signature sur le bon de livraison."], "lieu": "Réception de cuisine", "duree": "25 s", "materiel": "Téléphone", "vague": 4, "banque": null, "preuve": "Bon de livraison avec nom du fournisseur masqué"},
+    {"id": "rv-07", "titre": "Le coût d'un plat en 20 secondes", "accroche": "Un plat, trois lignes : ingrédient, quantité, prix du jour.", "plans": ["Fiche technique à la main.", "Calculatrice qui additionne.", "Résultat en dirhams (prix du jour réels)."], "lieu": "Cuisine ou bureau", "duree": "25 s", "materiel": "Téléphone, calculatrice", "vague": 4, "banque": null, "preuve": "Prix réels du jour, fournisseurs non nommés"},
+    {"id": "rv-08", "titre": "Huile d'olive : la mention et la date", "accroche": "Une bouteille, deux informations qui comptent.", "plans": ["Gros plan de la mention sur l'étiquette.", "Date de la bouteille.", "Bouteille foncée à côté d'une claire."], "lieu": "Cuisine", "duree": "22 s", "materiel": "Téléphone", "vague": 1, "banque": 3, "preuve": "Étiquette réelle (marque masquée)"},
+    {"id": "rv-09", "titre": "Jus, nectar ou boisson : le pourcentage de fruit", "accroche": "Je retourne la bouteille et je cherche un chiffre.", "plans": ["Trois bouteilles retournées.", "Doigt sur le pourcentage de fruit.", "Comparaison à l'écran."], "lieu": "Cuisine ou rayon", "duree": "22 s", "materiel": "Téléphone", "vague": 1, "banque": 40, "preuve": "Mention « nom de vente » et pourcentage lisibles"},
+    {"id": "rv-10", "titre": "Lait en brique : la liste d'ingrédients", "accroche": "Une brique de lait UHT, une seule ligne d'ingrédients.", "plans": ["Dos de la brique, ingrédient « lait ».", "Durée après ouverture soulignée.", "Brique ouverte au frigo."], "lieu": "Cuisine", "duree": "20 s", "materiel": "Téléphone", "vague": 1, "banque": 45, "preuve": "Liste d'ingrédients réelle, marque masquée"},
+    {"id": "rv-11", "titre": "Épices : retourne le sachet", "accroche": "Cumin, poivre, mélange : je lis le premier ingrédient.", "plans": ["Sachet retourné.", "Doigt sur la liste.", "Pot transparent à côté."], "lieu": "Cuisine", "duree": "20 s", "materiel": "Téléphone", "vague": 1, "banque": 10, "preuve": "Étiquette réelle (marque masquée)"},
+    {"id": "rv-12", "titre": "Courses du Ramadan : les 5 vérifications", "accroche": "Avant Ramadan, voici ma liste de contrôle.", "plans": ["Chariot ou panier.", "Date, mention de conservation, congélation.", "Rangement au frigo en rentrant."], "lieu": "Supermarché puis maison", "duree": "30 s", "materiel": "Téléphone", "vague": 2, "banque": null, "preuve": "Liste de contrôle filmée"},
+    {"id": "rv-13", "titre": "Aïd : conserver la viande en sécurité", "accroche": "La viande de l'Aïd se conserve selon quatre règles.", "plans": ["Découpe en portions.", "Étiquetage date sur sachets.", "Congélateur rangé."], "lieu": "Cuisine", "duree": "30 s", "materiel": "Téléphone", "vague": 3, "banque": null, "preuve": "Sachets étiquetés avec dates"},
+    {"id": "rv-14", "titre": "Réponse à un commentaire", "accroche": "Vous m'avez écrit, voici ma réponse.", "plans": ["Capture du commentaire (nom masqué).", "Jaouad répond face caméra.", "Une source à l'écran."], "lieu": "Cuisine", "duree": "30 s", "materiel": "Téléphone", "vague": 1, "banque": null, "preuve": "Commentaire réel d'un abonné"},
+    {"id": "rv-15", "titre": "Défi famille : 30 secondes pour lire une étiquette", "accroche": "Je donne 30 secondes à ma famille pour trouver la date.", "plans": ["Chronomètre.", "Un proche cherche la date sur un emballage.", "Verdict et conseil de Jaouad."], "lieu": "Maison", "duree": "30 s", "materiel": "Téléphone, chronomètre", "vague": 4, "banque": null, "preuve": "Réactions réelles des proches (avec accord)"},
+    {"id": "rv-16", "titre": "Ma journée de chef, de 6 h à midi", "accroche": "6 heures du matin : la cuisine est déjà allumée.", "plans": ["Arrivée en cuisine.", "Réception et préparation.", "Dressage du premier plat."], "lieu": "Cuisine professionnelle", "duree": "40 s", "materiel": "Téléphone, stabilisateur", "vague": 4, "banque": null, "preuve": "Plans réels de la brigade (avec accord)"},
+    {"id": "rv-17", "titre": "Visite chez un producteur", "accroche": "Voici d'où vient ce que vous mangez.", "plans": ["Arrivée sur place.", "Geste de production.", "Jaouad pose trois questions."], "lieu": "Coopérative", "duree": "45 s", "materiel": "Téléphone, micro", "vague": 4, "banque": null, "preuve": "Accord écrit du producteur"},
+    {"id": "rv-18", "titre": "Placard : où je range mes épices", "accroche": "Mes épices vivent à l'abri de la lumière.", "plans": ["Placard ouvert.", "Bocaux fermés, étiquetés.", "Date d'achat écrite au marqueur."], "lieu": "Maison", "duree": "20 s", "materiel": "Téléphone", "vague": 4, "banque": null, "preuve": "Placard réel"},
+    {"id": "rv-19", "titre": "Une planche, un usage", "accroche": "Trois planches, trois usages, aucune exception.", "plans": ["Trois planches alignées.", "Chaque planche avec une étiquette.", "Nettoyage après usage."], "lieu": "Cuisine", "duree": "20 s", "materiel": "Téléphone", "vague": 4, "banque": null, "preuve": "Planches réelles"},
+    {"id": "rv-20", "titre": "Récap de la semaine : trois réflexes", "accroche": "Cette semaine : trois réflexes à retenir.", "plans": ["Trois extraits des vidéos de la semaine.", "Jaouad récapitule.", "Fin : « Envoie-le à ta famille. »"], "lieu": "Cuisine", "duree": "30 s", "materiel": "Montage à partir des vidéos existantes", "vague": 4, "banque": null, "preuve": "Extraits des vidéos filmées"}
+  ],
+
+  "podcast": {
+    "nom_provisoire": "Le Réflexe du Chef",
+    "promesse": "Vingt minutes avec un professionnel pour comprendre ce que l'on mange : normes, étiquettes, coulisses, terroir.",
+    "format": "20 à 30 minutes, un épisode toutes les deux semaines au début, puis chaque semaine. Darija mélangé de français, comme Jaouad parle. Version vidéo pour YouTube, version audio pour les plateformes.",
+    "structure": ["0:00 Accroche (une affirmation, pas une question)", "1:00 Présentation de l'invité en 3 phrases", "3:00 Le sujet du jour : une idée, une preuve, un geste", "15:00 Questions du public (commentaires et messages)", "20:00 Le réflexe à retenir (3 phrases)", "22:00 Annonce de l'épisode suivant et appel au partage"],
+    "episodes": [
+      {"n": 1, "titre": "Pourquoi je lis l'étiquette à votre place", "invite": "Aucun : solo de Jaouad", "plan": ["Son parcours", "Les 3 informations d'une étiquette", "Les réflexes à retenir"], "clips": ["La liste suit l'ordre du poids", "La date : deux familles", "Le réflexe en 20 secondes"]},
+      {"n": 2, "titre": "Le lait UHT et le mythe du conservateur", "invite": "Technologue lait (producteur ou chercheur)", "plan": ["Ce que fait le procédé UHT", "Brique fermée, brique ouverte", "Ce que l'étiquette dit"], "clips": ["Pas de conservateur, mais un procédé", "Fermée : pas de frigo"]},
+      {"n": 3, "titre": "Huile d'olive : vierge, extra vierge, vrac", "invite": "Producteur ou maître d'huilerie", "plan": ["Les catégories", "Acidité et goût : ce que ça veut dire", "Acheter en vrac sans se tromper"], "clips": ["Deux mentions, deux qualités", "Bouteille foncée et date"]},
+      {"n": 4, "titre": "Dans la cuisine d'un restaurant : le jour de la brigade", "invite": "Chef de cuisine pair", "plan": ["Mise en place", "Les gestes de sécurité", "Le coup de feu"], "clips": ["Trois gestes avant le service", "Cru, cuit : ne jamais mélanger"]},
+      {"n": 5, "titre": "Coût matière : pourquoi un plat coûte ce qu'il coûte", "invite": "Gérant de restaurant", "plan": ["La fiche technique", "Où partent les pertes", "Expliquer un prix à un client"], "clips": ["Un plat se calcule avant de se cuisiner"]},
+      {"n": 6, "titre": "Terroir : origine, date, lot", "invite": "Coopérative d'huile, de miel ou d'épices", "plan": ["Leur savoir-faire", "Ce qu'ils montrent au consommateur", "Ce que le consommateur doit demander"], "clips": ["Les trois questions au vendeur"]},
+      {"n": 7, "titre": "Ramadan : acheter, conserver, ne pas gaspiller", "invite": "Diététicien·ne ou spécialiste de l'anti-gaspillage (sans promesse de santé)", "plan": ["Courses du mois", "Congélation en portions", "Réduire les restes"], "clips": ["Cinq vérifications avant de payer"]},
+      {"n": 8, "titre": "Vrai ou faux : cinq croyances de cuisine", "invite": "Aucun : solo avec sources", "plan": ["Cinq affirmations", "Verdict et source", "Ce qu'on peut tester sans se tromper"], "clips": ["Un verdict par clip de 20 secondes"]},
+      {"n": 9, "titre": "Aïd : conserver la viande en sécurité", "invite": "Boucher ou spécialiste de la viande", "plan": ["Découpe", "Froid", "Cuisson"], "clips": ["Quatre règles de conservation"]},
+      {"n": 10, "titre": "Comment je fais mes vidéos avec l'IA, honnêtement", "invite": "Créateur ou créatrice de contenu", "plan": ["Ce que l'IA fait", "Ce qu'elle ne fait pas", "La transparence"], "clips": ["La preuve est réelle, l'illustration est générée"]},
+      {"n": 11, "titre": "Former les futurs chefs à l'étiquetage", "invite": "Enseignant·e en école hôtelière", "plan": ["Le programme", "Les erreurs fréquentes", "Les outils pédagogiques"], "clips": ["Ce que je voudrais que chaque étudiant sache"]},
+      {"n": 12, "titre": "Bilan : vos questions, mes réponses", "invite": "Aucun : spécial communauté", "plan": ["Les meilleures questions", "Les vidéos les plus partagées", "La suite"], "clips": ["Questions de la communauté"]}
+    ],
+    "pipeline": [
+      {"etape": "Préparer", "action": "Choisir le sujet dans la banque ; préparer 3 sources ; envoyer une fiche à l'invité."},
+      {"etape": "Enregistrer", "action": "Deux micros séparés, casque, pièce calme. Enregistrement vidéo pour les clips."},
+      {"etape": "Transcrire", "action": "Transcription automatique, puis relecture des chiffres par Jaouad."},
+      {"etape": "Découper", "action": "Choisir 5 moments de 20 à 40 secondes pour les reels ; 1 citation pour LinkedIn."},
+      {"etape": "Monter", "action": "Éditeur du studio ou outil de montage : sous-titres, mot-clé géant, couverture."},
+      {"etape": "Publier", "action": "Audio sur les plateformes de podcast, vidéo sur YouTube, extraits en reels, post LinkedIn, newsletter."},
+      {"etape": "Mesurer", "action": "Écoutes, durée d'écoute, partages ; importer les chiffres dans `saga learn`."}
+    ],
+    "materiel": ["Deux micros dynamiques ou cravates", "Casques", "Téléphone ou caméra", "Lumière douce", "Fond neutre ou cuisine rangée", "Accord écrit de l'invité pour l'enregistrement et la diffusion"],
+    "invites": ["Technologues et chercheurs en alimentation", "Producteurs et coopératives", "Chefs et restaurateurs", "Enseignants d'écoles hôtelières", "Créateurs de contenu food", "Journalistes consommation"]
+  },
+
+  "outils": [
+    {"cat": "Montage vidéo", "nom": "Éditeur du studio (cet outil)", "usage": "Montage 9:16 rapide : clips, voix, musique, mots-clés géants, sous-titres SRT, export.", "statut": "intégré", "note": "Fonctionne dans le navigateur ; les fichiers restent sur l'appareil."},
+    {"cat": "Montage vidéo", "nom": "CapCut", "usage": "Montage mobile et bureau, sous-titres automatiques, modèles, effets.", "statut": "recommandé", "note": "Vérifier les conditions d'utilisation de la musique et des modèles."},
+    {"cat": "Montage vidéo", "nom": "DaVinci Resolve", "usage": "Montage et étalonnage avancés, version gratuite complète.", "statut": "à tester", "note": "Pour les vidéos longues ou le podcast vidéo."},
+    {"cat": "Montage vidéo", "nom": "Descript", "usage": "Montage par le texte : on coupe la transcription, la vidéo suit.", "statut": "à tester", "note": "Utile pour le podcast et les extraits."},
+    {"cat": "Génération", "nom": "Kling", "usage": "Images et plans animés d'illustration (abonnement).", "statut": "intégré", "note": "Les images IA ne servent jamais de preuve."},
+    {"cat": "Génération", "nom": "ElevenLabs", "usage": "Voix provisoire pour les brouillons ; la voix finale est celle de Jaouad.", "statut": "intégré", "note": "Dépense de crédits soumise à l'accord de l'utilisateur."},
+    {"cat": "Texte et idées", "nom": "Claude (session de travail)", "usage": "Scripts, vérification des faits, posts LinkedIn, légendes, traductions de sous-titres.", "statut": "intégré", "note": "Pas d'API de texte payante : la session écrit, `saga` valide et importe."},
+    {"cat": "Voix et audio", "nom": "Adobe Podcast (amélioration de la voix) ou équivalent", "usage": "Nettoyer la voix de Jaouad enregistrée au téléphone.", "statut": "à tester", "note": "Comparer avec l'enregistrement brut avant d'adopter."},
+    {"cat": "Voix et audio", "nom": "Riverside ou équivalent d'enregistrement à distance", "usage": "Enregistrer le podcast avec des invités à distance, pistes séparées.", "statut": "à tester", "note": "Vérifier les tarifs."},
+    {"cat": "Extraits et sous-titres", "nom": "Opus Clip ou Submagic", "usage": "Extraire des moments forts d'un long enregistrement et sous-titrer.", "statut": "à tester", "note": "Toujours relire les chiffres et la langue."},
+    {"cat": "Design", "nom": "Canva", "usage": "Carrousels LinkedIn, couvertures, bannières.", "statut": "recommandé", "note": "Importer les couleurs de la marque (onglet Marque)."},
+    {"cat": "Design", "nom": "Figma", "usage": "Modèles réutilisables et système visuel.", "statut": "à tester", "note": ""},
+    {"cat": "Planification", "nom": "Postiz, Metricool ou Buffer", "usage": "Programmer les publications sur plusieurs réseaux.", "statut": "à tester", "note": "LinkedIn et TikTok ont leurs règles ; vérifier que l'outil couvre la plateforme."},
+    {"cat": "Veille", "nom": "TikTok Creative Center", "usage": "Sujets et formats qui montent, par pays.", "statut": "recommandé", "note": ""},
+    {"cat": "Veille", "nom": "Google Trends", "usage": "Saisonnalité des recherches (Ramadan, Aïd, chaleur).", "statut": "recommandé", "note": ""},
+    {"cat": "Mesure", "nom": "TikTok Studio, Instagram Insights, YouTube Studio, statistiques LinkedIn", "usage": "Exporter les chiffres chaque semaine pour `saga learn`.", "statut": "intégré", "note": ""},
+    {"cat": "Organisation", "nom": "Notion ou Google Sheets", "usage": "Calendrier éditorial partagé avec Jaouad.", "statut": "à tester", "note": ""}
+  ],
+
+  "plan30": [
+    {"semaine": 1, "titre": "Poser la base", "actions": ["Mettre à jour le profil LinkedIn (titre, À propos, bannière, URL).", "Publier le post li-01 (présentation).", "Filmer rv-01, rv-04, rv-05 (vague 1).", "Valider les scripts n°3, n°40, n°45 (version voix de Jaouad).", "Commenter 5 publications par jour dans le réseau cible."]},
+    {"semaine": 2, "titre": "Montrer la preuve", "actions": ["Publier li-02 (carrousel ordre des ingrédients) et li-05 (lait).", "Filmer rv-08 à rv-11 (preuves réelles).", "Monter 3 vidéos avec l'éditeur du studio.", "Lancer la newsletter (n°1)."]},
+    {"semaine": 3, "titre": "Élargir le réseau", "actions": ["Envoyer les premières propositions aux écoles hôtelières et coopératives.", "Publier li-09 (terroir) et li-03 (74 °C).", "Enregistrer l'épisode 1 du podcast (solo).", "Préparer la vague 2 (avant Ramadan)."]},
+    {"semaine": 4, "titre": "Industrialiser", "actions": ["Publier li-10 (transparence IA) et li-12 (appel à collaboration).", "Enregistrer l'épisode 2 avec invité.", "Importer les statistiques dans `saga learn` et choisir une variable à tester.", "Planifier les contenus Ramadan (courses, conservation)."]}
+  ],
+
+  "ia": {
+    "prompts": [
+      {"id": "linkedin", "titre": "Post LinkedIn d'autorité", "champs": [{"k": "sujet", "l": "Sujet", "p": "ex. ordre des ingrédients"}, {"k": "angle", "l": "Angle professionnel", "p": "ex. ce que je regarde en cuisine pro"}, {"k": "source", "l": "Source déjà connue (si elle existe)", "p": "ex. règlement européen 1169/2011, article 18"}], "modele": "Écris un post LinkedIn en français sur : {{sujet}}.\nAngle : {{angle}}.\nSource : {{source}}.\nStructure : accroche en affirmation (pas de question), 3 à 5 idées courtes, un repère concret, une limite honnête, une question finale utile au réseau. 120 à 180 mots, tutoiement interdit (vouvoiement), aucun hashtag dans le corps (3 à la fin).\nAprès le texte, liste les affirmations à vérifier avec leur source."},
+      {"id": "reel", "titre": "Idée de reel filmé par Jaouad", "champs": [{"k": "produit", "l": "Produit ou geste", "p": "ex. huile d'olive"}, {"k": "lieu", "l": "Lieu", "p": "ex. cuisine"}], "modele": "Propose 3 idées de reel de 20 à 25 secondes, filmées par Jaouad lui-même, sur : {{produit}} (lieu : {{lieu}}).\nPour chaque idée : accroche (affirmation ou objet, pas de question), 3 plans à filmer, le plan réel qui sert de preuve, le texte à l'écran (mots-clés géants), la fin « envoie-le à ta famille ».\nAucune marque visible, aucune promesse de santé."},
+      {"id": "podcast", "titre": "Épisode de podcast", "champs": [{"k": "sujet", "l": "Sujet", "p": "ex. le mythe du conservateur dans le lait UHT"}, {"k": "invite", "l": "Type d'invité", "p": "ex. technologue lait"}], "modele": "Prépare le déroulé d'un épisode de 25 minutes du podcast « Le Réflexe du Chef » sur : {{sujet}}, avec : {{invite}}.\nDonne : accroche, présentation de l'invité, 6 questions, 3 sources à vérifier, 5 moments à découper en reels de 20 à 40 secondes, une citation pour LinkedIn."},
+      {"id": "script", "titre": "Script réflexe (format sans avatar)", "champs": [{"k": "sujet", "l": "Sujet", "p": "ex. nectar ou jus"}, {"k": "peur", "l": "Peur ciblée", "p": "ex. se faire tromper sur l'étiquette"}], "modele": "Écris un script « réflexe » de 48 mots maximum (18 à 26 secondes) en darija avec repères en français, sur : {{sujet}}. Peur ciblée : {{peur}}.\nRègles : accroche sans question, une preuve (étiquette réelle ou source officielle), fin = partage WhatsApp, mot-clé géant par scène, unités marocaines.\nFais le fact-check par recherche web (chaque scène) puis fournis le JSON à importer avec `saga import-script`."},
+      {"id": "commentaire", "titre": "Réponse à un commentaire", "champs": [{"k": "commentaire", "l": "Commentaire reçu", "p": "colle le commentaire"}, {"k": "contexte", "l": "Contexte", "p": "de quelle vidéo ?"}], "modele": "Écris la réponse de Jaouad à ce commentaire : « {{commentaire}} ». Contexte : {{contexte}}.\nTon calme, 2 phrases maximum, une source ou un geste concret, aucune dispute. Si le commentaire contient une erreur de notre part, propose une correction honnête."},
+      {"id": "legende", "titre": "Légendes TikTok · Instagram · YouTube", "champs": [{"k": "video", "l": "Résumé de la vidéo", "p": "ex. nectar = jus + eau + sucre"}], "modele": "Écris les légendes pour : {{video}}.\nTikTok : 150 caractères, 3 à 5 hashtags. Instagram : un peu plus long, 3 à 5 hashtags, texte alternatif. YouTube Shorts : titre de 60 caractères, description avec mention « généré par IA ».\nAjoute un commentaire à épingler. Aucune marque, aucune promesse de santé."},
+      {"id": "semaine", "titre": "Plan de la semaine", "champs": [{"k": "vague", "l": "Vague de tournage", "p": "1, 2, 3 ou 4"}, {"k": "stats", "l": "Chiffres de la semaine passée", "p": "vues, partages, favoris"}], "modele": "À partir des statistiques : {{stats}} et de la vague {{vague}}, propose le plan de la semaine : 5 vidéos, 3 posts LinkedIn, 1 sujet de podcast.\nExplique en une phrase pourquoi chaque choix, et change une seule variable par rapport à la semaine dernière."}
+    ],
+    "regles_controle": {
+      "mots_max": 48,
+      "termes_sante": ["guérit", "guérir", "soigne", "soigner", "détox", "detox", "anti-cancer", "miracle", "immunité", "baisse le diabète", "baisse le cholestérol", "élimine les toxines", "perdre du poids"],
+      "unites_interdites": ["°F", "fahrenheit", "oz", "lb", "lbs", "mph"],
+      "marques_a_eviter": ["Danone", "Nestlé", "Lesieur", "Sidi Ali", "Oulmès", "Centrale", "Jaouda", "Coca-Cola", "Pepsi", "Knorr", "Maggi"],
+      "absolus": ["toujours", "jamais", "100 %", "garanti"]
+    },
+    "accroches_modeles": [
+      "Ton {produit} est peut-être {problème}.",
+      "« {mention} » : voilà ce que ça veut dire.",
+      "{produit} : trois noms, trois produits.",
+      "Avant d'acheter {produit}, retourne l'emballage.",
+      "Ce que le chef regarde en premier sur {produit}."
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+"""Studio data: LinkedIn authority posts, real-life reels, podcast, brand kit, AI prompt packs.
+
+Source of truth: docs/studio/studio.json (French, written in the Claude session). `export()` validates it,
+merges the live persona and guardrails from config/brand.yaml and writes docs/bank/site/studio.json for the web studio.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from . import config
+
+SOURCE = Path("docs/studio/studio.json")
+BANK = Path("docs/bank/banque.json")
+SITE = Path("docs/bank/site")
+
+
+def load(path: Path = SOURCE) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def texts(data: dict) -> list[tuple[str, str]]:
+    """Every publishable text, labelled (where, text), for the shared lint rules."""
+    out: list[tuple[str, str]] = []
+    for p in data["linkedin"]["posts"]:
+        out.append((p["id"], " ".join([p["titre"], p["accroche"], p["corps"], p["cta"]])))
+    for c in data["linkedin"]["carrousels"]:
+        out.append((c["titre"], " ".join(c["pages"])))
+    for r in data["reels_vie"]:
+        out.append((r["id"], " ".join([r["titre"], r["accroche"], *r["plans"]])))
+    for e in data["podcast"]["episodes"]:
+        out.append((f"podcast-{e['n']}", " ".join([e["titre"], *e["plan"], *e["clips"]])))
+    return out
+
+
+def check_text(text: str, rules: dict) -> list[str]:
+    """Shared with the in-page checker (studio.js): health claims, units, named brands. Absolutes only warn there."""
+    problems = []
+    low = text.lower()
+    for t in rules["termes_sante"]:
+        if re.search(rf"(?<!\w){re.escape(t.lower())}(?!\w)", low):
+            problems.append(f"promesse de santé : « {t} »")
+    for u in rules["unites_interdites"]:
+        if re.search(rf"(?<![\w]){re.escape(u.lower())}(?![\w])", low):
+            problems.append(f"unité non marocaine : {u}")
+    for b in rules["marques_a_eviter"]:
+        if re.search(rf"(?<!\w){re.escape(b.lower())}(?!\w)", low):
+            problems.append(f"marque nommée : {b}")
+    return problems
+
+
+def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
+    rules = data["ia"]["regles_controle"]
+    errs: list[str] = []
+    for where, txt in texts(data):
+        errs += [f"{where}: {p}" for p in check_text(txt, rules)]
+    ids = [p["id"] for p in data["linkedin"]["posts"]] + [r["id"] for r in data["reels_vie"]]
+    errs += [f"id en double : {i}" for i in {i for i in ids if ids.count(i) > 1}]
+    for p in data["linkedin"]["posts"]:
+        if p["accroche"].strip().endswith("?"):
+            errs.append(f"{p['id']}: accroche en question")
+        for k in ("corps", "cta", "hashtags", "verification", "visuel"):
+            if not p.get(k):
+                errs.append(f"{p['id']}: champ vide {k}")
+    for r in data["reels_vie"]:
+        if r["accroche"].strip().endswith("?"):
+            errs.append(f"{r['id']}: accroche en question")
+        if len(r["plans"]) < 2 or not r.get("preuve") or r.get("vague") not in (1, 2, 3, 4):
+            errs.append(f"{r['id']}: plans, preuve ou vague manquants")
+    if bank_ranks is not None:
+        for x in [*data["linkedin"]["posts"], *data["reels_vie"]]:
+            if x.get("banque") and x["banque"] not in bank_ranks:
+                errs.append(f"{x['id']}: banque n°{x['banque']} introuvable")
+    return errs
+
+
+def export(out: Path = SITE, source: Path = SOURCE, bank: Path = BANK) -> dict:
+    data = load(source)
+    titles = {}
+    ranks: set[int] = set()
+    if Path(bank).exists():
+        for e in json.loads(Path(bank).read_text(encoding="utf-8")):
+            ranks.add(e["rank"]); titles[e["rank"]] = e["idea"]["working_title"]
+    errs = validate(data, ranks or None)
+    if errs:
+        raise ValueError("studio.json invalide :\n- " + "\n- ".join(errs))
+    b = config.brand()
+    data["marque"]["persona"] = {k: b["persona"].get(k) for k in ("name", "handle", "one_liner", "expertise", "personality")}
+    data["marque"]["garde_fous"] = {"jamais": b["guardrails"]["never"], "toujours": b["guardrails"]["always"]}
+    data["banque_titres"] = {str(k): v for k, v in titles.items()}
+    Path(out).mkdir(parents=True, exist_ok=True)
+    (Path(out) / "studio.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return {"posts": len(data["linkedin"]["posts"]), "reels": len(data["reels_vie"]),
+            "episodes": len(data["podcast"]["episodes"]), "outils": len(data["outils"]), "dir": str(out)}

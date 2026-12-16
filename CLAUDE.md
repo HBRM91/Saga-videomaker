@@ -20,6 +20,8 @@ Never call a paid text API (Gemini/OpenRouter chat) for text the session can wri
 
 **Étude de marché (6 déc. 2026)** : `docs/ETUDE_MARCHE.md` (Maroc, France, Maghreb) et `docs/STRATEGY.md` § 12. Accroches = affirmation ou objet, pas de question; une preuve par vidéo (étiquette réelle ou source officielle); aucune promesse de santé, aucun régime viral, aucune marque nommée sans fait prouvé; les images IA ne servent jamais de preuve; fin de vidéo: partage WhatsApp.
 
+**Studio web (16 déc. 2026)** : `docs/bank/site/` est un studio à 9 onglets (banque, LinkedIn, reels vie réelle, podcast, marque, atelier IA, éditeur vidéo, outils, plan 30 j). Source de contenu : `docs/studio/studio.json` (français); `saga studio` valide et écrit `docs/bank/site/studio.json`; fiche: `docs/STUDIO.md`. Les posts LinkedIn n'affirment rien sans source (champ « verification »); l'éditeur et l'atelier tournent dans le navigateur, sans API de texte payante.
+
 ## Rules that must not be broken
 - **Le site de lecture (`docs/bank/site/`) se met à jour EN PREMIER, toujours** (demande de l'utilisateur, 6 déc. 2026): toute modification de la banque, des scripts ou de la stratégie commence par régénérer `docs/bank/site/banque.json` (`bank.site_json`) et `index.html`, puis le reste (md/csv, docs, commit). Vérifier le rendu (Playwright) avant de répondre.
 - **Chaque plan montre le FORMAT et la FORME typiques du produit, jamais un vrai produit de marque** (demande de l'utilisateur, 6 déc. 2026: le sachet doré de la vidéo n°10 n'évoquait pas des épices, mais on ne montre pas non plus une vraie marque). Le plan est un exemple de la catégorie: emballage reconnaissable au premier regard mais **sans marque, sans logo, sans texte lisible, sans photo d'un produit réel**. Ex. épices: pot en verre ou sachet kraft transparent avec la poudre visible et des graines entières à côté; huile: bouteille verte ou bidon; lait: brique blanche neutre. Dans le prompt, décrire la forme, la matière, la couleur et le contenu visible; ne jamais nommer de marque ni utiliser de vraie photo de référence. Un emballage générique sans indice (sachet doré) reste un défaut. Contrôle: « un Marocain reconnaît-il la catégorie de produit sans sous-titre, sans reconnaître une marque ? » sinon on refait, avec l'accord de l'utilisateur. Le vrai produit n'apparaît que dans le plan filmé par Jaouad lui-même (`preuve_reelle`).
@@ -40,7 +42,7 @@ Never call a paid text API (Gemini/OpenRouter chat) for text the session can wri
 - The idea bank (`docs/bank/`) is for Jaouad: **French only** (statuses, notes, labels). English notes from the automatic checker are hidden by `bank.note_fr`.
 
 ## Commands
-`saga doctor | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status | lint | import-script | import-ideas | import-package | import-subtitles`
+`saga doctor | studio | ideas | plan | script | review | approve | record | voice-import | make | subtitles | render | clips | jobs | cost | batch | localize | learn | music | status | lint | import-script | import-ideas | import-package | import-subtitles`
 Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.
 
 ## Kling subscription

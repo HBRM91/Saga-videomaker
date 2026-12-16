@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, visuals, voice
+from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, studio, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -291,6 +291,10 @@ def cmd_bank(a) -> None:
     print(res)
 
 
+def cmd_studio(a) -> None:
+    print(studio.export(Path(a.out)))
+
+
 def cmd_load_bank(a) -> None:
     print(f"{bank.load_bank(Path(a.bundle), a.lang, a.rank)} scripts loaded as projects (pending approval)")
 
@@ -356,6 +360,8 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("--reuse", action="store_true", help="curate from the candidates already in the bank (no new idea generation)")
     sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle (--lang fr: French voice-over draft; --rank N: only those)")
     sp.add_argument("bundle"); sp.add_argument("--lang", choices=["fr"], default=None); sp.add_argument("--rank", type=int, nargs="*", default=None)
+    sp = add("studio", cmd_studio, "validate docs/studio/studio.json and write the web studio data (docs/bank/site/studio.json)")
+    sp.add_argument("--out", default="docs/bank/site")
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)
