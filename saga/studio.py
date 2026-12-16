@@ -31,6 +31,8 @@ def texts(data: dict) -> list[tuple[str, str]]:
         out.append((r["id"], " ".join([r["titre"], r["accroche"], *r["plans"]])))
     for e in data["podcast"]["episodes"]:
         out.append((f"podcast-{e['n']}", " ".join([e["titre"], *e["plan"], *e["clips"]])))
+    for r in data.get("idees_reserve", []):
+        out.append((r["id"], " ".join([r["titre"], r["preuve"], r["a_verifier"], r["linkedin"]])))
     return out
 
 
@@ -68,6 +70,17 @@ def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
             errs.append(f"{r['id']}: accroche en question")
         if len(r["plans"]) < 2 or not r.get("preuve") or r.get("vague") not in (1, 2, 3, 4):
             errs.append(f"{r['id']}: plans, preuve ou vague manquants")
+    series = set(config.series()["series"])
+    rid = [r["id"] for r in data.get("idees_reserve", [])]
+    errs += [f"id en double : {i}" for i in {i for i in rid if rid.count(i) > 1}]
+    for r in data.get("idees_reserve", []):
+        if r["serie"] not in series or r["vague"] not in (1, 2, 3, 4) or r["titre"].strip().endswith("?"):
+            errs.append(f"{r['id']}: série, vague ou titre invalide")
+        if not r.get("a_verifier") or not r.get("preuve", "").startswith("Filme"):
+            errs.append(f"{r['id']}: « a_verifier » ou « preuve » (Filme…) manquant")
+    for ref in data.get("references_officielles", []):
+        if not ref["url"].startswith("https://"):
+            errs.append(f"référence sans https : {ref['nom']}")
     if bank_ranks is not None:
         for x in [*data["linkedin"]["posts"], *data["reels_vie"]]:
             if x.get("banque") and x["banque"] not in bank_ranks:
@@ -92,4 +105,4 @@ def export(out: Path = SITE, source: Path = SOURCE, bank: Path = BANK) -> dict:
     Path(out).mkdir(parents=True, exist_ok=True)
     (Path(out) / "studio.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return {"posts": len(data["linkedin"]["posts"]), "reels": len(data["reels_vie"]),
-            "episodes": len(data["podcast"]["episodes"]), "outils": len(data["outils"]), "dir": str(out)}
+            "episodes": len(data["podcast"]["episodes"]), "reserve": len(data.get("idees_reserve", [])), "references": len(data.get("references_officielles", [])), "outils": len(data["outils"]), "dir": str(out)}

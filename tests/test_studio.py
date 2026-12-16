@@ -28,6 +28,16 @@ def test_volumes():
     assert {r["vague"] for r in d["reels_vie"]} == {1, 2, 3, 4}
 
 
+def test_reserve_and_references():
+    d = _data()
+    assert len(d["idees_reserve"]) >= 30 and len(d["references_officielles"]) >= 6
+    assert all(r["preuve"].startswith("Filme") and r["a_verifier"] for r in d["idees_reserve"])
+    assert all(x["url"].startswith("https://") for x in d["references_officielles"])
+    bad = json.loads(json.dumps(d))
+    bad["idees_reserve"][0]["titre"] = "Pourquoi ce piège ?"
+    assert studio.validate(bad, _ranks())
+
+
 def test_lint_catches_forbidden_content():
     rules = _data()["ia"]["regles_controle"]
     bad = studio.check_text("Ce jus détox guérit tout, cuit à 165 °F, marque Danone", rules)
@@ -62,8 +72,9 @@ def test_site_data_is_in_sync_with_source():
     src = _data()
     assert site["linkedin"]["posts"] == src["linkedin"]["posts"], "run `saga studio` to refresh the site"
     assert site["reels_vie"] == src["reels_vie"]
+    assert site["idees_reserve"] == src["idees_reserve"] and site["references_officielles"] == src["references_officielles"]
 
 
 def test_site_files_exist():
-    for f in ("index.html", "app.css", "app.js", "banque.js", "studio.js", "editor.js", "banque.json", "studio.json"):
+    for f in ("index.html", "app.css", "app.js", "banque.js", "sources.js", "studio.js", "editor.js", "banque.json", "studio.json"):
         assert (ROOT / "docs/bank/site" / f).stat().st_size > 100, f

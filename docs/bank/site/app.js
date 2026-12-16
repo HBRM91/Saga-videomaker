@@ -20,5 +20,11 @@ function route(){
 window.MOUNT={};
 window.addEventListener('hashchange',route);
 window.STUDIO=fetch('studio.json').then(r=>r.json());
+window.BANQUE=fetch('banque.json').then(r=>r.json());
+window.SUIVI={
+  key:'studio.suivi', get(){try{return JSON.parse(localStorage.getItem('studio.suivi')||'{}');}catch(_){return {};}},
+  set(k,v){const d=this.get(); d[k]=Object.assign(d[k]||{},v); localStorage.setItem('studio.suivi',JSON.stringify(d));},
+  STATES:[['idee','Idée'],['a_tourner','À tourner'],['filme','Filmé'],['monte','Brouillon monté'],['valide','Validé par Jaouad'],['publie','Publié']]
+};
 window.addEventListener('DOMContentLoaded',()=>setTimeout(route,0));
 if(document.readyState!=='loading') setTimeout(route,0);

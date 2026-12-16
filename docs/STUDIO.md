@@ -1,10 +1,11 @@
 # Studio Chef Jaouad (site web, 16 déc. 2026)
 
-Ouvrir `docs/bank/site/index.html` (serveur statique : `python3 -m http.server -d docs/bank/site`). Une seule page, 9 onglets :
+Ouvrir `docs/bank/site/index.html` (serveur statique : `python3 -m http.server -d docs/bank/site`). Une seule page, 10 onglets :
 
 | Onglet | Contenu | Source |
 |---|---|---|
-| Banque | les 50 idées + scripts vérifiés (existant), bouton « Monter dans l'éditeur » et prompt Claude par idée | `docs/bank/banque.json` |
+| Banque | tableau de bord (avancement par vague, prochaine à tourner), **suivi** par idée (idée → à tourner → filmé → monté → validé → publié + note, mémorisé dans le navigateur, export/import JSON), filtres statut/peur/vague, tri, sous-onglet **Réserve** (30 graines à scripter), déclinaisons LinkedIn/reel/podcast + prompts Claude, bouton « Monter dans l'éditeur » | `docs/bank/banque.json` + `idees_reserve` |
+| Sources | bibliothèque de preuves : scripts sans source (à sourcer en priorité, prompt prêt), points fragiles, 6 références officielles vérifiées, toutes les sources classées par type (officiel, science, industrie, presse, lien à remplacer) avec les idées qui les utilisent, faits vérifiés copiables | `banque.json` + `references_officielles` |
 | LinkedIn | profil à optimiser, 7 segments de réseau avec messages, routine de 20 min, 12 posts d'autorité, 3 carrousels, newsletter | `docs/studio/studio.json` |
 | Reels vie réelle | 20 contenus filmés par Jaouad (plans, preuve réelle, vague de tournage) | idem |
 | Podcast | concept, déroulé, 12 épisodes, chaîne de production et d'extraits | idem |
@@ -16,7 +17,7 @@ Ouvrir `docs/bank/site/index.html` (serveur statique : `python3 -m http.server -
 
 ## Règle de travail
 1. Modifier **`docs/studio/studio.json`** (français, relu par Jaouad), jamais `docs/bank/site/studio.json`.
-2. `saga studio` valide (promesse de santé, unités non marocaines, marques, accroches en question, banque introuvable), fusionne la marque et écrit les données du site.
+2. `saga studio` valide (réserve : titre sans question, « Filme… », `a_verifier` ; références en https ; promesse de santé, unités non marocaines, marques, accroches en question, banque introuvable), fusionne la marque et écrit les données du site.
 3. `pytest tests/test_studio.py` vérifie aussi que le site est synchronisé avec la source.
 
 ## IA : ce qui tourne et ce qui ne tourne pas

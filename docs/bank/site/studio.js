@@ -6,6 +6,12 @@ const bankTitle=(D,n)=>n?('Banque n°'+n+' · '+(D.banque_titres[n]||'')):'';
 const VAGUE={1:'Vague 1 · maintenant',2:'Vague 2 · avant Ramadan',3:'Vague 3 · avant l’Aïd',4:'Vague 4 · réserve'};
 function collapsible(titleNode, bodyNode){const c=el('div','card'); const h=el('button','head'); h.type='button'; h.append(titleNode); h.onclick=()=>c.classList.toggle('open'); const b=el('div','body'); b.append(bodyNode); c.append(h,b); return c;}
 function tag(t,cls){return el('span','tag '+(cls||''),t);}
+window.buildPrompt=function(D,id,values,extra){
+  const A=D.ia, M=D.marque; const p=A.prompts.find(x=>x.id===id); let t=p.modele;
+  p.champs.forEach(c=>{t=t.split('{{'+c.k+'}}').join((values&&values[c.k])||'['+c.l+']');});
+  const pre='Tu es l’assistant éditorial de '+M.persona.name+' ('+M.persona.handle+'). Promesse : '+M.promesse+'\nTon : '+M.persona.personality.replace(/\s+/g,' ').trim()+'\nInterdits : '+M.garde_fous.jamais.join(' | ')+'\nToujours : '+M.garde_fous.toujours.join(' | ')+'\nRéponds en français, sans marque nommée, avec les sources des chiffres.\n\n';
+  return pre+t+(extra?'\n\n'+extra:'');
+};
 
 MOUNT.linkedin=async sec=>{
   const D=await STUDIO, L=D.linkedin;
@@ -112,8 +118,7 @@ MOUNT.atelier=async sec=>{
   sec.append(el('h3','','1 · Prompt pour Claude'));
   const pb=el('div','box'); const sel=el('select'); A.prompts.forEach(p=>sel.append(new Option(p.titre,p.id))); pb.append(sel); const fields=el('div'); pb.append(fields); const out=el('textarea'); out.readOnly=true; out.style.minHeight='220px'; pb.append(out);
   const bt=el('div','btns'); const open=el('a','btn','Ouvrir dans Claude'); open.target='_blank'; open.rel='noopener'; bt.append(copyBtn('Copier le prompt',()=>out.value),open); pb.append(bt); sec.append(pb);
-  const pre='Tu es l’assistant éditorial de '+M.persona.name+' ('+M.persona.handle+'). Promesse : '+M.promesse+'\nTon : '+M.persona.personality.replace(/\s+/g,' ').trim()+'\nInterdits : '+M.garde_fous.jamais.join(' | ')+'\nToujours : '+M.garde_fous.toujours.join(' | ')+'\nRéponds en français, sans marque nommée, avec les sources des chiffres.\n\n';
-  const build=()=>{const p=A.prompts.find(x=>x.id===sel.value); let t=p.modele; p.champs.forEach(c=>{const v=(fields.querySelector('[data-k='+c.k+']')||{}).value||'['+c.l+']'; t=t.split('{{'+c.k+'}}').join(v);}); out.value=pre+t; open.href='https://claude.ai/new?q='+encodeURIComponent(out.value);};
+  const build=()=>{const p=A.prompts.find(x=>x.id===sel.value); const vals={}; p.champs.forEach(c=>{vals[c.k]=(fields.querySelector('[data-k='+c.k+']')||{}).value;}); out.value=buildPrompt(D,sel.value,vals); open.href='https://claude.ai/new?q='+encodeURIComponent(out.value);};
   const fill=()=>{fields.textContent=''; const p=A.prompts.find(x=>x.id===sel.value); p.champs.forEach(c=>{const l=el('label','field'); l.append(el('span','',c.l)); const i=el('input'); i.dataset.k=c.k; i.placeholder=c.p; i.oninput=build; l.append(i); fields.append(l);}); build();};
   sel.oninput=fill; fill();
   // 2 lint
