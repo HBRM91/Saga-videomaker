@@ -98,11 +98,12 @@ function rcard(r){
   const b=el('div','body');
   b.append(suiviBox(r.id,'idee',()=>{const v=stateOf(r); stTag.textContent=ST[v]; stTag.className='tag s-'+v; dash();}));
   if(kwOf(r).length) b.append(kwChips(r));
+  if(r.accroche) b.append(el('div','accroche','Accroche proposée : '+r.accroche));
   b.append(el('div','preuve','Plan réel à filmer : '+r.preuve), el('div','valider','Source à trouver avant d’écrire : '+r.a_verifier), el('div','epingle','Angle LinkedIn : '+r.linkedin));
   const bt=el('div','btns');
   bt.append(copyBtn('Prompt : écrire et sourcer le script',()=>buildPrompt(D,'script',{sujet:r.titre,peur:r.peur},'ÉTAPE 1 : cherche d’abord les sources officielles (autorité sanitaire, règlement, source professionnelle) pour : '+r.a_verifier+'\nN’écris AUCUNE affirmation sans source. Si la source manque, dis-le au lieu d’inventer.\nPlan réel prévu : '+r.preuve)),
     copyBtn('Prompt : post LinkedIn',()=>buildPrompt(D,'linkedin',{sujet:r.titre,angle:r.linkedin,source:'à rechercher : '+r.a_verifier})));
-  b.append(bt); c.append(h,b); c._text=(r.titre+' '+catOf(r)+' '+kwOf(r).join(' ')+' '+r.peur+' '+r.preuve+' '+r.a_verifier+' '+r.linkedin).toLowerCase();
+  b.append(bt); c.append(h,b); c._text=(r.titre+' '+(r.accroche||'')+' '+catOf(r)+' '+kwOf(r).join(' ')+' '+r.peur+' '+r.preuve+' '+r.a_verifier+' '+r.linkedin).toLowerCase();
   return c;
 }
 

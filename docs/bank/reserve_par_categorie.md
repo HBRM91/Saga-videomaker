@@ -1,10 +1,10 @@
 # Réserve d'idées par catégorie de mots-clés
 
-230 sujets à scripter, tous à sourcer avant d'écrire (colonne « À vérifier »). Généré par `saga studio` depuis `docs/studio/studio.json` : ne pas modifier à la main.
+430 sujets à scripter, tous à sourcer avant d'écrire (colonne « À vérifier »). Généré par `saga studio` depuis `docs/studio/studio.json` : ne pas modifier à la main.
 
-## Épices et aromates (18)
+## Épices et aromates (32)
 
-Mots-clés : additifs, ail, allergènes, anis, arôme, assaisonner, bocal, boîte, bâton, cannelle, colorant, composition, conservation, contenant opaque, coriandre, cumin, curcuma, date, espèce, filaments, frais, frigo, gingembre, graines, grains, harissa, herbes fraîches, huile, liste d'ingrédients, mortier, moulin, mélange d'épices, nigelle, origine, paprika, persil, piment, piment doux, poivre noir, poudre, poêle, prix, pâte d'ail, ras el hanout, safran, sel, sel fin, sel gros, souk, séché, sésame, tajine, torréfaction, épice pure, épicerie, épices, épices entières, épices moulues
+Mots-clés : additifs, ail, allergènes, anis, aromates, arôme, assaisonnement, assaisonner, bocal, boîte, bâton, cannelle, cardamome, carvi, chaleur, chermoula, colorant, composition, congélation, conservation, contenant opaque, coriandre, cuisinière, cumin, curcuma, date, espèce, filament, filaments, frais, frigo, gingembre, girofle, glaçons, graines, grains, grumeaux, harissa, herbes fraîches, herbes séchées, huile, humidité, karwiya, liste, liste d'ingrédients, macro, marinade, menthe, mention générique, mortier, moudre, moulin, muscade, mélange, mélange d'épices, nigelle, origine, paprika, persil, piment, piment doux, pistil, placard, poivre noir, pot, poudre, poêle, prix, pâte d'ail, racine, ras el hanout, safran, sel, sel fin, sel gros, souk, séchage, séché, sésame, tajine, terroir, thym, torréfaction, variantes, verveine, zaatar, épice, épice pure, épicerie, épices, épices entières, épices fraîches, épices moulues, épices séparées, étiquette
 
 - **RS-12 · Safran : lire l'origine avant le prix** (vague 4, Fraude et authenticité) — mots-clés : safran, origine, prix
   - Plan réel : Filme l'étiquette d'un safran (origine, date, lot), marque masquée.
@@ -78,10 +78,80 @@ Mots-clés : additifs, ail, allergènes, anis, arôme, assaisonner, bocal, boît
   - Plan réel : Filme un pot opaque contenant des filaments de safran, fermé après usage, rangé dans un placard.
   - À vérifier : Conseil de conservation du safran d'une source professionnelle ou interprofession.
   - LinkedIn : Post : un petit pot, une longue conservation
+- **RS-231 · Pot d'épices au-dessus de la cuisinière : le placard d'à côté** (vague 4, Sécurité et conservation) — mots-clés : épices, cuisinière, chaleur, placard
+  - Accroche proposée : Deux pots d'épices, deux placards, une seule bonne place.
+  - Plan réel : Filme deux pots identiques, l'un sur l'étagère au-dessus de la cuisinière, l'autre dans un placard frais, avec un thermomètre posé à côté de chacun.
+  - À vérifier : Effet de la chaleur et de l'humidité sur l'arôme des épices (source professionnelle) ; aucune durée sans mesure filmée.
+  - LinkedIn : Post : où ranger ses épices dans une cuisine
+- **RS-232 · Épices du tajine : les acheter séparément ou en mélange** (vague 4, Bon choix et budget) — mots-clés : tajine, mélange d'épices, épices séparées, assaisonnement
+  - Accroche proposée : Un mélange tout prêt, cinq pots séparés, un seul tajine.
+  - Plan réel : Filme cinq épices en pots séparés posées près d'un sachet de mélange pour tajine générique, la liste d'ingrédients du mélange en gros plan.
+  - À vérifier : Composition des mélanges pour tajine vendus au Maroc ; aucune comparaison de goût sans dégustation filmée.
+  - LinkedIn : Carrousel : lire la liste d'un mélange pour tajine
+- **RS-233 · Cumin, coriandre, carvi : trois graines qui se ressemblent** (vague 4, Bon choix et budget) — mots-clés : cumin, coriandre, carvi, graines
+  - Accroche proposée : Trois graines de même taille, trois noms à retenir.
+  - Plan réel : Filme trois graines dans trois soucoupes, étiquetées, puis la même quantité moulue au mortier.
+  - À vérifier : Noms usuels et noms botaniques ; usages culinaires d'une source professionnelle.
+  - LinkedIn : Carrousel : reconnaître trois graines d'épices
+- **RS-234 · Karwiya : le carvi de la cuisine marocaine** (vague 4, Bon choix et budget) — mots-clés : karwiya, carvi, terroir, épice
+  - Accroche proposée : Une graine, un plat du terroir, un nom à retenir.
+  - Plan réel : Filme un plat de karwiya en cours de préparation, la graine de carvi en gros plan dans la cuillère.
+  - À vérifier : Nom, origine et usage du carvi dans la cuisine marocaine ; aucune promesse santé.
+  - LinkedIn : Post : l'épice qui donne son nom au plat
+- **RS-235 · Zaatar et thym séché : deux produits, deux étiquettes** (vague 4, Décoder l'étiquette) — mots-clés : zaatar, thym, étiquette, mélange
+  - Accroche proposée : Deux pots verts, une liste d'ingrédients qui les sépare.
+  - Plan réel : Filme deux pots génériques de thym séché et de zaatar, la liste d'ingrédients de chacun en gros plan.
+  - À vérifier : Composition légale d'un mélange zaatar ; mention des allergènes (sésame).
+  - LinkedIn : Post : thym pur ou zaatar, la liste décide
+- **RS-236 · Cardamome, clou de girofle, muscade : moudre l'épice entière** (vague 4, Gestes de pro) — mots-clés : cardamome, girofle, muscade, mortier
+  - Accroche proposée : Trois épices entières, un mortier, un arôme qui monte.
+  - Plan réel : Filme trois épices entières sur une planche, puis le geste de râper la muscade et d'écraser la cardamome.
+  - À vérifier : Conservation des épices entières ; aucune affirmation sans source culinaire.
+  - LinkedIn : Post : trois épices entières à avoir dans le placard
+- **RS-237 · Chermoula : la base et ses variantes selon la région** (vague 2, Gestes de pro) — mots-clés : chermoula, marinade, variantes, coriandre
+  - Accroche proposée : Une marinade, quatre recettes, un seul nom.
+  - Plan réel : Filme quatre bols de chermoula aux compositions différentes, les ingrédients posés devant chacun.
+  - À vérifier : Variantes régionales documentées de la chermoula (source gastronomique) ; ne rien affirmer sans source.
+  - LinkedIn : Carrousel : une chermoula, plusieurs familles
+- **RS-238 · Gingembre et curcuma frais : acheter la racine entière** (vague 4, Bon choix et budget) — mots-clés : gingembre, curcuma, racine, épices fraîches
+  - Accroche proposée : Une racine entière, une râpe, une cuisine qui sent bon.
+  - Plan réel : Filme une racine de gingembre et une de curcuma entières, puis le geste de les peler à la cuillère et de les râper.
+  - À vérifier : Conservation des racines fraîches d'une source horticole ; aucune promesse santé.
+  - LinkedIn : Post : les épices fraîches, un geste de plus
+- **RS-239 · Menthe, verveine, thym : sécher ses herbes à la maison** (vague 4, Anti-gaspillage) — mots-clés : herbes séchées, menthe, verveine, séchage
+  - Accroche proposée : Une botte accrochée, un pot rempli, plus de sachets à acheter.
+  - Plan réel : Filme une botte d'herbes suspendue à l'air dans un coin sec, puis les feuilles rangées dans un bocal propre.
+  - À vérifier : Règles de séchage et de conservation des herbes d'une source horticole.
+  - LinkedIn : Post : sécher ses herbes sans équipement
+- **RS-240 · Mortier ou moulin électrique : deux façons de moudre** (vague 4, Gestes de pro) — mots-clés : mortier, moulin, épices, moudre
+  - Accroche proposée : Un mortier de pierre, un moulin électrique, deux textures.
+  - Plan réel : Filme les deux outils posés côte à côte, la même épice moulue dans chacun, la poudre étalée sur une assiette.
+  - À vérifier : Aucune comparaison d'arôme sans dégustation filmée ; entretien du matériel selon le fabricant.
+  - LinkedIn : Post : deux façons de moudre, deux usages
+- **RS-241 · Épices qui font des grumeaux : l'humidité est entrée dans le pot** (vague 4, Rumeur à démentir) — mots-clés : épices, grumeaux, humidité, pot
+  - Accroche proposée : Un pot qui fait des grumeaux a pris l'humidité.
+  - Plan réel : Filme un pot d'épice agglomérée et un pot sec, le geste de secouer, puis le pot refermé et rangé.
+  - À vérifier : Cause de l'agglomération des épices (humidité) d'une source professionnelle ; aucun remède de grand-mère sans source.
+  - LinkedIn : Post : des grumeaux dans l'épice, un signal
+- **RS-242 · Mention « épices » sans précision : la liste générique** (vague 4, Décoder l'étiquette) — mots-clés : épices, mention générique, liste, étiquette
+  - Accroche proposée : Le mot « épices » sur une liste cache plusieurs noms.
+  - Plan réel : Filme une étiquette générique avec la mention « épices » surlignée et une liste de références d'étiquetage en incrustation.
+  - À vérifier : Règles d'étiquetage des épices et mélanges d'épices dans les listes d'ingrédients (règlement UE 1169/2011 ; équivalent marocain).
+  - LinkedIn : Post : « épices », un mot qui en cache plusieurs
+- **RS-243 · Safran : à quoi ressemble un filament entier** (vague 4, Fraude et authenticité) — mots-clés : safran, filament, macro, pistil
+  - Accroche proposée : Un filament entier de safran, filmé de près.
+  - Plan réel : Filme des filaments de safran en macro sur une assiette blanche, la longueur et la forme visibles, sans test ni comparaison de marque.
+  - À vérifier : Description officielle d'un filament de safran (norme ISO ou interprofession) ; aucun test d'adultération sans source.
+  - LinkedIn : Post : un filament, une forme à connaître
+- **RS-244 · Aromates surgelés : tailler, congeler dans l'huile** (vague 4, Anti-gaspillage) — mots-clés : aromates, congélation, glaçons, huile
+  - Accroche proposée : Un bac à glaçons, de l'huile, des herbes pour trois mois.
+  - Plan réel : Filme des herbes hachées dans un bac à glaçons recouvertes d'huile, puis les cubes démoulés dans un sac étiqueté.
+  - À vérifier : Conseil de congélation des herbes d'une source professionnelle ; aucune durée sans source.
+  - LinkedIn : Post : des herbes dans l'huile, au congélateur
 
-## Huiles et matières grasses (14)
+## Huiles et matières grasses (28)
 
-Mots-clés : alimentaire, argan, assaisonnement, beurre, beurre fermenté, bidon, bouteille, composition, conservation, cosmétique, couvercle, cuisson, emballage, feu d'huile, filtrer, friture, fumée, huile, huile d'olive, huile de friture, huile de noix, huile de sésame, huile raffinée, huile vierge, huile végétale, liste d'ingrédients, lumière, mention, mélange, nom de vente, olive, plaquette, propulseur, pâtisserie, restaurant, récolte, sel, smen, souk, spray, sécurité, terroir, thermomètre, tournesol, usage, °c, étiquette
+Mots-clés : acidité, alimentaire, amertume, argan, assaisonnement, beurre, beurre clarifié, beurre fermenté, bidon, bouteille, budget, casserole, chiffre, collecte, composition, conservation, cosmétique, couvercle, cuisson, date de mise en bouteille, débordement, déchets, dégustation, dépôt, emballage, feu d'huile, filtration, filtrer, friture, fumée, ghee, graisse, huile, huile d'olive, huile de coco, huile de friture, huile de nigelle, huile de noix, huile de palme, huile de sésame, huile raffinée, huile usagée, huile vierge, huile végétale, liste d'ingrédients, lumière, margarine, matière grasse, mention, mélange, nom de vente, olive, piquant, plaquette, pourcentage, première pression, pression, propulseur, pâtisserie, qualité, restaurant, récolte, sel, smen, souk, spray, sécurité, tajine, terroir, thermomètre, tournesol, usage, vinaigre, vinaigrette, °c, à froid, émulsion, étiquette, évier
 
 - **RS-13 · Huile d'argan : alimentaire ou cosmétique** (vague 4, Fraude et authenticité) — mots-clés : argan, alimentaire, cosmétique
   - Plan réel : Filme deux flacons, mention « alimentaire » et « cosmétique », marques masquées.
@@ -139,10 +209,80 @@ Mots-clés : alimentaire, argan, assaisonnement, beurre, beurre fermenté, bidon
   - Plan réel : Filme un bidon d'huile au robinet et le geste de demander la récolte, la date et l'origine.
   - À vérifier : Règles d'information sur la vente d'huile en vrac ; labels officiels éventuels.
   - LinkedIn : Post : l'huile du bidon se demande en trois questions
+- **RS-245 · Première pression à froid : ce que la mention décrit** (vague 4, Décoder l'étiquette) — mots-clés : première pression, à froid, huile d'olive, mention
+  - Accroche proposée : Trois mots sur une bouteille, une définition officielle.
+  - Plan réel : Filme une étiquette générique avec la mention « première pression à froid » en gros plan, la définition affichée en incrustation.
+  - À vérifier : Définition légale de « première pression à froid » (UE, Conseil oléicole international).
+  - LinkedIn : Post : une mention, une définition
+- **RS-246 · Acidité de l'huile d'olive : ce que mesure le chiffre** (vague 4, Décoder l'étiquette) — mots-clés : acidité, huile d'olive, chiffre, qualité
+  - Accroche proposée : Un pourcentage d'acidité sur l'étiquette mesure un critère précis.
+  - Plan réel : Filme une étiquette générique avec la mention d'acidité en gros plan et le seuil légal en incrustation.
+  - À vérifier : Seuils légaux d'acidité par catégorie d'huile d'olive (COI, UE) ; ne pas confondre avec le goût.
+  - LinkedIn : Carrousel : lire l'acidité d'une huile d'olive
+- **RS-247 · Bidon de cinq litres : verser dans une petite bouteille** (vague 4, Sécurité et conservation) — mots-clés : bidon, huile, bouteille, conservation
+  - Accroche proposée : Un grand bidon, une petite bouteille, moins d'air dans l'huile.
+  - Plan réel : Filme le geste de verser un bidon d'huile dans une bouteille en verre sombre avec un entonnoir, le bidon refermé et rangé.
+  - À vérifier : Conseils du Conseil oléicole international sur le stockage de l'huile d'olive.
+  - LinkedIn : Post : l'huile du bidon se verse en petites bouteilles
+- **RS-248 · Dépôt au fond de la bouteille d'huile : ce que dit l'étiquette** (vague 4, Décoder l'étiquette) — mots-clés : dépôt, huile d'olive, bouteille, filtration
+  - Accroche proposée : Un dépôt au fond de la bouteille se lit sur l'étiquette.
+  - Plan réel : Filme une bouteille d'huile au dépôt visible à contre-jour, la mention de filtration ou non en gros plan.
+  - À vérifier : Mention « non filtrée » ou « filtrée » sur l'huile d'olive ; ne pas conclure sur la qualité sans source.
+  - LinkedIn : Post : une huile non filtrée se reconnaît
+- **RS-249 · Huile d'olive fraîche : le piquant dans la gorge, ce que dit l'interprofession** (vague 4, Décoder l'étiquette) — mots-clés : huile d'olive, piquant, amertume, dégustation
+  - Accroche proposée : Un piquant en fin de bouche est décrit par les dégustateurs.
+  - Plan réel : Filme une dégustation filmée à la verrerie, le geste de réchauffer le verre à la main et de sentir l'huile, sans visage en gros plan.
+  - À vérifier : Vocabulaire officiel de la dégustation d'huile d'olive (COI) ; ne rien affirmer sur la santé.
+  - LinkedIn : Post : trois mots du vocabulaire de l'huile d'olive
+- **RS-250 · Beurre clarifié, ghee, smen : trois graisses de cuisson** (vague 4, Bon choix et budget) — mots-clés : ghee, beurre clarifié, smen, graisse
+  - Accroche proposée : Trois graisses de cuisson, trois noms à ne pas confondre.
+  - Plan réel : Filme trois pots de graisse (ghee, beurre clarifié, smen) sur le plan de travail, étiquettes lisibles, marques masquées.
+  - À vérifier : Définitions des trois produits (source culinaire ou interprofession) ; mention « beurre » et règles de dénomination.
+  - LinkedIn : Carrousel : trois graisses, trois noms
+- **RS-251 · Huile de friture usagée : ne pas la verser dans l'évier** (vague 1, Sécurité et conservation) — mots-clés : huile usagée, évier, déchets, collecte
+  - Accroche proposée : Un évier bouché, une bouteille de collecte, une habitude à prendre.
+  - Plan réel : Filme le geste de refroidir l'huile, de la filtrer et de la verser dans une bouteille fermée destinée à la collecte.
+  - À vérifier : Filière de collecte des huiles usagées au Maroc (commune, association, entreprise de recyclage) ; ne pas inventer de points de collecte.
+  - LinkedIn : Post : que faire de l'huile de friture usagée
+- **RS-252 · Huile de coco, huile de palme : la mention sur l'étiquette** (vague 4, Décoder l'étiquette) — mots-clés : huile de coco, huile de palme, mention, étiquette
+  - Accroche proposée : Une huile végétale a un nom, la liste doit le dire.
+  - Plan réel : Filme deux étiquettes génériques avec la mention de l'huile en gros plan, marques masquées.
+  - À vérifier : Obligation de préciser l'origine végétale des huiles dans la liste d'ingrédients (règlement UE 1169/2011 ; équivalent marocain).
+  - LinkedIn : Post : la plante derrière « huile végétale »
+- **RS-253 · Huile pour tajine : olive ou mélange selon le budget** (vague 4, Bon choix et budget) — mots-clés : huile, tajine, budget, olive
+  - Accroche proposée : Un tajine, deux huiles, un budget.
+  - Plan réel : Filme deux bouteilles d'huile (olive, mélange) à côté d'un tajine, les prix au litre à l'étiquette de rayon.
+  - À vérifier : Prix au litre relevés en magasin ; aucune comparaison sans étiquettes filmées.
+  - LinkedIn : Post : l'huile du quotidien et l'huile du soin
+- **RS-254 · Margarine de pâtisserie : le pourcentage de matière grasse** (vague 4, Décoder l'étiquette) — mots-clés : margarine, pâtisserie, matière grasse, pourcentage
+  - Accroche proposée : Un pourcentage de matière grasse écrit en gros sur la plaquette.
+  - Plan réel : Filme deux plaquettes génériques de margarine de pâtisserie et de table, la mention de matière grasse en gros plan.
+  - À vérifier : Dénominations légales de la margarine selon la teneur en matière grasse.
+  - LinkedIn : Post : lire la teneur d'une margarine
+- **RS-255 · Friture : ne pas remplir la casserole au-delà de la moitié** (vague 1, Sécurité et conservation) — mots-clés : friture, casserole, débordement, sécurité
+  - Accroche proposée : Une casserole à moitié pleine de friture, un geste de sécurité.
+  - Plan réel : Filme une casserole remplie à moitié d'huile, un repère visuel sur la paroi, les aliments plongés par petites quantités.
+  - À vérifier : Consignes de sécurité d'une source officielle (protection civile) sur la friture.
+  - LinkedIn : Post : le niveau d'huile qui évite le débordement
+- **RS-256 · Date de mise en bouteille sur l'huile d'olive : la chercher** (vague 4, Décoder l'étiquette) — mots-clés : date de mise en bouteille, huile d'olive, récolte, étiquette
+  - Accroche proposée : Une date de mise en bouteille se cherche sur la bouteille.
+  - Plan réel : Filme une bouteille d'huile générique, le doigt qui cherche la date de mise en bouteille et la mention de récolte.
+  - À vérifier : Mentions obligatoires et facultatives sur l'huile d'olive (campagne de récolte, DLUO).
+  - LinkedIn : Post : la date que l'huile d'olive devrait afficher
+- **RS-257 · Vinaigrette : huile et vinaigre, l'émulsion qui tient** (vague 4, Gestes de pro) — mots-clés : vinaigrette, émulsion, huile, vinaigre
+  - Accroche proposée : Une cuillère de moutarde, un bol, une vinaigrette qui ne se sépare pas.
+  - Plan réel : Filme le geste de fouetter l'huile dans le vinaigre avec une cuillère de moutarde, puis la vinaigrette versée sur une salade.
+  - À vérifier : Principe de l'émulsion d'une source culinaire ; pas d'affirmation chiffrée sans test.
+  - LinkedIn : Post : trois gestes pour une vinaigrette
+- **RS-258 · Huile de nigelle et de sésame : lire la mention de pression** (vague 4, Décoder l'étiquette) — mots-clés : huile de nigelle, huile de sésame, pression, étiquette
+  - Accroche proposée : Deux petites bouteilles, une mention de pression à lire.
+  - Plan réel : Filme deux petites bouteilles génériques d'huile de nigelle et de sésame, la mention de pression ou de torréfaction en gros plan.
+  - À vérifier : Dénominations officielles des huiles vierges de graines ; mention de torréfaction ; aucun usage santé.
+  - LinkedIn : Post : lire une huile de graines
 
-## Viandes et volailles (19)
+## Viandes et volailles (34)
 
-Mots-clés : abats, abattoir, achat, aïd, boucher, braises, brochettes, charbon, charcuterie, congélateur, conservation, couleur, cuisson, cuisson à cœur, dinde fumée, dlc, décongelé, décongélation, découpe, eau, emballage, estampille, fraîcheur, frigo, givre, graisse, grillade, grillades, hachoir, kefta, khlii, liste d'ingrédients, marinade, merguez, morceaux, nettoyage, onssa, piques en bois, plan de travail, poids, poulet, prix, prix au kilo, saucisse, sel, thermomètre à sonde, traçabilité, viande, viande congelée, viande hachée, viande rouge, viande séchée, volaille, °c, étiquette
+Mots-clés : abats, abattoir, achat, agneau, aïd, boucher, boucher contrôlé, braises, brochettes, carcasse, charbon, charcuterie, chaîne du froid, collier, comptoir chauffant, congélateur, conservation, couleur, coupe, couteau, cuisson, cuisson à cœur, date, date de fabrication, dinde fumée, dlc, décongelé, décongélation, découpe, eau, emballage, estampille, fraîcheur, frigo, givre, graisse, gras, grillade, grillades, hachoir, huit morceaux, hygiène, jarret, kefta, khlii, langue, liste d'ingrédients, marché, marinade, mention, merguez, morceaux, mouton, nettoyage, onssa, papier, pieds, piques en bois, plan de travail, planche, plats cuisinés, poids, portions, poulet, poulet fermier, poulet rôti, prix, prix au kilo, questions, repos, saisir, saucisse, sel, souk, sous vide, tajine, température, thermomètre à sonde, traiteur, traçabilité, tripes, viande, viande congelée, viande hachée, viande rouge, viande séchée, volaille, vrac, °c, âge, élevage, épaule, étiquette
 
 - **RS-07 · Décongeler le poulet sans risque** (vague 1, Sécurité et conservation) — mots-clés : poulet, décongélation, frigo
   - Plan réel : Filme le poulet qui décongèle au frigo, sur une assiette, en bas.
@@ -220,10 +360,85 @@ Mots-clés : abats, abattoir, achat, aïd, boucher, braises, brochettes, charbon
   - Plan réel : Filme les braises vives puis blanches sous cendre, avec la grille posée seulement à ce moment.
   - À vérifier : Conseils de barbecue d'une source professionnelle ; aucune affirmation santé.
   - LinkedIn : Post : le feu se prépare avant la viande
+- **RS-259 · Chez le boucher : trois questions avant d'acheter** (vague 4, Bon choix et budget) — mots-clés : boucher, achat, questions, viande
+  - Accroche proposée : Trois questions simples à poser au boucher.
+  - Plan réel : Filme un comptoir de boucherie, le geste de demander la date d'abattage, l'origine et la découpe, la balance en gros plan.
+  - À vérifier : Informations qu'un boucher doit pouvoir donner (origine, date) selon la réglementation de l'ONSSA.
+  - LinkedIn : Post : les trois questions du boucher
+- **RS-260 · Viande à tajine : épaule, collier, jarret** (vague 4, Bon choix et budget) — mots-clés : tajine, épaule, collier, jarret
+  - Accroche proposée : Trois morceaux, trois cuissons, un même tajine.
+  - Plan réel : Filme trois morceaux de viande crus étiquetés (épaule, collier, jarret) posés à côté d'une marmite, la découpe en gros plan.
+  - À vérifier : Noms et usages des morceaux d'agneau et de bœuf au Maroc (source boucherie ou culinaire).
+  - LinkedIn : Carrousel : trois morceaux pour un tajine
+- **RS-261 · Agneau ou mouton : la mention d'âge sur la viande** (vague 4, Fraude et authenticité) — mots-clés : agneau, mouton, âge, mention
+  - Accroche proposée : Agneau et mouton, deux mots qui désignent deux âges.
+  - Plan réel : Filme deux morceaux de viande étiquetés, la mention d'âge de l'animal en gros plan.
+  - À vérifier : Définitions légales d'agneau, mouton et brebis (Maroc, UE) ; âge limite de chaque catégorie.
+  - LinkedIn : Post : agneau ou mouton, ce que dit la mention
+- **RS-262 · Tripes, langue, pieds : les acheter chez un boucher contrôlé** (vague 4, Sécurité et conservation) — mots-clés : tripes, langue, pieds, boucher contrôlé
+  - Accroche proposée : Des abats, un étal contrôlé, un nettoyage à faire chez soi.
+  - Plan réel : Filme un étal d'abats avec l'estampille visible, puis le geste de rincer et de blanchir les tripes en cuisine.
+  - À vérifier : Règles d'hygiène des abats et d'achat chez un vendeur contrôlé (ONSSA).
+  - LinkedIn : Post : acheter des abats sans se tromper de comptoir
+- **RS-263 · Poulet fermier : ce que la mention impose** (vague 4, Fraude et authenticité) — mots-clés : poulet fermier, mention, élevage, étiquette
+  - Accroche proposée : Fermier, un mot sur l'étiquette avec une définition légale.
+  - Plan réel : Filme deux poulets emballés, la mention « fermier » et la mention d'élevage en gros plan, marques masquées.
+  - À vérifier : Définition légale de « fermier » ou équivalent marocain ; cahier des charges des élevages (ONSSA).
+  - LinkedIn : Post : fermier, un mot à vérifier
+- **RS-264 · Découper un poulet en huit : le geste du boucher** (vague 4, Gestes de pro) — mots-clés : découpe, poulet, huit morceaux, couteau
+  - Accroche proposée : Un poulet entier, huit morceaux, cinq gestes.
+  - Plan réel : Filme la découpe d'un poulet entier en huit morceaux sur une planche dédiée, plan serré sur les mains et le couteau.
+  - À vérifier : Gestes de découpe d'une source de formation professionnelle ; rendement mesuré à la balance.
+  - LinkedIn : Post : découper soi-même, un geste à apprendre
+- **RS-265 · Saisir la viande avant le tajine : le geste et la couleur** (vague 4, Gestes de pro) — mots-clés : saisir, viande, tajine, couleur
+  - Accroche proposée : Une poêle chaude, une viande saisie, une couleur dorée.
+  - Plan réel : Filme des morceaux de viande saisis dans une poêle chaude, la couleur dorée en gros plan, le thermomètre à infrarouge visible.
+  - À vérifier : Technique de saisie d'une source culinaire ; pas d'affirmation chiffrée sans mesure filmée.
+  - LinkedIn : Post : saisir avant de mijoter
+- **RS-266 · Repos de la viande après cuisson : quelques minutes sur la planche** (vague 4, Gestes de pro) — mots-clés : repos, viande, cuisson, planche
+  - Accroche proposée : Une viande qui repose sur la planche, un jus qui reste dedans.
+  - Plan réel : Filme une pièce de viande cuite posée sur une planche, minuteur visible, puis la coupe en tranches.
+  - À vérifier : Principe du repos de la viande d'une source culinaire ; durée indiquée par un professionnel.
+  - LinkedIn : Post : laisser reposer la viande
+- **RS-267 · Kefta : la part de gras à demander au boucher** (vague 4, Bon choix et budget) — mots-clés : kefta, gras, viande hachée, boucher
+  - Accroche proposée : Une kefta, deux demandes, une part de gras visible.
+  - Plan réel : Filme deux viandes hachées de teneur en gras différente, la part de gras en gros plan, puis le geste de demander au boucher.
+  - À vérifier : Teneur en matière grasse des viandes hachées selon la réglementation ; aucune promesse santé.
+  - LinkedIn : Post : préciser la part de gras à la boucherie
+- **RS-268 · Viande sous vide : lire la date et la mention** (vague 4, Décoder l'étiquette) — mots-clés : sous vide, viande, date, étiquette
+  - Accroche proposée : Un sachet sous vide, une date, une mention de conservation.
+  - Plan réel : Filme une barquette sous vide générique, la date, la température de conservation et la mention d'ouverture en gros plan.
+  - À vérifier : Conditions de conservation des viandes sous vide (autorité sanitaire) ; DLC.
+  - LinkedIn : Post : lire un sachet sous vide
+- **RS-269 · Plats de traiteur : demander la date de fabrication** (vague 4, Sécurité et conservation) — mots-clés : traiteur, plats cuisinés, date de fabrication, chaîne du froid
+  - Accroche proposée : Un plat de traiteur, une date de fabrication à demander.
+  - Plan réel : Filme une vitrine de traiteur, le geste de demander la date de fabrication et l'heure, la vitrine réfrigérée avec thermomètre.
+  - À vérifier : Obligations d'étiquetage et de chaîne du froid pour les plats cuisinés (autorité sanitaire).
+  - LinkedIn : Post : le traiteur, une date à exiger
+- **RS-270 · Charcuterie à la coupe : une lame propre, un papier neuf** (vague 4, Sécurité et conservation) — mots-clés : charcuterie, coupe, hygiène, papier
+  - Accroche proposée : Une trancheuse propre, un papier neuf, une charcuterie servie.
+  - Plan réel : Filme la tranche de charcuterie coupée sur une trancheuse propre et déposée sur un papier neuf, plan serré sur la lame.
+  - À vérifier : Hygiène des trancheuses en boucherie-charcuterie (autorité sanitaire).
+  - LinkedIn : Post : trois signes d'une trancheuse propre
+- **RS-271 · Poulet rôti du marché : la température du comptoir chauffant** (vague 4, Sécurité et conservation) — mots-clés : poulet rôti, comptoir chauffant, température, marché
+  - Accroche proposée : Un poulet rôti, un comptoir chauffant, un thermomètre.
+  - Plan réel : Filme des poulets rôtis dans un comptoir chauffant, un thermomètre posé à côté, lecture en °C.
+  - À vérifier : Température de maintien au chaud recommandée par l'autorité sanitaire ; durée maximale de maintien.
+  - LinkedIn : Post : un poulet rôti doit être maintenu au chaud
+- **RS-272 · Mouton de l'Aïd : peser la carcasse et prévoir les portions** (vague 3, Bon choix et budget) — mots-clés : mouton, Aïd, carcasse, portions
+  - Accroche proposée : Une carcasse, une balance, un plan de portions.
+  - Plan réel : Filme une carcasse de mouton sur un crochet, la balance en gros plan, puis un tableau de répartition en portions.
+  - À vérifier : Rendement moyen d'une carcasse de mouton (source ONSSA ou boucherie) ; aucun chiffre sans pesée filmée.
+  - LinkedIn : Carrousel : prévoir les portions de la viande de l'Aïd
+- **RS-273 · Viande congelée en vrac au souk : demander la date de congélation** (vague 4, Fraude et authenticité) — mots-clés : viande congelée, souk, vrac, date
+  - Accroche proposée : Un étal de viande congelée, une date à demander.
+  - Plan réel : Filme un comptoir de viande congelée en vrac, le geste de demander la date de congélation au vendeur.
+  - À vérifier : Règles de vente de la viande congelée en vrac et mentions obligatoires (ONSSA).
+  - LinkedIn : Post : la viande congelée en vrac, trois questions
 
-## Poissons et fruits de mer (15)
+## Poissons et fruits de mer (29)
 
-Mots-clés : achat, au naturel, bâtonnet, calamars, chermoula, congélation, conserve, coquillages, crevettes, date, décongélation, décortiquées, filet, fraîcheur, frigo, geste, glaçage, huile, liste d'ingrédients, marinade, mention, moules, nettoyage, origine, poids net, poisson, poisson congelé, poisson d'élevage, poisson frais, poisson fumé, poissonnier, poulpe, prix au kilo, pêche, rendement, sardines, saumon, signes, surgelé, surimi, thon, vendeur contrôlé, vider, zone de pêche, écailler, étiquette
+Mots-clés : achat, anti-gaspillage, arêtes, au naturel, bac du bas, bouillon, bâtonnet, calamars, calendrier, chermoula, citron, congélation, conservation, conserve, coquillages, couvercle, crevettes, cuisson, date, dorade, décongélation, décortiquées, filet, four, fraîcheur, frigo, geste, glaçage, huile, listao, liste, liste d'ingrédients, loup, marché, marinade, mention, merlan, moules, nettoyage, origine, papier cuisson, parasites, part de poisson, poids net, poisson, poisson blanc, poisson congelé, poisson cru, poisson d'élevage, poisson du jour, poisson frais, poisson fumé, poisson gras, poisson pané, poisson salé, poissonnier, poulpe, prix au kilo, pêche, question, rendement, restaurant, réglementation, sachet, saison, sans air, sardine, sardines, saumon, sel, signes, surgelé, surimi, sushi, séché, taille minimale, thon, thon blanc, thon rouge, vendeur contrôlé, vider, zone de pêche, écailler, élevage, étiquette
 
 - **RS-18 · Thon en boîte : à l'huile ou au naturel** (vague 4, Décoder l'étiquette) — mots-clés : thon, huile, au naturel
   - Plan réel : Filme deux boîtes retournées, mention du liquide de couverture, marques masquées.
@@ -285,10 +500,80 @@ Mots-clés : achat, au naturel, bâtonnet, calamars, chermoula, congélation, co
   - Plan réel : Filme un étal de coquillages sur glace avec l'estampille ou l'affichage de contrôle visible.
   - À vérifier : Règles de salubrité des coquillages et zones autorisées (autorité sanitaire).
   - LinkedIn : Post : l'achat de coquillages se fait chez un vendeur contrôlé
+- **RS-274 · Poisson blanc ou poisson gras : deux cuissons** (vague 4, Bon choix et budget) — mots-clés : poisson blanc, poisson gras, cuisson, marché
+  - Accroche proposée : Un poisson blanc, un poisson gras, deux cuissons différentes.
+  - Plan réel : Filme un poisson blanc et un poisson gras posés côte à côte, étiquetés, puis les deux cuissons au four et à la poêle.
+  - À vérifier : Classification poisson blanc / poisson gras (source scientifique ou culinaire) ; aucune promesse santé.
+  - LinkedIn : Carrousel : deux familles de poissons
+- **RS-275 · Merlan, dorade, loup : trois poissons du marché** (vague 4, Bon choix et budget) — mots-clés : merlan, dorade, loup, marché
+  - Accroche proposée : Trois poissons du marché, trois noms à reconnaître.
+  - Plan réel : Filme trois poissons entiers sur de la glace, les noms écrits sur l'étal, un gros plan sur la forme de chacun.
+  - À vérifier : Noms usuels et noms scientifiques ; identification officielle (INRH).
+  - LinkedIn : Carrousel : reconnaître trois poissons
+- **RS-276 · Saison de la sardine, du maquereau, du poulpe : le calendrier** (vague 2, Bon choix et budget) — mots-clés : calendrier, saison, sardine, poulpe
+  - Accroche proposée : Un calendrier de saison, trois poissons, un étal.
+  - Plan réel : Filme un étal de poissons de saison et un calendrier affiché au mur.
+  - À vérifier : Calendrier de pêche et périodes de repos biologique (INRH, ministère de la Pêche).
+  - LinkedIn : Post : le poisson du mois
+- **RS-277 · Poisson trop petit : la taille minimale de capture** (vague 4, Fraude et authenticité) — mots-clés : taille minimale, pêche, poisson, réglementation
+  - Accroche proposée : Un mètre-ruban posé sur un poisson, une taille minimale à respecter.
+  - Plan réel : Filme un poisson mesuré avec un mètre-ruban sur une planche à poisson, la taille lue en cm.
+  - À vérifier : Tailles minimales de capture fixées par la réglementation marocaine (ministère de la Pêche, INRH).
+  - LinkedIn : Post : une taille minimale protège la ressource
+- **RS-278 · Poisson pané : la part de poisson sur l'étiquette** (vague 4, Décoder l'étiquette) — mots-clés : poisson pané, part de poisson, liste, étiquette
+  - Accroche proposée : Une panure, un pourcentage de poisson, une liste à lire.
+  - Plan réel : Filme une boîte générique de poisson pané, la ligne de teneur en poisson en gros plan.
+  - À vérifier : Teneur minimale en poisson d'un produit pané (règle légale).
+  - LinkedIn : Post : combien de poisson dans un poisson pané
+- **RS-279 · Thon rouge, thon blanc, listao : trois mentions** (vague 4, Décoder l'étiquette) — mots-clés : thon rouge, thon blanc, listao, mention
+  - Accroche proposée : Trois thons, trois noms d'espèce sur trois boîtes.
+  - Plan réel : Filme trois boîtes génériques de thon, la mention d'espèce en gros plan, marques masquées.
+  - À vérifier : Dénominations officielles des espèces de thon vendues en conserve.
+  - LinkedIn : Carrousel : trois thons, trois noms
+- **RS-280 · Saumon d'élevage : l'étiquette d'origine** (vague 4, Fraude et authenticité) — mots-clés : saumon, élevage, origine, étiquette
+  - Accroche proposée : Un filet de saumon, une mention d'origine à repérer.
+  - Plan réel : Filme un filet de saumon frais emballé, la mention d'origine et de méthode de production en gros plan.
+  - À vérifier : Mentions obligatoires sur les produits de la pêche et de l'aquaculture (UE, Maroc).
+  - LinkedIn : Post : l'origine d'un saumon, une ligne à lire
+- **RS-281 · Poisson cru à la maison : la congélation préalable selon l'autorité sanitaire** (vague 4, Sécurité et conservation) — mots-clés : poisson cru, congélation, parasites, sushi
+  - Accroche proposée : Du poisson cru à la maison suit une règle de congélation.
+  - Plan réel : Filme un filet de poisson congelé étiqueté avec la date, puis le geste de le décongeler au frigo.
+  - À vérifier : Recommandations de l'autorité sanitaire sur la congélation des poissons destinés à être consommés crus (durée et température).
+  - LinkedIn : Post : cru à la maison, une règle d'abord
+- **RS-282 · Poisson au four : le papier cuisson et le citron** (vague 4, Gestes de pro) — mots-clés : poisson, four, papier cuisson, citron
+  - Accroche proposée : Un papillote, un citron, un poisson qui cuit à la vapeur.
+  - Plan réel : Filme un poisson entier enveloppé dans du papier cuisson avec rondelles de citron, la sortie du four.
+  - À vérifier : Température et durée de cuisson d'une source culinaire ; contrôle de cuisson à cœur.
+  - LinkedIn : Post : cuire en papillote
+- **RS-283 · Arêtes et têtes de poisson : le bouillon à garder** (vague 4, Anti-gaspillage) — mots-clés : arêtes, bouillon, poisson, anti-gaspillage
+  - Accroche proposée : Des arêtes dans une marmite, un bouillon pour la semaine.
+  - Plan réel : Filme des arêtes de poisson rincées, mises dans une marmite avec des légumes, puis le bouillon filtré.
+  - À vérifier : Conservation et réchauffage d'un bouillon de poisson (autorité sanitaire).
+  - LinkedIn : Post : un bouillon avec ce qu'on jette
+- **RS-284 · Poisson du jour au restaurant : demander l'origine** (vague 4, Fraude et authenticité) — mots-clés : restaurant, poisson du jour, origine, question
+  - Accroche proposée : Un menu, un poisson du jour, une origine à demander.
+  - Plan réel : Filme le geste de poser la question de l'origine à un serveur, l'ardoise du jour en gros plan, sans visage.
+  - À vérifier : Obligation d'information sur l'origine du poisson servi au restaurant (réglementation).
+  - LinkedIn : Post : l'origine du poisson du jour
+- **RS-285 · Poisson salé et séché : la conservation par le sel** (vague 4, Sécurité et conservation) — mots-clés : poisson salé, séché, sel, conservation
+  - Accroche proposée : Du poisson salé, du sel, un séchage au soleil et à l'ombre.
+  - Plan réel : Filme du poisson salé étalé sur une claie à l'ombre, puis rangé dans un contenant propre et fermé.
+  - À vérifier : Règles d'hygiène du séchage artisanal des produits de la mer (autorité sanitaire).
+  - LinkedIn : Post : une conservation ancienne du poisson
+- **RS-286 · Poisson cru au frigo : le bac du bas et le couvercle** (vague 4, Sécurité et conservation) — mots-clés : poisson cru, frigo, bac du bas, couvercle
+  - Accroche proposée : Un bac fermé en bas du frigo, un poisson sur la glace.
+  - Plan réel : Filme un poisson cru dans un bac fermé posé en bas du frigo, thermomètre visible, une glace en dessous.
+  - À vérifier : Règle de rangement du poisson cru dans le réfrigérateur (autorité sanitaire).
+  - LinkedIn : Post : où ranger le poisson cru au frigo
+- **RS-287 · Congélation du poisson : emballer sans air** (vague 4, Sécurité et conservation) — mots-clés : congélation, poisson, sans air, sachet
+  - Accroche proposée : Un poisson, un sachet, un geste pour chasser l'air.
+  - Plan réel : Filme un filet de poisson mis en sachet, l'air chassé par immersion dans l'eau, le sachet étiqueté.
+  - À vérifier : Conseil d'emballage sous vide d'une source professionnelle.
+  - LinkedIn : Post : emballer pour congeler
 
-## Lait, œufs et fromages (18)
+## Lait, œufs et fromages (32)
 
-Mots-clés : achat, affinage, anti-agglomérants, boîte, brique ouverte, chaîne du froid, code, conservation, coquille, couvercle, croûte, crème, crème végétale, cuisson à cœur, dessert lacté, dilution, dlc, durée, emballage, enfant, ferme, fraîcheur, frigo, fromage, fromage fondu, fromage frais, fromage râpé, jben, lait cru, lait en poudre, lait fermenté, lait pasteurisé, lait uht, lben, liste d'ingrédients, mayonnaise, mesure, nom de vente, pot ouvert, pâtisserie, raib, sachet, souk, supermarché, test de l'eau, verre, yaourt, élevage, étiquette, été, œuf, œuf cru, œuf dur, œufs, œufs fêlés
+Mots-clés : achat, affinage, anti-agglomérants, beurre de baratte, blancs en neige, bol, boîte, brique ouverte, calibre, chaîne du froid, code, conservation, coquille, couleur, couvercle, croûte, crème, crème dessert, crème pâtissière, crème végétale, cuisson, cuisson à cœur, date, date de ponte, dessert lacté, dilution, dlc, douzaine, durée, eau glacée, emballage, enfant, ferme, fermentation, flan, fraîcheur, frigo, froid, fromage, fromage blanc, fromage de chèvre, fromage fondu, fromage frais, fromage râpé, jaune, jben, lait concentré, lait cru, lait de chamelle, lait en poudre, lait fermenté, lait pasteurisé, lait uht, lben, liste, liste d'ingrédients, maison, mayonnaise, mention, mesure, nom de vente, pesée, petit-lait, petit-suisse, plateau, pot, pot ouvert, producteur, propreté, pâtisserie, raib, recette, refroidir, sachet, souk, sucre, supermarché, température, terroir, test de l'eau, texture, verre, yaourt, yaourt grec, yaourt maison, écaler, élevage, étiquette, été, œuf, œuf cru, œuf dur, œufs, œufs blancs, œufs durs, œufs fêlés, œufs roux
 
 - **RS-08 · Les œufs : frigo ou placard, que dit l’emballage** (vague 4, Rumeur à démentir) — mots-clés : œufs, frigo, emballage
   - Plan réel : Filme le dessus d'une boîte d'œufs et la date.
@@ -362,10 +647,80 @@ Mots-clés : achat, affinage, anti-agglomérants, boîte, brique ouverte, chaîn
   - Plan réel : Filme un œuf dur coupé en deux, jaune ferme, puis une assiette familiale propre.
   - À vérifier : Recommandations de l'autorité sanitaire sur les œufs cuits pour les jeunes enfants.
   - LinkedIn : Post : un œuf bien cuit, une règle simple
+- **RS-288 · Œufs blancs ou roux : la couleur de la coquille ne se lit pas sur l'étiquette** (vague 4, Rumeur à démentir) — mots-clés : œufs blancs, œufs roux, coquille, couleur
+  - Accroche proposée : Une coquille blanche et une coquille brune, une étiquette identique.
+  - Plan réel : Filme deux œufs (blanc et roux) cassés dans deux bols, puis les boîtes avec code et date en gros plan.
+  - À vérifier : Origine de la couleur de la coquille (race de la poule) d'une source scientifique ; critères de qualité d'un œuf.
+  - LinkedIn : Post : la couleur de la coquille, un mythe courant
+- **RS-289 · Blancs en neige : un bol sec, sans trace de jaune** (vague 4, Gestes de pro) — mots-clés : blancs en neige, bol, jaune, œuf
+  - Accroche proposée : Un bol sec, un blanc d'œuf, une neige qui tient.
+  - Plan réel : Filme le geste de séparer un œuf, le bol essuyé, le fouet qui monte les blancs, le bol retourné.
+  - À vérifier : Technique des blancs en neige d'une source culinaire ; aucune durée sans test filmé.
+  - LinkedIn : Post : trois gestes pour des blancs en neige
+- **RS-290 · Plateau ou douzaine : lire la date de ponte sur les œufs** (vague 4, Décoder l'étiquette) — mots-clés : plateau, douzaine, date de ponte, œufs
+  - Accroche proposée : Un plateau d'œufs, une date à repérer.
+  - Plan réel : Filme un plateau d'œufs marqué, la date en gros plan, et une boîte à côté pour comparer.
+  - À vérifier : Mentions de date sur les œufs (DLC, date de ponte) selon la réglementation.
+  - LinkedIn : Post : la date d'un plateau d'œufs
+- **RS-291 · Fromage de chèvre frais : lire la date et la mention** (vague 4, Décoder l'étiquette) — mots-clés : fromage de chèvre, fromage frais, date, mention
+  - Accroche proposée : Un fromage de chèvre frais, une date, une mention de lait.
+  - Plan réel : Filme un fromage de chèvre emballé, la mention de lait (cru, pasteurisé) et la date en gros plan.
+  - À vérifier : Mentions obligatoires sur les fromages au lait cru ; DLC.
+  - LinkedIn : Post : cru ou pasteurisé, la mention du fromage
+- **RS-292 · Fromage blanc, petit-suisse, yaourt grec : trois textures** (vague 4, Bon choix et budget) — mots-clés : fromage blanc, petit-suisse, yaourt grec, texture
+  - Accroche proposée : Trois pots blancs, trois textures, trois noms.
+  - Plan réel : Filme trois pots génériques ouverts, la texture à la cuillère, la dénomination en gros plan.
+  - À vérifier : Dénominations légales de ces trois produits laitiers.
+  - LinkedIn : Carrousel : trois produits blancs, trois noms
+- **RS-293 · Beurre de baratte : le petit-lait et la conservation** (vague 4, Sécurité et conservation) — mots-clés : beurre de baratte, petit-lait, conservation, terroir
+  - Accroche proposée : Une baratte, un beurre, un petit-lait à garder.
+  - Plan réel : Filme une baratte en action, le beurre rassemblé à la main, rincé à l'eau froide et rangé au frais.
+  - À vérifier : Règles d'hygiène de la fabrication du beurre artisanal (ONSSA) ; durée de conservation.
+  - LinkedIn : Post : un beurre fait à la baratte
+- **RS-294 · Lait de chamelle : acheter chez un producteur identifié** (vague 4, Fraude et authenticité) — mots-clés : lait de chamelle, producteur, achat, terroir
+  - Accroche proposée : Un lait, un producteur, une origine à demander.
+  - Plan réel : Filme un point de vente de lait de chamelle, la mention de producteur et de pasteurisation en gros plan.
+  - À vérifier : Règles de collecte et de vente du lait de chamelle au Maroc (ONSSA) ; aucune promesse santé.
+  - LinkedIn : Post : lait de chamelle, une origine à vérifier
+- **RS-295 · Lait concentré sucré : le sucre dans la boîte** (vague 4, Décoder l'étiquette) — mots-clés : lait concentré, sucre, boîte, liste
+  - Accroche proposée : Une boîte de lait concentré, une ligne de sucre à lire.
+  - Plan réel : Filme une boîte générique ouverte, la ligne de sucres du tableau en gros plan.
+  - À vérifier : Teneur en sucres de l'étiquette et définition du lait concentré sucré.
+  - LinkedIn : Post : lire le sucre d'un lait concentré
+- **RS-296 · Crème pâtissière : refroidir vite, garder au froid** (vague 2, Sécurité et conservation) — mots-clés : crème pâtissière, refroidir, froid, pâtisserie
+  - Accroche proposée : Une crème pâtissière qui refroidit dans un bac peu profond.
+  - Plan réel : Filme une crème pâtissière étalée dans un bac peu profond, filmée à plat, couvercle posé au contact, puis au frigo.
+  - À vérifier : Règles de refroidissement des préparations à base de lait et d'œufs (autorité sanitaire).
+  - LinkedIn : Post : refroidir une crème sans délai
+- **RS-297 · Flan et crème dessert : la cuisson à cœur de l'œuf** (vague 4, Sécurité et conservation) — mots-clés : flan, crème dessert, œuf, cuisson à cœur
+  - Accroche proposée : Un flan cuit à cœur, un thermomètre planté.
+  - Plan réel : Filme un flan cuit au four, un thermomètre planté au centre, lecture en °C.
+  - À vérifier : Température à cœur recommandée pour les préparations à base d'œufs (autorité sanitaire).
+  - LinkedIn : Post : un flan cuit à cœur
+- **RS-298 · Lait fermenté maison : le pot propre et la température** (vague 4, Sécurité et conservation) — mots-clés : lait fermenté, maison, pot, température
+  - Accroche proposée : Un pot de lait fermenté, un pot ébouillanté.
+  - Plan réel : Filme un pot en verre ébouillanté, le lait versé, le pot posé au chaud puis rangé au frigo.
+  - À vérifier : Règles d'hygiène des laits fermentés artisanaux (autorité sanitaire).
+  - LinkedIn : Post : un pot propre, un lait fermenté sûr
+- **RS-299 · Yaourt maison : propreté et température de la préparation** (vague 4, Sécurité et conservation) — mots-clés : yaourt maison, propreté, température, fermentation
+  - Accroche proposée : Un thermomètre dans le lait chaud, des pots ébouillantés.
+  - Plan réel : Filme le lait chauffé avec thermomètre, versé dans des pots ébouillantés, puis rangé au frigo une fois pris.
+  - À vérifier : Température de préparation d'un yaourt maison d'une source professionnelle ; conservation au frigo.
+  - LinkedIn : Post : un yaourt maison sans erreur
+- **RS-300 · Œufs de calibre M ou L : la recette ne les distingue pas** (vague 4, Décoder l'étiquette) — mots-clés : calibre, œufs, pesée, recette
+  - Accroche proposée : Un œuf M, un œuf L, une balance, une recette.
+  - Plan réel : Filme deux œufs de calibres différents posés sur une balance, le poids lu en grammes.
+  - À vérifier : Poids par calibre d'œuf (règlement UE, norme marocaine) ; équivalence de recette d'une source culinaire.
+  - LinkedIn : Post : peser l'œuf, ajuster la recette
+- **RS-301 · Œufs durs écalés : l'eau glacée juste après la cuisson** (vague 4, Gestes de pro) — mots-clés : œufs durs, eau glacée, écaler, cuisson
+  - Accroche proposée : Un bol d'eau glacée, un œuf dur, une coquille qui part.
+  - Plan réel : Filme des œufs durs plongés dans un bol d'eau glacée, puis écalés d'un geste.
+  - À vérifier : Technique de cuisson et de refroidissement des œufs durs d'une source culinaire ; aucune durée sans minuteur filmé.
+  - LinkedIn : Post : des œufs durs faciles à écaler
 
-## Pain, céréales et légumineuses (15)
+## Pain, céréales et légumineuses (29)
 
-Mots-clés : anti-gaspillage, baghrir, basmati, blanche, boulangerie, boulgour, chapelure, colorant, couscous, cuisson, céréales, eau salée, farine, farine complète, farine d'orge, farine de blé, farine de maïs, flocons, freekeh, grain long, grains, lentilles, liste d'ingrédients, légumes secs, mixeur, msemen, pain complet, pain dur, petit-déjeuner, pois cassés, pois chiches, précuit, pâte, pâtes, pâtisserie, ramadan, repos, restes, rincer, riz, roulé à la main, semi-complète, semoule, sucre, t55, taille du grain, température ambiante, terroir, trempage, trier, type de farine, usage, vermicelles, étiquette
+Mots-clés : anti-gaspillage, avoine, aération, baghrir, basmati, batbout, blanche, bocaux, boulangerie, boulgour, cannelle, chapelure, colorant, conservateur, couscous, couscous sucré, cuisson, céréales, date, eau salée, farine, farine complète, farine d'orge, farine de blé, farine de maïs, flocons, four de quartier, freekeh, grain long, grains, harcha, industriel, insectes, khobz, lentilles, levain, levure, levée, liste, liste d'ingrédients, légumes secs, mention, mixeur, msemen, pain, pain complet, pain dur, pain industriel, pain plat, petit-déjeuner, pièce, poids, pois cassés, pois chiches, pot fermé, poêle, prix, précuit, pâte, pâte à pain, pâtes, pâtes fraîches, pâtes sèches, pâtisserie, quinoa, ramadan, repos, restes, rghaif, rincer, riz, riz pilaf, riz à la tomate, roulé à la main, sachet, sarrasin, seffa, semi-complète, semoule, stockage, sucre, sucre glace, t55, taille du grain, température, température ambiante, terroir, tortillas, traditionnel, trempage, trier, type de farine, usage, vapeur, vendredi, vermicelles, volume d'eau, étiquette, étiquettes, œufs
 
 - **RS-09 · Le riz cuit laissé sur le plan de travail** (vague 4, Sécurité et conservation) — mots-clés : riz, restes, température ambiante
   - Plan réel : Filme un plat de riz refroidi rapidement en petites portions.
@@ -427,10 +782,80 @@ Mots-clés : anti-gaspillage, baghrir, basmati, blanche, boulangerie, boulgour, 
   - Plan réel : Filme deux grains secs dans deux bols et deux plats cuisinés.
   - À vérifier : Définitions officielles du boulgour et du freekeh ; temps de cuisson de l'emballage.
   - LinkedIn : Post : deux grains, deux plats
+- **RS-302 · Le four de quartier : apporter sa pâte, repartir avec du pain** (vague 4, Bon choix et budget) — mots-clés : four de quartier, pâte, khobz, traditionnel
+  - Accroche proposée : Une planche de pâte, un four de quartier, un pain doré.
+  - Plan réel : Filme une planche de pâte portée au four de quartier, le geste du fournier, la sortie du pain.
+  - À vérifier : Statut et règles d'hygiène des fours traditionnels de quartier au Maroc.
+  - LinkedIn : Post : le four de quartier, une institution
+- **RS-303 · Pain à prix réglementé : le poids affiché** (vague 4, Fraude et authenticité) — mots-clés : pain, prix, poids, boulangerie
+  - Accroche proposée : Un pain, un prix, un poids à lire sur l'affichage.
+  - Plan réel : Filme une boulangerie, l'affichage du poids et du prix du pain, un pain posé sur une balance.
+  - À vérifier : Prix et poids réglementés du pain au Maroc (ministère de l'Économie, communes) ; ne rien affirmer sans texte officiel.
+  - LinkedIn : Post : le poids du pain, une affiche à lire
+- **RS-304 · Levain ou levure : ce que dit la mention sur le pain** (vague 4, Décoder l'étiquette) — mots-clés : levain, levure, pain, mention
+  - Accroche proposée : Levain ou levure, une mention à lire sur un pain.
+  - Plan réel : Filme deux pains emballés, la mention de levain ou de levure en gros plan, marques masquées.
+  - À vérifier : Dénominations légales « pain au levain » et conditions d'emploi du terme.
+  - LinkedIn : Post : lire la mention d'un pain au levain
+- **RS-305 · Pain industriel en sachet : la liste d'ingrédients** (vague 4, Décoder l'étiquette) — mots-clés : pain industriel, sachet, liste d'ingrédients, conservateur
+  - Accroche proposée : Un pain en sachet, une liste plus longue que prévu.
+  - Plan réel : Filme un sachet de pain de mie générique, la liste d'ingrédients en gros plan à côté d'une farine et de levure.
+  - À vérifier : Additifs fréquents du pain de mie industriel et leurs rôles (liste officielle).
+  - LinkedIn : Post : lire un pain de mie en cinq lignes
+- **RS-306 · Harcha, batbout, rghaif : trois pains à la poêle** (vague 4, Gestes de pro) — mots-clés : harcha, batbout, rghaif, poêle
+  - Accroche proposée : Trois pains, une poêle, trois pâtes différentes.
+  - Plan réel : Filme trois pains à la poêle en cours de cuisson, la pâte et la couleur de chacun en gros plan.
+  - À vérifier : Recettes de référence d'une source culinaire marocaine ; aucun temps sans minuteur filmé.
+  - LinkedIn : Carrousel : trois pains à la poêle
+- **RS-307 · Semoule et farine : un pot fermé contre les insectes** (vague 4, Sécurité et conservation) — mots-clés : semoule, farine, pot fermé, insectes
+  - Accroche proposée : Un pot hermétique, de la semoule, un placard sec.
+  - Plan réel : Filme de la semoule versée dans un pot hermétique, le couvercle vissé, rangé dans un placard sec.
+  - À vérifier : Conservation des farines et semoules d'une source professionnelle ; aucune méthode de lutte sans source.
+  - LinkedIn : Post : fermer les pots du placard
+- **RS-308 · Riz, lentilles, farine : des bocaux étiquetés** (vague 4, Anti-gaspillage) — mots-clés : bocaux, étiquettes, stockage, riz
+  - Accroche proposée : Des bocaux alignés, des étiquettes, un placard organisé.
+  - Plan réel : Filme des bocaux de riz, lentilles et farine alignés avec une étiquette de contenu et de date.
+  - À vérifier : Conservation des produits secs d'après les conseils du fabricant.
+  - LinkedIn : Post : étiqueter ses bocaux du placard
+- **RS-309 · Pâte à pain : la levée selon la température de la pièce** (vague 4, Gestes de pro) — mots-clés : pâte à pain, levée, température, pièce
+  - Accroche proposée : Une pâte, une pièce chaude, une pièce froide, deux levées.
+  - Plan réel : Filme deux pâtes identiques levant l'une dans une pièce chaude, l'autre dans une pièce plus froide, avec un thermomètre.
+  - À vérifier : Effet de la température sur la levée d'une source boulangère ; aucune durée sans test filmé.
+  - LinkedIn : Post : la levée dépend de la pièce
+- **RS-310 · Couscous du vendredi : la vapeur, l'aération, la graine** (vague 4, Gestes de pro) — mots-clés : couscous, vapeur, aération, vendredi
+  - Accroche proposée : Une vapeur, une graine aérée à la main, un couscous léger.
+  - Plan réel : Filme le geste d'aérer la semoule à la main entre deux passages à la vapeur, la vapeur visible.
+  - À vérifier : Technique du couscous traditionnel d'une source culinaire marocaine.
+  - LinkedIn : Post : la graine se travaille entre deux vapeurs
+- **RS-311 · Seffa : couscous sucré, cannelle et sucre glace** (vague 4, Bon choix et budget) — mots-clés : seffa, couscous sucré, cannelle, sucre glace
+  - Accroche proposée : Un couscous sucré, une cannelle en dessin, un sucre glace.
+  - Plan réel : Filme un plat de seffa dressé en pyramide, la cannelle dessinée à la main, le sucre glace tamisé.
+  - À vérifier : Recette de référence d'une source culinaire marocaine.
+  - LinkedIn : Post : la seffa, un couscous des jours de fête
+- **RS-312 · Riz pilaf et riz à la tomate : le volume d'eau** (vague 4, Gestes de pro) — mots-clés : riz pilaf, riz à la tomate, volume d'eau, cuisson
+  - Accroche proposée : Un verre de riz, un verre et demi d'eau, un riz qui se détache.
+  - Plan réel : Filme un verre doseur de riz et un verre doseur d'eau versés dans une casserole, puis le riz cuit en gros plan.
+  - À vérifier : Rapport riz-eau indiqué sur l'emballage selon le type de riz ; aucun ratio sans test filmé.
+  - LinkedIn : Post : doser le riz et l'eau
+- **RS-313 · Quinoa, avoine, sarrasin : trois grains moins connus** (vague 4, Bon choix et budget) — mots-clés : quinoa, avoine, sarrasin, grains
+  - Accroche proposée : Trois grains nouveaux, trois noms, trois cuissons.
+  - Plan réel : Filme trois grains dans trois bols, puis trois petites préparations côte à côte.
+  - À vérifier : Noms officiels et origines des grains ; aucune promesse santé.
+  - LinkedIn : Carrousel : trois grains à connaître
+- **RS-314 · Pâtes fraîches ou sèches : lire la ligne des œufs** (vague 4, Décoder l'étiquette) — mots-clés : pâtes fraîches, pâtes sèches, œufs, liste
+  - Accroche proposée : Des pâtes fraîches, une ligne d'œufs, une date de fabrication.
+  - Plan réel : Filme un paquet de pâtes fraîches et un paquet de pâtes sèches génériques, la liste d'ingrédients et la date en gros plan.
+  - À vérifier : Dénominations légales « pâtes aux œufs » et « pâtes fraîches ».
+  - LinkedIn : Post : lire un paquet de pâtes
+- **RS-315 · Tortillas et pains plats industriels : la liste et la date** (vague 4, Décoder l'étiquette) — mots-clés : tortillas, pain plat, industriel, date
+  - Accroche proposée : Un pain plat industriel, une liste, une date.
+  - Plan réel : Filme un paquet de pain plat générique, liste d'ingrédients et date en gros plan.
+  - À vérifier : Mentions obligatoires sur les produits de boulangerie préemballés.
+  - LinkedIn : Post : un pain plat, trois lignes à lire
 
-## Fruits et légumes (16)
+## Fruits et légumes (31)
 
-Mots-clés : agrumes, ail, aubergines, avocat, bananes, bocal, carottes, choisir, citron confit, clémentines, conservation, courgettes, date, dattes, décembre, fanes, fruits secs, germes, jaune, lavage, liste, légumes, légumes surgelés, mangue, marché, maturation, melon, navets, oignons, olives, oranges, pastèque, peau, poids, poivrons, pomme de terre, pommes, pommes de terre, raisins, rangement, rouge, sac en papier, sachet, saison, salade, saumure, sel, serre, solanine, stockage, sucre ajouté, tomate, vert, épluchage, éthylène, été
+Mots-clés : agrumes, ail, anti-gaspillage, artichaut, aubergines, avocat, bananes, betterave, blettes, bocal, bol, carottes, champignons, choisir, citron, citron confit, clémentines, compote, congélation, conservation, conserve maison, corbeille, coupe, courge, courgettes, couvrir, cuisson, date, dattes, dattes fraîches, dattes sèches, décembre, eau, fanes, figues de barbarie, four, frigo, frites, fruits, fruits secs, fèves, gants, germes, grenade, jaune, lavage, liste, légumes, légumes racines, légumes surgelés, mangue, marché, maturation, melon, mention, navets, oignons, olives, oranges, pastèque, peau, poids, poivrons, pomme de terre, pommes, pommes de terre, potiron, préparation, purée, raisin, raisins, rangement, rouge, sac en papier, sachet, saison, salade, saumure, sel, serre, solanine, sous vide, stockage, stérilisation, sucre ajouté, séchage, tomate, tomates, tranche, variété, vert, écosser, égrener, épinards, épines, épluchage, éplucher, éponge, éthylène, été
 
 - **RS-22 · Laver les légumes : avant ou après l'épluchage** (vague 4, Rumeur à démentir) — mots-clés : légumes, lavage, épluchage
   - Plan réel : Filme des légumes lavés sous l'eau avant d'être épluchés.
@@ -496,10 +921,85 @@ Mots-clés : agrumes, ail, aubergines, avocat, bananes, bocal, carottes, choisir
   - Plan réel : Filme un étal d'agrumes de saison au marché, les prix à l'affiche et la balance.
   - À vérifier : Calendrier de saison des agrumes au Maroc (source agricole officielle).
   - LinkedIn : Post : l'agrume du mois
+- **RS-316 · Courge et potiron : choisir et stocker entier** (vague 4, Bon choix et budget) — mots-clés : courge, potiron, stockage, choisir
+  - Accroche proposée : Une courge entière, une cave, une saison.
+  - Plan réel : Filme une courge entière choisie au marché (tige, poids, écorce), puis stockée dans un endroit frais et sec.
+  - À vérifier : Critères de choix et conditions de stockage d'une source horticole.
+  - LinkedIn : Post : choisir une courge en trois gestes
+- **RS-317 · Betterave cuite sous vide : lire la date et la mention** (vague 4, Décoder l'étiquette) — mots-clés : betterave, sous vide, date, mention
+  - Accroche proposée : Une betterave cuite, un sachet, une date.
+  - Plan réel : Filme un sachet sous vide de betterave cuite générique, la date et les conditions de conservation en gros plan.
+  - À vérifier : Conditions de conservation des légumes cuits sous vide (autorité sanitaire).
+  - LinkedIn : Post : la betterave cuite se lit sur le sachet
+- **RS-318 · Champignons : ne pas les laver trop tôt** (vague 4, Gestes de pro) — mots-clés : champignons, lavage, éponge, conservation
+  - Accroche proposée : Un champignon, un linge humide, un lavage à la dernière minute.
+  - Plan réel : Filme des champignons essuyés avec un linge humide et rincés rapidement au moment de les cuire.
+  - À vérifier : Conseil de conservation et de lavage d'une source culinaire.
+  - LinkedIn : Post : laver les champignons au dernier moment
+- **RS-319 · Épinards et blettes : laver à trois eaux, sécher** (vague 4, Gestes de pro) — mots-clés : épinards, blettes, lavage, séchage
+  - Accroche proposée : Trois eaux successives, une essoreuse, des feuilles propres.
+  - Plan réel : Filme le lavage de feuilles dans trois eaux successives, la dernière claire, puis l'essorage.
+  - À vérifier : Règles d'hygiène du lavage des légumes feuilles (autorité sanitaire).
+  - LinkedIn : Post : laver les feuilles en trois eaux
+- **RS-320 · Fèves fraîches : écosser et congeler en saison** (vague 4, Anti-gaspillage) — mots-clés : fèves, écosser, congélation, saison
+  - Accroche proposée : Un tas de cosses, un sac de fèves, un congélateur.
+  - Plan réel : Filme des fèves écossées blanchies puis refroidies et mises en sac étiqueté.
+  - À vérifier : Technique de blanchiment avant congélation d'une source professionnelle ; saison des fèves au Maroc.
+  - LinkedIn : Post : congeler la saison des fèves
+- **RS-321 · Artichaut : choisir ferme, citronner** (vague 4, Gestes de pro) — mots-clés : artichaut, citron, préparation, saison
+  - Accroche proposée : Un artichaut serré, un citron pressé, un fond à nu.
+  - Plan réel : Filme un artichaut tourné et frotté au citron, plan serré sur les mains.
+  - À vérifier : Technique de préparation et de conservation de l'artichaut d'une source culinaire.
+  - LinkedIn : Post : préparer un artichaut sans le noircir
+- **RS-322 · Figues de barbarie : éplucher sans épines** (vague 4, Gestes de pro) — mots-clés : figues de barbarie, éplucher, épines, gants
+  - Accroche proposée : Une pince, un gant, un fruit épluché sans épine.
+  - Plan réel : Filme des figues de barbarie tenues avec une pince, épluchées au couteau, les épines évitées.
+  - À vérifier : Technique de manipulation d'une source horticole ; mise en garde contre les épines.
+  - LinkedIn : Post : éplucher les figues de barbarie
+- **RS-323 · Grenade : égrener sous l'eau** (vague 4, Gestes de pro) — mots-clés : grenade, égrener, eau, bol
+  - Accroche proposée : Un bol d'eau, une grenade coupée, des grains qui tombent.
+  - Plan réel : Filme une grenade coupée en deux et égrenée sous l'eau, les grains qui tombent au fond.
+  - À vérifier : Technique d'égrenage d'une source culinaire ; saison de la grenade au Maroc.
+  - LinkedIn : Post : égrener une grenade proprement
+- **RS-324 · Dattes fraîches ou sèches : la conservation diffère** (vague 4, Sécurité et conservation) — mots-clés : dattes fraîches, dattes sèches, conservation, frigo
+  - Accroche proposée : Une datte fraîche et une datte sèche, deux conservations.
+  - Plan réel : Filme deux dattes en gros plan, fraîche et sèche, rangées dans deux contenants.
+  - À vérifier : Conservation des dattes selon leur humidité (source de l'interprofession).
+  - LinkedIn : Post : deux dattes, deux conservations
+- **RS-325 · Raisin du marché : laver et sécher avant de ranger** (vague 4, Sécurité et conservation) — mots-clés : raisin, lavage, séchage, rangement
+  - Accroche proposée : Une grappe lavée, séchée, rangée au frigo.
+  - Plan réel : Filme une grappe de raisin lavée à l'eau, égouttée sur un linge propre, puis mise au frigo dans un bac.
+  - À vérifier : Conseil de lavage et de conservation d'une source horticole.
+  - LinkedIn : Post : le raisin se prépare avant de se ranger
+- **RS-326 · Pommes de terre : la variété pour la purée, les frites, le tajine** (vague 4, Bon choix et budget) — mots-clés : pommes de terre, variété, purée, frites
+  - Accroche proposée : Une pomme de terre farineuse, une pomme de terre ferme.
+  - Plan réel : Filme trois variétés de pommes de terre coupées et cuites en purée, frites et tajine.
+  - À vérifier : Classement farineuse / à chair ferme d'une source professionnelle ; variétés cultivées au Maroc.
+  - LinkedIn : Carrousel : la bonne pomme de terre pour le bon plat
+- **RS-327 · Légumes racines au four : couper de la même taille** (vague 4, Gestes de pro) — mots-clés : légumes racines, four, coupe, cuisson
+  - Accroche proposée : Des légumes coupés pareil, une plaque, une cuisson égale.
+  - Plan réel : Filme des légumes racines coupés de la même taille puis rôtis sur une plaque.
+  - À vérifier : Technique de cuisson d'une source culinaire ; température du four en °C.
+  - LinkedIn : Post : la même taille, la même cuisson
+- **RS-328 · Tomates en conserve maison : le bocal, la stérilisation** (vague 2, Sécurité et conservation) — mots-clés : tomates, conserve maison, bocal, stérilisation
+  - Accroche proposée : Des bocaux de tomates, une casserole d'eau, une stérilisation à suivre.
+  - Plan réel : Filme des bocaux de tomates plongés dans l'eau bouillante, un minuteur visible, puis le refroidissement.
+  - À vérifier : Règles de stérilisation des conserves maison (autorité sanitaire, ONSSA) ; risque botulique des conserves peu acides.
+  - LinkedIn : Carrousel : réussir une conserve de tomates en sécurité
+- **RS-329 · Fruits oubliés dans la corbeille : la compote du soir** (vague 4, Anti-gaspillage) — mots-clés : compote, fruits, anti-gaspillage, corbeille
+  - Accroche proposée : Des fruits qui mûrissent trop, une casserole, une compote.
+  - Plan réel : Filme des fruits très mûrs épluchés et cuits en compote, puis mis en pot.
+  - À vérifier : Conservation d'une compote maison (autorité sanitaire).
+  - LinkedIn : Post : des fruits mûrs, une compote
+- **RS-330 · Pastèque coupée : couvrir et garder au frigo** (vague 4, Sécurité et conservation) — mots-clés : pastèque, couvrir, frigo, tranche
+  - Accroche proposée : Une demi-pastèque, un film, un frigo.
+  - Plan réel : Filme une demi-pastèque couverte d'un film alimentaire puis rangée au frigo, thermomètre visible.
+  - À vérifier : Règle de conservation des fruits coupés (autorité sanitaire).
+  - LinkedIn : Post : couvrir la pastèque coupée
 
-## Sucre, miel et pâtisserie (15)
+## Sucre, miel et pâtisserie (29)
 
-Mots-clés : additifs, agar-agar, amande, amandes, arôme, boulangère, cacao, cassonade, chaîne du froid, chocolat noir, code e, colorant, conservation, conversion, cristallisation, date de fabrication, distillat, eau, eau de rose, farine grillée, fleur d'oranger, frigo, fécule, gâteau à la crème, gâteaux, gélatine, jujubier, levure, miel, mélange, oranger, pain, pourcentage, pur, pâte d'amande, pâtisserie, ramadan, rumeur, sellou, service, sirop, sucre blanc, sucre glace, sucre roux, test maison, thym, vitrine, épaississant, étiquette
+Mots-clés : additifs, agar-agar, amande, amandes, amer, artisanale, arôme, avertissement, blancs, bol sec, boulangère, boîte, bébé, cacao, caramel, casserole, cassonade, chaîne du froid, chocolat noir, code e, colorant, conservation, conversion, cornes de gazelle, couleur, cristallisation, date de fabrication, distillat, eau, eau de rose, farine grillée, fekkas, fermentation, feuilles de brick, fleur d'oranger, four, frigo, fécule, gants, ghriba, glace, gousse, gâteau à la crème, gâteaux, gâteaux au miel, gâteaux secs, gélatine, humidité, industrielle, jujubier, levure, liste, mchewek, mention, meringue, miel, mousse, mélange, oranger, pain, papier, pinces, poudre, pourcentage, pur, pâte brisée, pâte d'amande, pâte feuilletée, pâte filo, pâtisserie, ramadan, rumeur, sellou, service, sirop, sucre, sucre blanc, sucre glace, sucre roux, sucre vanillé, sucré, sécurité, test maison, thermomètre, thym, vanille, vitrine, vrac, warqa, °c, épaississant, étiquette
 
 - **RS-11 · Un miel qui cristallise n’est pas forcément mauvais** (vague 4, Rumeur à démentir) — mots-clés : miel, cristallisation, conservation
   - Plan réel : Filme un pot de miel cristallisé et la liste d'ingrédients (« miel »).
@@ -561,10 +1061,80 @@ Mots-clés : additifs, agar-agar, amande, amandes, arôme, boulangère, cacao, c
   - Plan réel : Filme un gâteau à la crème dans un frigo, thermomètre visible, puis sorti au moment de servir.
   - À vérifier : Règle de chaîne du froid pour les gâteaux à base de crème (autorité sanitaire).
   - LinkedIn : Post : le gâteau à la crème reste au frais
+- **RS-331 · Miel qui mousse : l'humidité est en cause** (vague 4, Sécurité et conservation) — mots-clés : miel, mousse, humidité, fermentation
+  - Accroche proposée : Un miel qui mousse en surface, un signe à connaître.
+  - Plan réel : Filme un pot de miel avec une mousse en surface et un pot sain côte à côte, le couvercle fermé et rangé au sec.
+  - À vérifier : Explication apicole de la fermentation du miel (taux d'humidité) ; source officielle ou apicole.
+  - LinkedIn : Post : le miel qui mousse, ce que disent les apiculteurs
+- **RS-332 · Miel : la mention d'avertissement pour les bébés** (vague 4, Décoder l'étiquette) — mots-clés : miel, bébé, avertissement, étiquette
+  - Accroche proposée : Une mention sur un pot de miel, une consigne officielle.
+  - Plan réel : Filme un pot de miel avec l'avertissement lisible sur l'étiquette, en gros plan.
+  - À vérifier : Recommandation officielle de ne pas donner de miel avant un certain âge (source de santé publique) ; ne rien ajouter d'autre.
+  - LinkedIn : Post : une mention officielle sur le miel
+- **RS-333 · Gâteaux au miel : les séparer pour ne pas qu'ils collent** (vague 4, Sécurité et conservation) — mots-clés : gâteaux au miel, conservation, boîte, papier
+  - Accroche proposée : Des gâteaux au miel, du papier, une boîte rangée.
+  - Plan réel : Filme des gâteaux au miel posés en couches séparées par du papier sulfurisé dans une boîte.
+  - À vérifier : Conservation des pâtisseries au miel d'une source professionnelle.
+  - LinkedIn : Post : ranger les gâteaux au miel
+- **RS-334 · Cornes de gazelle : la boîte, le papier, le sucre glace** (vague 2, Sécurité et conservation) — mots-clés : cornes de gazelle, boîte, papier, sucre glace
+  - Accroche proposée : Des cornes de gazelle, un sucre glace, une boîte hermétique.
+  - Plan réel : Filme des cornes de gazelle roulées dans le sucre glace puis rangées en couches dans une boîte hermétique.
+  - À vérifier : Conservation des gâteaux à base de pâte d'amande d'une source professionnelle.
+  - LinkedIn : Post : conserver les cornes de gazelle
+- **RS-335 · Ghriba, fekkas, mchewek : trois gâteaux secs** (vague 2, Bon choix et budget) — mots-clés : ghriba, fekkas, mchewek, gâteaux secs
+  - Accroche proposée : Trois gâteaux secs, trois noms, une même table de fête.
+  - Plan réel : Filme trois gâteaux secs sur un plateau, le nom de chacun écrit, puis la pâte de chacun en gros plan.
+  - À vérifier : Recettes de référence d'une source culinaire marocaine ; aucune affirmation d'origine sans source.
+  - LinkedIn : Carrousel : trois gâteaux secs du Maroc
+- **RS-336 · Pâte feuilletée, brisée, filo : trois pâtes** (vague 4, Bon choix et budget) — mots-clés : pâte feuilletée, pâte brisée, pâte filo, pâtisserie
+  - Accroche proposée : Trois pâtes, trois usages, un même rouleau.
+  - Plan réel : Filme trois pâtes étalées côte à côte, le beurre visible dans la feuilletée, puis trois tartes.
+  - À vérifier : Définitions des pâtes d'une source culinaire ; mentions légales de pâtes du commerce.
+  - LinkedIn : Carrousel : choisir sa pâte
+- **RS-337 · Feuilles de warqa ou de brick ouvertes : les garder humides** (vague 2, Sécurité et conservation) — mots-clés : warqa, feuilles de brick, conservation, humidité
+  - Accroche proposée : Un paquet ouvert, un linge humide, une feuille qui reste souple.
+  - Plan réel : Filme des feuilles de warqa enveloppées dans un linge humide puis dans un film, rangées au frigo.
+  - À vérifier : Conseil de conservation des feuilles de pâte du fabricant.
+  - LinkedIn : Post : garder la warqa souple
+- **RS-338 · Sucre vanillé ou gousse de vanille : lire la mention** (vague 4, Décoder l'étiquette) — mots-clés : sucre vanillé, vanille, gousse, mention
+  - Accroche proposée : Un sucre vanillé, une gousse, deux mentions différentes.
+  - Plan réel : Filme un sachet de sucre vanillé générique et une gousse de vanille, les listes d'ingrédients en gros plan.
+  - À vérifier : Définitions de « vanille », « arôme de vanille », « vanilline » dans l'étiquetage.
+  - LinkedIn : Post : vanille, arôme ou vanilline
+- **RS-339 · Poudre de cacao : amère ou sucrée, la mention sur la boîte** (vague 4, Décoder l'étiquette) — mots-clés : cacao, poudre, amer, sucré
+  - Accroche proposée : Une boîte de cacao, une mention d'amertume, un pourcentage.
+  - Plan réel : Filme deux boîtes génériques de cacao, la mention « non sucré » ou « sucré » et le pourcentage de cacao en gros plan.
+  - À vérifier : Dénominations légales du cacao en poudre.
+  - LinkedIn : Post : lire une boîte de cacao
+- **RS-340 · Caramel maison : la casserole, la couleur, la brûlure** (vague 4, Sécurité et conservation) — mots-clés : caramel, casserole, couleur, sécurité
+  - Accroche proposée : Un caramel qui prend sa couleur, un geste de sécurité.
+  - Plan réel : Filme du sucre dans une casserole claire, la couleur qui évolue, puis l'ajout d'eau avec un gant et à distance.
+  - À vérifier : Consignes de sécurité de la cuisson du sucre d'une source professionnelle ; aucune durée sans minuteur.
+  - LinkedIn : Post : le caramel, un geste de sécurité
+- **RS-341 · Meringue : un bol sec, des blancs à température ambiante** (vague 4, Gestes de pro) — mots-clés : meringue, bol sec, blancs, sucre
+  - Accroche proposée : Un bol sec, des blancs, un sucre versé petit à petit.
+  - Plan réel : Filme des blancs montés en meringue, le sucre versé petit à petit, le bol retourné.
+  - À vérifier : Technique d'une source de pâtisserie ; température du four en °C.
+  - LinkedIn : Post : trois gestes pour une meringue
+- **RS-342 · Thermomètre de four : vérifier les °C du four** (vague 4, Gestes de pro) — mots-clés : four, thermomètre, °C, pâtisserie
+  - Accroche proposée : Un four à 180 °C affiché, un thermomètre qui lit autre chose.
+  - Plan réel : Filme un thermomètre de four posé sur la grille, la température affichée par le four et la température mesurée en gros plan.
+  - À vérifier : Écart entre consigne et température réelle d'un four domestique (source fabricant ou professionnelle) ; ne pas inventer d'écart.
+  - LinkedIn : Post : mesurer son four, un geste de pâtissier
+- **RS-343 · Pâtisserie du marché en vrac : des pinces et des gants** (vague 4, Sécurité et conservation) — mots-clés : pâtisserie, vrac, pinces, gants
+  - Accroche proposée : Des pinces, des gants, une pâtisserie servie proprement.
+  - Plan réel : Filme un étal de pâtisseries, le geste de servir avec une pince et des gants, un papier neuf.
+  - À vérifier : Règles d'hygiène du service des denrées en vrac (autorité sanitaire).
+  - LinkedIn : Post : trois gestes d'un vendeur de pâtisseries
+- **RS-344 · Glace artisanale ou industrielle : lire la liste** (vague 4, Décoder l'étiquette) — mots-clés : glace, artisanale, industrielle, liste
+  - Accroche proposée : Une glace, une liste, une mention artisanale.
+  - Plan réel : Filme deux bacs de glace génériques, la liste d'ingrédients de chacun en gros plan.
+  - À vérifier : Mention « artisanale » et listes d'ingrédients des glaces ; allergènes.
+  - LinkedIn : Post : lire une glace en trois lignes
 
-## Boissons, thé et eau (14)
+## Boissons, thé et eau (27)
 
-Mots-clés : atay, bac, boisson, boisson végétale, boisson énergisante, bouteille, café, caféine, concentré, conservation, dilution, eau, eau de source, eau en bouteille, eau minérale, entretien, glace, glaçons, grains, hygiène, infusion, inox, jus de fruits, jus pressé, lait d'amande, lait d'avoine, liste, menthe, mention, mesure, morceaux de sucre, moulu, nectar, orange, pur jus, sachet, sirop, soda, soleil, souk, stockage, sucre, séchée, thym, thé, thé vert, théière, verveine, vrac, étiquette
+Mots-clés : arôme, atay, bac, boisson, boisson gazeuse, boisson maison, boisson végétale, boisson énergisante, bouteille, bouteille ouverte, café, caféine, capsule, cartouche, casserole, concentré, conservation, coût, cruche filtrante, cuillère, date, dilution, distributeur, dosage, dénomination, eau, eau aromatisée, eau de source, eau du robinet, eau en bouteille, eau minérale, entretien, espresso, froid, fruits lavés, ftour, gingembre, glace, glaçons, grains, hygiène, infusion, inox, jus de fruits, jus pressé, lait chaud, lait d'amande, lait d'avoine, liste, menthe, mention, mesure, mixeur, morceaux de sucre, moulu, mouture, nectar, orange, préchauffer, préparation, pur jus, qualité, rapport officiel, réchauffer, sachet, sirop, smoothie, soda, soleil, souk, stockage, sucre, séchée, table de rupture, thermos, thym, thé, thé chaud, thé noir, thé vert, théière, trajet, turc, verres, verveine, vrac, ébullition, étiquette
 
 - **RS-26 · Eau en bouteille : la conserver à l'abri du soleil** (vague 4, Sécurité et conservation) — mots-clés : eau en bouteille, soleil, stockage
   - Plan réel : Filme une bouteille rangée dans un placard frais.
@@ -622,10 +1192,75 @@ Mots-clés : atay, bac, boisson, boisson végétale, boisson énergisante, boute
   - Plan réel : Filme le rinçage et le séchage d'une théière, le couvercle ouvert sur l'égouttoir.
   - À vérifier : Conseil d'entretien du fabricant ; aucune promesse santé.
   - LinkedIn : Post : une théière propre, un thé net
+- **RS-345 · Café turc, filtre, espresso : trois moutures** (vague 4, Bon choix et budget) — mots-clés : café, mouture, turc, espresso
+  - Accroche proposée : Trois moutures, trois cafés, une seule marque de tasse.
+  - Plan réel : Filme trois cafés moulus à trois finesses dans trois soucoupes, la mouture en gros plan.
+  - À vérifier : Recommandations de mouture pour chaque préparation d'une source professionnelle.
+  - LinkedIn : Carrousel : trois moutures de café
+- **RS-346 · Thé noir, thé vert, infusion : ce que disent les dénominations** (vague 4, Décoder l'étiquette) — mots-clés : thé noir, thé vert, infusion, dénomination
+  - Accroche proposée : Un thé, une infusion, deux noms de vente distincts.
+  - Plan réel : Filme trois boîtes génériques de thé noir, thé vert et infusion, la dénomination en gros plan.
+  - À vérifier : Dénominations légales « thé » et « infusion ».
+  - LinkedIn : Post : thé ou infusion, la dénomination
+- **RS-347 · Atay : doser le sucre avec une cuillère mesure** (vague 2, Bon choix et budget) — mots-clés : atay, sucre, cuillère, dosage
+  - Accroche proposée : Une cuillère mesure, un verre de thé, un sucre dosé.
+  - Plan réel : Filme une cuillère mesure de sucre versée dans la théière, le nombre de cuillères inscrit sur un papier.
+  - À vérifier : Aucune recommandation de santé ; dosage personnel mesuré, pas de chiffre sans pesée.
+  - LinkedIn : Post : doser son sucre, un geste simple
+- **RS-348 · Bouteille gazeuse ouverte : la date et le froid** (vague 4, Sécurité et conservation) — mots-clés : boisson gazeuse, bouteille ouverte, froid, date
+  - Accroche proposée : Une bouteille ouverte, un bouchon, une date au feutre.
+  - Plan réel : Filme une bouteille de boisson gazeuse ouverte, refermée et rangée au frigo, date inscrite au feutre.
+  - À vérifier : Conseil du fabricant sur la conservation après ouverture.
+  - LinkedIn : Post : refermer et dater une bouteille ouverte
+- **RS-349 · Eau du robinet : lire le rapport officiel de qualité** (vague 4, Fraude et authenticité) — mots-clés : eau du robinet, rapport officiel, qualité, distributeur
+  - Accroche proposée : Un rapport officiel de qualité de l'eau, une page à lire.
+  - Plan réel : Filme un écran affichant le rapport de qualité de l'eau d'un distributeur, la date et les paramètres en gros plan.
+  - À vérifier : Rapports publics de qualité de l'eau potable au Maroc (ONEE, régies de distribution) ; ne pas inventer de valeurs.
+  - LinkedIn : Post : lire un rapport de qualité de l'eau
+- **RS-350 · Cruche filtrante : changer la cartouche à la date prévue** (vague 4, Gestes de pro) — mots-clés : cruche filtrante, cartouche, date, entretien
+  - Accroche proposée : Une cruche, une cartouche, une date notée.
+  - Plan réel : Filme le geste de changer la cartouche d'une cruche filtrante et d'inscrire la date sur le couvercle.
+  - À vérifier : Durée de vie de la cartouche indiquée par le fabricant.
+  - LinkedIn : Post : noter la date de la cartouche
+- **RS-351 · Smoothie maison : fruits lavés et mixeur nettoyé** (vague 4, Sécurité et conservation) — mots-clés : smoothie, fruits lavés, mixeur, hygiène
+  - Accroche proposée : Des fruits lavés, un mixeur rincé, un verre prêt.
+  - Plan réel : Filme des fruits rincés, mixés dans un mixeur propre, le verre servi puis le mixeur lavé à fond.
+  - À vérifier : Règles d'hygiène des préparations de fruits crus (autorité sanitaire).
+  - LinkedIn : Post : un smoothie, deux gestes d'hygiène
+- **RS-352 · Lait chaud : réchauffer sans le laisser bouillir** (vague 4, Gestes de pro) — mots-clés : lait chaud, réchauffer, casserole, ébullition
+  - Accroche proposée : Une casserole, une peau de lait, un feu doux.
+  - Plan réel : Filme du lait chauffé à feu doux dans une casserole, la mousse qui monte et le feu baissé.
+  - À vérifier : Technique d'une source culinaire ; aucune température sans thermomètre filmé.
+  - LinkedIn : Post : du lait chaud sans débordement
+- **RS-353 · Boisson au gingembre maison : la préparation et le froid** (vague 4, Sécurité et conservation) — mots-clés : boisson maison, gingembre, froid, préparation
+  - Accroche proposée : Un verre de boisson maison, une bouteille propre, un frigo.
+  - Plan réel : Filme du gingembre râpé infusé dans l'eau, filtré, versé dans une bouteille propre, rangé au frigo avec la date.
+  - À vérifier : Conservation des boissons maison (autorité sanitaire) ; aucune promesse santé.
+  - LinkedIn : Post : conserver une boisson maison
+- **RS-354 · Eau aromatisée du commerce : la mention « arôme »** (vague 4, Décoder l'étiquette) — mots-clés : eau aromatisée, arôme, mention, liste
+  - Accroche proposée : Une eau aromatisée, une mention d'arôme à lire.
+  - Plan réel : Filme deux bouteilles génériques d'eau aromatisée, la liste d'ingrédients en gros plan.
+  - À vérifier : Dénominations légales des eaux aromatisées ; sucres ajoutés éventuels.
+  - LinkedIn : Post : une eau aromatisée, une liste à lire
+- **RS-355 · Café en capsule ou en grains : le coût par tasse** (vague 4, Bon choix et budget) — mots-clés : capsule, grains, coût, café
+  - Accroche proposée : Une tasse de café, deux façons de la préparer, un coût à calculer.
+  - Plan réel : Filme un paquet de café en grains et une boîte de capsules génériques, le prix et le nombre de tasses à l'étiquette, calculatrice visible.
+  - À vérifier : Prix relevés en magasin ; calcul affiché à l'écran, aucun chiffre sans étiquette filmée.
+  - LinkedIn : Post : le prix d'une tasse de café, deux méthodes
+- **RS-356 · Thermos : garder un thé chaud pour un trajet** (vague 4, Gestes de pro) — mots-clés : thermos, thé chaud, trajet, préchauffer
+  - Accroche proposée : Un thermos, de l'eau chaude, un thé qui reste chaud.
+  - Plan réel : Filme le geste de préchauffer un thermos avec de l'eau chaude puis de verser le thé, le bouchon vissé.
+  - À vérifier : Conseil d'usage du fabricant ; aucune durée sans test filmé.
+  - LinkedIn : Post : préchauffer son thermos
+- **RS-357 · Table de rupture : prévoir l'eau et des verres propres** (vague 2, Sécurité et conservation) — mots-clés : table de rupture, eau, verres, ftour
+  - Accroche proposée : Une table de rupture, des verres propres, une carafe fraîche.
+  - Plan réel : Filme une table dressée pour le ftour, une carafe d'eau, des verres propres et un thermomètre sur la carafe.
+  - À vérifier : Règles d'hygiène du service de l'eau (autorité sanitaire).
+  - LinkedIn : Post : l'eau de la table du ftour
 
-## Conserves et épicerie (16)
+## Conserves et épicerie (30)
 
-Mots-clés : beurre de cacahuète, bocal, bouillon, boîte, boîte bombée, boîte ouverte, concentré de tomate, confiture, conserve, contenant, cube, date, dates, exhausteur, frigo, fruit, harissa, huile, inventaire, liquide de conserve, liste, liste d'ingrédients, lot, matière grasse, mayonnaise, noisettes, origine, ouvert, pickles, piment, placard, pois chiches, pot, pâte de noix, pâte à tartiner, rinçage, sauce, sauce tomate, saumure, sel, souk, sucre, sécurité, tube, vinaigre, vrac, épicerie
+Mots-clés : achat, agiter, beurre de cacahuète, bicarbonate, biscuits, bocal, bouillon, boîte, boîte bombée, boîte cabossée, boîte ouverte, concassées, concentré de tomate, confiture, conservation, conserve, contenant, cornichons, cube, câpres, date, dates, ddm, entières, exhausteur, farine, frigo, fruit, harissa, huile, humidité, ingrédient, inventaire, lait de coco, lentilles, levure chimique, liquide de conserve, liste, liste d'ingrédients, lot, matière grasse, mayonnaise, maïs, noisettes, origine, ouvert, part de viande, petits pois, pickles, piment, placard, plat cuisiné, pois chiches, pot, prix au kilo, produits secs, pâte de noix, pâte de sésame, pâte à tartiner, rinçage, sauce, sauce piquante, sauce soja, sauce tomate, saumure, sel, souk, soupe en brique, sucre, sèches, sécurité, tahini, tomates pelées, tube, vinaigre, vrac, écarter, épicerie, étiquette
 
 - **RS-17 · Une boîte de conserve bombée** (vague 4, Sécurité et conservation) — mots-clés : conserve, boîte bombée, sécurité
   - Plan réel : Filme une boîte de conserve normale et l'étiquette de date.
@@ -691,10 +1326,80 @@ Mots-clés : beurre de cacahuète, bocal, bouillon, boîte, boîte bombée, boî
   - Plan réel : Filme un bocal stérilisé, la saumure versée, les légumes immergés.
   - À vérifier : Règles de stérilisation et de conservation des conserves maison (autorité sanitaire).
   - LinkedIn : Carrousel : réussir ses pickles en sécurité
+- **RS-358 · Maïs et petits pois en boîte : lire la liste** (vague 4, Décoder l'étiquette) — mots-clés : maïs, petits pois, conserve, liste
+  - Accroche proposée : Une boîte de maïs, une liste courte, un liquide à lire.
+  - Plan réel : Filme deux boîtes génériques ouvertes, le liquide de couverture et la liste d'ingrédients en gros plan.
+  - À vérifier : Mentions obligatoires sur les conserves de légumes ; sel et sucre ajoutés.
+  - LinkedIn : Post : lire une boîte de maïs
+- **RS-359 · Tomates pelées : entières ou concassées sur la boîte** (vague 4, Décoder l'étiquette) — mots-clés : tomates pelées, entières, concassées, boîte
+  - Accroche proposée : Deux boîtes de tomates, deux dénominations.
+  - Plan réel : Filme deux boîtes ouvertes de tomates pelées entières et concassées, la dénomination en gros plan.
+  - À vérifier : Dénominations légales des conserves de tomates.
+  - LinkedIn : Post : deux boîtes de tomates, deux noms
+- **RS-360 · Lait de coco en boîte : la liste et l'agitation** (vague 4, Décoder l'étiquette) — mots-clés : lait de coco, boîte, liste, agiter
+  - Accroche proposée : Une boîte de lait de coco, une liste, une séparation à agiter.
+  - Plan réel : Filme une boîte de lait de coco générique agitée puis ouverte, la liste d'ingrédients en gros plan.
+  - À vérifier : Teneur minimale en extrait de coco et mentions légales.
+  - LinkedIn : Post : agiter la boîte de lait de coco
+- **RS-361 · Produits secs après la date : ce que veut dire la DDM** (vague 4, Décoder l'étiquette) — mots-clés : DDM, produits secs, date, placard
+  - Accroche proposée : Un paquet de pâtes, une date de durabilité minimale, une lecture à faire.
+  - Plan réel : Filme un paquet de produit sec dont la DDM est dépassée, ouvert et examiné, la mention DDM en gros plan.
+  - À vérifier : Définition officielle de la DDM et recommandations de l'autorité sanitaire sur les produits secs.
+  - LinkedIn : Post : DDM dépassée, ce qu'on regarde
+- **RS-362 · Boîte cabossée : quand l'écarter** (vague 4, Sécurité et conservation) — mots-clés : boîte cabossée, conserve, écarter, achat
+  - Accroche proposée : Une boîte cabossée sur l'étagère, un geste à l'achat.
+  - Plan réel : Filme une boîte de conserve légèrement cabossée au rayon, puis une boîte très déformée, le doigt qui suit le pli.
+  - À vérifier : Critères de rejet des boîtes déformées de l'autorité sanitaire (ONSSA, Codex).
+  - LinkedIn : Post : les boîtes à laisser en rayon
+- **RS-363 · Sel, sucre, farine : à l'abri de l'humidité** (vague 4, Sécurité et conservation) — mots-clés : sel, sucre, farine, humidité
+  - Accroche proposée : Un pot hermétique, un placard sec, un produit sec.
+  - Plan réel : Filme des pots hermétiques de sel, de sucre et de farine rangés dans un placard sec.
+  - À vérifier : Conservation des produits secs d'après le fabricant.
+  - LinkedIn : Post : ranger le sec au sec
+- **RS-364 · Sauce soja, vinaigre, sauce piquante : la conservation après ouverture** (vague 4, Sécurité et conservation) — mots-clés : sauce soja, vinaigre, sauce piquante, conservation
+  - Accroche proposée : Trois bouteilles de sauces, trois consignes d'ouverture.
+  - Plan réel : Filme trois bouteilles génériques de sauces, la mention de conservation après ouverture en gros plan.
+  - À vérifier : Mentions du fabricant sur la conservation après ouverture.
+  - LinkedIn : Post : lire la consigne d'ouverture d'une sauce
+- **RS-365 · Lentilles en conserve ou sèches : comparer au kilo** (vague 4, Bon choix et budget) — mots-clés : lentilles, conserve, sèches, prix au kilo
+  - Accroche proposée : Une boîte, un sachet, un prix au kilo à comparer.
+  - Plan réel : Filme une boîte de lentilles cuites et un sachet de lentilles sèches, les prix au kilo cuit en incrustation.
+  - À vérifier : Prix relevés à l'étiquette ; poids égoutté et rendement mesurés à la balance.
+  - LinkedIn : Post : comparer une boîte et un sachet
+- **RS-366 · Biscuits ouverts : la boîte fermée contre l'humidité** (vague 4, Sécurité et conservation) — mots-clés : biscuits, boîte, humidité, ouvert
+  - Accroche proposée : Un paquet de biscuits ouvert, une boîte fermée, un croquant gardé.
+  - Plan réel : Filme un paquet de biscuits ouvert, les biscuits mis dans une boîte hermétique et rangés au sec.
+  - À vérifier : Conseil du fabricant sur la conservation après ouverture.
+  - LinkedIn : Post : garder les biscuits croquants
+- **RS-367 · Soupe en brique : la ligne du sel** (vague 4, Décoder l'étiquette) — mots-clés : soupe en brique, sel, liste, étiquette
+  - Accroche proposée : Une brique de soupe, une ligne de sel, un tableau nutritionnel.
+  - Plan réel : Filme une brique de soupe générique, la ligne de sel du tableau nutritionnel en gros plan.
+  - À vérifier : Teneur en sel de l'étiquette ; repères officiels de consommation si cités.
+  - LinkedIn : Post : la ligne du sel d'une soupe
+- **RS-368 · Plat cuisiné en boîte : la part de viande** (vague 4, Décoder l'étiquette) — mots-clés : plat cuisiné, boîte, part de viande, liste
+  - Accroche proposée : Un plat en boîte, une part de viande à lire.
+  - Plan réel : Filme une boîte générique de plat cuisiné, la ligne de teneur en viande et la liste en gros plan.
+  - À vérifier : Teneur minimale en viande des plats cuisinés en conserve (règle légale).
+  - LinkedIn : Post : la viande d'un plat en boîte
+- **RS-369 · Cornichons et câpres : le vinaigre et la saumure** (vague 4, Décoder l'étiquette) — mots-clés : cornichons, câpres, vinaigre, saumure
+  - Accroche proposée : Un bocal de cornichons, un liquide de couverture, une liste.
+  - Plan réel : Filme un bocal de cornichons et un bocal de câpres génériques, la liste en gros plan.
+  - À vérifier : Mentions de vinaigre ou de saumure et additifs possibles ; durée de conservation après ouverture.
+  - LinkedIn : Post : lire un bocal de cornichons
+- **RS-370 · Tahini : lire la liste, un seul ingrédient attendu** (vague 4, Décoder l'étiquette) — mots-clés : tahini, pâte de sésame, liste, ingrédient
+  - Accroche proposée : Un pot de tahini, une liste d'un seul ingrédient.
+  - Plan réel : Filme deux pots génériques de tahini, la liste d'ingrédients en gros plan, une cuillère qui remue l'huile.
+  - À vérifier : Dénomination légale du tahini et allergène sésame.
+  - LinkedIn : Post : un tahini, un ingrédient
+- **RS-371 · Levure chimique et bicarbonate : la date de la boîte** (vague 4, Sécurité et conservation) — mots-clés : levure chimique, bicarbonate, date, boîte
+  - Accroche proposée : Une boîte de levure, une date à vérifier, un test à l'eau.
+  - Plan réel : Filme une boîte de levure chimique générique, la date en gros plan, puis une cuillère dans de l'eau chaude.
+  - À vérifier : Conservation de la levure chimique selon le fabricant ; réactivité du bicarbonate d'une source culinaire.
+  - LinkedIn : Post : vérifier la date de sa levure chimique
 
-## Ramadan et fêtes (19)
+## Ramadan et fêtes (34)
 
-Mots-clés : abats, aïd, aïd al-adha, base, boîte hermétique, briouates, budget, caddie, chebakia, chorba, congélation, conservation, courses, date, dattes, deux heures, foie, frigo, friture, ftour, gaspillage, gâteaux secs, harira, huile, invités, liste, lots, marché, maturation, mouton, msemen, onssa, ordre, origine, pain, papier, planification, portions, pâtisserie, quantité, quantités, ramadan, refroidir, restes, sellou, soupe, température ambiante, variétés, viande, viande de l'aïd
+Mots-clés : abats, abattage, achat, air, amandes, aïd, aïd al-adha, aïd al-fitr, base, bouchée, bouteille, boîte hermétique, briouates, budget, caddie, chaîne du froid, chebakia, chorba, coin chaud, coin froid, congélation, conservation, courses, cuisson longue, date, dattes, dattes farcies, deux heures, emballage, estampille, foie, frigo, friture, froid, fruits lavés, ftour, gaspillage, gâteaux, gâteaux secs, harira, huile, invités, jus maison, liste, livraison, lots, marché, maturation, menu, miel, montage, mouton, mrouzia, msemen, onssa, ordre, origine, pain, panier cadeau, papier, pastilla, planification, portions, pâte, pâtisserie, quantité, quantités, raisins, ramadan, refroidir, restes, sellou, semaine, service, sfenj, soupe, table de l'aïd, tanjia, température ambiante, variétés, viande, viande de l'aïd, warqa, éleveur, étagères
 
 - **RS-06 · Congeler en petites portions pour le Ramadan** (vague 2, Anti-gaspillage) — mots-clés : congélation, Ramadan, portions
   - Plan réel : Filme des sachets étiquetés avec dates dans un congélateur rangé.
@@ -772,10 +1477,85 @@ Mots-clés : abats, aïd, aïd al-adha, base, boîte hermétique, briouates, bud
   - Plan réel : Filme une boulangerie et une planche à pain dans la cuisine, la quantité achetée visible sur le plan.
   - À vérifier : Aucun chiffre de gaspillage sans source (HCP ou rapport officiel).
   - LinkedIn : Post : acheter le pain en deux fois
+- **RS-372 · Menu de la semaine du Ramadan : une page** (vague 2, Bon choix et budget) — mots-clés : menu, Ramadan, semaine, planification
+  - Accroche proposée : Une page, sept jours, un menu qui évite le gaspillage.
+  - Plan réel : Filme une feuille de menu de la semaine collée sur le frigo, les cases remplies à la main, un caddie à côté.
+  - À vérifier : Aucun chiffre de dépenses sans source (HCP).
+  - LinkedIn : Post : un menu de la semaine pour le Ramadan
+- **RS-373 · Chebakia : frire, tremper dans le miel, refroidir** (vague 2, Gestes de pro) — mots-clés : chebakia, friture, miel, refroidir
+  - Accroche proposée : Une chebakia dorée, un bain de miel, un plateau de refroidissement.
+  - Plan réel : Filme des chebakias frites, plongées dans le miel chaud, égouttées sur une grille puis rangées en boîte.
+  - À vérifier : Technique et recette de référence d'une source culinaire marocaine ; aucune durée sans minuteur filmé.
+  - LinkedIn : Carrousel : trois étapes de la chebakia
+- **RS-374 · Pastilla : garder la warqa souple pendant le montage** (vague 2, Gestes de pro) — mots-clés : pastilla, warqa, montage, Ramadan
+  - Accroche proposée : Une pastilla à monter, une warqa gardée sous un linge.
+  - Plan réel : Filme des feuilles de warqa sous un linge humide, le montage de la pastilla couche par couche.
+  - À vérifier : Recette de référence d'une source culinaire marocaine ; hygiène de la farce.
+  - LinkedIn : Post : monter une pastilla sans déchirer la warqa
+- **RS-375 · Dattes farcies : une bouchée pour le ftour** (vague 2, Gestes de pro) — mots-clés : dattes farcies, amandes, ftour, bouchée
+  - Accroche proposée : Une datte, une amande, une bouchée pour le ftour.
+  - Plan réel : Filme des dattes dénoyautées et farcies d'amandes, rangées dans une boîte propre.
+  - À vérifier : Conservation des dattes farcies d'une source professionnelle ; allergène fruits à coque.
+  - LinkedIn : Post : des dattes farcies en cinq minutes
+- **RS-376 · Sfenj du ftour : la pâte, l'huile, le geste** (vague 2, Gestes de pro) — mots-clés : sfenj, pâte, huile, friture
+  - Accroche proposée : Une pâte molle, un trou au milieu, un sfenj doré.
+  - Plan réel : Filme le geste de façonner un sfenj à la main mouillée, l'anneau plongé dans l'huile, la couleur qui évolue.
+  - À vérifier : Recette de référence d'une source culinaire marocaine ; température d'huile mesurée au thermomètre.
+  - LinkedIn : Post : le geste du sfenj, une pâte à manier
+- **RS-377 · Jus fait maison pour le ftour : fruits lavés, bouteille propre** (vague 2, Sécurité et conservation) — mots-clés : jus maison, ftour, fruits lavés, bouteille
+  - Accroche proposée : Des fruits lavés, un jus pressé, une bouteille ébouillantée.
+  - Plan réel : Filme des fruits lavés, pressés, le jus versé dans une bouteille ébouillantée, rangé au frigo avec la date.
+  - À vérifier : Conservation d'un jus maison (autorité sanitaire).
+  - LinkedIn : Post : conserver un jus fait maison
+- **RS-378 · Repas du ftour livré : demander la date et la chaîne du froid** (vague 2, Sécurité et conservation) — mots-clés : livraison, ftour, date, chaîne du froid
+  - Accroche proposée : Un sac de livraison, un thermomètre, une date de fabrication.
+  - Plan réel : Filme un sac de livraison ouvert et un thermomètre posé à côté des plats, la date de fabrication lue sur le sachet.
+  - À vérifier : Règles de transport et de remise des plats cuisinés (autorité sanitaire).
+  - LinkedIn : Post : trois gestes à la livraison du ftour
+- **RS-379 · Aïd al-Fitr : planifier la liste des gâteaux** (vague 2, Bon choix et budget) — mots-clés : Aïd al-Fitr, gâteaux, planification, liste
+  - Accroche proposée : Une liste de gâteaux, un budget, une date de l'Aïd.
+  - Plan réel : Filme une feuille de planification posée sur le plan de travail, les gâteaux listés, la balance de cuisine à côté.
+  - À vérifier : Date de l'Aïd al-Fitr 2027 (annonce officielle) ; aucun chiffre sans source.
+  - LinkedIn : Post : planifier les gâteaux de l'Aïd
+- **RS-380 · Mouton de l'Aïd : choisir chez un éleveur identifié** (vague 3, Fraude et authenticité) — mots-clés : mouton, Aïd, éleveur, achat
+  - Accroche proposée : Un mouton, un éleveur, une identification à lire.
+  - Plan réel : Filme un parc à moutons, la boucle d'identification de l'animal en gros plan, la balance du marché.
+  - À vérifier : Règles d'identification des ovins au Maroc (ONSSA) ; calendrier de vaccination.
+  - LinkedIn : Post : l'identification du mouton de l'Aïd
+- **RS-381 · Abattage de l'Aïd : demander l'estampille sanitaire** (vague 3, Fraude et authenticité) — mots-clés : abattage, Aïd, estampille, ONSSA
+  - Accroche proposée : Une carcasse, une estampille, un abattage contrôlé.
+  - Plan réel : Filme une carcasse avec l'estampille sanitaire en gros plan, un abattoir contrôlé en arrière-plan.
+  - À vérifier : Services d'abattage contrôlé pour l'Aïd (ONSSA, communes) ; ne pas inventer de lieux.
+  - LinkedIn : Post : l'estampille de l'abattage de l'Aïd
+- **RS-382 · Frigo plein pendant l'Aïd : laisser l'air circuler** (vague 3, Sécurité et conservation) — mots-clés : frigo, Aïd, air, étagères
+  - Accroche proposée : Un frigo plein, des espaces entre les plats, un thermomètre.
+  - Plan réel : Filme un frigo rempli de plats de l'Aïd avec des espaces entre les bacs, un thermomètre lisible.
+  - À vérifier : Conseil de rangement du frigo d'une source sanitaire.
+  - LinkedIn : Post : un frigo plein, de l'air entre les plats
+- **RS-383 · Mrouzia : miel, raisins, viande, la cuisson de l'Aïd** (vague 3, Gestes de pro) — mots-clés : mrouzia, miel, raisins, Aïd
+  - Accroche proposée : Un plat de miel et de raisins, un plat de l'Aïd.
+  - Plan réel : Filme un tajine de mrouzia en cuisson, le miel versé, les raisins secs en gros plan.
+  - À vérifier : Recette de référence d'une source culinaire marocaine ; conservation du plat cuit.
+  - LinkedIn : Post : la mrouzia, un plat de fête
+- **RS-384 · Tanjia : la cuisson longue, le froid ensuite** (vague 3, Sécurité et conservation) — mots-clés : tanjia, cuisson longue, froid, restes
+  - Accroche proposée : Une tanjia fermée, une cuisson lente, un refroidissement à suivre.
+  - Plan réel : Filme une tanjia sortie de la braise, le plat transféré dans un bac peu profond pour refroidir.
+  - À vérifier : Règles de refroidissement des plats cuisinés longtemps (autorité sanitaire).
+  - LinkedIn : Post : la tanjia, une règle de refroidissement
+- **RS-385 · Table de l'Aïd : un coin chaud et un coin froid** (vague 3, Sécurité et conservation) — mots-clés : table de l'Aïd, coin chaud, coin froid, service
+  - Accroche proposée : Une table, un coin chaud, un coin froid, un thermomètre.
+  - Plan réel : Filme une table de repas avec un plat maintenu au chaud et un plat froid sur glace, thermomètres visibles.
+  - À vérifier : Températures de maintien au chaud et au froid d'une source sanitaire.
+  - LinkedIn : Post : deux zones de température sur la table
+- **RS-386 · Panier cadeau d'Aïd : l'emballage et la date sur chaque pot** (vague 2, Décoder l'étiquette) — mots-clés : panier cadeau, Aïd, emballage, date
+  - Accroche proposée : Un panier de pots, une date sur chacun.
+  - Plan réel : Filme un panier cadeau composé de pots étiquetés avec une date et un contenu, les étiquettes en gros plan.
+  - À vérifier : Étiquetage minimal des denrées préparées pour la vente ou le don (autorité sanitaire).
+  - LinkedIn : Post : une étiquette sur chaque pot offert
 
-## Hygiène, froid et matériel (16)
+## Hygiène, froid et matériel (30)
 
-Mots-clés : affûtage, antiadhésif, bac, bac à légumes, changement, chaîne du froid, congélateur, contamination croisée, contenant, courses, couteau, couvercle, cuisine, cuisine pro, date, dégivrage, démontage, désinfection, entretien, frigo, froid, gants jetables, glace, glacière, hygiène, lavage, mains, matériel, micro-ondes, mixeur, plan de nettoyage, plan de travail, planche à découper, planning, plastique, poubelle, poêle, rangement, rayure, restes, robot, sac, savon, sécurité, thermomètre, torchon, trajet, verre, viande crue, zone froide, °c, éponge, étiquette
+Mots-clés : affûtage, air, aluminium, antiadhésif, bac, bac à légumes, balance, bois, bouteille de gaz, boîte hermétique, changement, chaîne du froid, circulation, cocotte-minute, congélateur, congélation, contamination croisée, contenant, coupure de courant, courses, couteau, couvercle, couverture anti-feu, cuisine, cuisine pro, cuisson, date, dégivrage, démontage, désinfection, entretien, estimer, extincteur, fermeture, film alimentaire, flexible, four, frigo, froid, gants jetables, glace, glacière, graisse, hygiène, joint, joint de frigo, lavage, lave-vaisselle, main, mains, matériel, mention, micro-ondes, mixeur, nettoyage, papier, peser, plan de nettoyage, plan de travail, planche en bois, planche en plastique, planche à découper, planning, plastique, porte, portions, poubelle, poêle, rangement, rayure, recette, restes, robot, sac, savon, silicone, soupape, séchage, sécurité, température, test, thermomètre, torchon, trajet, ustensiles, verre, viande crue, vérifier, zone froide, °c, éponge, étiquette
 
 - **RS-30 · Planche à découper : une planche, un usage** (vague 1, Sécurité et conservation) — mots-clés : planche à découper, hygiène, contamination croisée
   - Plan réel : Filme trois planches étiquetées.
@@ -841,10 +1621,80 @@ Mots-clés : affûtage, antiadhésif, bac, bac à légumes, changement, chaîne 
   - Plan réel : Filme une poubelle à couvercle, le sac fermé et sorti, une poubelle propre.
   - À vérifier : Recommandations d'hygiène sur la gestion des déchets en cuisine.
   - LinkedIn : Post : la poubelle se sort avant la nuit
+- **RS-387 · Lave-vaisselle ou à la main : la température et le séchage** (vague 4, Gestes de pro) — mots-clés : lave-vaisselle, main, température, séchage
+  - Accroche proposée : Une vaisselle lavée, séchée à l'air, rangée propre.
+  - Plan réel : Filme une vaisselle lavée et laissée sécher sur un égouttoir, puis rangée, un torchon propre à côté.
+  - À vérifier : Recommandations de lavage de la vaisselle d'une source sanitaire.
+  - LinkedIn : Post : laver, sécher, ranger
+- **RS-388 · Planche en bois ou en plastique : l'entretien** (vague 4, Gestes de pro) — mots-clés : planche en bois, planche en plastique, entretien, hygiène
+  - Accroche proposée : Deux planches, deux entretiens, un séchage debout.
+  - Plan réel : Filme deux planches, bois et plastique, lavées et mises à sécher debout sur le côté.
+  - À vérifier : Conseils d'entretien des planches par des sources professionnelles et sanitaires.
+  - LinkedIn : Post : entretenir une planche à découper
+- **RS-389 · Frigo plein ou frigo vide : laisser circuler l'air** (vague 4, Sécurité et conservation) — mots-clés : frigo, circulation, air, rangement
+  - Accroche proposée : Un frigo bien rempli, un air qui circule, un thermomètre.
+  - Plan réel : Filme un frigo bien rangé avec un thermomètre, puis un frigo surchargé.
+  - À vérifier : Recommandations du fabricant sur la circulation d'air.
+  - LinkedIn : Post : ni trop plein, ni trop vide
+- **RS-390 · Joint de frigo : un papier coincé pour tester la porte** (vague 4, Gestes de pro) — mots-clés : joint de frigo, porte, papier, test
+  - Accroche proposée : Une porte de frigo, un papier coincé, un joint à vérifier.
+  - Plan réel : Filme un papier coincé dans la porte du frigo et tiré, le joint en gros plan.
+  - À vérifier : Conseil de maintenance du fabricant ; ne pas assimiler le test à un contrôle officiel.
+  - LinkedIn : Post : tester le joint de son frigo
+- **RS-391 · Coupure de courant : garder la porte du congélateur fermée** (vague 4, Sécurité et conservation) — mots-clés : coupure de courant, congélateur, porte, froid
+  - Accroche proposée : Un congélateur fermé, une coupure, des aliments protégés.
+  - Plan réel : Filme un congélateur fermé avec un thermomètre, une étiquette « ne pas ouvrir » collée sur la porte.
+  - À vérifier : Durée de maintien du froid d'un congélateur fermé (autorité sanitaire, fabricant).
+  - LinkedIn : Post : que faire du congélateur pendant une coupure
+- **RS-392 · Étiquette de congélation : contenu, date, portions** (vague 1, Anti-gaspillage) — mots-clés : étiquette, congélation, date, portions
+  - Accroche proposée : Une étiquette, un feutre, un sac prêt à congeler.
+  - Plan réel : Filme un sac de congélation étiqueté avec le contenu, la date et le nombre de portions.
+  - À vérifier : Durée maximale de congélation par catégorie (autorité sanitaire).
+  - LinkedIn : Post : une étiquette sur chaque sac
+- **RS-393 · Boîte hermétique : vérifier le joint avant de la remplir** (vague 4, Gestes de pro) — mots-clés : boîte hermétique, joint, fermeture, vérifier
+  - Accroche proposée : Un joint propre, une boîte qui ferme bien.
+  - Plan réel : Filme le geste de contrôler le joint d'une boîte hermétique, le nettoyer et le replacer.
+  - À vérifier : Notice du fabricant ; entretien du matériel de conservation.
+  - LinkedIn : Post : un joint propre, une boîte qui ferme
+- **RS-394 · Aluminium ou film alimentaire : ce qui va au four** (vague 4, Sécurité et conservation) — mots-clés : aluminium, film alimentaire, four, mention
+  - Accroche proposée : Un rouleau d'aluminium, un film alimentaire, un four.
+  - Plan réel : Filme deux rouleaux génériques, les mentions d'usage au four en gros plan, un plat recouvert d'aluminium.
+  - À vérifier : Mentions d'usage des matériaux au contact des aliments (règlement UE 1935/2004 ; équivalent marocain).
+  - LinkedIn : Post : lire la mention d'un rouleau
+- **RS-395 · Ustensiles en bois, bambou, silicone : l'entretien** (vague 4, Gestes de pro) — mots-clés : ustensiles, bois, silicone, entretien
+  - Accroche proposée : Trois ustensiles, trois matières, trois lavages.
+  - Plan réel : Filme trois cuillères de matières différentes lavées et séchées sur un égouttoir.
+  - À vérifier : Conseils d'entretien du fabricant ; mention de contact alimentaire.
+  - LinkedIn : Post : trois matières, trois entretiens
+- **RS-396 · Cocotte-minute : le joint et la soupape** (vague 4, Sécurité et conservation) — mots-clés : cocotte-minute, joint, soupape, sécurité
+  - Accroche proposée : Une cocotte-minute, un joint propre, une soupape libre.
+  - Plan réel : Filme le démontage d'une cocotte-minute, le joint et la soupape rincés, puis remontés.
+  - À vérifier : Notice du fabricant ; consignes de sécurité de la cocotte-minute.
+  - LinkedIn : Post : trois contrôles avant de fermer une cocotte-minute
+- **RS-397 · Bouteille de gaz : le flexible et la date** (vague 4, Sécurité et conservation) — mots-clés : bouteille de gaz, flexible, date, sécurité
+  - Accroche proposée : Une bouteille de gaz, un flexible, une date à lire.
+  - Plan réel : Filme le flexible de gaz d'une cuisinière et la date inscrite sur le tuyau, en gros plan.
+  - À vérifier : Normes de sécurité de la bouteille de gaz au Maroc (autorité de normalisation) ; consignes officielles.
+  - LinkedIn : Post : contrôler son flexible de gaz
+- **RS-398 · Extincteur ou couverture anti-feu : une place dans la cuisine** (vague 4, Sécurité et conservation) — mots-clés : extincteur, couverture anti-feu, sécurité, cuisine
+  - Accroche proposée : Une couverture anti-feu fixée au mur, à portée de main.
+  - Plan réel : Filme une couverture anti-feu et un extincteur fixés au mur près de la cuisinière, la date de contrôle en gros plan.
+  - À vérifier : Consignes de la protection civile sur le matériel anti-incendie domestique.
+  - LinkedIn : Post : un équipement anti-feu dans la cuisine
+- **RS-399 · Four : le nettoyage après chaque cuisson** (vague 4, Gestes de pro) — mots-clés : four, nettoyage, graisse, cuisson
+  - Accroche proposée : Un four encore tiède, un chiffon, une graisse enlevée.
+  - Plan réel : Filme le nettoyage d'un four tiède avec un chiffon et un produit de contact alimentaire.
+  - À vérifier : Notice du fabricant du four et du produit nettoyant.
+  - LinkedIn : Post : un four propre, une cuisine plus sûre
+- **RS-400 · Balance de cuisine : peser plutôt qu'estimer** (vague 4, Gestes de pro) — mots-clés : balance, peser, estimer, recette
+  - Accroche proposée : Une balance, un bol, une recette précise.
+  - Plan réel : Filme une balance de cuisine, un bol posé dessus, l'affichage tarés à zéro avant l'ajout de farine.
+  - À vérifier : Précision et entretien des balances de cuisine d'après le fabricant.
+  - LinkedIn : Post : une balance dans chaque cuisine
 
-## Étiquettes et réglementation (20)
+## Étiquettes et réglementation (35)
 
-Mots-clés : additifs, agrément sanitaire, allergènes, allégation, allégé, après ouverture, artisanal, bio, certification, code e, code-barres, comparaison, comparer, conditionné, conservateur, conservation, contamination, courses, date, ddm, dlc, emballage, fabriqué, frigo, halal, indication géographique, ingrédients, label, liste, liste d'ingrédients, léger, maison, mention, noms du sucre, numéro, onssa, ordre, organisme, origine, poids brut, poids net, prix au kilo, produits transformés, préfixe, riche en, sans sucre, sans sucres ajoutés, sel, seuil, source de, sucre, tableau nutritionnel, terroir, traces éventuelles, égoutté, étiquette
+Mots-clés : 100 g, additifs, agrément sanitaire, allergènes, allégation, allégé, après ouverture, arabe, artisanal, arôme, arôme artificiel, arôme naturel, avis officiel, bio, certification, code e, code-barres, colonnes, colorants, comparaison, comparer, conditionné, conservateur, conservation, contamination, courses, cuisson, date, ddm, dlc, emballage, fabricant, fabriqué, français, frigo, halal, indication géographique, ingrédients, label, langue, liste, liste d'ingrédients, logo, loupe, léger, maison, mention, mode d'emploi, naturel, naturels, noms du sucre, numéro, numéro de lot, onssa, ordre, organisme, origine, par portion, pictogrammes, poids brut, poids net, prix au kilo, produits transformés, préfixe, rappel, rappel de produit, recto, recyclage, riche en, sans gluten, sans lactose, sans sucre, sans sucres ajoutés, sel, seuil, source de, sucre, synthèse, sécurité, tableau nutritionnel, taille des caractères, terroir, traces éventuelles, traditionnel, traçabilité, verso, viande, édulcorants, égoutté, étiquette
 
 - **RS-01 · « À consommer jusqu'au » ou « de préférence avant » : deux dates, deux sens** (vague 1, Décoder l'étiquette) — mots-clés : DLC, DDM, date, étiquette
   - Plan réel : Filme deux emballages avec les deux mentions de date, marques masquées.
@@ -926,10 +1776,85 @@ Mots-clés : additifs, agrément sanitaire, allergènes, allégation, allégé, 
   - Plan réel : Filme un code-barres en gros plan et la mention d'origine à côté, sans suggestion de lien.
   - À vérifier : Signification du préfixe de code-barres (organisme GS1) ; mention d'origine seule fait foi.
   - LinkedIn : Post : un code-barres n'est pas une origine
+- **RS-401 · « Sans gluten » : la mention officielle et son seuil** (vague 4, Décoder l'étiquette) — mots-clés : sans gluten, mention, seuil, étiquette
+  - Accroche proposée : Une mention sans gluten, un seuil officiel derrière.
+  - Plan réel : Filme un emballage générique avec la mention « sans gluten » en gros plan, le seuil officiel en incrustation.
+  - À vérifier : Seuil légal de la mention « sans gluten » (Codex, UE ; équivalent marocain).
+  - LinkedIn : Post : « sans gluten », ce que la mention suppose
+- **RS-402 · « Sans lactose » : lire la liste et la mention** (vague 4, Décoder l'étiquette) — mots-clés : sans lactose, mention, liste, étiquette
+  - Accroche proposée : Une mention sans lactose, une liste qui la précise.
+  - Plan réel : Filme un emballage générique avec la mention « sans lactose » et la liste d'ingrédients en gros plan.
+  - À vérifier : Définition réglementaire de la mention « sans lactose ».
+  - LinkedIn : Post : « sans lactose », une mention à lire
+- **RS-403 · « Naturel » sur un emballage : ce que le mot garantit** (vague 4, Fraude et authenticité) — mots-clés : naturel, mention, emballage, étiquette
+  - Accroche proposée : Un mot sur l'emballage, un cadre légal à connaître.
+  - Plan réel : Filme un emballage générique avec le mot « naturel » en gros plan, puis la liste d'ingrédients.
+  - À vérifier : Encadrement légal du terme « naturel » dans l'étiquetage ; ne pas conclure sans texte officiel.
+  - LinkedIn : Post : « naturel », un mot à vérifier
+- **RS-404 · « Traditionnel » : une mention qui n'est pas un label** (vague 4, Fraude et authenticité) — mots-clés : traditionnel, mention, label, étiquette
+  - Accroche proposée : Une mention traditionnelle, un label qu'elle ne remplace pas.
+  - Plan réel : Filme deux emballages génériques, la mention « traditionnel » et un logo de label officiel en gros plan.
+  - À vérifier : Différence entre mention libre et label officiel (SDOQ).
+  - LinkedIn : Post : « traditionnel », ce n'est pas un label
+- **RS-405 · Numéro de lot : le retrouver en cas de rappel** (vague 4, Sécurité et conservation) — mots-clés : numéro de lot, rappel, étiquette, traçabilité
+  - Accroche proposée : Un numéro de lot, un rappel officiel, une comparaison à faire.
+  - Plan réel : Filme un emballage générique avec le numéro de lot en gros plan, puis un écran d'avis de rappel affichant un lot fictif.
+  - À vérifier : Rôle du numéro de lot dans la traçabilité (ONSSA) ; ne pas citer de vrai rappel.
+  - LinkedIn : Post : garder le numéro de lot en tête
+- **RS-406 · Rappel de produit : où lire l'avis officiel** (vague 1, Sécurité et conservation) — mots-clés : rappel de produit, avis officiel, ONSSA, sécurité
+  - Accroche proposée : Un avis officiel de rappel, une source à connaître.
+  - Plan réel : Filme un écran affichant la page des avis de rappel d'une autorité sanitaire, le fil de lecture défilé.
+  - À vérifier : Canal officiel de publication des rappels de produits au Maroc (ONSSA) ; ne pas inventer d'URL.
+  - LinkedIn : Post : où lire un rappel de produit
+- **RS-407 · Origine de la viande : la mention d'origine** (vague 4, Fraude et authenticité) — mots-clés : origine, viande, mention, étiquette
+  - Accroche proposée : Une mention d'origine, une barquette, un pays écrit.
+  - Plan réel : Filme une barquette générique avec la mention d'origine en gros plan.
+  - À vérifier : Obligation d'indiquer l'origine de la viande sur l'étiquette (règle UE ; équivalent marocain).
+  - LinkedIn : Post : l'origine de la viande, une ligne à lire
+- **RS-408 · Arôme naturel, arôme, arôme artificiel : trois mentions** (vague 4, Décoder l'étiquette) — mots-clés : arôme naturel, arôme, arôme artificiel, mention
+  - Accroche proposée : Trois mentions d'arôme, trois définitions.
+  - Plan réel : Filme trois emballages génériques, la mention d'arôme en gros plan.
+  - À vérifier : Définitions légales des trois types d'arômes (règlement UE 1334/2008 ; équivalent marocain).
+  - LinkedIn : Carrousel : trois arômes, trois définitions
+- **RS-409 · Édulcorants : la mention sur l'étiquette** (vague 4, Décoder l'étiquette) — mots-clés : édulcorants, mention, étiquette, sans sucre
+  - Accroche proposée : Une mention d'édulcorant, un code, une définition.
+  - Plan réel : Filme un emballage générique avec la mention d'édulcorant en gros plan, le code E en incrustation.
+  - À vérifier : Liste officielle des édulcorants autorisés et mention obligatoire ; aucun jugement santé.
+  - LinkedIn : Post : lire une mention d'édulcorant
+- **RS-410 · Colorants naturels ou de synthèse : lire la mention** (vague 4, Décoder l'étiquette) — mots-clés : colorants, naturels, synthèse, étiquette
+  - Accroche proposée : Une mention de colorant, un code E, un nom.
+  - Plan réel : Filme deux emballages génériques, la mention de colorant avec le nom ou le code en gros plan.
+  - À vérifier : Liste officielle des colorants autorisés ; mentions obligatoires.
+  - LinkedIn : Post : un colorant a un nom sur la liste
+- **RS-411 · Taille des caractères : la loupe, le recto, le verso** (vague 4, Décoder l'étiquette) — mots-clés : taille des caractères, loupe, recto, verso
+  - Accroche proposée : Une loupe sur une étiquette, un texte trop petit.
+  - Plan réel : Filme un emballage générique, une loupe passée sur la liste d'ingrédients.
+  - À vérifier : Taille minimale des caractères réglementaire (règlement UE 1169/2011 ; équivalent marocain).
+  - LinkedIn : Post : une loupe dans le sac de courses
+- **RS-412 · Emballage en arabe et en français : ce que la loi demande** (vague 4, Décoder l'étiquette) — mots-clés : emballage, arabe, français, langue
+  - Accroche proposée : Un emballage, deux langues, des mentions à repérer.
+  - Plan réel : Filme un emballage générique avec le texte en arabe et en français, les mentions principales en gros plan.
+  - À vérifier : Exigences d'étiquetage en langue arabe au Maroc (loi 28-07, décrets d'application) ; ne rien affirmer sans texte.
+  - LinkedIn : Post : lire un emballage en deux langues
+- **RS-413 · Mode d'emploi du fabricant : la cuisson indiquée** (vague 4, Décoder l'étiquette) — mots-clés : mode d'emploi, cuisson, fabricant, emballage
+  - Accroche proposée : Un mode d'emploi, une cuisson, une température écrite.
+  - Plan réel : Filme un emballage de produit à cuire, le mode d'emploi et la température en °C en gros plan.
+  - À vérifier : Valeur d'une instruction de cuisson ; obligation d'inclure le mode d'emploi si nécessaire.
+  - LinkedIn : Post : suivre le mode d'emploi du fabricant
+- **RS-414 · Par portion ou pour 100 g : deux colonnes du tableau** (vague 4, Décoder l'étiquette) — mots-clés : par portion, 100 g, tableau nutritionnel, colonnes
+  - Accroche proposée : Deux colonnes, deux calculs, une seule boîte.
+  - Plan réel : Filme un tableau nutritionnel générique, la colonne « pour 100 g » et la colonne « par portion » surlignées.
+  - À vérifier : Règle d'expression des valeurs nutritionnelles (pour 100 g, par portion).
+  - LinkedIn : Carrousel : deux colonnes d'un tableau
+- **RS-415 · Pictogrammes de recyclage : trois logos à ne pas confondre** (vague 4, Décoder l'étiquette) — mots-clés : pictogrammes, recyclage, logo, emballage
+  - Accroche proposée : Trois logos sur un emballage, trois sens différents.
+  - Plan réel : Filme trois emballages génériques avec trois pictogrammes de recyclage en gros plan.
+  - À vérifier : Signification des pictogrammes de recyclage (norme ISO) ; aucune interprétation sans source.
+  - LinkedIn : Post : trois logos de recyclage à connaître
 
-## Budget et anti-gaspillage (15)
+## Budget et anti-gaspillage (30)
 
-Mots-clés : ailes, anti-gaspillage, bouillon, budget, cahier des prix, calendrier, calibre, catégorie, comparaison, comparer, congélateur, congélation, cuisses, date courte, dlc, frigo, fruits, gaspillage, gros format, inventaire, jarret, lendemain, liste, légumes, magasin, marché, marché de gros, menu, pain tranché, petit format, plat du jour, prix, prix au kilo, préparation, reconversion, restes, rotation, saison, sauce, semaine, solde, stock, supermarché, tajine, tranches, épluchures, étiquette
+Mots-clés : ailes, anti-gaspillage, balance, bidon, bocal, bonbonne, bouillon, bouteille, budget, cahier des prix, caisse de fruits, calendrier, calibre, catégorie, cocotte, comparaison, comparer, compote, congélateur, congélation, courses, cuisses, cuisson, cuisson groupée, date courte, dlc, défi, eau, fin de marché, fin de mois, four, frais, frigo, fruits, gaspillage, gaz, gros format, huile, inventaire, jarret, lendemain, liste, lot, légumes, légumes flétris, magasin, marché, marché de gros, marinade, menu, mois, pain tranché, partage, petit format, placard, plat du jour, plats, poulet entier, premier prix, prix, prix au kilo, prix au litre, prix réduit, produit connu, préparation, reconversion, restes, restes de poulet, rotation, rôti, saison, sans achat, sauce, sec, semaine, solde, soupe, stock, supermarché, tajine, temps, tranches, trois plats, viande, voisins, vrac, énergie, épluchures, étiquette
 
 - **RS-10 · Les restes de tajine : combien de temps au frigo** (vague 2, Sécurité et conservation) — mots-clés : tajine, restes, frigo
   - Plan réel : Filme un récipient étiqueté avec la date de préparation.
@@ -991,3 +1916,78 @@ Mots-clés : ailes, anti-gaspillage, bouillon, budget, cahier des prix, calendri
   - Plan réel : Filme un restant de sauce refroidi dans un bocal puis réchauffé et utilisé dans une nouvelle recette.
   - À vérifier : Règle de refroidissement et de réchauffage à cœur des plats cuits (autorité sanitaire).
   - LinkedIn : Post : la sauce du lundi devient le plat du mardi
+- **RS-416 · Courses du mois : deux listes, le frais et le sec** (vague 4, Bon choix et budget) — mots-clés : courses, mois, frais, sec
+  - Accroche proposée : Deux listes, une pour le frais, une pour le sec.
+  - Plan réel : Filme deux listes de courses posées côte à côte, l'une pour le frais, l'autre pour le sec, avec une enveloppe de budget.
+  - À vérifier : Aucun chiffre sans source (HCP) ; organisation de courses d'un professionnel.
+  - LinkedIn : Post : deux listes de courses
+- **RS-417 · Fin de marché : acheter les fruits à prix réduit et les cuire le soir** (vague 4, Anti-gaspillage) — mots-clés : fin de marché, fruits, prix réduit, compote
+  - Accroche proposée : Un étal qui ferme, des fruits en promotion, une compote le soir.
+  - Plan réel : Filme un étal en fin de journée, les prix barrés, puis les fruits cuits à la maison en compote.
+  - À vérifier : Aucun chiffre sans étiquette filmée ; règles d'hygiène des fruits très mûrs.
+  - LinkedIn : Post : la compote de fin de marché
+- **RS-418 · Premier prix ou produit connu : comparer deux étiquettes** (vague 4, Bon choix et budget) — mots-clés : premier prix, produit connu, comparer, étiquette
+  - Accroche proposée : Deux emballages, deux prix, deux listes d'ingrédients.
+  - Plan réel : Filme deux emballages génériques côte à côte, les prix au kilo et les listes d'ingrédients en gros plan.
+  - À vérifier : Aucun jugement de qualité sans analyse ; comparaison de listes d'ingrédients.
+  - LinkedIn : Post : comparer deux listes d'ingrédients
+- **RS-419 · Acheter en vrac : un bocal, une balance, une étiquette** (vague 4, Bon choix et budget) — mots-clés : vrac, bocal, balance, étiquette
+  - Accroche proposée : Un bocal vide, une balance, une étiquette de contenu.
+  - Plan réel : Filme un bocal rempli en vrac, pesé sur une balance et étiqueté avec la date.
+  - À vérifier : Règles d'information du consommateur pour le vrac ; durée de conservation selon le produit.
+  - LinkedIn : Post : acheter en vrac sans se tromper
+- **RS-420 · Restes de poulet : trois plats avec le même poulet** (vague 4, Anti-gaspillage) — mots-clés : restes de poulet, trois plats, anti-gaspillage, bouillon
+  - Accroche proposée : Un poulet rôti, trois plats, aucun reste jeté.
+  - Plan réel : Filme un poulet rôti effiloché, trois plats préparés avec les restes, le bouillon de la carcasse.
+  - À vérifier : Conservation des restes cuits (autorité sanitaire).
+  - LinkedIn : Carrousel : un poulet, trois plats
+- **RS-421 · Légumes flétris : la soupe qui les sauve** (vague 4, Anti-gaspillage) — mots-clés : légumes flétris, soupe, anti-gaspillage, bouillon
+  - Accroche proposée : Des légumes un peu mous, une marmite, une soupe.
+  - Plan réel : Filme des légumes un peu mous, lavés et coupés, cuits en soupe, la marmite sur le feu.
+  - À vérifier : Critères de rejet des légumes abîmés (autorité sanitaire) ; aucune promesse santé.
+  - LinkedIn : Post : une soupe avec les légumes de la semaine
+- **RS-422 · Dîner de fin de mois : le placard décide du menu** (vague 4, Anti-gaspillage) — mots-clés : fin de mois, placard, menu, anti-gaspillage
+  - Accroche proposée : Un placard ouvert, un menu composé avec ce qui reste.
+  - Plan réel : Filme un placard ouvert, trois produits sortis et un plat composé sur le plan.
+  - À vérifier : Aucun chiffre de budget sans source ; DDM et DLC des produits utilisés.
+  - LinkedIn : Post : un dîner avec le placard
+- **RS-423 · Le prix au litre de l'huile : comparer bidon et bouteille** (vague 4, Bon choix et budget) — mots-clés : prix au litre, huile, bidon, bouteille
+  - Accroche proposée : Un bidon, une bouteille, un prix au litre.
+  - Plan réel : Filme un bidon et une bouteille d'huile côte à côte, les prix au litre à l'étiquette en gros plan, calculatrice visible.
+  - À vérifier : Prix relevés en magasin ; aucun chiffre sans étiquette filmée.
+  - LinkedIn : Post : comparer l'huile au litre
+- **RS-424 · Eau en bonbonne : le prix au litre** (vague 4, Bon choix et budget) — mots-clés : bonbonne, eau, prix au litre, comparer
+  - Accroche proposée : Une bonbonne d'eau, une bouteille, un prix au litre.
+  - Plan réel : Filme une bonbonne et une bouteille d'eau génériques, les prix et les volumes en gros plan.
+  - À vérifier : Prix relevés en magasin ; conditions d'hygiène de la distribution de bonbonnes.
+  - LinkedIn : Post : comparer le prix au litre de l'eau
+- **RS-425 · Un poulet entier : rôti, puis bouillon, puis restes** (vague 4, Anti-gaspillage) — mots-clés : poulet entier, rôti, bouillon, restes
+  - Accroche proposée : Un seul poulet, trois repas, un bouillon.
+  - Plan réel : Filme un poulet rôti, les restes effilochés, la carcasse mise dans une marmite pour le bouillon.
+  - À vérifier : Conservation et réchauffage des restes (autorité sanitaire).
+  - LinkedIn : Post : un poulet, trois repas
+- **RS-426 · Marinades en lot : congeler la viande déjà marinée** (vague 4, Anti-gaspillage) — mots-clés : marinade, congélation, lot, viande
+  - Accroche proposée : Des sacs de viande marinée, un congélateur rangé.
+  - Plan réel : Filme des portions de viande marinée mises en sacs plats étiquetés, rangées au congélateur.
+  - À vérifier : Conseil de congélation de viande marinée d'une source professionnelle ; sécurité sanitaire.
+  - LinkedIn : Post : mariner en lot, cuisiner à la demande
+- **RS-427 · Caisse de fruits du marché de gros : la partager entre voisins** (vague 4, Bon choix et budget) — mots-clés : caisse de fruits, marché de gros, partage, voisins
+  - Accroche proposée : Une caisse de fruits, trois foyers, un prix au kilo.
+  - Plan réel : Filme une caisse de fruits répartie en trois sacs sur une balance, le prix au kilo calculé à l'écran.
+  - À vérifier : Aucun chiffre sans ticket filmé ; hygiène du partage des denrées.
+  - LinkedIn : Post : acheter en caisse, partager
+- **RS-428 · Un jour sans achat : le défi du placard** (vague 4, Anti-gaspillage) — mots-clés : sans achat, placard, défi, anti-gaspillage
+  - Accroche proposée : Un jour sans courses, un placard à vider, un repas composé.
+  - Plan réel : Filme un placard inventorié, trois produits choisis, un repas servi sans acheter.
+  - À vérifier : DDM et DLC des produits du placard.
+  - LinkedIn : Post : un jour par semaine sans achat
+- **RS-429 · Cuisson groupée : le four utilisé pour trois plats** (vague 4, Bon choix et budget) — mots-clés : cuisson groupée, four, énergie, plats
+  - Accroche proposée : Un four, trois plats, une seule chauffe.
+  - Plan réel : Filme un four rempli de trois plats sur trois niveaux, la température en °C visible.
+  - À vérifier : Consommation d'énergie du four d'après le fabricant ; aucun chiffre d'économie sans source.
+  - LinkedIn : Post : trois plats pour un seul four
+- **RS-430 · Cocotte : une cuisson plus courte avec la même viande** (vague 4, Bon choix et budget) — mots-clés : cocotte, cuisson, temps, gaz
+  - Accroche proposée : Une cocotte, une viande, un temps de cuisson plus court.
+  - Plan réel : Filme la même viande cuite en cocotte fermée et en casserole ouverte, deux minuteurs visibles.
+  - À vérifier : Temps de cuisson comparés par test filmé ; aucun chiffre d'économie sans mesure.
+  - LinkedIn : Post : comparer deux cuissons au minuteur

@@ -30,7 +30,7 @@ def test_volumes():
 
 def test_reserve_and_references():
     d = _data()
-    assert len(d["idees_reserve"]) >= 230 and len(d["references_officielles"]) >= 6
+    assert len(d["idees_reserve"]) >= 430 and len(d["references_officielles"]) >= 6
     assert all(r["preuve"].startswith("Filme") and r["a_verifier"] for r in d["idees_reserve"])
     assert all(x["url"].startswith("https://") for x in d["references_officielles"])
     bad = json.loads(json.dumps(d))
@@ -49,6 +49,16 @@ def test_reserve_is_classified_by_keyword_categories():
     bad = json.loads(json.dumps(d))
     bad["idees_reserve"][5]["categorie"] = "Inconnue"
     assert studio.validate(bad, _ranks())
+
+
+def test_reserve_hooks_are_statements_not_questions():
+    d = _data()
+    hooked = [r for r in d["idees_reserve"] if "accroche" in r]
+    assert len(hooked) >= 200
+    assert all(r["accroche"].strip() and not r["accroche"].strip().endswith("?") for r in hooked)
+    bad = json.loads(json.dumps(d))
+    bad["idees_reserve"][-1]["accroche"] = "Et si on changeait de pot ?"
+    assert any("accroche" in e for e in studio.validate(bad, _ranks()))
 
 
 def test_lint_catches_forbidden_content():

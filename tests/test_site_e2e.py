@@ -396,13 +396,13 @@ def test_carte_whatsapp_blocked_without_source_and_downloadable_with_source(brow
 def test_reserve_categories_filter_and_keyword_chips(browser, base_url):
     ctx, page, errors = open_page(browser, base_url, 1280, 900)
     page.click('.subtabs button[data-v="reserve"]')
-    assert page.inner_text("#count").endswith("sur 230")
+    assert page.inner_text("#count").endswith("sur 430")
     cats = page.evaluate("[...document.querySelectorAll('#fc option')].map(o=>o.value).filter(Boolean)")
     assert len(cats) == 14
     assert page.locator("#dash .catchip").count() == 14
     page.select_option("#fc", "Épices et aromates")
     n = int(page.inner_text("#count").split()[0])
-    assert 15 <= n <= 22
+    assert 28 <= n <= 36
     page.click("#list .card .head")
     chip = page.locator("#list .card.open .kwc").first
     word = chip.inner_text()

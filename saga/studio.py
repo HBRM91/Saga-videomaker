@@ -32,7 +32,7 @@ def texts(data: dict) -> list[tuple[str, str]]:
     for e in data["podcast"]["episodes"]:
         out.append((f"podcast-{e['n']}", " ".join([e["titre"], *e["plan"], *e["clips"]])))
     for r in data.get("idees_reserve", []):
-        out.append((r["id"], " ".join([r["titre"], r["preuve"], r["a_verifier"], r["linkedin"], *r.get("mots_cles", [])])))
+        out.append((r["id"], " ".join([r["titre"], r.get("accroche", ""), r["preuve"], r["a_verifier"], r["linkedin"], *r.get("mots_cles", [])])))
     v = data.get("veille", {})
     for x in v.get("saisons", []):
         out.append((x["id"], " ".join([x["titre"], *x["angles"]])))
@@ -82,6 +82,8 @@ def validate(data: dict, bank_ranks: set[int] | None = None) -> list[str]:
             errs.append(f"{r['id']}: série, vague ou titre invalide")
         if not r.get("a_verifier") or not r.get("preuve", "").startswith("Filme"):
             errs.append(f"{r['id']}: « a_verifier » ou « preuve » (Filme…) manquant")
+        if "accroche" in r and (not r["accroche"].strip() or r["accroche"].strip().endswith("?")):
+            errs.append(f"{r['id']}: accroche vide ou en question")
     cats = data.get("categories_reserve", [])
     for r in data.get("idees_reserve", []):
         if r.get("categorie") not in cats or not (2 <= len(r.get("mots_cles", [])) <= 6):
@@ -119,8 +121,10 @@ def reserve_markdown(data: dict) -> str:
         kws = sorted({k.lower() for r in items for k in r["mots_cles"]})
         lines += [f"## {cat} ({len(items)})", "", "Mots-clés : " + ", ".join(kws), ""]
         for r in items:
-            lines += [f"- **{r['id'].upper()} · {r['titre']}** (vague {r['vague']}, {r['peur']}) — mots-clés : {', '.join(r['mots_cles'])}",
-                      f"  - Plan réel : {r['preuve']}", f"  - À vérifier : {r['a_verifier']}", f"  - LinkedIn : {r['linkedin']}"]
+            lines += [f"- **{r['id'].upper()} · {r['titre']}** (vague {r['vague']}, {r['peur']}) — mots-clés : {', '.join(r['mots_cles'])}"]
+            if r.get("accroche"):
+                lines.append(f"  - Accroche proposée : {r['accroche']}")
+            lines += [f"  - Plan réel : {r['preuve']}", f"  - À vérifier : {r['a_verifier']}", f"  - LinkedIn : {r['linkedin']}"]
         lines.append("")
     return "\n".join(lines)
 
