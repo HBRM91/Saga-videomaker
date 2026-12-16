@@ -1,0 +1,16 @@
+{
+  "name": "Studio Chef Jaouad",
+  "short_name": "Chef Jaouad",
+  "description": "Le chef qui lit l'étiquette à ta place : banque d'idées, tournage et suivi.",
+  "lang": "fr",
+  "start_url": "./index.html#banque",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#7B1E3A",
+  "icons": [
+    {"src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

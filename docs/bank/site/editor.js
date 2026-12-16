@@ -96,8 +96,8 @@ function tick(){
   if(playing){t=(performance.now()-t0)/1000; if(t>=total){t=total; stop(); if(recorder) finishExport();}}
   syncMedia(); draw(); updateTime(); raf=requestAnimationFrame(tick);
 }
-function play(){if(playing) return; ensureAudio(); if(t>=total-.02) t=0; playing=true; t0=performance.now()-t*1000; $e.play.textContent='⏸ Pause';}
-function stop(){playing=false; $e.play.textContent='▶ Lecture'; Object.values(MEDIA).forEach(m=>{if(m.el&&m.el.pause) m.el.pause();});}
+function play(){if(playing) return; ensureAudio(); if(t>=total-.02) t=0; playing=true; t0=performance.now()-t*1000; withIcon($e.play,'pause','Pause');}
+function stop(){playing=false; withIcon($e.play,'play','Lecture'); Object.values(MEDIA).forEach(m=>{if(m.el&&m.el.pause) m.el.pause();});}
 function seek(x){t=Math.max(0,Math.min(total,x)); if(playing) t0=performance.now()-t*1000; syncMedia(); draw(); updateTime();}
 
 /* ---------- export ---------- */
@@ -111,7 +111,7 @@ function startExport(){
   recorder.start(250); $e.exp.disabled=true; $e.exp.textContent='Enregistrement…'; play();
 }
 function finishExport(){
-  const r=recorder; recorder=null; r.onstop=()=>{const ext=r.mime.startsWith('video/mp4')?'mp4':'webm'; const blob=new Blob(chunks,{type:r.mime.split(';')[0]}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='jaouad_montage.'+ext; a.click(); $e.exp.disabled=false; $e.exp.textContent='⬇ Exporter la vidéo'; $e.msg.textContent='Export terminé : jaouad_montage.'+ext+' ('+(blob.size/1e6).toFixed(1)+' Mo). Garde la version sans bandeau pour publier.'; window.LAST_EXPORT={size:blob.size,ext};}; r.stop();
+  const r=recorder; recorder=null; r.onstop=()=>{const ext=r.mime.startsWith('video/mp4')?'mp4':'webm'; const blob=new Blob(chunks,{type:r.mime.split(';')[0]}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='jaouad_montage.'+ext; a.click(); $e.exp.disabled=false; withIcon($e.exp,'download','Exporter la vidéo'); $e.msg.textContent='Export terminé : jaouad_montage.'+ext+' ('+(blob.size/1e6).toFixed(1)+' Mo). Garde la version sans bandeau pour publier.'; window.LAST_EXPORT={size:blob.size,ext};}; r.stop();
 }
 
 /* ---------- actions ---------- */
@@ -133,8 +133,9 @@ async function replaceMedia(file){const c=selected(); if(!c||!c.mid&&c.mid!==nul
 
 /* ---------- interface ---------- */
 function mk(tag,cls,txt){return el(tag,cls,txt);}
-function btn(label,fn,cls){const b=mk('button','btn sm '+(cls||''),label); b.type='button'; b.onclick=fn; return b;}
-function fileBtn(label,accept,multiple,fn){const l=mk('label','btn sm',label); l.style.cursor='pointer'; const i=document.createElement('input'); i.type='file'; i.accept=accept; i.multiple=!!multiple; i.style.display='none'; i.onchange=()=>{if(i.files.length) fn([...i.files]); i.value='';}; l.append(i); return l;}
+function btn(label,fn,cls){const b=lab(mk('button','btn sm '+(cls||''),label),label); b.type='button'; b.onclick=fn; return b;}
+function lab(n,label){const m=/^@([a-z0-9-]+)\s?(.*)$/.exec(label); if(m) withIcon(n,m[1],m[2]); return n;}
+function fileBtn(label,accept,multiple,fn){const l=lab(mk('label','btn sm',label),label); l.style.cursor='pointer'; const i=document.createElement('input'); i.type='file'; i.accept=accept; i.multiple=!!multiple; i.style.display='none'; i.onchange=()=>{if(i.files.length) fn([...i.files]); i.value='';}; l.append(i); return l;}
 function row(label,node){const r=mk('div','row'); r.append(mk('label','',label),node); return r;}
 function inp(type,val,fn,attrs){const i=document.createElement('input'); i.type=type; i.value=val; Object.assign(i,attrs||{}); i.oninput=()=>fn(type==='number'||type==='range'?parseFloat(i.value)||0:i.value); i.onchange=()=>{}; return i;}
 function sel(opts,val,fn){const s=document.createElement('select'); opts.forEach(([v,l])=>s.append(new Option(l,v))); s.value=val; s.onchange=()=>fn(s.value); return s;}
@@ -160,7 +161,7 @@ function drawProps(){
     box.append(row('Vitesse',sel([['0.5','0,5×'],['0.75','0,75×'],['1','1×'],['1.25','1,25×'],['1.5','1,5×'],['2','2×']],String(o.speed),v=>{snap(); o.speed=parseFloat(v); relayout(); refreshAll();})));
     if(!m||m.kind==='video'){const l=mk('label','row'); const c=document.createElement('input'); c.type='checkbox'; c.checked=o.aud; c.onchange=()=>{o.aud=c.checked;}; l.append(c,mk('span','','Garder le son d’origine')); box.append(l);}
     if(m&&m.kind==='image'){const l=mk('label','row'); const c=document.createElement('input'); c.type='checkbox'; c.checked=o.kb; c.onchange=()=>{o.kb=c.checked;}; l.append(c,mk('span','','Zoom lent (effet caméra)')); box.append(l);}
-    const b=mk('div','ctrl'); b.append(btn('← Avancer',()=>move(-1)),btn('Reculer →',()=>move(1)),fileBtn('Remplacer le média','video/*,image/*',false,f=>replaceMedia(f[0])),btn('Supprimer',delSel)); box.append(b); P.append(box);}
+    const b=mk('div','ctrl'); b.append(btn('Avancer',()=>move(-1)),btn('Reculer',()=>move(1)),fileBtn('Remplacer le média','video/*,image/*',false,f=>replaceMedia(f[0])),btn('Supprimer',delSel)); box.append(b); P.append(box);}
   else if(o&&s.kind==='text'){const box=mk('div','panel'); box.append(mk('h4','','Mot-clé à l’écran'));
     const ti=document.createElement('input'); ti.type='text'; ti.value=o.text; ti.oninput=()=>{o.text=ti.value; drawTimeline(); draw();}; box.append(row('Texte',ti));
     box.append(row('Début (s)',inp('number',fmt2(o.start),v=>{o.start=Math.max(0,v); relayout(); drawTimeline();},{step:.1,min:0})));
@@ -191,15 +192,15 @@ MOUNT.editeur=sec=>{
   S=fresh(); mounted=true;
   sec.append(mk('h2','','Éditeur vidéo'),mk('p','lead','Montage vertical façon CapCut, dans le navigateur : tes fichiers restent sur ton appareil. Importe les plans filmés, la voix et la musique de Jaouad, ajoute les mots-clés géants et les sous-titres (SRT produits par `saga`), puis exporte. Depuis une idée de la banque ou de « Reels vie réelle », le bouton « Monter dans l’éditeur » crée un storyboard prêt à remplir.'));
   const bar=mk('div','ctrl');
-  bar.append(fileBtn('＋ Vidéos / images','video/*,image/*',true,importClips),fileBtn('🎙 Voix','audio/*,video/*',false,f=>importAudio(f[0],'voice')),fileBtn('🎵 Musique','audio/*',false,f=>importAudio(f[0],'music')),
-    fileBtn('💬 Sous-titres .srt','.srt,.vtt,text/plain',false,async f=>{snap(); S.subs=parseSRT(await f[0].text()); relayout(); refreshAll(); draw();}),
-    btn('＋ Mot-clé',()=>addText()),btn('✂ Couper (S)',split),btn('↶',undo),btn('↷',redo),btn('💾 Projet',save),fileBtn('📂 Ouvrir','.json',false,f=>load(f[0])));
+  bar.append(fileBtn('@plus Vidéos / images','video/*,image/*',true,importClips),fileBtn('@mic Voix','audio/*,video/*',false,f=>importAudio(f[0],'voice')),fileBtn('@music Musique','audio/*',false,f=>importAudio(f[0],'music')),
+    fileBtn('@message-square Sous-titres .srt','.srt,.vtt,text/plain',false,async f=>{snap(); S.subs=parseSRT(await f[0].text()); relayout(); refreshAll(); draw();}),
+    btn('@plus Mot-clé',()=>addText()),btn('@scissors Couper (S)',split),btn('@undo-2 Annuler',undo),btn('@redo-2 Rétablir',redo),btn('@save Projet',save),fileBtn('@folder-open Ouvrir','.json',false,f=>load(f[0])));
   sec.append(bar);
   const wrapEd=mk('div','ed'); const left=mk('div'); const right=mk('div');
   $e.props=mk('div'); left.append($e.props);
   const stage=mk('div','stage'); canvas=document.createElement('canvas'); canvas.width=1080; canvas.height=1920; stage.append(canvas); ctx2d=canvas.getContext('2d'); if(!ctx2d.roundRect) ctx2d.roundRect=function(x,y,w,h){this.rect(x,y,w,h);};
-  const ctrl=mk('div','ctrl'); $e.play=btn('▶ Lecture',()=>playing?stop():play(),'pri'); $e.time=mk('span','hint','0,00 / 0,00 s'); $e.scrub=document.createElement('input'); $e.scrub.type='range'; $e.scrub.min=0; $e.scrub.max=1; $e.scrub.step=.01; $e.scrub.value=0; $e.scrub.style.flex='1'; $e.scrub.oninput=()=>seek(parseFloat($e.scrub.value));
-  $e.exp=btn('⬇ Exporter la vidéo',startExport,'pri'); const png=btn('🖼 Image',()=>{canvas.toBlob(b=>{const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='couverture.png'; a.click();});});
+  const ctrl=mk('div','ctrl'); $e.play=btn('@play Lecture',()=>playing?stop():play(),'pri'); $e.time=mk('span','hint','0,00 / 0,00 s'); $e.scrub=document.createElement('input'); $e.scrub.type='range'; $e.scrub.min=0; $e.scrub.max=1; $e.scrub.step=.01; $e.scrub.value=0; $e.scrub.style.flex='1'; $e.scrub.oninput=()=>seek(parseFloat($e.scrub.value));
+  $e.exp=btn('@download Exporter la vidéo',startExport,'pri'); const png=btn('@image Image',()=>{canvas.toBlob(b=>{const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download='couverture.png'; a.click();});});
   ctrl.append($e.play,$e.scrub,$e.time,png,$e.exp); right.append(stage,ctrl);
   $e.tl=mk('div','tl'); right.append($e.tl); $e.msg=mk('p','hint','Export : enregistrement en temps réel (la durée de la vidéo). MP4 si ton navigateur le permet, sinon WebM ; convertis avec ffmpeg si besoin. Une voix ou une musique doit être libre de droits.'); right.append($e.msg);
   wrapEd.append(left,right); sec.append(wrapEd);

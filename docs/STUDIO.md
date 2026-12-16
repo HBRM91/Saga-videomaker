@@ -32,3 +32,14 @@ Limites assumées : pas de transitions ni d'étalonnage avancés, pas de sous-ti
 
 ## À valider par Jaouad avant publication
 Chaque post LinkedIn a un champ « À vérifier ». Les seuils d'acidité (huile) et la règle d'ordre des ingrédients sont à confirmer côté ONSSA. Les passages entre crochets (chiffres d'expérience, nombre de vidéos) sont à remplir avec des données réelles.
+
+## Fondation (16 déc. 2026) : design, PWA, Worker
+- **Design system** : `tokens.css` (clair par défaut, `[data-theme="dark"]`), palette bordeaux + safran sur crème. Aucune couleur hex en dur dans `app.css` / `shell.css` (test `tests/test_site_design.py`). Le safran ne sert jamais de texte (texte = `--gold-ink`). Contrastes AA vérifiés par test.
+- **Icônes** : Lucide (ISC) en sprite `icons.svg`, liste dans `tools/icons/used.json`, régénération `cd tools/icons && npm install && node build.mjs`. Ni lettre ni emoji dans l'interface; logo et favicon = étiquette sous la loupe (`logo.svg`).
+- **Polices** auto-hébergées (Inter, Source Serif 4, Noto Naskh Arabic) : `bash tools/fonts/fetch.sh`. Plus d'appel à Google Fonts.
+- **Photos** Unsplash auto-hébergées, créditées dans `img/CREDITS.json` (`python3 tools/images/build.py`; bruts dans `tools/images/raw/`, ignorés par git). Photo `epices` marquée `review` (étiquettes de prix génériques lisibles); la photo du bandeau montre aussi une petite étiquette de prix, à remplacer si besoin.
+- **PWA** : `manifest.webmanifest`, `sw.js`, icônes `pwa/` (`python3 tools/pwa/make_icons.py`).
+- **Worker** (`worker/`) : `auth.js` (session HMAC, rôles `jaouad` / `operateur`, codes `JAOUAD_CODE` / `OPERATOR_CODE`, repli sur l'ancien `PASSWORD`), `state.js` + `schema.sql` (D1, table `kv`, suivi partagé), `handler.js` (connexion, `/api/me`, `/api/state/suivi`, statique). Tests : `cd worker && node --test test/*.test.js`. Module des fichiers : `python3 tools/build_files_module.py` (généré, ignoré par git).
+- **Suivi partagé** : `SUIVI.set` écrit en local puis envoie au Worker s'il répond (`/api/me`); hors Worker, tout reste local.
+- **Rien n'est déployé** : le déploiement (D1, secrets, `wrangler`) n'a lieu que sur « go » explicite de l'utilisateur (étape 5 du plan). Le bundle `deploy/` embarque maintenant tout le site.
+- Plan et spec : `docs/superpowers/specs/2026-12-16-copilot-engine-design.md`, `docs/superpowers/plans/2026-12-16-studio-foundation.md`.

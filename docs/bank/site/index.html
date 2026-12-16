@@ -2,23 +2,40 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7B1E3A">
+<meta name="robots" content="noindex">
 <title>Studio · Chef Jaouad</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="shell.css">
+<script>
+  (function(){var t=localStorage.getItem('studio.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t==='dark'?'dark':'light';})();
+</script>
 </head>
 <body>
-<header class="top">
-  <div class="brand"><span class="logo">J</span><div><b>Studio Chef Jaouad</b><small>Le chef qui lit l'étiquette à ta place</small></div></div>
-  <nav id="nav" aria-label="Sections"></nav>
-</header>
-
-<main>
-  <section id="banque" data-title="Banque" data-icon="💡">
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="app">
+  <aside class="side" id="side" aria-label="Navigation principale">
+    <div class="brand"><img src="logo.svg" alt="" width="36" height="36"><div><b>Studio Chef Jaouad</b><small>Le chef qui lit l'étiquette à ta place</small></div></div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-foot"><button type="button" class="btn sm ghost" id="theme-btn"></button></div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="main-col">
+    <header class="topbar"><button type="button" class="icon-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-controls="side" aria-expanded="false"></button><b id="page-title"></b></header>
+    <main id="main" tabindex="-1">
+  <section id="banque" data-title="Banque" data-icon="lightbulb">
+    <figure class="hero">
+      <img src="img/bocaux-960.webp" srcset="img/bocaux-480.webp 480w, img/bocaux-960.webp 960w, img/bocaux-1400.webp 1400w" sizes="(max-width: 819px) 100vw, 1000px" width="960" height="640" alt="Bocaux de verre d'épices alignés sur une étagère en bois" fetchpriority="high">
+      <figcaption><b>50 idées, une seule promesse :</b> lire l'étiquette à ta place.</figcaption>
+    </figure>
     <div class="subtabs"><button type="button" class="on" data-v="bank">Banque · 50 scripts</button><button type="button" data-v="reserve">Réserve · idées à scripter</button></div>
     <div id="dash"></div>
-    <div class="intro"><b>Mis à jour (étude de marché, 6 déc. 2026) :</b> accroches sans question, fin = partage WhatsApp, une peur ciblée et un plan réel à filmer par idée, ordre de tournage en 4 vagues.<br><b>À lire d'abord :</b> ce sont des <b>brouillons</b>. Jaouad valide le contenu et reformule avec ses mots avant d'enregistrer (darija mélangé de français). Chaque phrase a été vérifiée par recherche web ; les sources sont indiquées. Le badge ⚠ marque les points à vérifier en priorité. Températures en °C, aucun prix inventé.<br><b>Suivi :</b> le statut et les notes de chaque idée sont mémorisés sur cet appareil ; utilise « Exporter le suivi » pour les partager.</div>
+    <div class="intro"><b>Mis à jour (étude de marché, 6 déc. 2026) :</b> accroches sans question, fin = partage WhatsApp, une peur ciblée et un plan réel à filmer par idée, ordre de tournage en 4 vagues.<br><b>À lire d'abord :</b> ce sont des <b>brouillons</b>. Jaouad valide le contenu et reformule avec ses mots avant d'enregistrer (darija mélangé de français). Chaque phrase a été vérifiée par recherche web ; les sources sont indiquées. Le badge « à vérifier » marque les points à contrôler en priorité. Températures en °C, aucun prix inventé.<br><b>Suivi :</b> le statut et les notes de chaque idée sont mémorisés sur cet appareil ; utilise « Exporter le suivi » pour les partager.</div>
     <div class="bar">
       <input id="q" type="search" placeholder="Rechercher (poulet, safran, Ramadan, حليب…)">
       <select id="fs"><option value="">Toutes les séries</option></select>
@@ -33,21 +50,25 @@
     <div id="list"></div>
   </section>
 
-  <section id="sources" data-title="Sources" data-icon="📚"></section>
-  <section id="linkedin" data-title="LinkedIn" data-icon="in"></section>
-  <section id="reels" data-title="Reels vie réelle" data-icon="🎥"></section>
-  <section id="podcast" data-title="Podcast" data-icon="🎙️"></section>
-  <section id="marque" data-title="Marque" data-icon="🎨"></section>
-  <section id="atelier" data-title="Atelier IA" data-icon="✨"></section>
-  <section id="editeur" data-title="Éditeur vidéo" data-icon="✂️"></section>
-  <section id="outils" data-title="Outils" data-icon="🧰"></section>
-  <section id="plan" data-title="Plan 30 jours" data-icon="🗓️"></section>
+  <section id="sources" data-title="Sources" data-icon="library"></section>
+  <section id="linkedin" data-title="LinkedIn" data-icon="briefcase"></section>
+  <section id="reels" data-title="Reels vie réelle" data-icon="clapperboard"></section>
+  <section id="podcast" data-title="Podcast" data-icon="mic"></section>
+  <section id="marque" data-title="Marque" data-icon="palette"></section>
+  <section id="atelier" data-title="Atelier IA" data-icon="sparkles"></section>
+  <section id="editeur" data-title="Éditeur vidéo" data-icon="scissors"></section>
+  <section id="outils" data-title="Outils" data-icon="wrench"></section>
+  <section id="plan" data-title="Plan 30 jours" data-icon="calendar-days"></section>
 </main>
-
+  </div>
+</div>
+<script src="ui.js"></script>
 <script src="app.js"></script>
+<script src="api.js"></script>
 <script src="banque.js"></script>
 <script src="sources.js"></script>
 <script src="studio.js"></script>
 <script src="editor.js"></script>
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body>
 </html>

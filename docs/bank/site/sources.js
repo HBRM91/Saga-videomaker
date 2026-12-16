@@ -33,7 +33,7 @@ MOUNT.sources=async function(){
 
   // Références officielles
   const refs=D.references_officielles||[]; const s1=el('div','box'); s1.append(el('h3','','Références officielles à privilégier ('+refs.length+')'));
-  refs.forEach(r=>{const d=el('div','src'); const a=el('a','',r.nom); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.append(el('span','tag type-official',r.type||'Officiel'),document.createTextNode(' '),a,el('div','hint',(r.organisme||'')+' — '+(r.sert_pour||'')),el('div','hint','✔ '+(r.verifie||''))); s1.append(d);});
+  refs.forEach(r=>{const d=el('div','src'); const a=el('a','',r.nom); a.href=r.url; a.target='_blank'; a.rel='noopener'; d.append(el('span','tag type-official',r.type||'Officiel'),document.createTextNode(' '),a,el('div','hint',(r.organisme||'')+' — '+(r.sert_pour||'')),withIcon(el('div','hint'),'check',r.verifie||'')); s1.append(d);});
   root.append(s1);
 
   // À sourcer en priorité

@@ -53,7 +53,7 @@ MOUNT.reels=async sec=>{
     const ti=el('div'); ti.append(el('div','t',r.id.replace('rv-','#')+' · '+r.titre)); const tg=el('div','tags'); tg.append(tag(r.duree),tag(r.lieu),tag(VAGUE[r.vague],'vague')); if(r.banque) tg.append(tag(bankTitle(D,r.banque),'peur')); ti.append(tg,el('div','hook',r.accroche));
     const b=el('div'); b.append(el('p','','Plans à filmer :'),ul(r.plans),el('div','preuve','Preuve réelle : '+r.preuve),el('p','hint','Matériel : '+r.materiel));
     const bt=el('div','btns'); bt.append(copyBtn('Copier la fiche de tournage',()=>r.titre+'\nAccroche : '+r.accroche+'\n'+r.plans.map((p,i)=>(i+1)+'. '+p).join('\n')+'\nPreuve : '+r.preuve+'\nDurée : '+r.duree));
-    const ed=el('button','btn','✂️ Monter dans l’éditeur'); ed.type='button'; ed.onclick=()=>{window.EDITOR_SEED={title:r.titre,hook:r.accroche,scenes:r.plans.map(p=>p.split(/[.,:]/)[0].slice(0,34)),lines:r.plans}; location.hash='#editeur'; if(window.EDITOR_SEED_APPLY) EDITOR_SEED_APPLY();}; bt.append(ed); b.append(bt);
+    const ed=withIcon(el('button','btn'),'scissors','Monter dans l’éditeur'); ed.type='button'; ed.onclick=()=>{window.EDITOR_SEED={title:r.titre,hook:r.accroche,scenes:r.plans.map(p=>p.split(/[.,:]/)[0].slice(0,34)),lines:r.plans}; location.hash='#editeur'; if(window.EDITOR_SEED_APPLY) EDITOR_SEED_APPLY();}; bt.append(ed); b.append(bt);
     list.append(collapsible(ti,b));}); cnt.textContent=n+' idée'+(n>1?'s':'')+' sur '+R.length;};
   q.oninput=sv.oninput=draw; draw();
 };
@@ -124,7 +124,7 @@ MOUNT.atelier=async sec=>{
   // 2 lint
   sec.append(el('h3','','2 · Contrôleur de conformité'));
   const lb=el('div','box'); const kind=el('select'); kind.append(new Option('Script réflexe (48 mots, accroche, fin partage)','reel'),new Option('Texte libre (post, légende)','free')); const ta=el('textarea'); ta.placeholder='Colle ici un script, un post ou une légende…'; const res=el('ul','clean'); lb.append(kind,ta,res); sec.append(lb);
-  const run=()=>{res.textContent=''; if(!ta.value.trim()) return; lintText(ta.value,A.regles_controle,kind.value).forEach(([s,m])=>{const li=el('li','lint-'+s,(s==='ok'?'✓ ':s==='warn'?'⚠ ':'✗ ')+m); res.append(li);});};
+  const run=()=>{res.textContent=''; if(!ta.value.trim()) return; lintText(ta.value,A.regles_controle,kind.value).forEach(([s,m])=>{const li=withIcon(el('li','lint-'+s),s==='ok'?'check':s==='warn'?'triangle-alert':'x',m); res.append(li);});};
   ta.oninput=kind.oninput=run;
   // 3 hooks
   sec.append(el('h3','','3 · Accroches (affirmation ou objet, jamais une question)'));

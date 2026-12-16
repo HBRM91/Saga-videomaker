@@ -1,0 +1,1 @@
+{ "name": "saga-icons-build", "private": true, "type": "module", "dependencies": { "lucide-static": "^0.468.0" } }
