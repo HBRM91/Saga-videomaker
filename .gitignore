@@ -16,3 +16,7 @@ assets/broll/*
 !assets/broll/README.md
 deploy/dist/
 ahmed/dist/
+worker/src/files.generated.js
+tools/images/raw/
+tools/fonts/work/
+tools/icons/node_modules/

@@ -1,0 +1,9 @@
+# Le database_id réel est renseigné à l'étape 5, sur « go » explicite de l'utilisateur.
+name = "chef-jaouad-studio"
+main = "src/entry.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "chef-jaouad-studio"
+database_id = "00000000-0000-0000-0000-000000000000"
