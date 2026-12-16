@@ -1,22 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ROUTES, routeFor, makeProvider, ProviderError } from '../src/llm.js';
+import { ROUTES, routeFor, makeProvider, availableProviders, ProviderError } from '../src/llm.js';
 
 const fakeFetch = (reply, calls = []) => async (url, init) => { calls.push({ url, init, body: JSON.parse(init.body) }); return reply; };
 const ok = j => ({ ok: true, status: 200, json: async () => j });
 
-test('table de routage', () => {
-  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui']) assert.equal(routeFor(t), 'openai');
-  for (const t of ['post_linkedin', 'analyse_stats', 'semaine', 'veille', 'libre']) assert.equal(routeFor(t), 'claude');
-  assert.equal(routeFor('hooks', { factual: true }), 'claude');
+test('table de routage : chaînes de fournisseurs', () => {
+  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui']) assert.deepEqual(routeFor(t), ['openai', 'mistral']);
+  for (const t of ['post_linkedin', 'analyse_stats', 'semaine', 'veille', 'libre']) assert.deepEqual(routeFor(t), ['claude']);
+  assert.deepEqual(routeFor('hooks', { factual: true }), ['claude']);
   assert.equal(routeFor('inconnu'), null);
   assert.equal(Object.keys(ROUTES).length, 9);
 });
 
-test('sans clé : pas de fournisseur', () => {
+test('sans clé : pas de fournisseur ; la chaîne saute les clés absentes', () => {
   assert.equal(makeProvider('openai', {}), null);
+  assert.equal(makeProvider('mistral', {}), null);
   assert.equal(makeProvider('claude', {}), null);
-  assert.equal(makeProvider('claude', { LLM_MODE: 'openrouter' }), null);
+  assert.equal(makeProvider('openrouter', { OPENROUTER_API_KEY: 'x' }), null);
+  assert.deepEqual(availableProviders(['openai', 'mistral'], { MISTRAL_API_KEY: 'm' }).map(p => p.name), ['mistral']);
+  assert.deepEqual(availableProviders(['claude'], {}), []);
 });
 
 test('OpenAI : requête et lecture', async () => {
@@ -40,15 +43,15 @@ test('Claude : requête et lecture', async () => {
   assert.equal(calls[0].body.system, 'S');
 });
 
-test('OpenRouter : une seule clé pour les deux', async () => {
+test('Mistral : requête compatible chat completions', async () => {
   const calls = [];
-  const env = { LLM_MODE: 'openrouter', OPENROUTER_API_KEY: 'or' };
-  const f = fakeFetch(ok({ choices: [{ message: { content: 'x' } }], usage: { prompt_tokens: 1, completion_tokens: 1 } }), calls);
-  await makeProvider('claude', env, f).complete({ system: 'S', messages: [] });
-  await makeProvider('openai', env, f).complete({ system: 'S', messages: [] });
-  assert.ok(calls.every(c => c.url === 'https://openrouter.ai/api/v1/chat/completions'));
-  assert.match(calls[0].body.model, /^anthropic\//);
-  assert.match(calls[1].body.model, /^openai\//);
+  const p = makeProvider('mistral', { MISTRAL_API_KEY: 'mk', MISTRAL_MODEL: 'mistral-tiny-test' }, fakeFetch(ok({ choices: [{ message: { content: 'bonjour' } }], usage: { prompt_tokens: 4, completion_tokens: 2 } }), calls));
+  const r = await p.complete({ system: 'S', messages: [{ role: 'user', content: 'U' }], maxTokens: 30 });
+  assert.deepEqual(r, { text: 'bonjour', usage: { input: 4, output: 2 } });
+  assert.equal(calls[0].url, 'https://api.mistral.ai/v1/chat/completions');
+  assert.equal(calls[0].init.headers.authorization, 'Bearer mk');
+  assert.equal(calls[0].body.model, 'mistral-tiny-test');
+  assert.equal(calls[0].body.max_tokens, 30);
 });
 
 test('erreurs fournisseur', async () => {

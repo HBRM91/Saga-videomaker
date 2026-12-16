@@ -1,5 +1,5 @@
 // Orchestration du copilote : limite de débit -> budget -> fournisseur -> lint -> une régénération -> brouillon.
-import { routeFor, makeProvider, ProviderError } from './llm.js';
+import { routeFor, availableProviders, ProviderError } from './llm.js';
 import { buildMessages, TASK_IDS, JAOUAD_TASKS } from './prompts.js';
 import { lintText, loadRules } from './lint.js';
 import { estimateUsd, priceUsd } from './budget.js';
@@ -38,9 +38,8 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
   if (idea != null && !Number.isInteger(idea)) return out(400, { error: 'idee_invalide' });
 
   const factual = FACTUAL_RE.test(message);
-  const name = routeFor(task, { factual });
-  const provider = makeProvider(name, env, fetchImpl);
-  if (!provider) return out(503, { error: 'assistant_indisponible', message: 'L’assistant n’est pas encore activé : il manque la clé du fournisseur côté serveur.' });
+  const providers = availableProviders(routeFor(task, { factual }), env, fetchImpl);
+  if (!providers.length) return out(503, { error: 'assistant_indisponible', message: 'L’assistant n’est pas encore activé : il manque la clé du fournisseur côté serveur.' });
 
   if (!(await budget.allowRate(role))) return out(429, { error: 'trop_rapide', message: 'Trop de demandes d’affilée. Attends une minute.' });
 
@@ -49,32 +48,37 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
   try { packet = buildMessages({ task, input: message, files, idea, suivi: sanitizeSuivi(suivi), role, history: hist }); }
   catch (_) { return out(400, { error: 'tache_inconnue' }); }
 
-  const estimate = estimateUsd(name, packet.system.length + JSON.stringify(packet.messages).length, MAX_TOKENS) * 2;
+  const chars = packet.system.length + JSON.stringify(packet.messages).length;
+  const estimate = Math.max(...providers.map(p => estimateUsd(p.name, chars, MAX_TOKENS))) * 2;
   const gate = await budget.check(estimate);
   if (!gate.ok) return out(429, { error: 'plafond', message: gate.message });
 
   const rules = loadRules(files);
-  let usage = { input: 0, output: 0 }; let result; let attempts = 0; let messages = packet.messages;
-  try {
-    for (; attempts < 2; attempts++) {
-      const r = await provider.complete({ system: packet.system, messages, maxTokens: MAX_TOKENS });
-      usage = { input: usage.input + r.usage.input, output: usage.output + r.usage.output };
-      const parsed = parseActions(r.text);
-      const lint = lintText(parsed.text, rules);
-      result = { ...parsed, lint };
-      if (lint.ok) break;
-      messages = [...packet.messages, { role: 'assistant', content: parsed.text },
-        { role: 'user', content: 'Ta réponse enfreint les règles : ' + lint.problems.filter(p => p.level === 'bad').map(p => p.message).join(' ; ') + '. Réécris-la en les respectant, sans commentaire.' }];
+  let usage = { input: 0, output: 0 }; let result; let attempts = 0; let provider = null;
+  for (const p of providers) {
+    let messages = packet.messages; usage = { input: 0, output: 0 }; attempts = 0;
+    try {
+      for (; attempts < 2; attempts++) {
+        const r = await p.complete({ system: packet.system, messages, maxTokens: MAX_TOKENS });
+        usage = { input: usage.input + r.usage.input, output: usage.output + r.usage.output };
+        const parsed = parseActions(r.text);
+        const lint = lintText(parsed.text, rules);
+        result = { ...parsed, lint };
+        if (lint.ok) break;
+        messages = [...packet.messages, { role: 'assistant', content: parsed.text },
+          { role: 'user', content: 'Ta réponse enfreint les règles : ' + lint.problems.filter(x => x.level === 'bad').map(x => x.message).join(' ; ') + '. Réécris-la en les respectant, sans commentaire.' }];
+      }
+      provider = p; break;
+    } catch (e) {
+      if (!(e instanceof ProviderError)) throw e; // fournisseur en panne : on passe au suivant de la chaîne
     }
-  } catch (e) {
-    if (e instanceof ProviderError) return out(502, { error: 'fournisseur', message: 'Le fournisseur d’IA ne répond pas. Réessaie dans un instant.' });
-    throw e;
   }
-  const cost = priceUsd(name, usage);
+  if (!provider) return out(502, { error: 'fournisseur', message: 'Le fournisseur d’IA ne répond pas. Réessaie dans un instant.' });
+  const cost = priceUsd(provider.name, usage);
   await budget.record(cost);
 
   const flagged = !result.lint.ok;
-  const label = name === 'claude' ? 'à vérifier' : null;
+  const label = provider.name === 'claude' ? 'à vérifier' : null;
   const reply = {
     text: result.text, statut: 'brouillon_ia', lint: result.lint, flagged, label,
     sources: packet.sources, actions: flagged ? [] : result.actions, provider: provider.name,

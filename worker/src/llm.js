@@ -3,17 +3,19 @@ export class ProviderError extends Error {
   constructor(message, status) { super(message); this.name = 'ProviderError'; this.status = status; }
 }
 
-// Table de routage (spec §7). Toute tâche à affirmations factuelles passe par Claude.
+// Table de routage (spec §7) : chaque tâche a une chaîne de fournisseurs ; on prend le premier dont la clé existe
+// et, si le fournisseur est en panne, le suivant. Tâches bon marché : OpenAI puis Mistral. Tâches factuelles : Claude seul.
+const CHEAP = ['openai', 'mistral'];
 export const ROUTES = {
-  hooks: 'openai', legende: 'openai', reponse_commentaire: 'openai', aujourdhui: 'openai',
-  post_linkedin: 'claude', analyse_stats: 'claude', semaine: 'claude', veille: 'claude', libre: 'claude',
+  hooks: CHEAP, legende: CHEAP, reponse_commentaire: CHEAP, aujourdhui: CHEAP,
+  post_linkedin: ['claude'], analyse_stats: ['claude'], semaine: ['claude'], veille: ['claude'], libre: ['claude'],
 };
-export const routeFor = (task, { factual = false } = {}) => (factual ? 'claude' : ROUTES[task] || null);
+export const routeFor = (task, { factual = false } = {}) => (factual && ROUTES[task] ? ['claude'] : ROUTES[task] || null);
 
-// Modèles par défaut, remplaçables par les variables OPENAI_MODEL / CLAUDE_MODEL (étape 5).
-export const DEFAULT_MODELS = { openai: 'gpt-4.1-mini', claude: 'claude-sonnet-5-5' };
+// Modèles par défaut, remplaçables par OPENAI_MODEL / MISTRAL_MODEL / CLAUDE_MODEL (à fixer à l'étape 5).
+export const DEFAULT_MODELS = { openai: 'gpt-4.1-mini', mistral: 'mistral-small-latest', claude: 'claude-sonnet-5-5' };
 // Prix estimés en dollars par million de jetons (volontairement prudents, à ajuster à l'étape 5).
-export const PRICES = { openai: { input: 1, output: 4 }, claude: { input: 3, output: 15 } };
+export const PRICES = { openai: { input: 1, output: 4 }, mistral: { input: 0.5, output: 1.5 }, claude: { input: 3, output: 15 } };
 
 async function post(fetchImpl, url, headers, body) {
   let r;
@@ -23,33 +25,25 @@ async function post(fetchImpl, url, headers, body) {
   return r.json();
 }
 
-const chatBody = (model, system, messages, maxTokens) => ({
-  model, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, ...messages],
-});
+const usageOf = j => ({ input: j.usage?.prompt_tokens || 0, output: j.usage?.completion_tokens || 0 });
+
+// Fournisseurs compatibles « chat completions » : OpenAI et Mistral.
+const CHAT = {
+  openai: { url: 'https://api.openai.com/v1/chat/completions', key: 'OPENAI_API_KEY', model: 'OPENAI_MODEL', maxField: 'max_completion_tokens' },
+  mistral: { url: 'https://api.mistral.ai/v1/chat/completions', key: 'MISTRAL_API_KEY', model: 'MISTRAL_MODEL', maxField: 'max_tokens' },
+};
 
 export function makeProvider(name, env, fetchImpl = globalThis.fetch) {
-  const via = env.LLM_MODE === 'openrouter';
-  if (via) {
-    if (!env.OPENROUTER_API_KEY) return null;
-    const model = name === 'claude' ? (env.CLAUDE_MODEL || 'anthropic/claude-sonnet-5-5') : (env.OPENAI_MODEL || 'openai/gpt-4.1-mini');
+  const c = CHAT[name];
+  if (c) {
+    if (!env[c.key]) return null;
+    const model = env[c.model] || DEFAULT_MODELS[name];
     return {
       name, model,
       async complete({ system, messages, maxTokens = 700 }) {
-        const j = await post(fetchImpl, 'https://openrouter.ai/api/v1/chat/completions',
-          { authorization: 'Bearer ' + env.OPENROUTER_API_KEY }, chatBody(model, system, messages, maxTokens));
-        return { text: j.choices?.[0]?.message?.content || '', usage: { input: j.usage?.prompt_tokens || 0, output: j.usage?.completion_tokens || 0 } };
-      },
-    };
-  }
-  if (name === 'openai') {
-    if (!env.OPENAI_API_KEY) return null;
-    const model = env.OPENAI_MODEL || DEFAULT_MODELS.openai;
-    return {
-      name, model,
-      async complete({ system, messages, maxTokens = 700 }) {
-        const body = chatBody(model, system, messages, maxTokens); delete body.max_tokens; body.max_completion_tokens = maxTokens;
-        const j = await post(fetchImpl, 'https://api.openai.com/v1/chat/completions', { authorization: 'Bearer ' + env.OPENAI_API_KEY }, body);
-        return { text: j.choices?.[0]?.message?.content || '', usage: { input: j.usage?.prompt_tokens || 0, output: j.usage?.completion_tokens || 0 } };
+        const body = { model, messages: [{ role: 'system', content: system }, ...messages], [c.maxField]: maxTokens };
+        const j = await post(fetchImpl, c.url, { authorization: 'Bearer ' + env[c.key] }, body);
+        return { text: j.choices?.[0]?.message?.content || '', usage: usageOf(j) };
       },
     };
   }
@@ -68,3 +62,6 @@ export function makeProvider(name, env, fetchImpl = globalThis.fetch) {
   }
   return null;
 }
+
+// Premier fournisseur disponible de la chaîne.
+export const availableProviders = (chain, env, fetchImpl) => (chain || []).map(n => makeProvider(n, env, fetchImpl)).filter(Boolean);

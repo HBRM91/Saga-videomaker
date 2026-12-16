@@ -20,7 +20,7 @@ const fetchImpl = async (url, init) => {
 let t = Date.parse('2026-12-16T10:00:00Z');
 const handle = makeHandler({ files: FILES, now: () => t, delay: async () => {}, fetchImpl });
 const mkEnv = extra => ({ SESSION_SECRET: 's', OPERATOR_CODE: 'op', JAOUAD_CODE: 'jj', DB: fakeDb(), ...extra });
-const KEYS = { OPENAI_API_KEY: 'o', ANTHROPIC_API_KEY: 'a' };
+const KEYS = { OPENAI_API_KEY: 'o', MISTRAL_API_KEY: 'm', ANTHROPIC_API_KEY: 'a' };
 
 async function login(env, code) {
   const r = await handle(new Request('https://x.test/login', { method: 'POST', body: new URLSearchParams({ code }) }), env);
@@ -140,4 +140,29 @@ test('veille : Claude, réservée à l’opérateur, alerte citée comme donnée
   assert.equal((await r.json()).provider, 'claude');
   const u = calls.at(-1).body.messages.at(-1).content;
   assert.match(u, /CATÉGORIE/); assert.equal((u.match(/<\/donnees_citees>/g) || []).length, 1);
+});
+
+test('chaîne bon marché : OpenAI en panne -> Mistral ; sans clé OpenAI -> Mistral ; budget compté au bon prix', async () => {
+  const env = mkEnv(KEYS); const c = await login(env, 'op');
+  const seen = [];
+  const h2 = makeHandler({ files: FILES, now: () => t, delay: async () => {}, fetchImpl: async (url, init) => {
+    seen.push(url);
+    if (url.includes('openai')) return { ok: false, status: 503, json: async () => ({}) };
+    return { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: 'Réponse Mistral.' } }], usage: { prompt_tokens: 1000, completion_tokens: 100 } }) };
+  } });
+  const r = await h2(new Request('https://x.test/api/chat', { method: 'POST', headers: { cookie: c }, body: JSON.stringify({ task: 'hooks', message: 'Le safran' }) }), env);
+  const j = await r.json();
+  assert.equal(j.provider, 'mistral'); assert.equal(j.label, null);
+  assert.match(seen[0], /openai/); assert.match(seen[1], /mistral/);
+  assert.ok(Math.abs(j.usage.usd - (1000 * 0.5 + 100 * 1.5) / 1e6) < 1e-4);
+  const env2 = mkEnv({ MISTRAL_API_KEY: 'm' }); const c2 = await login(env2, 'op');
+  replies = ['Salut.'];
+  assert.equal((await (await chat(env2, c2, { task: 'hooks', message: 'x' })).json()).provider, 'mistral');
+});
+
+test('toute la chaîne en panne : 502', async () => {
+  const env = mkEnv(KEYS); const c = await login(env, 'op');
+  const bad = makeHandler({ files: FILES, now: () => t, delay: async () => {}, fetchImpl: async () => ({ ok: false, status: 500, json: async () => ({}) }) });
+  const r = await bad(new Request('https://x.test/api/chat', { method: 'POST', headers: { cookie: c }, body: JSON.stringify({ task: 'hooks', message: 'x' }) }), env);
+  assert.equal(r.status, 502);
 });

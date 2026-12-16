@@ -76,7 +76,7 @@ export function makeHandler({ files, now = () => Date.now(), delay = ms => new P
       if (path.startsWith('/api/chat')) {
         const budget = createBudget(state, now);
         const wrap = r => json(r.json, r.status);
-        const active = !!(env.OPENAI_API_KEY || env.ANTHROPIC_API_KEY || env.OPENROUTER_API_KEY);
+        const active = !!(env.OPENAI_API_KEY || env.MISTRAL_API_KEY || env.ANTHROPIC_API_KEY);
         if (path === '/api/chat/budget' && request.method === 'GET') return json({ ...(await budget.status()), actif: active });
         if (path === '/api/chat/history' && request.method === 'GET') return wrap(await history({ role: session.role, state }));
         if (path === '/api/chat/history' && request.method === 'DELETE') return wrap(await clearHistory({ role: session.role, state }));
