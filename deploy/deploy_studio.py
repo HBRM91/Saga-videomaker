@@ -16,7 +16,7 @@ D1_NAME = os.environ.get("D1_NAME", NAME)
 ACC = os.environ["CF_ACCOUNT_ID"]
 API = f"https://api.cloudflare.com/client/v4/accounts/{ACC}"
 REQUIRED = ["SESSION_SECRET", "OPERATOR_CODE", "JAOUAD_CODE"]
-OPTIONAL = ["OPENAI_API_KEY", "MISTRAL_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_MODEL", "MISTRAL_MODEL", "CLAUDE_MODEL"]
+OPTIONAL = ["OPENAI_API_KEY", "MISTRAL_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_MODEL", "TERRA_MODEL", "MISTRAL_MODEL", "CLAUDE_MODEL"]
 for k in REQUIRED:
     if not os.environ.get(k):
         sys.exit(f"variable manquante : {k}")

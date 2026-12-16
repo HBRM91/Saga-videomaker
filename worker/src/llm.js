@@ -7,7 +7,7 @@ export class ProviderError extends Error {
 // Chaque tâche a une chaîne : on prend le premier fournisseur dont la clé existe ; en cas de panne OU si la réponse
 // enfreint encore le contrôle après une régénération, on passe au suivant. Claude Sonnet ferme la chaîne des tâches
 // courantes, et reste seul (sans repli bon marché) pour les tâches complexes ou factuelles.
-const CHEAP_THEN_CLAUDE = ['openai', 'mistral', 'claude'];
+const CHEAP_THEN_CLAUDE = ['openai', 'mistral', 'terra', 'claude']; // openai = GPT-6 Luna, terra = GPT-6.1 Terra (même clé OpenAI)
 export const ROUTES = {
   hooks: CHEAP_THEN_CLAUDE, legende: CHEAP_THEN_CLAUDE, reponse_commentaire: CHEAP_THEN_CLAUDE, aujourdhui: CHEAP_THEN_CLAUDE,
   post_linkedin: CHEAP_THEN_CLAUDE, semaine: CHEAP_THEN_CLAUDE, libre: CHEAP_THEN_CLAUDE,
@@ -18,9 +18,10 @@ export const CHECK_LABEL_TASKS = ['post_linkedin', 'semaine', 'libre', 'analyse_
 export const routeFor = (task, { factual = false } = {}) => (factual && ROUTES[task] ? ['claude'] : ROUTES[task] || null);
 
 // Modèles par défaut, remplaçables par OPENAI_MODEL / MISTRAL_MODEL / CLAUDE_MODEL (à fixer à l'étape 5).
-export const DEFAULT_MODELS = { openai: 'gpt-4.1-mini', mistral: 'mistral-small-latest', claude: 'claude-sonnet-5-5' };
-// Prix estimés en dollars par million de jetons (volontairement prudents, à ajuster à l'étape 5).
-export const PRICES = { openai: { input: 1, output: 4 }, mistral: { input: 0.5, output: 1.5 }, claude: { input: 3, output: 15 } };
+// Identifiants relevés sur developers.openai.com le 16 déc. 2026 (famille GPT-6 : Luna, Terra, Sol, Astra).
+export const DEFAULT_MODELS = { openai: 'gpt-6-luna', terra: 'gpt-6.1-terra', mistral: 'mistral-small-latest', claude: 'claude-sonnet-5-5' };
+// Prix en dollars par million de jetons : Luna 0,10 / 0,50 ; Terra 1 / 5 (pages OpenAI) ; Mistral et Claude : estimations prudentes.
+export const PRICES = { openai: { input: 0.1, output: 0.5 }, terra: { input: 1, output: 5 }, mistral: { input: 0.5, output: 1.5 }, claude: { input: 3, output: 15 } };
 
 async function post(fetchImpl, url, headers, body) {
   let r;
@@ -35,6 +36,7 @@ const usageOf = j => ({ input: j.usage?.prompt_tokens || 0, output: j.usage?.com
 // Fournisseurs compatibles « chat completions » : OpenAI et Mistral.
 const CHAT = {
   openai: { url: 'https://api.openai.com/v1/chat/completions', key: 'OPENAI_API_KEY', model: 'OPENAI_MODEL', maxField: 'max_completion_tokens' },
+  terra: { url: 'https://api.openai.com/v1/chat/completions', key: 'OPENAI_API_KEY', model: 'TERRA_MODEL', maxField: 'max_completion_tokens' },
   mistral: { url: 'https://api.mistral.ai/v1/chat/completions', key: 'MISTRAL_API_KEY', model: 'MISTRAL_MODEL', maxField: 'max_tokens' },
 };
 
@@ -47,6 +49,8 @@ export function makeProvider(name, env, fetchImpl = globalThis.fetch) {
       name, model,
       async complete({ system, messages, maxTokens = 700 }) {
         const body = { model, messages: [{ role: 'system', content: system }, ...messages], [c.maxField]: maxTokens };
+        // Famille GPT-6 : raisonnement coupé (texte court, moins cher) pour que les jetons de réflexion ne mangent pas le plafond de sortie.
+        if (/^gpt-6/.test(model)) body.reasoning_effort = 'none';
         const j = await post(fetchImpl, c.url, { authorization: 'Bearer ' + env[c.key] }, body);
         return { text: j.choices?.[0]?.message?.content || '', usage: usageOf(j) };
       },

@@ -6,7 +6,7 @@ const fakeFetch = (reply, calls = []) => async (url, init) => { calls.push({ url
 const ok = j => ({ ok: true, status: 200, json: async () => j });
 
 test('table de routage : chaînes de fournisseurs', () => {
-  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui', 'post_linkedin', 'semaine', 'libre']) assert.deepEqual(routeFor(t), ['openai', 'mistral', 'claude']);
+  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui', 'post_linkedin', 'semaine', 'libre']) assert.deepEqual(routeFor(t), ['openai', 'mistral', 'terra', 'claude']);
   for (const t of ['analyse_stats', 'veille']) assert.deepEqual(routeFor(t), ['claude']);
   assert.deepEqual(routeFor('hooks', { factual: true }), ['claude']);
   assert.equal(routeFor('inconnu'), null);
@@ -31,6 +31,17 @@ test('OpenAI : requête et lecture', async () => {
   assert.equal(calls[0].init.headers.authorization, 'Bearer k');
   assert.equal(calls[0].body.messages[0].role, 'system');
   assert.equal(calls[0].body.max_completion_tokens, 50);
+});
+
+test('GPT-6 : Luna par défaut, Terra en renfort, raisonnement coupé ; un autre modèle imposé ne reçoit pas ce réglage', async () => {
+  const calls = [];
+  const f = fakeFetch(ok({ choices: [{ message: { content: 'x' } }], usage: {} }), calls);
+  await makeProvider('openai', { OPENAI_API_KEY: 'k' }, f).complete({ system: 'S', messages: [] });
+  await makeProvider('terra', { OPENAI_API_KEY: 'k' }, f).complete({ system: 'S', messages: [] });
+  await makeProvider('openai', { OPENAI_API_KEY: 'k', OPENAI_MODEL: 'gpt-4.1-mini' }, f).complete({ system: 'S', messages: [] });
+  assert.deepEqual(calls.map(c => c.body.model), ['gpt-6-luna', 'gpt-6.1-terra', 'gpt-4.1-mini']);
+  assert.deepEqual(calls.map(c => c.body.reasoning_effort), ['none', 'none', undefined]);
+  assert.equal(makeProvider('terra', {}), null);
 });
 
 test('Claude : requête et lecture', async () => {
