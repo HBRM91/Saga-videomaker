@@ -30,7 +30,7 @@ def test_volumes():
 
 def test_reserve_and_references():
     d = _data()
-    assert len(d["idees_reserve"]) >= 130 and len(d["references_officielles"]) >= 6
+    assert len(d["idees_reserve"]) >= 230 and len(d["references_officielles"]) >= 6
     assert all(r["preuve"].startswith("Filme") and r["a_verifier"] for r in d["idees_reserve"])
     assert all(x["url"].startswith("https://") for x in d["references_officielles"])
     bad = json.loads(json.dumps(d))
