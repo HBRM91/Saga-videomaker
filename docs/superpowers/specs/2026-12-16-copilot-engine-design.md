@@ -164,3 +164,6 @@ Remplace l'idée d'un simple onglet : l'assistant est **présent sur tous les é
 - § 6 : les onglets Copilote et Analytics deviennent : **l'assistant (global)** et **Analytics** (page dédiée).
 - § 12 : l'étape 1 « Fondation » ajoute l'identité visuelle (symbole, palette, icônes Lucide, photos sélectionnées et créditées) ; l'étape 3 devient « Assistant IA ».
 - § 14.3 : « police arabe dédiée » et « icônes SVG » s'appliquent ; les emojis sont retirés de toute l'interface.
+
+## 16. Maquettes validées (16 déc. 2026)
+Maquettes jetables envoyées à l'utilisateur et validées (« continue ») : ordinateur clair et sombre (barre latérale Lucide, en-tête photo, cartes sobres, assistant « Chef Copilote » en panneau latéral avec contexte, brouillon IA, pastilles de source, suggestions, budget), téléphone en mode Jaouad (Aujourd'hui, Copilote au centre de la barre du bas, feuille d'assistant avec grosses suggestions et dictée, téléprompteur avec darija en RTL). Symbole de marque : étiquette alimentaire avec loupe (remplace le « J »). Réserve : la photo d'épices de supermarché marocain montre des étiquettes de prix génériques ; à remplacer par une photo sans texte lisible si l'utilisateur le demande.
