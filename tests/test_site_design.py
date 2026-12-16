@@ -52,7 +52,7 @@ def test_spec_palette_values():
 
 
 def test_no_hex_outside_tokens():
-    for name in ("app.css", "shell.css", "jaouad.css"):
+    for name in ("app.css", "shell.css", "jaouad.css", "copilot.css"):
         p = SITE / name
         if p.exists():
             assert not HEX.findall(p.read_text(encoding="utf-8")), f"hex en dur dans {name}"
@@ -70,7 +70,7 @@ EMOJI = re.compile("[←-⇿⏩-⏿■-➿⬀-⯿\U0001F000-\U0001FFFF＋]")
 
 
 def test_no_emoji_or_glyph_icons_in_ui_sources():
-    for name in ("index.html", "app.js", "banque.js", "sources.js", "studio.js", "editor.js", "ui.js", "api.js", "shell.css", "jaouad.js", "jaouad-logic.js", "jaouad.css"):
+    for name in ("index.html", "app.js", "banque.js", "sources.js", "studio.js", "editor.js", "ui.js", "api.js", "shell.css", "jaouad.js", "jaouad-logic.js", "jaouad.css", "copilot.js", "copilot.css"):
         p = SITE / name
         if p.exists():
             hits = EMOJI.findall(p.read_text(encoding="utf-8"))

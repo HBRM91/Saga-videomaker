@@ -7,7 +7,18 @@
       return await r.json();
     } catch (_) { return null; }
   }
+  async function raw(path, init) {
+    try {
+      const r = await fetch(path, Object.assign({ credentials: 'same-origin' }, init));
+      let json = null; try { json = await r.json(); } catch (_) {}
+      return { status: r.status, json: json || {} };
+    } catch (_) { return { status: 0, json: {} }; }
+  }
   window.API = {
+    chat: body => raw('/api/chat', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }),
+    chatHistory: () => j('/api/chat/history'),
+    chatClear: () => raw('/api/chat/history', { method: 'DELETE' }),
+    chatBudget: () => j('/api/chat/budget'),
     me: () => j('/api/me'),
     getSuivi: () => j('/api/state/suivi'),
     async putSuivi(id, record) {

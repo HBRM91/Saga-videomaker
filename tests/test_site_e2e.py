@@ -202,3 +202,110 @@ def test_role_jaouad_reduces_navigation(browser, base_url):
     page.goto(base_url + "/index.html#editeur")
     page.wait_for_selector("#aujourdhui.on")
     ctx.close()
+
+
+# ---------- Chef Copilote ----------
+import json as _json
+
+
+def copilot_page(browser, base_url, role="operateur", w=1280, h=800, chat=None, budget=None):
+    ctx = browser.new_context(viewport={"width": w, "height": h})
+    page = ctx.new_page()
+    errors, sent = [], []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    ok = lambda body, status=200: dict(status=status, content_type="application/json", body=_json.dumps(body))
+    page.route("**/api/me", lambda r: r.fulfill(**ok({"role": role})))
+    page.route("**/api/state/suivi", lambda r: r.fulfill(**ok({})))
+    page.route("**/api/chat/history", lambda r: r.fulfill(**ok({"messages": []})))
+    page.route("**/api/chat/budget", lambda r: r.fulfill(**ok(budget or {"day": {"spent": 0.4, "cap": 2}, "month": {"spent": 3, "cap": 25}, "remaining": 1.6, "actif": True})))
+
+    def on_chat(r):
+        sent.append(_json.loads(r.request.post_data))
+        status, body = chat or (200, {"text": "Réponse de test.", "statut": "brouillon_ia", "lint": {"ok": True, "problems": []}, "flagged": False, "label": None, "sources": [], "actions": [], "provider": "openai"})
+        r.fulfill(**ok(body, status))
+    page.route("**/api/chat", on_chat)
+    page.goto(base_url + "/index.html")
+    page.wait_for_selector("main > section.on")
+    return ctx, page, errors, sent
+
+
+def test_copilot_opens_with_keyboard_and_answers_as_plain_text(browser, base_url):
+    evil = 'Voici <img src=x onerror="window.__pwned=1"> un brouillon.'
+    chat = (200, {"text": evil, "statut": "brouillon_ia", "lint": {"ok": True, "problems": []}, "flagged": False, "label": "à vérifier",
+                  "sources": [{"title": "Miel", "url": "https://exemple.org/source"}, {"title": "x", "url": "javascript:alert(1)"}], "actions": [], "provider": "claude"})
+    ctx, page, errors, sent = copilot_page(browser, base_url, chat=chat)
+    assert not page.is_visible("#cp")
+    page.keyboard.press("Control+j")
+    page.wait_for_selector("#cp.open")
+    page.fill("#cp textarea", "Parle du miel")
+    page.keyboard.press("Enter")
+    page.wait_for_selector("#cp .cp-msg.bot .cp-acts")
+    bot = page.inner_text("#cp .cp-msg.bot")
+    assert "<img" in bot and "Brouillon IA" in bot and "à vérifier" in bot
+    assert page.evaluate("window.__pwned") is None
+    assert page.locator("#cp .cp-msg.bot img").count() == 0
+    hrefs = page.eval_on_selector_all("#cp .cp-src a", "els => els.map(e => e.href)")
+    assert hrefs == ["https://exemple.org/source"]
+    assert sent[0]["task"] == "libre" and sent[0]["message"] == "Parle du miel"
+    page.keyboard.press("Escape")
+    page.wait_for_function("!document.querySelector('#cp').classList.contains('open')")
+    assert errors == []
+    ctx.close()
+
+
+def test_copilot_action_needs_confirmation(browser, base_url):
+    chat = (200, {"text": "Tourne celle-ci.", "statut": "brouillon_ia", "lint": {"ok": True, "problems": []}, "flagged": False, "label": None, "sources": [],
+                  "actions": [{"type": "set_status", "rank": 7, "s": "a_tourner"}], "provider": "openai"})
+    ctx, page, errors, sent = copilot_page(browser, base_url, chat=chat)
+    page.click("#cp-fab")
+    page.click("#cp .cp-sugg button[data-task=hooks]")
+    page.fill("#cp textarea", "Le safran")
+    page.click("#cp .cp-send")
+    page.wait_for_selector("#cp .cp-action")
+    assert sent[0]["task"] == "hooks"
+    assert page.evaluate("(JSON.parse(localStorage.getItem('studio.suivi')||'{}')['7']||{}).s") is None
+    page.click("#cp .cp-action .btn.pri")
+    assert page.evaluate("JSON.parse(localStorage.getItem('studio.suivi'))['7'].s") == "a_tourner"
+    assert errors == []
+    ctx.close()
+
+
+def test_copilot_not_active_and_flagged_messages(browser, base_url):
+    ctx, page, errors, _ = copilot_page(browser, base_url, chat=(503, {"error": "assistant_indisponible", "message": "L’assistant n’est pas encore activé : il manque la clé du fournisseur côté serveur."}),
+                                        budget={"day": {"spent": 0, "cap": 2}, "month": {"spent": 0, "cap": 25}, "remaining": 2, "actif": False})
+    page.keyboard.press("Control+j")
+    page.wait_for_selector("#cp .cp-banner:not([hidden])")
+    assert "pas encore activé" in page.inner_text("#cp .cp-banner")
+    page.fill("#cp textarea", "Salut"); page.keyboard.press("Enter")
+    page.wait_for_selector("#cp .cp-msg.err")
+    assert "pas encore activé" in page.inner_text("#cp .cp-msg.err")
+    ctx.close()
+    flagged = (200, {"text": "Ce miel guérit.", "statut": "brouillon_ia", "lint": {"ok": False, "problems": [{"level": "bad", "message": "Promesse de santé : « guérit »"}]},
+                     "flagged": True, "label": "à vérifier", "sources": [], "actions": [], "provider": "claude"})
+    ctx, page, errors, _ = copilot_page(browser, base_url, chat=flagged)
+    page.keyboard.press("Control+j"); page.fill("#cp textarea", "Miel"); page.keyboard.press("Enter")
+    page.wait_for_selector("#cp .cp-lint")
+    assert "Promesse de santé" in page.inner_text("#cp .cp-lint")
+    ctx.close()
+
+
+def test_copilot_mobile_tab_and_jaouad_suggestions(browser, base_url):
+    ctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
+    page = ctx.new_page()
+    ok = lambda body: dict(status=200, content_type="application/json", body=_json.dumps(body))
+    page.route("**/api/me", lambda r: r.fulfill(**ok({"role": "jaouad"})))
+    page.route("**/api/state/suivi", lambda r: r.fulfill(**ok({})))
+    page.route("**/api/chat/history", lambda r: r.fulfill(**ok({"messages": []})))
+    page.route("**/api/chat/budget", lambda r: r.fulfill(**ok({"day": {"spent": 0, "cap": 2}, "month": {"spent": 0, "cap": 25}, "remaining": 2, "actif": True})))
+    page.goto(base_url + "/index.html")
+    page.wait_for_selector("#aujourdhui.on")
+    assert not page.is_visible("#cp-fab")
+    order = page.eval_on_selector_all(".tabbar > *", "els => els.map(e => e.id || e.getAttribute('href') || e.textContent.trim())")
+    assert order[2] == "cp-tab", order
+    page.click("#cp-tab")
+    page.wait_for_selector("#cp.open")
+    assert page.locator("#cp .cp-sugg button").count() == 3
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+    box = page.eval_on_selector("#cp", "e => { const r = e.getBoundingClientRect(); return [r.width, r.height]; }")
+    assert box[0] >= 389 and box[1] >= 843
+    ctx.close()

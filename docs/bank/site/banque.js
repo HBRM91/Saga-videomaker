@@ -135,7 +135,7 @@ function render(){
 
 MOUNT.banque=async function(){
   try{
-    [DATA,D]=await Promise.all([BANQUE,STUDIO]); RES=D.idees_reserve||[];
+    [DATA,D]=await Promise.all([BANQUE,STUDIO]); RES=[...(D.idees_reserve||[]),...(()=>{try{return JSON.parse(localStorage.getItem('studio.reserve_ajout')||'[]');}catch(_){return [];}})()];
     D.series=Object.fromEntries(DATA.map(e=>[e.idea.series,e.idea.series_fr]));
     const series=[...new Map(DATA.map(e=>[e.idea.series,e.idea.series_fr||e.idea.series]))];
     series.forEach(([k,v])=>{const o=el('option','',v); o.value=k; $('#fs').append(o);});
