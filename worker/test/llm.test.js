@@ -6,8 +6,8 @@ const fakeFetch = (reply, calls = []) => async (url, init) => { calls.push({ url
 const ok = j => ({ ok: true, status: 200, json: async () => j });
 
 test('table de routage : chaînes de fournisseurs', () => {
-  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui']) assert.deepEqual(routeFor(t), ['openai', 'mistral']);
-  for (const t of ['post_linkedin', 'analyse_stats', 'semaine', 'veille', 'libre']) assert.deepEqual(routeFor(t), ['claude']);
+  for (const t of ['hooks', 'legende', 'reponse_commentaire', 'aujourdhui', 'post_linkedin', 'semaine', 'libre']) assert.deepEqual(routeFor(t), ['openai', 'mistral', 'claude']);
+  for (const t of ['analyse_stats', 'veille']) assert.deepEqual(routeFor(t), ['claude']);
   assert.deepEqual(routeFor('hooks', { factual: true }), ['claude']);
   assert.equal(routeFor('inconnu'), null);
   assert.equal(Object.keys(ROUTES).length, 9);

@@ -3,13 +3,18 @@ export class ProviderError extends Error {
   constructor(message, status) { super(message); this.name = 'ProviderError'; this.status = status; }
 }
 
-// Table de routage (spec §7) : chaque tâche a une chaîne de fournisseurs ; on prend le premier dont la clé existe
-// et, si le fournisseur est en panne, le suivant. Tâches bon marché : OpenAI puis Mistral. Tâches factuelles : Claude seul.
-const CHEAP = ['openai', 'mistral'];
+// Table de routage (spec §7, révisée le 16 déc. 2026 : modèles bon marché d'abord, Claude Sonnet en secours).
+// Chaque tâche a une chaîne : on prend le premier fournisseur dont la clé existe ; en cas de panne OU si la réponse
+// enfreint encore le contrôle après une régénération, on passe au suivant. Claude Sonnet ferme la chaîne des tâches
+// courantes, et reste seul (sans repli bon marché) pour les tâches complexes ou factuelles.
+const CHEAP_THEN_CLAUDE = ['openai', 'mistral', 'claude'];
 export const ROUTES = {
-  hooks: CHEAP, legende: CHEAP, reponse_commentaire: CHEAP, aujourdhui: CHEAP,
-  post_linkedin: ['claude'], analyse_stats: ['claude'], semaine: ['claude'], veille: ['claude'], libre: ['claude'],
+  hooks: CHEAP_THEN_CLAUDE, legende: CHEAP_THEN_CLAUDE, reponse_commentaire: CHEAP_THEN_CLAUDE, aujourdhui: CHEAP_THEN_CLAUDE,
+  post_linkedin: CHEAP_THEN_CLAUDE, semaine: CHEAP_THEN_CLAUDE, libre: CHEAP_THEN_CLAUDE,
+  analyse_stats: ['claude'], veille: ['claude'],
 };
+// Tâches dont la sortie peut contenir des affirmations : même écrite par un modèle bon marché, elle est étiquetée « à vérifier ».
+export const CHECK_LABEL_TASKS = ['post_linkedin', 'semaine', 'libre', 'analyse_stats', 'veille'];
 export const routeFor = (task, { factual = false } = {}) => (factual && ROUTES[task] ? ['claude'] : ROUTES[task] || null);
 
 // Modèles par défaut, remplaçables par OPENAI_MODEL / MISTRAL_MODEL / CLAUDE_MODEL (à fixer à l'étape 5).

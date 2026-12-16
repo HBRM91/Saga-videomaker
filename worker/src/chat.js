@@ -1,5 +1,5 @@
 // Orchestration du copilote : limite de débit -> budget -> fournisseur -> lint -> une régénération -> brouillon.
-import { routeFor, availableProviders, ProviderError } from './llm.js';
+import { routeFor, availableProviders, ProviderError, CHECK_LABEL_TASKS } from './llm.js';
 import { buildMessages, TASK_IDS, JAOUAD_TASKS } from './prompts.js';
 import { lintText, loadRules } from './lint.js';
 import { estimateUsd, priceUsd } from './budget.js';
@@ -54,8 +54,8 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
   if (!gate.ok) return out(429, { error: 'plafond', message: gate.message });
 
   const rules = loadRules(files);
-  let usage = { input: 0, output: 0 }; let result; let attempts = 0; let provider = null;
-  for (const p of providers) {
+  let usage = { input: 0, output: 0 }; let result; let attempts = 0; let provider = null; let cost = 0;
+  for (const [i, p] of providers.entries()) {
     let messages = packet.messages; usage = { input: 0, output: 0 }; attempts = 0;
     try {
       for (; attempts < 2; attempts++) {
@@ -68,17 +68,18 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
         messages = [...packet.messages, { role: 'assistant', content: parsed.text },
           { role: 'user', content: 'Ta réponse enfreint les règles : ' + lint.problems.filter(x => x.level === 'bad').map(x => x.message).join(' ; ') + '. Réécris-la en les respectant, sans commentaire.' }];
       }
-      provider = p; break;
+      cost += priceUsd(p.name, usage); // chaque fournisseur essayé est compté, même si on passe au suivant
+      provider = p;
+      if (result.lint.ok || i === providers.length - 1) break; // sinon : escalade vers le fournisseur suivant (Claude en secours)
     } catch (e) {
       if (!(e instanceof ProviderError)) throw e; // fournisseur en panne : on passe au suivant de la chaîne
     }
   }
   if (!provider) return out(502, { error: 'fournisseur', message: 'Le fournisseur d’IA ne répond pas. Réessaie dans un instant.' });
-  const cost = priceUsd(provider.name, usage);
   await budget.record(cost);
 
   const flagged = !result.lint.ok;
-  const label = provider.name === 'claude' ? 'à vérifier' : null;
+  const label = provider.name === 'claude' || CHECK_LABEL_TASKS.includes(task) ? 'à vérifier' : null;
   const reply = {
     text: result.text, statut: 'brouillon_ia', lint: result.lint, flagged, label,
     sources: packet.sources, actions: flagged ? [] : result.actions, provider: provider.name,

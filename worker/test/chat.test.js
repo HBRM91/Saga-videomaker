@@ -45,16 +45,16 @@ test('non connecté : 401', async () => {
   assert.equal((await handle(new Request('https://x.test/api/chat', { method: 'POST', body: '{}' }), env)).status, 401);
 });
 
-test('réponse propre = brouillon, routage Claude pour libre, étiqueté à vérifier', async () => {
+test('réponse propre = brouillon, libre va d’abord chez OpenAI (bon marché), étiqueté à vérifier', async () => {
   const env = mkEnv(KEYS); const c = await login(env, 'op');
   const r = await chat(env, c, { task: 'libre', message: 'Salut', idea: 1 });
   const j = await r.json();
   assert.equal(r.status, 200);
   assert.equal(j.statut, 'brouillon_ia');
   assert.equal(j.label, 'à vérifier');
-  assert.equal(j.provider, 'claude');
+  assert.equal(j.provider, 'openai');
   assert.deepEqual(j.sources, [{ title: 'Miel', url: 'https://exemple.org/s' }]);
-  assert.match(calls[0].url, /anthropic/);
+  assert.match(calls[0].url, /openai/);
 });
 
 test('hooks va chez OpenAI sans étiquette ; une affirmation factuelle bascule sur Claude', async () => {
@@ -79,8 +79,26 @@ test('lint : toujours fautive après la régénération = signalée, aucune acti
   const env = mkEnv(KEYS); const c = await login(env, 'op');
   replies = ['Ce miel guérit. <<action {"type":"set_status","rank":1,"s":"a_tourner"}>>'];
   const j = await (await chat(env, c, { task: 'libre', message: 'Parle du miel' })).json();
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 6); // OpenAI x2, Mistral x2, puis Claude x2 en secours
+  assert.match(calls.at(-1).url, /anthropic/);
   assert.equal(j.flagged, true); assert.deepEqual(j.actions, []);
+});
+
+test('escalade : les modèles bon marché échouent au contrôle, Claude Sonnet répond proprement, tous les essais sont comptés', async () => {
+  const env = mkEnv(KEYS); const c = await login(env, 'op');
+  replies = ['Il guérit.', 'Il guérit.', 'Il guérit.', 'Il guérit.', 'Ce miel se conserve au sec.'];
+  const j = await (await chat(env, c, { task: 'hooks', message: 'Le miel' })).json();
+  assert.equal(j.provider, 'claude'); assert.equal(j.flagged, false); assert.equal(j.label, 'à vérifier');
+  assert.deepEqual(calls.map(x => x.url.match(/openai|mistral|anthropic/)[0]), ['openai', 'openai', 'mistral', 'mistral', 'anthropic']);
+  const cheap = (2 * (100 * 1 + 50 * 4) + 2 * (100 * 0.5 + 50 * 1.5) + (100 * 3 + 50 * 15)) / 1e6;
+  assert.ok(Math.abs(j.usage.usd - cheap) < 1e-4, String(j.usage.usd));
+});
+
+test('analyse_stats et veille restent chez Claude seul ; un post LinkedIn bon marché est étiqueté à vérifier', async () => {
+  const env = mkEnv(KEYS); const c = await login(env, 'op');
+  assert.equal((await (await chat(env, c, { task: 'analyse_stats', message: 'Tableau' })).json()).provider, 'claude');
+  const l = await (await chat(env, c, { task: 'post_linkedin', message: 'Le miel' })).json();
+  assert.equal(l.provider, 'openai'); assert.equal(l.label, 'à vérifier');
 });
 
 test('actions : valide/publie rejetés, a_tourner proposé, URL http rejetée', () => {
