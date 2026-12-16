@@ -1,6 +1,6 @@
 # Studio Chef Jaouad : moteur et copilote (spec de design)
 
-Date : 16 déc. 2026. Statut : **à relire** (aucun code d'implémentation écrit).
+Date : 16 déc. 2026. Statut : **à relire** (aucun code d'implémentation écrit). Révision 2 : ajout du § 14, barre de qualité design et UX « niveau application Claude ».
 
 ## 1. But
 Transformer le site `docs/bank/site/` en moteur et copilote pour Jaouad : un mode téléphone très simple pour lui, un mode Studio pour l'opérateur, un état partagé entre les deux, un copilote IA (OpenAI + Claude) et une boucle d'apprentissage à partir des statistiques. But du compte : augmenter la notoriété et la visibilité de Jaouad.
@@ -81,3 +81,48 @@ Les 10 onglets existants plus **Copilote** et **Analytics**. Le suivi de la Banq
 - Deux linters (Python et JS) : le test de synchronisation limite la dérive.
 - Fournisseur : OpenAI/Anthropic en direct ou OpenRouter, décidé au déploiement ; le code est indépendant du choix.
 - Les 23 scripts sans source et les 10 liens de redirection de la banque restent à traiter avant que le copilote puisse s'appuyer sur toutes les sources.
+
+## 14. Barre de qualité design et UX (« niveau application Claude »)
+
+### 14.1 Audit de l'existant (16 déc. 2026, captures Playwright)
+Constats sur le site actuel, à corriger dans l'étape « Fondation » :
+- **Navigation** : 10 onglets dans une barre horizontale qui défile ; elle ne tient plus à 12 onglets et cache les fonctions. Le bandeau bordeaux plein est lourd.
+- **Aucune interaction d'IA conversationnelle** : l'Atelier montre un prompt brut dans un `textarea` à copier-coller ; c'est un outil de développeur, pas un copilote.
+- **Accessibilité** : un seul attribut ARIA dans tout le site, aucun style `:focus-visible`, pas de landmarks, pas de `prefers-reduced-motion`. Les boutons-icônes sont des emojis (rendu différent selon l'appareil).
+- **Aucun retour visuel** : pas de transitions, pas de squelettes de chargement, pas de toasts (la copie d'un texte change juste le libellé du bouton), pas d'état vide pensé (éditeur : grand rectangle noir sans guidage).
+- **Pas de thème sombre**, police `Inter` déclarée mais non chargée (repli système), pas d'installation sur l'écran d'accueil, pas de hors-ligne.
+- **Arabe/darija** : affiché mais sans composition dédiée (direction, police, interlignage).
+
+### 14.2 Principes (ce qui rend l'application Claude agréable)
+1. **Calme** : une colonne lisible (≈ 70 caractères), beaucoup de blanc, une seule couleur d'accent, aucun bruit. Le contenu passe avant le décor.
+2. **Conversation au centre** : le copilote est la porte d'entrée, pas un onglet de plus. Zone de saisie fixe en bas, réponses en flux mot à mot, actions au survol (copier, régénérer, modifier, utiliser dans le script).
+3. **Panneau latéral « brouillon »** (équivalent des artefacts) : un post, un script ou une légende générés s'ouvrent à côté du chat, éditables, avec le contrôle de conformité en direct et le bouton « Envoyer dans la Banque / l'éditeur ».
+4. **Sources visibles** : chaque fait cite une pastille de source cliquable (de l'onglet Sources) ; sans source, la pastille dit « aucune source enregistrée ».
+5. **Rapidité ressentie** : première réponse visible en moins d'une seconde (flux), squelettes, mises à jour optimistes du suivi, aucun écran blanc.
+6. **Clavier d'abord** : palette de commandes `Ctrl/Cmd+K` (aller à une idée, lancer une tâche, ouvrir une source), `/` pour les tâches du copilote, `?` pour l'aide des raccourcis.
+7. **Honnêteté d'interface** : toujours dire ce qui est brouillon IA, ce qui est vérifié, ce qui est validé par Jaouad ; erreurs en français clair avec une action (« Réessayer », « Copier le prompt »).
+
+### 14.3 Système de design
+- **Jetons** (variables CSS) : couleurs sémantiques (surface, texte, bordure, accent, ok/attention/erreur) en **clair et sombre** (`prefers-color-scheme` + commutateur), échelle d'espacement 4/8, rayons, ombres douces, durées 120/200 ms.
+- **Typographie** : famille sans-serif auto-hébergée (Inter variable, `font-display: swap`) pour l'interface ; une serif éditoriale pour les titres et le texte long (approche « page de livre » du copilote) ; **police arabe dédiée** (Noto Naskh Arabic ou Cairo) avec `dir="rtl"` et interlignage 1,8 pour le darija.
+- **Icônes** : un seul jeu d'icônes SVG en ligne (trait 1,5 px), plus d'emojis comme icônes.
+- **Composants** : navigation latérale repliable (bureau) et barre d'onglets du bas à 5 entrées (téléphone) ; carte, étiquette, bouton (primaire, secondaire, fantôme), champ, menu, boîte de dialogue, toast, squelette, état vide avec suggestions cliquables, message de chat, pastille de source, panneau brouillon.
+- **Mode Jaouad** : même système, échelle plus grande (texte ≥ 18 px, zones tactiles ≥ 48 px), un seul bouton primaire par écran, aucun jargon, retour haptique et sonore doux sur « c'est fait » quand l'appareil le permet.
+- **Mouvement** : transitions discrètes ; tout est désactivé sous `prefers-reduced-motion`.
+
+### 14.4 Application installable et hors ligne
+PWA : manifeste, icône, `display: standalone`, service worker qui met en cache le site et les données de la Banque ; l'état modifié hors ligne est mis en file et rejoué à la reconnexion ; pastille « hors ligne » visible. Jaouad ajoute le site à l'écran d'accueil et l'ouvre comme une application.
+
+### 14.5 Critères d'acceptation vérifiables
+- Lighthouse (mobile) : **Accessibilité ≥ 95, Bonnes pratiques ≥ 95, Performance ≥ 90**, PWA installable.
+- Contraste WCAG AA partout, clair et sombre ; navigation complète au clavier ; focus toujours visible ; lecteurs d'écran : landmarks, `aria-live` pour le flux du chat, étiquettes sur chaque bouton-icône.
+- Capture Playwright à 390 px et 1280 px de chaque écran, en clair et sombre, sans débordement horizontal ni texte tronqué.
+- Premier octet du flux du copilote affiché en moins d'une seconde (mesuré avec un modèle simulé), aucun décalage de mise en page visible (CLS < 0,05).
+- Chaque état vide, chargement, erreur et plafond atteint a un écran conçu (liste dans le plan d'implémentation).
+- Rendu arabe vérifié visuellement (RTL, ligatures, chiffres) sur les scripts de la banque.
+
+### 14.5 bis Ordre de livraison ajusté
+L'étape 1 « Fondation » inclut désormais le système de design, la nouvelle navigation et la PWA ; les écrans existants (Banque, Sources, etc.) sont migrés dessus avant d'ajouter le copilote. Ainsi le copilote naît dans le bon cadre, et aucun écran ne reste à l'ancien style.
+
+### 14.6 Hors périmètre design v1
+Illustrations sur mesure, animations de marque, thèmes multiples au-delà de clair/sombre, version arabe de l'interface (l'interface reste en français ; seul le contenu darija est en arabe).
