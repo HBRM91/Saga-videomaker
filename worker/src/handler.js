@@ -1,5 +1,7 @@
 import { signSession, verifySession, roleForCode } from './auth.js';
 import { createState, isSuiviKey, validateSuivi } from './state.js';
+import { createBudget } from './budget.js';
+import { runChat, history, clearHistory } from './chat.js';
 
 const COOKIE = 'saga_session';
 const TTL = 30 * 24 * 3600;
@@ -33,7 +35,7 @@ button{margin-top:12px;background:#7B1E3A;color:#fff;border:0;cursor:pointer;fon
     { status: error ? 401 : 200, headers: { ...NO_STORE, 'content-type': 'text/html; charset=utf-8' } });
 }
 
-export function makeHandler({ files, now = () => Date.now(), delay = ms => new Promise(r => setTimeout(r, ms)) }) {
+export function makeHandler({ files, now = () => Date.now(), delay = ms => new Promise(r => setTimeout(r, ms)), fetchImpl }) {
   function serveStatic(path) {
     const key = path === '/' ? 'index.html' : path.slice(1);
     const f = files[key];
@@ -70,6 +72,20 @@ export function makeHandler({ files, now = () => Date.now(), delay = ms => new P
         const out = {};
         for (const r of await state.list('suivi:')) out[r.k.slice(6)] = { ...r.value, updatedAt: r.updatedAt, updatedBy: r.updatedBy };
         return json(out);
+      }
+      if (path.startsWith('/api/chat')) {
+        const budget = createBudget(state, now);
+        const wrap = r => json(r.json, r.status);
+        const active = !!(env.OPENAI_API_KEY || env.ANTHROPIC_API_KEY || env.OPENROUTER_API_KEY);
+        if (path === '/api/chat/budget' && request.method === 'GET') return json({ ...(await budget.status()), actif: active });
+        if (path === '/api/chat/history' && request.method === 'GET') return wrap(await history({ role: session.role, state }));
+        if (path === '/api/chat/history' && request.method === 'DELETE') return wrap(await clearHistory({ role: session.role, state }));
+        if (path === '/api/chat' && request.method === 'POST') {
+          let body;
+          try { body = await request.json(); } catch { return json({ error: 'json_invalide' }, 400); }
+          return wrap(await runChat({ body, role: session.role, env, files, state, budget, fetchImpl: fetchImpl || globalThis.fetch }));
+        }
+        return json({ error: 'introuvable' }, 404);
       }
       const m = path.match(/^\/api\/state\/suivi\/(.+)$/);
       if (m && request.method === 'PUT') {

@@ -2,5 +2,5 @@
   "name": "chef-jaouad-studio-worker",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test test/auth.test.js test/state.test.js test/handler.test.js" }
+  "scripts": { "test": "node --test test/*.test.js" }
 }
