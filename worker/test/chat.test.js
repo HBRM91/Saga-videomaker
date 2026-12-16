@@ -79,18 +79,18 @@ test('lint : toujours fautive après la régénération = signalée, aucune acti
   const env = mkEnv(KEYS); const c = await login(env, 'op');
   replies = ['Ce miel guérit. <<action {"type":"set_status","rank":1,"s":"a_tourner"}>>'];
   const j = await (await chat(env, c, { task: 'libre', message: 'Parle du miel' })).json();
-  assert.equal(calls.length, 8); // Luna x2, Mistral x2, Terra x2, puis Claude x2 en secours
+  assert.equal(calls.length, 6); // Luna x2, Mistral x2, puis Claude x2 en secours
   assert.match(calls.at(-1).url, /anthropic/);
   assert.equal(j.flagged, true); assert.deepEqual(j.actions, []);
 });
 
 test('escalade : les modèles bon marché échouent au contrôle, Claude Sonnet répond proprement, tous les essais sont comptés', async () => {
   const env = mkEnv(KEYS); const c = await login(env, 'op');
-  replies = ['Il guérit.', 'Il guérit.', 'Il guérit.', 'Il guérit.', 'Il guérit.', 'Il guérit.', 'Ce miel se conserve au sec.'];
+  replies = ['Il guérit.', 'Il guérit.', 'Il guérit.', 'Il guérit.', 'Ce miel se conserve au sec.'];
   const j = await (await chat(env, c, { task: 'hooks', message: 'Le miel' })).json();
   assert.equal(j.provider, 'claude'); assert.equal(j.flagged, false); assert.equal(j.label, 'à vérifier');
-  assert.deepEqual(calls.map(x => x.url.match(/openai|mistral|anthropic/)[0]), ['openai', 'openai', 'mistral', 'mistral', 'openai', 'openai', 'anthropic']);
-  const cheap = (2 * (100 * 0.1 + 50 * 0.5) + 2 * (100 * 0.5 + 50 * 1.5) + 2 * (100 * 1 + 50 * 5) + (100 * 3 + 50 * 15)) / 1e6;
+  assert.deepEqual(calls.map(x => x.url.match(/openai|mistral|anthropic/)[0]), ['openai', 'openai', 'mistral', 'mistral', 'anthropic']);
+  const cheap = (2 * (100 * 0.1 + 50 * 0.5) + 2 * (100 * 0.5 + 50 * 1.5) + (100 * 3 + 50 * 15)) / 1e6;
   assert.ok(Math.abs(j.usage.usd - cheap) < 1e-4, String(j.usage.usd));
 });
 
