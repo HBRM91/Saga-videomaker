@@ -142,7 +142,7 @@ Base neutre chaude et accent unique, tirés de la marque existante pour rester c
 - Accent : **bordeaux `#7B1E3A`** (boutons principaux, liens, focus) ; **or safran `#C8962B`** réservé aux petits repères (numéros, étoile du statut, accents de marque) ; vert `#1F7A4D` = validé, ambre = à vérifier, rouge = erreur.
 - Sombre : fond `#16120F`, surface `#1F1A16`, texte `#F3EEE7`, accent éclairci `#D4728F`, bordures `#2E2722` ; contrastes AA vérifiés par script.
 - L'en-tête bordeaux plein disparaît : en-tête blanc cassé, bordeaux seulement pour l'accent. Un seul bouton primaire par écran.
-- Palette finale validée sur maquette avant le plan (une variante « sauge » sera proposée en alternative).
+- **Décision utilisateur (16 déc.)** : direction **bordeaux + safran sur crème**, avec thème sombre brun chaud. Valeurs finales confirmées sur maquette avant le plan ; pas de variante sauge.
 
 ### 15.3 Images libres de droits
 - **Source** : Unsplash (licence Unsplash : usage gratuit, sans attribution obligatoire) via le connecteur déjà disponible, plus Pexels en secours. **Téléchargées et auto-hébergées** (pas de lien direct), redimensionnées en AVIF/WebP à 3 tailles, `loading="lazy"`, avec dimensions fixes (pas de saut de mise en page) et **légende de crédit** (photographe + lien) dans un fichier `docs/bank/site/img/CREDITS.json` affiché dans la page « À propos ».
