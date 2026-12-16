@@ -1,6 +1,6 @@
 # Studio Chef Jaouad : moteur et copilote (spec de design)
 
-Date : 16 déc. 2026. Statut : **à relire** (aucun code d'implémentation écrit). Révision 2 : ajout du § 14, barre de qualité design et UX « niveau application Claude ».
+Date : 16 déc. 2026. Statut : **à relire** (aucun code d'implémentation écrit). Révision 2 : ajout du § 14, barre de qualité design et UX « niveau application Claude ». Révision 3 : § 15 (identité visuelle propre, icônes sans lettres, photos libres de droits, assistant IA présent partout).
 
 ## 1. But
 Transformer le site `docs/bank/site/` en moteur et copilote pour Jaouad : un mode téléphone très simple pour lui, un mode Studio pour l'opérateur, un état partagé entre les deux, un copilote IA (OpenAI + Claude) et une boucle d'apprentissage à partir des statistiques. But du compte : augmenter la notoriété et la visibilité de Jaouad.
@@ -126,3 +126,41 @@ L'étape 1 « Fondation » inclut désormais le système de design, la nouvelle 
 
 ### 14.6 Hors périmètre design v1
 Illustrations sur mesure, animations de marque, thèmes multiples au-delà de clair/sombre, version arabe de l'interface (l'interface reste en français ; seul le contenu darija est en arabe).
+
+## 15. Exigences ajoutées par l'utilisateur (révision 3)
+Demande du 16 déc. 2026 : site **propre comme l'application Claude**, couleurs, icônes et images de haut niveau issues de sources libres (type Unsplash), **aucune icône faite d'une lettre**, et **un assistant IA conversationnel**.
+
+### 15.1 Aucune icône-lettre
+- Inventaire à corriger : le logo « J » (en-tête) et l'icône « in » de l'onglet LinkedIn. Aucune pastille, aucun monogramme, aucune lettre comme symbole nulle part (y compris favicon et icône d'application PWA).
+- **Marque** : un symbole graphique propre à Jaouad (une étiquette alimentaire stylisée avec une loupe ou une cuillère, en SVG), dessiné une fois, utilisé pour le logo, le favicon et l'icône PWA. Le nom « Chef Jaouad » s'écrit en toutes lettres à côté, jamais à la place.
+- **Icônes d'interface** : jeu unique **Lucide** (licence ISC, libre), servi en sprite SVG auto-hébergé, trait 1,5 px, couleur héritée du texte. Correspondances : Banque = `lightbulb`, Sources = `library`, LinkedIn = `briefcase` (pas le logo de marque), Reels = `clapperboard`, Podcast = `mic`, Marque = `palette`, Assistant = `sparkles`, Éditeur = `scissors`, Outils = `wrench`, Plan = `calendar-days`, Aujourd'hui = `sun`.
+- Test automatisé : un contrôle Playwright échoue si un élément d'icône contient du texte alphabétique ou un emoji.
+
+### 15.2 Palette (propre, chaude, comme l'application Claude)
+Base neutre chaude et accent unique, tirés de la marque existante pour rester cohérents :
+- Clair : fond crème `#FAF7F2`, surface `#FFFFFF`, texte encre `#1F2328`, secondaire `#6B7280`, bordure `#E7E1D6`.
+- Accent : **bordeaux `#7B1E3A`** (boutons principaux, liens, focus) ; **or safran `#C8962B`** réservé aux petits repères (numéros, étoile du statut, accents de marque) ; vert `#1F7A4D` = validé, ambre = à vérifier, rouge = erreur.
+- Sombre : fond `#16120F`, surface `#1F1A16`, texte `#F3EEE7`, accent éclairci `#D4728F`, bordures `#2E2722` ; contrastes AA vérifiés par script.
+- L'en-tête bordeaux plein disparaît : en-tête blanc cassé, bordeaux seulement pour l'accent. Un seul bouton primaire par écran.
+- Palette finale validée sur maquette avant le plan (une variante « sauge » sera proposée en alternative).
+
+### 15.3 Images libres de droits
+- **Source** : Unsplash (licence Unsplash : usage gratuit, sans attribution obligatoire) via le connecteur déjà disponible, plus Pexels en secours. **Téléchargées et auto-hébergées** (pas de lien direct), redimensionnées en AVIF/WebP à 3 tailles, `loading="lazy"`, avec dimensions fixes (pas de saut de mise en page) et **légende de crédit** (photographe + lien) dans un fichier `docs/bank/site/img/CREDITS.json` affiché dans la page « À propos ».
+- **Usage permis** : ambiance et illustration (en-têtes de section, états vides, cartes de réserve, écran d'accueil de Jaouad) : épices en vrac, marchés, mains qui cuisinent, étagères de supermarché **sans marque lisible**.
+- **Règles de marque conservées** : une photo du site n'est **jamais une preuve** (la preuve reste l'étiquette réelle ou la source officielle) ; aucune photo avec logo, marque ou texte d'emballage lisible ; aucune personne identifiable présentée comme Jaouad ; pas de photo de produit réel utilisée comme « plan » d'une vidéo (le plan reste filmé par Jaouad ou généré générique).
+- Un test refuse l'intégration d'une image absente de `CREDITS.json`, et un contrôle visuel vérifie l'absence de marque lisible (revue manuelle lors de la sélection).
+- Budget : ≤ 600 Ko d'images au premier écran, WebP/AVIF, aucune image bloquante.
+
+### 15.4 Assistant IA conversationnel (« Chef Copilote »)
+Remplace l'idée d'un simple onglet : l'assistant est **présent sur tous les écrans**.
+- **Accès** : un bouton flottant (icône `sparkles`) en bas à droite sur ordinateur, et un onglet central de la barre du bas sur téléphone ; raccourci `Ctrl/Cmd+J`. Il s'ouvre en **panneau latéral** (ordinateur) ou **feuille plein écran** (téléphone) sans quitter la page.
+- **Conscient du contexte** : il sait sur quel écran on est et quelle idée est ouverte (« sur cette idée : propose 3 accroches »). Une pastille indique le contexte, retirable en un clic.
+- **Capacités v1** : répondre en français dans la voix de Jaouad ; proposer accroches, légendes, posts LinkedIn, réponses aux commentaires ; lire et expliquer le suivi et les sources ; préparer « la semaine » ; analyser les stats importées ; lancer des **actions** avec confirmation (« passer l'idée 12 à *à tourner* », « ajouter à la Réserve », « ouvrir dans l'éditeur »), jamais de validation ni de publication.
+- **Mode Jaouad** : une version simplifiée : grosses suggestions touchables (« Que filmer aujourd'hui ? », « Aide-moi à dire ce texte plus simplement », « Réponds à ce commentaire »), entrée vocale (dictée du navigateur) en option.
+- **Interface** : fil de discussion, saisie fixe en bas, flux mot à mot, pastilles de sources, boutons copier / régénérer / modifier / envoyer au panneau brouillon, suggestions de départ cliquables dans l'état vide, historique par conversation (D1), nouvelle conversation, indicateur du plafond restant.
+- **Sûreté** : tout § 8 et § 9 s'applique (lint serveur, brouillons jamais validés, aucune source inventée, plafonds). Les actions passent par une liste blanche d'outils (`set_status`, `add_reserve`, `open_in_editor`, `open_source`) avec confirmation de l'utilisateur ; aucune action n'écrit un script ou un fait validé.
+
+### 15.5 Ajustements aux sections précédentes
+- § 6 : les onglets Copilote et Analytics deviennent : **l'assistant (global)** et **Analytics** (page dédiée).
+- § 12 : l'étape 1 « Fondation » ajoute l'identité visuelle (symbole, palette, icônes Lucide, photos sélectionnées et créditées) ; l'étape 3 devient « Assistant IA ».
+- § 14.3 : « police arabe dédiée » et « icônes SVG » s'appliquent ; les emojis sont retirés de toute l'interface.
