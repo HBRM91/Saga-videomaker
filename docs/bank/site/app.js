@@ -16,11 +16,22 @@ scrim.onclick=()=>setDrawer(false);
 addEventListener('keydown',e=>{if(e.key==='Escape') setDrawer(false);});
 function paintTheme(){const d=THEME.get()==='dark'; withIcon(themeBtn,d?'sun':'moon',d?'Thème clair':'Thème sombre');}
 themeBtn.onclick=()=>{THEME.toggle(); paintTheme();}; paintTheme();
+const tabbar=el('nav','tabbar'); tabbar.setAttribute('aria-label','Accès rapide');
+[['aujourdhui','sun','Aujourd’hui'],['banque','lightbulb','Banque'],['sources','library','Sources']].forEach(([id,ic,t])=>{
+  const a=el('a',''); a.href='#'+id; a.dataset.id=id; a.append(iconEl(ic),el('span','',t)); tabbar.append(a);});
+const menuTab=el('button',''); menuTab.type='button'; menuTab.append(iconEl('menu'),el('span','','Menu')); menuTab.onclick=()=>setDrawer(true); tabbar.append(menuTab);
+document.body.append(tabbar);
 const READY={};
+const JAOUAD_SECTIONS=['aujourdhui','banque','sources','reels'];
+window.ROLE=null;
+const defaultSection=()=>(ROLE==='jaouad'||matchMedia('(max-width: 819px)').matches)?'aujourdhui':'banque';
+const allowed=id=>ROLE!=='jaouad'||JAOUAD_SECTIONS.includes(id);
 function route(){
-  const id=(location.hash||'#banque').slice(1); const sec=SECTIONS.find(s=>s.id===id)||SECTIONS[0];
+  let id=(location.hash||'#'+defaultSection()).slice(1); if(!allowed(id)) id='aujourdhui';
+  const sec=SECTIONS.find(s=>s.id===id)||SECTIONS[0];
   SECTIONS.forEach(s=>s.classList.toggle('on',s===sec));
   [...nav.children].forEach(a=>{const on=a.dataset.id===sec.id; a.classList.toggle('on',on); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
+  [...tabbar.querySelectorAll('a')].forEach(a=>{if(a.dataset.id===sec.id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
   $('#page-title').textContent=sec.dataset.title; document.title=sec.dataset.title+' · Studio Chef Jaouad';
   setDrawer(false);
   if(!READY[sec.id] && window.MOUNT && MOUNT[sec.id]){READY[sec.id]=true; MOUNT[sec.id](sec);}
@@ -62,6 +73,12 @@ window.SUIVI={
   },
   STATES:[['idee','Idée'],['a_tourner','À tourner'],['filme','Filmé'],['monte','Brouillon monté'],['valide','Validé par Jaouad'],['publie','Publié']]
 };
-addEventListener('load',()=>SUIVI.sync());
+addEventListener('load',async()=>{
+  const me=window.API?await API.me():null;
+  if(me&&me.role){ROLE=me.role; document.body.classList.toggle('mode-jaouad',ROLE==='jaouad');
+    if(ROLE==='jaouad'){[...nav.children].forEach(a=>{a.hidden=!JAOUAD_SECTIONS.includes(a.dataset.id);});}
+    route();}
+  SUIVI.sync();
+});
 window.addEventListener('DOMContentLoaded',()=>setTimeout(route,0));
 if(document.readyState!=='loading') setTimeout(route,0);

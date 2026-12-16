@@ -19,7 +19,7 @@ def base_url():
 @pytest.fixture(scope="module")
 def browser():
     with pw.sync_playwright() as p:
-        b = p.chromium.launch()
+        b = p.chromium.launch(args=["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"])
         yield b
         b.close()
 
@@ -73,7 +73,7 @@ def test_dark_theme_follows_system_and_toggle(browser, base_url):
 def test_no_letter_icons_in_nav(browser, base_url):
     ctx, page, _ = open_page(browser, base_url, 1280, 800)
     links = page.query_selector_all("#nav a")
-    assert len(links) == 10
+    assert len(links) == 11
     for a in links:
         assert a.query_selector("svg.ic"), a.inner_text()
     assert page.query_selector(".logo") is None
@@ -122,4 +122,83 @@ def test_suivi_works_offline_when_not_connected(browser, base_url):
     page.evaluate("SUIVI.set('3', {s:'a_tourner'})")
     assert page.evaluate("JSON.parse(localStorage.getItem('studio.suivi'))['3'].s") == "a_tourner"
     assert errors == []
+    ctx.close()
+
+
+def mobile_ctx(browser, **kw):
+    return browser.new_context(viewport={"width": 390, "height": 844}, permissions=["microphone"], **kw)
+
+
+def test_mobile_default_route_is_aujourdhui_with_tabbar(browser, base_url):
+    ctx = mobile_ctx(browser)
+    page = ctx.new_page()
+    page.goto(base_url + "/index.html")
+    page.wait_for_selector("#aujourdhui.on")
+    assert page.is_visible(".tabbar")
+    assert page.get_attribute('.tabbar a[href="#aujourdhui"]', "aria-current") == "page"
+    assert page.is_visible("text=Je commence")
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+    ctx.close()
+
+
+def test_jaouad_full_journey(browser, base_url):
+    ctx = mobile_ctx(browser)
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.goto(base_url + "/index.html#aujourdhui")
+    page.click("text=Je commence")
+    page.wait_for_selector(".jcheck")
+    assert page.is_disabled("text=C’est filmé")
+    page.check(".jcheck input >> nth=0")
+    page.click("text=C’est filmé")
+    rank = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('studio.suivi')))[0]")
+    assert page.evaluate(f"JSON.parse(localStorage.getItem('studio.suivi'))['{rank}'].s") == "filme"
+    page.wait_for_selector(".prompt")
+    assert page.inner_text(".pline .ar") != ""
+    page.click("text=Repère FR")
+    assert page.is_visible(".pline .fr")
+    page.click("text=Défiler")
+    page.wait_for_timeout(700)
+    assert page.evaluate("document.querySelector('.prompt').scrollTop") > 0
+    page.click("text=Pause")
+    page.click("text=J’ai lu, je m’enregistre")
+    page.get_by_role("button", name="Enregistrer", exact=True).click()
+    page.wait_for_timeout(1200)
+    page.get_by_role("button", name="Arrêter", exact=True).click()
+    page.wait_for_selector("audio.jaudio")
+    assert page.get_attribute("a:has-text('Télécharger ma voix')", "download").startswith(f"voix_{rank}.")
+    page.click("text=C’est bon, je passe à la validation")
+    assert page.is_disabled("text=À corriger")
+    page.fill("textarea", "Refaire la fin")
+    page.click("text=À corriger")
+    st = page.evaluate(f"JSON.parse(localStorage.getItem('studio.suivi'))['{rank}']")
+    assert st["s"] == "monte" and st["note"] == "À corriger : Refaire la fin"
+    assert errors == []
+    ctx.close()
+
+
+def test_validate_button_sets_valide(browser, base_url):
+    ctx = mobile_ctx(browser)
+    page = ctx.new_page()
+    page.goto(base_url + "/index.html#aujourdhui")
+    page.click("text=Je commence")
+    page.click(".jstep:has-text('Valider')")
+    page.click("button:has-text('Je valide')")
+    rank = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('studio.suivi')))[0]")
+    assert page.evaluate(f"JSON.parse(localStorage.getItem('studio.suivi'))['{rank}'].s") == "valide"
+    ctx.close()
+
+
+def test_role_jaouad_reduces_navigation(browser, base_url):
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    page = ctx.new_page()
+    page.route("**/api/me", lambda r: r.fulfill(status=200, content_type="application/json", body='{"role":"jaouad"}'))
+    page.route("**/api/state/suivi", lambda r: r.fulfill(status=200, content_type="application/json", body="{}"))
+    page.goto(base_url + "/index.html")
+    page.wait_for_selector("#aujourdhui.on")
+    visible = [a.get_attribute("href") for a in page.query_selector_all("#nav a") if a.is_visible()]
+    assert visible == ["#aujourdhui", "#banque", "#sources", "#reels"]
+    page.goto(base_url + "/index.html#editeur")
+    page.wait_for_selector("#aujourdhui.on")
     ctx.close()

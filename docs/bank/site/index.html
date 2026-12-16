@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="shell.css">
+<link rel="stylesheet" href="jaouad.css">
 <script>
   (function(){var t=localStorage.getItem('studio.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t==='dark'?'dark':'light';})();
 </script>
@@ -28,6 +29,7 @@
   <div class="main-col">
     <header class="topbar"><button type="button" class="icon-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-controls="side" aria-expanded="false"></button><b id="page-title"></b></header>
     <main id="main" tabindex="-1">
+  <section id="aujourdhui" data-title="Aujourd'hui" data-icon="sun"></section>
   <section id="banque" data-title="Banque" data-icon="lightbulb">
     <figure class="hero">
       <img src="img/bocaux-960.webp" srcset="img/bocaux-480.webp 480w, img/bocaux-960.webp 960w, img/bocaux-1400.webp 1400w" sizes="(max-width: 819px) 100vw, 1000px" width="960" height="640" alt="Bocaux de verre d'épices alignés sur une étagère en bois" fetchpriority="high">
@@ -69,6 +71,8 @@
 <script src="sources.js"></script>
 <script src="studio.js"></script>
 <script src="editor.js"></script>
+<script src="jaouad-logic.js"></script>
+<script src="jaouad.js"></script>
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body>
 </html>
