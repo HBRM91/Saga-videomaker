@@ -8,7 +8,13 @@ async function copyText(btn, txt, label){
 function copyBtn(label, getText){const b=el('button','btn sm',label); b.type='button'; b.onclick=()=>copyText(b,typeof getText==='function'?getText():getText,label); return b;}
 const SECTIONS=[...document.querySelectorAll('main > section')];
 const nav=$('#nav'), side=$('#side'), scrim=$('#scrim'), menuBtn=$('#menu-btn'), themeBtn=$('#theme-btn');
-SECTIONS.forEach(s=>{const a=el('a',''); a.href='#'+s.id; a.dataset.id=s.id; a.append(iconEl(s.dataset.icon), document.createTextNode(s.dataset.title)); nav.append(a);});
+window.NAV_GROUPS=[['Au quotidien',['aujourdhui','banque','commentaires']],['Créer',['fabrique','reels','linkedin','podcast','editeur']],['Piloter',['statistiques','veille','sources','plan']],['Réglages',['marque','atelier','outils','aide']]];
+NAV_GROUPS.forEach(([label,ids])=>{
+  const g=el('div','nav-group'); g.dataset.group=label; g.append(el('div','nav-label',label));
+  ids.forEach(id=>{const s=SECTIONS.find(x=>x.id===id); if(!s) return; const a=el('a',''); a.href='#'+s.id; a.dataset.id=s.id; a.append(iconEl(s.dataset.icon), document.createTextNode(s.dataset.title)); g.append(a);});
+  nav.append(g);
+});
+const navLinks=()=>[...nav.querySelectorAll('a')];
 menuBtn.append(iconEl('menu'));
 function setDrawer(open){side.classList.toggle('open',open); scrim.hidden=!open; menuBtn.setAttribute('aria-expanded',String(open));}
 menuBtn.onclick=()=>setDrawer(!side.classList.contains('open'));
@@ -17,25 +23,27 @@ addEventListener('keydown',e=>{if(e.key==='Escape') setDrawer(false);});
 function paintTheme(){const d=THEME.get()==='dark'; withIcon(themeBtn,d?'sun':'moon',d?'Thème clair':'Thème sombre');}
 themeBtn.onclick=()=>{THEME.toggle(); paintTheme();}; paintTheme();
 const tabbar=el('nav','tabbar'); tabbar.setAttribute('aria-label','Accès rapide');
-[['aujourdhui','sun','Aujourd’hui'],['banque','lightbulb','Banque'],['sources','library','Sources']].forEach(([id,ic,t])=>{
+[['aujourdhui','sun','Aujourd’hui'],['banque','lightbulb','Banque'],['fabrique','wand-sparkles','Fabrique']].forEach(([id,ic,t])=>{
   const a=el('a',''); a.href='#'+id; a.dataset.id=id; a.append(iconEl(ic),el('span','',t)); tabbar.append(a);});
 const menuTab=el('button',''); menuTab.type='button'; menuTab.append(iconEl('menu'),el('span','','Menu')); menuTab.onclick=()=>setDrawer(true); tabbar.append(menuTab);
 document.body.append(tabbar);
 const READY={};
-const JAOUAD_SECTIONS=['aujourdhui','banque','sources','commentaires','reels'];
+const JAOUAD_SECTIONS=['aujourdhui','banque','commentaires','fabrique','reels','sources','aide'];
 window.ROLE=null;
+let _roleDone; window.ROLE_READY=new Promise(r=>{_roleDone=r;});
 const defaultSection=()=>(ROLE==='jaouad'||matchMedia('(max-width: 819px)').matches)?'aujourdhui':'banque';
 const allowed=id=>ROLE!=='jaouad'||JAOUAD_SECTIONS.includes(id);
 function route(){
   let id=(location.hash||'#'+defaultSection()).slice(1); if(!allowed(id)) id='aujourdhui';
   const sec=SECTIONS.find(s=>s.id===id)||SECTIONS[0];
   SECTIONS.forEach(s=>s.classList.toggle('on',s===sec));
-  [...nav.children].forEach(a=>{const on=a.dataset.id===sec.id; a.classList.toggle('on',on); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
+  navLinks().forEach(a=>{const on=a.dataset.id===sec.id; a.classList.toggle('on',on); if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
   [...tabbar.querySelectorAll('a')].forEach(a=>{if(a.dataset.id===sec.id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
   $('#page-title').textContent=sec.dataset.title; document.title=sec.dataset.title+' · Studio Chef Jaouad';
   setDrawer(false);
   if(!READY[sec.id] && window.MOUNT && MOUNT[sec.id]){READY[sec.id]=true; MOUNT[sec.id](sec);}
   window.scrollTo(0,0);
+  document.dispatchEvent(new CustomEvent('route',{detail:{id:sec.id}}));
 }
 window.MOUNT={};
 window.addEventListener('hashchange',route);
@@ -76,8 +84,9 @@ window.SUIVI={
 addEventListener('load',async()=>{
   const me=window.API?await API.me():null;
   if(me&&me.role){ROLE=me.role; document.body.classList.toggle('mode-jaouad',ROLE==='jaouad');
-    if(ROLE==='jaouad'){[...nav.children].forEach(a=>{a.hidden=!JAOUAD_SECTIONS.includes(a.dataset.id);});}
+    if(ROLE==='jaouad'){navLinks().forEach(a=>{a.hidden=!JAOUAD_SECTIONS.includes(a.dataset.id);}); [...nav.children].forEach(g=>{g.hidden=![...g.querySelectorAll('a')].some(a=>!a.hidden);});}
     route();}
+  _roleDone(ROLE);
   SUIVI.sync();
 });
 window.addEventListener('DOMContentLoaded',()=>setTimeout(route,0));

@@ -10,11 +10,13 @@
     ['veille', 'radar', 'Idées d’actualité', 'Colle l’alerte ou l’actualité…'],
     ['semaine', 'calendar-days', 'Plan de la semaine', 'Ta semaine : combien de jours pour filmer ?'],
     ['analyse_stats', 'list-checks', 'Analyser des chiffres', 'Colle les chiffres de tes publications…'],
+    ['__fabrique', 'wand-sparkles', 'Créer une fiche complète', ''],
   ];
   const JAOUAD_TASKS = [
     ['aujourdhui', 'sun', 'Que tourner aujourd’hui ?', 'Dis-moi ton temps disponible…'],
     ['reponse_commentaire', 'message-square', 'Répondre à un commentaire', 'Colle le commentaire…'],
     ['legende', 'file-text', 'Légende', 'De quelle vidéo ?'],
+    ['__fabrique', 'wand-sparkles', 'Créer une fiche complète', ''],
   ];
   const ACTION_LABEL = {
     set_status: a => 'Passer l’idée n° ' + a.rank + ' à « ' + (stLabel(a.s)) + ' »',
@@ -74,7 +76,7 @@
     sugg.textContent = '';
     tasks().forEach(([id, ic, label, ph]) => {
       const b = el('button'); b.type = 'button'; b.dataset.task = id; b.append(iconEl(ic), document.createTextNode(label));
-      b.onclick = () => { state.task = id; ta.placeholder = ph; paintHead(); ta.focus(); };
+      b.onclick = () => { if (id === '__fabrique') { close(); location.hash = '#fabrique'; return; } state.task = id; ta.placeholder = ph; paintHead(); ta.focus(); };
       sugg.append(b);
     });
   };

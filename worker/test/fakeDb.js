@@ -15,6 +15,7 @@ export function fakeDb() {
             rows.set(k, { k, v, updated_at: t, updated_by: by });
             return { success: true };
           }
+          if (/^DELETE FROM kv WHERE k = \?/.test(sql)) { rows.delete(this.args[0]); return { success: true }; }
           throw new Error('sql non géré: ' + sql);
         },
         async all() {

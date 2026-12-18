@@ -73,7 +73,7 @@ def test_dark_theme_follows_system_and_toggle(browser, base_url):
 def test_no_letter_icons_in_nav(browser, base_url):
     ctx, page, _ = open_page(browser, base_url, 1280, 800)
     links = page.query_selector_all("#nav a")
-    assert len(links) == 14
+    assert len(links) == 16
     for a in links:
         assert a.query_selector("svg.ic"), a.inner_text()
     assert page.query_selector(".logo") is None
@@ -82,7 +82,7 @@ def test_no_letter_icons_in_nav(browser, base_url):
 
 def test_every_tab_mounts_without_errors(browser, base_url):
     ctx, page, errors = open_page(browser, base_url, 1280, 800)
-    for sid in ("sources", "commentaires", "veille", "statistiques", "linkedin", "reels", "podcast", "marque", "atelier", "editeur", "outils", "plan"):
+    for sid in ("sources", "commentaires", "veille", "statistiques", "linkedin", "reels", "podcast", "marque", "atelier", "editeur", "outils", "plan", "fabrique", "aide"):
         page.click(f'#nav a[href="#{sid}"]')
         page.wait_for_selector(f"#{sid}.on")
         page.wait_for_function(f"document.querySelector('#{sid}').children.length > 0")
@@ -198,7 +198,7 @@ def test_role_jaouad_reduces_navigation(browser, base_url):
     page.goto(base_url + "/index.html")
     page.wait_for_selector("#aujourdhui.on")
     visible = [a.get_attribute("href") for a in page.query_selector_all("#nav a") if a.is_visible()]
-    assert visible == ["#aujourdhui", "#banque", "#sources", "#commentaires", "#reels"]
+    assert visible == ["#aujourdhui", "#banque", "#commentaires", "#fabrique", "#reels", "#sources", "#aide"]
     page.goto(base_url + "/index.html#editeur")
     page.wait_for_selector("#aujourdhui.on")
     ctx.close()
@@ -304,7 +304,7 @@ def test_copilot_mobile_tab_and_jaouad_suggestions(browser, base_url):
     assert order[2] == "cp-tab", order
     page.click("#cp-tab")
     page.wait_for_selector("#cp.open")
-    assert page.locator("#cp .cp-sugg button").count() == 3
+    assert page.locator("#cp .cp-sugg button").count() == 4
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
     box = page.eval_on_selector("#cp", "e => { const r = e.getBoundingClientRect(); return [r.width, r.height]; }")
     assert box[0] >= 389 and box[1] >= 843
@@ -351,6 +351,10 @@ def test_commentaires_sort_and_draft(browser, base_url):
     assert page.evaluate("JSON.parse(localStorage.getItem('studio.reserve_ajout'))[0].titre").startswith("Comment conserver")
     page.locator("#com-out .box:has-text('Questions (') .btn.sm").first.click()
     page.wait_for_selector("#cp.open")
+    for _ in range(50):
+        if sent:
+            break
+        page.wait_for_timeout(100)
     assert sent[0]["task"] == "reponse_commentaire"
     assert errors == []
     ctx.close()
@@ -415,4 +419,194 @@ def test_reserve_categories_filter_and_keyword_chips(browser, base_url):
     page.select_option("#fc", "Huiles et matières grasses")
     assert 1 <= int(page.inner_text("#count").split()[0]) <= 50
     assert not errors
+    ctx.close()
+
+
+# ---------- Aide, menu groupé, Fabrique ----------
+def role_page(browser, base_url, hash_, role="operateur", w=1280, h=800, extra=None):
+    ctx = browser.new_context(viewport={"width": w, "height": h})
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    ok = lambda body, status=200: dict(status=status, content_type="application/json", body=_json.dumps(body))
+    page.route("**/api/me", lambda r: r.fulfill(**ok({"role": role})))
+    page.route("**/api/state/suivi", lambda r: r.fulfill(**ok({})))
+    page.route("**/api/chat/history", lambda r: r.fulfill(**ok({"messages": []})))
+    page.route("**/api/chat/budget", lambda r: r.fulfill(**ok({"day": {"spent": 0, "cap": 2}, "month": {"spent": 0, "cap": 25}, "remaining": 2, "actif": True})))
+    if extra:
+        extra(page, ok)
+    page.goto(base_url + "/index.html#" + hash_)
+    page.wait_for_selector(f"#{hash_}.on")
+    return ctx, page, errors
+
+
+def test_nav_is_grouped_in_four_groups(browser, base_url):
+    ctx, page, _ = open_page(browser, base_url, 1280, 800)
+    labels = page.eval_on_selector_all("#nav .nav-label", "els => els.map(e => e.textContent)")
+    assert labels == ["Au quotidien", "Créer", "Piloter", "Réglages"]
+    assert page.inner_text('#nav a[href="#atelier"]') == "Atelier de prompts"
+    ctx.close()
+
+
+def test_banque_hides_secondary_filters_in_details(browser, base_url):
+    ctx, page, _ = open_page(browser, base_url, 1280, 800)
+    assert page.is_visible("#q") and page.is_visible("#fc") and page.is_visible("#fst")
+    assert not page.is_visible("#fv")
+    page.click("details.more-filters > summary")
+    assert page.is_visible("#fv") and page.is_visible("#so")
+    page.select_option("#fv", "1")
+    assert page.locator("#list .card").count() < 50
+    ctx.close()
+
+
+@pytest.mark.parametrize("sid", ["banque", "statistiques", "editeur", "plan", "fabrique", "commentaires"])
+def test_every_page_has_help_panel(browser, base_url, sid):
+    ctx, page, errors = role_page(browser, base_url, sid)
+    page.wait_for_selector("#page-help:not([hidden]) button")
+    page.click("#page-help button")
+    page.wait_for_selector("#hp.open")
+    assert page.locator("#hp .hp-block li").count() >= 3
+    assert page.locator("#hp .hp-block li").first.is_visible()
+    assert page.inner_text("#hp-title").strip()
+    page.keyboard.press("Escape")
+    page.wait_for_function("!document.querySelector('#hp').classList.contains('open')")
+    assert errors == []
+    ctx.close()
+
+
+def test_help_first_visit_tip_disappears_after_reading(browser, base_url):
+    ctx, page, _ = role_page(browser, base_url, "plan")
+    page.wait_for_selector("#page-help.new")
+    page.click("#page-help button.pri")
+    page.wait_for_selector("#hp.open")
+    page.keyboard.press("Escape")
+    page.wait_for_selector("#page-help:not(.new)")
+    ctx.close()
+
+
+def test_aide_section_is_role_aware_and_searchable(browser, base_url):
+    ctx, page, errors = role_page(browser, base_url, "aide", role="jaouad", w=390, h=844)
+    page.wait_for_selector(".aide .aide-page")
+    ids = page.eval_on_selector_all(".aide .aide-page", "els => els.map(e => e.id)")
+    assert "aide-editeur" not in ids and "aide-aujourdhui" in ids and "aide-fabrique" in ids
+    assert page.locator(".aide-gl-row").count() >= 12 and page.locator(".aide-faq").count() >= 10
+    page.fill(".aide-tools input", "enregistrer")
+    assert page.locator(".aide-page:not([hidden])").count() >= 1
+    page.fill(".aide-tools input", "zzzqqq")
+    page.wait_for_selector(".aide .empty:not([hidden])")
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+    assert errors == []
+    ctx.close()
+
+
+def test_jaouad_sees_premiers_pas_once(browser, base_url):
+    ctx, page, _ = role_page(browser, base_url, "aujourdhui", role="jaouad", w=390, h=844)
+    page.wait_for_selector(".premiers-pas")
+    page.click(".premiers-pas button")
+    assert page.locator(".premiers-pas").count() == 0
+    page.reload()
+    page.wait_for_selector("text=Je commence")
+    assert page.locator(".premiers-pas").count() == 0
+    ctx.close()
+
+
+def test_mobile_tabbar_has_fabrique_after_copilot(browser, base_url):
+    ctx, page, _ = role_page(browser, base_url, "aujourdhui", role="jaouad", w=390, h=844)
+    order = page.eval_on_selector_all(".tabbar > *", "els => els.map(e => e.id || e.getAttribute('href') || e.textContent.trim())")
+    assert order == ["#aujourdhui", "#banque", "cp-tab", "#fabrique", "Menu"], order
+    ctx.close()
+
+
+ETAPES = [("lecture", "Lecture"), ("redaction", "Rédaction"), ("controle", "Contrôle"), ("revision", "Révision"), ("assemblage", "Assemblage")]
+
+
+def fake_run(n):
+    done = n >= len(ETAPES)
+    run = {"id": "run1", "recipe": "dossier_tournage", "role": "operateur", "titre": "Dossier test", "statut": "termine" if done else "en_cours",
+           "created": 1, "updated": 2, "sujet": {"type": "banque", "rank": 1, "titre": "Miel"},
+           "etapes": [{"id": i, "label": l, "etat": "fait" if k < n else "attente"} for k, (i, l) in enumerate(ETAPES)]}
+    if done:
+        run["artefact"] = {"titre": "Dossier de tournage : miel", "statut": "brouillon_ia", "label": "à vérifier", "flagged": False, "provider": "openai",
+                           "usage": {"input": 1, "output": 1, "usd": 0.0004}, "revisions": 0, "lint": {"ok": True, "problems": []},
+                           "sections": [{"id": "accroches", "titre": "Accroches", "type": "liste", "contenu": ["Un miel chauffé change de nature"]},
+                                        {"id": "plans", "titre": "Plans", "type": "tableau", "contenu": {"colonnes": ["Plan", "Image"], "lignes": [["1", "Pot kraft"]]}},
+                                        {"id": "check", "titre": "Checklist", "type": "checklist", "contenu": ["Filmer l’étiquette"]}],
+                           "sources": [{"title": "ONSSA", "url": "https://www.onssa.gov.ma"}, {"title": "mauvais", "url": "javascript:alert(1)"}]}
+    return run
+
+
+def fabrique_mocks(posted):
+    counter = {"n": 0}
+
+    def extra(page, ok):
+        page.route("**/api/agent/recipes", lambda r: r.fulfill(**ok({"actif": True, "recipes": [
+            {"id": "dossier_tournage", "titre": "Dossier de tournage", "description": "Tout pour tourner.", "roles": ["operateur", "jaouad"], "etapes": [e[1] for e in ETAPES],
+             "champs": [{"id": "idee", "label": "Idée", "type": "idee", "requis": False}, {"id": "input", "label": "Sujet", "type": "texte", "requis": False}]}]})))
+
+        def runs(r):
+            if r.request.method == "POST":
+                posted.append(_json.loads(r.request.post_data))
+                r.fulfill(**ok({"run": fake_run(0)}, 201))
+            else:
+                r.fulfill(**ok({"runs": []}))
+        page.route("**/api/agent/runs", runs)
+
+        def step(r):
+            counter["n"] += 1
+            r.fulfill(**ok({"run": fake_run(counter["n"]), "step": {"id": "x", "label": "x", "etat": "fait"}, "done": counter["n"] >= len(ETAPES)}))
+        page.route("**/api/agent/runs/*/step", step)
+    return extra
+
+
+def test_fabrique_runs_steps_and_shows_safe_artifact(browser, base_url):
+    posted = []
+    ctx, page, errors = role_page(browser, base_url, "fabrique", extra=fabrique_mocks(posted))
+    page.wait_for_selector(".fab-recipe")
+    page.click(".fab-recipe button")
+    page.wait_for_selector(".fab-form")
+    page.select_option(".fab-pick select", index=0)
+    page.fill(".fab-form textarea", "notes de test")
+    page.click(".fab-form button[type=submit]")
+    page.wait_for_selector("#fab-art", timeout=15000)
+    assert posted and posted[0]["recipe"] == "dossier_tournage" and posted[0]["rank"] == 1 and posted[0]["input"] == "notes de test"
+    assert page.locator(".cp-tag.draft").count() == 1 and page.locator(".cp-tag.verif").count() == 1
+    assert page.locator(".fab-sec").count() == 4
+    assert page.locator(".fab-srcs a").count() == 1 and page.get_attribute(".fab-srcs a", "href").startswith("https://")
+    assert page.locator(".fab-tw table td").count() == 2
+    page.click(".fab-check input")
+    assert page.evaluate("Object.keys(localStorage).some(k => k.startsWith('studio.fabrique.check.run1'))")
+    assert errors == []
+    ctx.close()
+
+
+def test_fabrique_banque_button_prefills_subject(browser, base_url):
+    posted = []
+    ctx, page, errors = role_page(browser, base_url, "banque", extra=fabrique_mocks(posted))
+    page.wait_for_selector("#list .card")
+    page.click("#list .card .head")
+    page.click("#list .card.open button:has-text('Créer le dossier de tournage')")
+    page.wait_for_selector("#fabrique.on .fab-form")
+    assert page.input_value(".fab-pick select").startswith("rank:")
+    assert errors == []
+    ctx.close()
+
+
+def test_fabrique_without_api_explains_itself(browser, base_url):
+    ctx, page, errors = open_page(browser, base_url, 390, 844)
+    page.goto(base_url + "/index.html#fabrique")
+    page.wait_for_selector(".fab-banner")
+    assert "adresse privée" in page.inner_text(".fab-banner")
+    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+    assert errors == []
+    ctx.close()
+
+
+def test_fabrique_inactive_assistant_disables_buttons(browser, base_url):
+    def extra(page, ok):
+        page.route("**/api/agent/recipes", lambda r: r.fulfill(**ok({"actif": False, "recipes": [{"id": "dossier_tournage", "titre": "Dossier", "description": "d", "roles": ["operateur"], "etapes": [], "champs": []}]})))
+        page.route("**/api/agent/runs", lambda r: r.fulfill(**ok({"runs": []})))
+    ctx, page, _ = role_page(browser, base_url, "fabrique", extra=extra)
+    page.wait_for_selector(".fab-recipe")
+    assert page.is_disabled(".fab-recipe button")
+    assert "pas encore activé" in page.inner_text(".fab-banner")
     ctx.close()

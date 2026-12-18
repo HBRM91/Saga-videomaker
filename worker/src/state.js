@@ -31,6 +31,10 @@ export function createState(db, now = () => Date.now()) {
         'ON CONFLICT(k) DO UPDATE SET v = excluded.v, updated_at = excluded.updated_at, updated_by = excluded.updated_by'
       ).bind(k, v, now(), by).run();
     },
+    async del(k) {
+      if (!KEY_RE.test(String(k))) throw new Error('clé invalide');
+      await db.prepare('DELETE FROM kv WHERE k = ?').bind(k).run();
+    },
     async list(prefix) {
       const r = await db.prepare('SELECT k, v, updated_at, updated_by FROM kv WHERE k LIKE ? ORDER BY k').bind(prefix + '%').all();
       return r.results.map(row);

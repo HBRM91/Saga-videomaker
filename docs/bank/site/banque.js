@@ -38,6 +38,7 @@ function declinaisons(e){
   wrap.append(bt); return wrap;
 }
 
+function fabBtn(ref){const b=withIcon(el('button','btn pri'),'wand-sparkles','Créer le dossier de tournage'); b.type='button'; b.onclick=()=>{try{sessionStorage.setItem('studio.fabrique.pending',JSON.stringify(ref));}catch(_){} if(location.hash==='#fabrique') document.dispatchEvent(new Event('fabrique:pending')); else location.hash='#fabrique';}; return b;}
 function card(e){
   const i=e.idea, s=e.script||{}, fr=s.fr_reference||[];
   const c=el('div','card'); const key=keyOf(e);
@@ -83,7 +84,8 @@ function card(e){
   btns.append(copyBtn('Copier le script (darija)',()=>(s.scenes||[]).map((sc,k)=>(k+1)+'. '+stripTags(sc.text)).join('\n\n')));
   const ed=withIcon(el('button','btn'),'scissors','Monter dans l’éditeur'); ed.type='button';
   ed.onclick=()=>{window.EDITOR_SEED={title:i.working_title,hook:ht.fr||'',scenes:(s.scenes||[]).map(x=>x.on_screen||'').filter(Boolean),lines:fr}; location.hash='#editeur'; if(window.EDITOR_SEED_APPLY) EDITOR_SEED_APPLY();};
-  btns.append(ed,copyBtn('Prompt : améliorer le script',()=>'Tu es l’assistant éditorial de Chef Jaouad. Améliore et vérifie ce script réflexe (48 mots max, accroche sans question, preuve réelle, fin partage WhatsApp) :\n\n'+fr.join('\n')+'\n\nSource à vérifier : '+((s.factcheck||{}).sources||[]).slice(0,2).join(', ')));
+  const wa=withIcon(el('button','btn'),'share-2','Carte WhatsApp'); wa.type='button'; wa.onclick=()=>{if(window.CARTE) CARTE.open(e);};
+  btns.append(fabBtn({rank:e.rank}),ed,wa,copyBtn('Prompt : améliorer le script',()=>'Tu es l’assistant éditorial de Chef Jaouad. Améliore et vérifie ce script réflexe (48 mots max, accroche sans question, preuve réelle, fin partage WhatsApp) :\n\n'+fr.join('\n')+'\n\nSource à vérifier : '+((s.factcheck||{}).sources||[]).slice(0,2).join(', ')));
   b.append(btns);
   c.append(h,b); c._text=(catOf(e)+' '+i.working_title+' '+(i.angle||'')+' '+(i.why_it_works||'')+' '+(hk.fr||'')+' '+(hk.ary||'')+' '+(s.scenes||[]).map(x=>x.text).join(' ')).toLowerCase();
   return c;
@@ -101,7 +103,7 @@ function rcard(r){
   if(r.accroche) b.append(el('div','accroche','Accroche proposée : '+r.accroche));
   b.append(el('div','preuve','Plan réel à filmer : '+r.preuve), el('div','valider','Source à trouver avant d’écrire : '+r.a_verifier), el('div','epingle','Angle LinkedIn : '+r.linkedin));
   const bt=el('div','btns');
-  bt.append(copyBtn('Prompt : écrire et sourcer le script',()=>buildPrompt(D,'script',{sujet:r.titre,peur:r.peur},'ÉTAPE 1 : cherche d’abord les sources officielles (autorité sanitaire, règlement, source professionnelle) pour : '+r.a_verifier+'\nN’écris AUCUNE affirmation sans source. Si la source manque, dis-le au lieu d’inventer.\nPlan réel prévu : '+r.preuve)),
+  bt.append(fabBtn(String(r.id).startsWith('ia-')?{libre:r.titre}:{reserve:r.id}),copyBtn('Prompt : écrire et sourcer le script',()=>buildPrompt(D,'script',{sujet:r.titre,peur:r.peur},'ÉTAPE 1 : cherche d’abord les sources officielles (autorité sanitaire, règlement, source professionnelle) pour : '+r.a_verifier+'\nN’écris AUCUNE affirmation sans source. Si la source manque, dis-le au lieu d’inventer.\nPlan réel prévu : '+r.preuve)),
     copyBtn('Prompt : post LinkedIn',()=>buildPrompt(D,'linkedin',{sujet:r.titre,angle:r.linkedin,source:'à rechercher : '+r.a_verifier})));
   b.append(bt); c.append(h,b); c._text=(r.titre+' '+(r.accroche||'')+' '+catOf(r)+' '+kwOf(r).join(' ')+' '+r.peur+' '+r.preuve+' '+r.a_verifier+' '+r.linkedin).toLowerCase();
   return c;

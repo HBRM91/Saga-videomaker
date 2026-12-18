@@ -90,7 +90,7 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
   return out(200, reply);
 }
 
-function sanitizeSuivi(s) {
+export function sanitizeSuivi(s) {
   const o = {};
   if (s && typeof s === 'object') for (const [k, v] of Object.entries(s).slice(0, 200)) if (/^\d{1,3}$/.test(k) && v && AI_STATES.concat(['valide', 'publie']).includes(v.s)) o[k] = { s: v.s };
   return o;

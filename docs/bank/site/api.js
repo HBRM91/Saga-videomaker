@@ -19,6 +19,12 @@
     chatHistory: () => j('/api/chat/history'),
     chatClear: () => raw('/api/chat/history', { method: 'DELETE' }),
     chatBudget: () => j('/api/chat/budget'),
+    agentRecipes: () => raw('/api/agent/recipes'),
+    agentList: () => raw('/api/agent/runs'),
+    agentCreate: body => raw('/api/agent/runs', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }),
+    agentStep: id => raw('/api/agent/runs/' + encodeURIComponent(id) + '/step', { method: 'POST' }),
+    agentGet: id => raw('/api/agent/runs/' + encodeURIComponent(id)),
+    agentDelete: id => raw('/api/agent/runs/' + encodeURIComponent(id), { method: 'DELETE' }),
     me: () => j('/api/me'),
     getSuivi: () => j('/api/state/suivi'),
     async putSuivi(id, record) {

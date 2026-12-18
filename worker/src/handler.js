@@ -2,6 +2,7 @@ import { signSession, verifySession, roleForCode } from './auth.js';
 import { createState, isSuiviKey, validateSuivi } from './state.js';
 import { createBudget } from './budget.js';
 import { runChat, history, clearHistory } from './chat.js';
+import { listRecipes, startRun, stepRun, getRun, listRuns, deleteRun } from './agent.js';
 
 const COOKIE = 'saga_session';
 const TTL = 30 * 24 * 3600;
@@ -85,6 +86,22 @@ export function makeHandler({ files, now = () => Date.now(), delay = ms => new P
           try { body = await request.json(); } catch { return json({ error: 'json_invalide' }, 400); }
           return wrap(await runChat({ body, role: session.role, env, files, state, budget, fetchImpl: fetchImpl || globalThis.fetch }));
         }
+        return json({ error: 'introuvable' }, 404);
+      }
+      if (path.startsWith('/api/agent')) {
+        const deps = { role: session.role, env, files, state, budget: createBudget(state, now), fetchImpl: fetchImpl || globalThis.fetch, now };
+        const wrap = r => json(r.json, r.status);
+        if (path === '/api/agent/recipes' && request.method === 'GET') return wrap(listRecipes(deps));
+        if (path === '/api/agent/runs' && request.method === 'GET') return wrap(await listRuns(deps));
+        if (path === '/api/agent/runs' && request.method === 'POST') {
+          let body;
+          try { body = await request.json(); } catch { return json({ error: 'json_invalide' }, 400); }
+          return wrap(await startRun({ ...deps, body }));
+        }
+        const a = path.match(/^\/api\/agent\/runs\/([A-Za-z0-9_-]{1,40})(\/step)?$/);
+        if (a && a[2] && request.method === 'POST') return wrap(await stepRun({ ...deps, id: a[1] }));
+        if (a && !a[2] && request.method === 'GET') return wrap(await getRun({ ...deps, id: a[1] }));
+        if (a && !a[2] && request.method === 'DELETE') return wrap(await deleteRun({ ...deps, id: a[1] }));
         return json({ error: 'introuvable' }, 404);
       }
       const m = path.match(/^\/api\/state\/suivi\/(.+)$/);

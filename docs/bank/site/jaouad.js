@@ -33,6 +33,22 @@ MOUNT.aujourdhui = async sec => {
     return t;
   }
 
+  function premiersPas(into) {
+    let gone = false; try { gone = localStorage.getItem('studio.premiers_pas') === '1'; } catch (_) {}
+    if (gone) return;
+    (window.GUIDE ? GUIDE.aide : Promise.resolve(null)).then(A => {
+      const steps = (A && A.demarrage) || [
+        { titre: 'Ouvre Aujourd’hui', texte: 'Tu vois la prochaine vidéo à tourner.' },
+        { titre: 'Filme, lis, enregistre', texte: 'Suis les quatre étapes : Tourner, Lire, M’enregistrer, Valider.' },
+        { titre: 'Valide toi-même', texte: 'Rien n’est publié sans ton accord.' }];
+      const c = el('div', 'jr-card premiers-pas'); c.append(el('small', 'kicker', 'Premiers pas'), el('h3', '', 'Comment ça marche, en 3 étapes'));
+      const ol = el('ol'); steps.forEach(s => { const li = el('li'); li.append(el('b', '', s.titre + ' : '), document.createTextNode(s.texte)); ol.append(li); }); c.append(ol);
+      const bt = el('div', 'btns'); const man = withIcon(el('a', 'btn sm'), 'book-open', 'Lire le manuel'); man.href = '#aide';
+      const ok = el('button', 'btn sm ghost', 'Compris, masquer'); ok.type = 'button'; ok.onclick = () => { try { localStorage.setItem('studio.premiers_pas', '1'); } catch (_) {} c.remove(); };
+      bt.append(man, ok); c.append(bt); into.append(c);
+    });
+  }
+
   function home() {
     const e = entry();
     if (!e) { root.append(el('h2', '', 'Aujourd’hui'), el('div', 'empty', 'Rien à tourner pour l’instant. Tout est filmé, validé ou en attente de relecture. Ouvre la Banque pour choisir une idée.')); return; }
@@ -44,6 +60,7 @@ MOUNT.aujourdhui = async sec => {
     const pr = el('div', 'preuve'); pr.append(el('b', '', 'Ton plan réel : '), document.createTextNode(e.idea.preuve_reelle || 'Filme le produit réel avec son étiquette lisible.')); card.append(pr);
     card.append(bigBtn('Je commence', 'clapperboard', () => go('film', e.rank), 'pri'));
     root.append(el('h2', '', 'Aujourd’hui'), card);
+    const pp = el('div'); root.append(pp); premiersPas(pp);
     const next = JL.queue(data, SUIVI.get(), 4).filter(x => x.rank !== e.rank).slice(0, 3);
     if (next.length) {
       root.append(el('h3', '', 'Ensuite'));
