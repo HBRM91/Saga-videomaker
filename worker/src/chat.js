@@ -9,7 +9,7 @@ const MAX_TOKENS = 700;
 const HISTORY_MAX = 20;
 export const AI_STATES = ['idee', 'a_tourner', 'filme', 'monte']; // jamais valide ni publie
 const ACTION_RE = /<<action\s+(\{.*?\})\s*>>/g;
-const FACTUAL_RE = /\b(règlement|reglement|loi|norme|onssa|\d+\s?%|étude|etude|dlc|dluo|additif|e\d{3})\b/i;
+const FACTUAL_RE = /\b(règlement|reglement|loi|norme|onssa|\d+\s?%|étude|etude|dlc|dluo|additif|e\d{3}|conservation|conserver|conserve|durée|duree|température|temperature|péremption|peremption|allergène|allergene|toxique|dangereux|autorisé|interdit|obligatoire)\b/i;
 
 const out = (status, json) => ({ status, json });
 
@@ -63,6 +63,7 @@ export async function runChat({ body, role, env, files, state, budget, fetchImpl
         usage = { input: usage.input + r.usage.input, output: usage.output + r.usage.output };
         const parsed = parseActions(r.text);
         const lint = lintText(parsed.text, rules);
+        if (task === 'hooks' && /\?\s*$/m.test(parsed.text)) { lint.ok = false; lint.problems = [...lint.problems, { level: 'bad', code: 'hook_question', message: 'Une accroche est une affirmation ou un objet, jamais une question.' }]; }
         result = { ...parsed, lint };
         if (lint.ok) break;
         messages = [...packet.messages, { role: 'assistant', content: parsed.text },

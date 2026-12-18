@@ -184,3 +184,14 @@ test('toute la chaîne en panne : 502', async () => {
   const r = await bad(new Request('https://x.test/api/chat', { method: 'POST', headers: { cookie: c }, body: JSON.stringify({ task: 'hooks', message: 'x' }) }), env);
   assert.equal(r.status, 502);
 });
+
+test('hooks : une accroche en question est refusée puis régénérée ; « durée de conservation » est une question factuelle (Claude)', async () => {
+  const env = mkEnv(KEYS); const c = await login(env, 'op');
+  replies = ['Ton miel perd-il ses qualités ?\nLe miel craint la chaleur.', 'Le miel craint la chaleur.\nUn pot, une étiquette.'];
+  const a = await (await chat(env, c, { task: 'hooks', message: 'Le miel' })).json();
+  assert.equal(a.regenerated, true); assert.equal(a.flagged, false); assert.doesNotMatch(a.text, /\?/);
+  assert.match(calls.at(-1).body.messages.at(-1).content, /enfreint les règles/);
+  replies = ['Il se conserve jusqu’à la date indiquée.'];
+  const b = await (await chat(env, c, { task: 'libre', message: 'Quelle est la durée de conservation du lait UHT ?' })).json();
+  assert.equal(b.provider, 'claude');
+});
