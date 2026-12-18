@@ -31,7 +31,7 @@ form{width:min(100%,380px);padding:36px 30px 30px;border:1px solid #A8823F;outli
 h1{margin:0 0 6px;font:500 30px/1.1 "Bodoni 72","Bodoni MT",Didot,"Playfair Display",Georgia,serif;letter-spacing:-.01em;color:#F3E9DD}
 p{margin:0 0 22px;color:#C7B1AB;font-size:14px}
 input,button{font:inherit;width:100%;padding:13px 14px;border-radius:3px;border:1px solid #A8823F88}
-input{background:#1B080E;color:#F3E9DD;text-align:center;letter-spacing:.08em}input::placeholder{color:#C7B1AB;letter-spacing:0}
+input{background:#1B080E;color:#F3E9DD;text-align:center;letter-spacing:.08em}input::placeholder{color:#DCC8C2;letter-spacing:0}
 input:focus,button:focus-visible{outline:2px solid #DDB970;outline-offset:2px}
 button{margin-top:12px;background:#DDB970;color:#2B0F18;border:0;cursor:pointer;font-weight:700;letter-spacing:.02em}button:hover{background:#E8C98A}
 .e{color:#F0A99F;font-size:14px;margin-top:14px}</style></head>

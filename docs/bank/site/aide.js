@@ -34,7 +34,7 @@
       const h = el('h3', '', 'Démarrer en 3 minutes'); root.append(h);
       const g = el('ol', 'aide-steps');
       A.demarrage.forEach((s, i) => { const li = el('li', ''); li.append(el('span', 'num', String(i + 1)));
-        const d = el('div'); d.append(el('b', '', s.titre || ''), el('p', '', s.texte || '')); if (s.section && allowed(s.section)) d.append(goLink(s.section, 'Ouvrir : ' + secTitle(s.section)));
+        const d = el('div'); d.append(el('b', '', s.titre || ''), el('p', '', s.texte || '')); if (s.section && allowed(s.section)) d.append(goLink(s.section, 'Ouvrir ' + secTitle(s.section)));
         li.append(d); g.append(add(li)); });
       root.append(g);
     }

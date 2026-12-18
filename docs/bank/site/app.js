@@ -6,7 +6,7 @@ async function copyText(btn, txt, label){
   setTimeout(()=>btn.textContent=old,2000);
 }
 function copyBtn(label, getText){const b=el('button','btn sm',label); b.type='button'; b.onclick=()=>copyText(b,typeof getText==='function'?getText():getText,label); return b;}
-const SECTIONS=[...document.querySelectorAll('main > section')];
+const SECTIONS=[...document.querySelectorAll('main > section')]; window.SECTIONS=SECTIONS;
 const nav=$('#nav'), side=$('#side'), scrim=$('#scrim'), menuBtn=$('#menu-btn'), themeBtn=$('#theme-btn');
 window.NAV_GROUPS=[['Au quotidien',['aujourdhui','banque','commentaires']],['Créer',['fabrique','reels','linkedin','podcast','editeur']],['Piloter',['statistiques','veille','sources','plan']],['Réglages',['marque','atelier','outils','aide']]];
 NAV_GROUPS.forEach(([label,ids])=>{

@@ -20,7 +20,7 @@
   --soft:#F7F4EE;--chip:#F1ECE3;--on-photo:#FFFFFF;--stage:#0E0B09;
   --card:var(--surf);--accent:var(--acc);--yellow:var(--gold);--r:14px;
   --font-sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --rail:#2B0F18;--rail-hi:#3D1A25;--rail-ink:#F3E9DD;--rail-mute:#C7B1AB;--brass:#A8823F;--brass-lt:#DDB970;
+  --rail:#2B0F18;--rail-hi:#3D1A25;--rail-ink:#F3E9DD;--rail-mute:#C7B1AB;--brass:#A8823F;--brass-lt:#DDB970;--brass-ink:#7A5A12;--act:#7B1E3A;--act-ink:#FFFFFF;
   --font-display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --font-serif:"Source Serif 4",Georgia,serif;
   --font-ar:"Noto Naskh Arabic","Geeza Pro",serif;
@@ -37,5 +37,5 @@
   --violet:#C79BDC;--violet-bg:#2A1E33;
   --note-bg:#2A2212;--note-line:#4A3C1C;
   --soft:#1A1612;--chip:#26201B;
-  --rail:#210B13;--rail-hi:#341822;--rail-ink:#F3E9DD;--rail-mute:#C0A9A3;--brass:#B8935A;--brass-lt:#DDB970;
+  --rail:#210B13;--rail-hi:#341822;--rail-ink:#F3E9DD;--rail-mute:#C0A9A3;--brass:#B8935A;--brass-lt:#DDB970;--brass-ink:#DDB970;--act:#DDB970;--act-ink:#210B13;
 }

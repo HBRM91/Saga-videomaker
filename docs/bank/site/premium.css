@@ -107,3 +107,58 @@ button.kpi:hover{background:var(--soft)}
   main section>h2{margin-top:2px}
 }
 @media(min-width:820px){main{padding:34px 40px 72px}}
+
+/* ---------- Revue du chef : cohérence des composants ---------- */
+.page-help,.aide-hero,.aide-steps li,.aide-row,.aide-page,.aide-faq,.aide-gl-row,.aide-rules,.fab-banner,.fab-recipe,.fab-run,.fab-step,.fab-sec,.carte-box,.cp-banner,.jnext,.panel,.hp-block{border-radius:2px}
+.page-help,.page-help.new{background:transparent;border:0;border-left:2px solid var(--brass);border-radius:0;padding:4px 6px 4px 14px;margin:0 0 18px;font-family:var(--font-serif);font-style:italic;font-size:15px;color:var(--mute)}
+.page-help .btn{font-family:var(--font-sans);font-style:normal}
+.page-help .ph-tip{color:var(--acc);font-weight:600}
+main>section{max-width:960px;margin-inline:auto}
+main .jr{max-width:720px;margin:0}
+.jr-card.tonight .jhook{font-size:22px;line-height:1.3}
+.jnext{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0}
+
+/* Étiquettes : peu et lisibles */
+.tag{font-size:12.5px}
+#list .meta{margin:2px 0 0 calc(var(--nw) + var(--gp));font-size:13px;color:var(--mute)}
+@media(max-width:560px){#list .meta{margin-left:0}#list .tags,#list .head .hook{margin-left:0}}
+.tag.s-idee{background:transparent;border:1px solid var(--line);color:var(--mute)}
+.tag.s-a_tourner{background:var(--acc);color:var(--acc-ink)}
+.tag.s-filme,.tag.s-monte{background:transparent;border:1px solid var(--brass);color:var(--brass-ink)}
+.tag.statut{background:transparent;border:1px solid var(--brass);color:var(--brass-ink)}
+.hero img{height:clamp(110px,15vw,170px)}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;inset:8px;border:1px solid color-mix(in srgb,var(--brass-lt) 55%,transparent);z-index:1;pointer-events:none}
+.hero figcaption{z-index:2}
+
+/* Avancement : filet laiton, pas de vert */
+.bars{height:4px;border-radius:0;background:var(--chip)}
+.bars i{background:var(--brass)!important}
+.box:has(.bars){background:transparent;border:0;border-top:1px solid var(--brass);border-radius:0;padding-inline:0}
+
+/* Contraste du laiton en texte et finesse des chiffres */
+.scene .lab{color:var(--brass-ink)}
+.kpi b,#list .t .n{font-weight:600;font-optical-sizing:none;font-variation-settings:"opsz" 22}
+
+/* Action principale : une seule couleur, claire et sombre */
+.btn.pri,#cp-fab,.page-help .btn{background:var(--act);color:var(--act-ink);border-color:var(--act)}
+.btn.pri{box-shadow:none}
+#cp-fab{border-radius:3px;box-shadow:0 0 0 1px var(--brass),0 6px 18px rgb(0 0 0 / .25);bottom:24px}
+@media(min-width:820px){main{padding-bottom:104px}}
+
+/* Cibles tactiles et arabe */
+.btn:not(.sm),.icon-btn,.tabbar a,.tabbar button,.ph-x{min-height:44px}
+.ph-x{min-width:44px;height:44px;width:44px}
+.tabbar a,.tabbar button{font-size:12px}
+.hook .ar,.scene .ar{font-size:clamp(20px,2.4vw,24px);line-height:1.85}
+.ar{letter-spacing:0;font-style:normal;text-transform:none}
+
+/* Matière : grain d'enduit sur le rail (tadelakt), sans couleur ajoutée */
+.side{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E")}
+
+/* Arabe : les mots latins imbriqués prennent Inter, pas un serif de secours */
+:root{--font-ar:"Noto Naskh Arabic","Inter","Geeza Pro",sans-serif}
+@media(max-width:560px){
+  .page-help .ph-txt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .subtabs button{padding:10px 8px;font-size:13.5px}
+}

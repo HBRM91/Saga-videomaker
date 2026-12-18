@@ -51,7 +51,7 @@
     function home() {
       view = 'home'; intro.hidden = false; slot.textContent = '';
       if (recipes === null) {
-        slot.append(banner('warn', 'La Fabrique fonctionne depuis l’adresse privée du studio, une fois connecté (et une fois la dernière mise à jour installée). Ici, tu peux déjà lire l’aide et la banque.', 'info'));
+        slot.append(banner('warn', 'La Fabrique se prépare depuis l’adresse privée du studio, une fois connecté. Ici, tu peux déjà lire l’aide et la banque.', 'info'));
         const c = withIcon(el('button', 'btn'), 'sparkles', 'Ouvrir le copilote'); c.type = 'button'; c.onclick = () => window.COPILOT && COPILOT.open(); slot.append(c); return;
       }
       if (!actif) slot.append(banner('warn', 'L’assistant n’est pas encore activé : la clé du fournisseur d’IA doit être ajoutée côté serveur. Tu peux voir les fiches, mais pas les lancer.', 'info'));

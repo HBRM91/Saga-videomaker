@@ -31,7 +31,8 @@ PAIRS = [("ink", "bg"), ("ink", "surf"), ("mute", "bg"), ("mute", "surf"), ("acc
          ("acc-ink", "acc"), ("gold-ink", "bg"), ("gold-ink", "surf"), ("ok", "ok-bg"), ("warn", "warn-bg"),
          ("bad", "bad-bg"), ("info", "info-bg"), ("violet", "violet-bg"), ("ink", "note-bg"), ("ink", "chip"),
          ("acc", "acc-soft"), ("mute", "chip"),
-         ("rail-ink", "rail"), ("rail-mute", "rail"), ("brass-lt", "rail"), ("rail", "brass-lt"), ("rail-ink", "rail-hi")]
+         ("rail-ink", "rail"), ("rail-mute", "rail"), ("brass-lt", "rail"), ("rail", "brass-lt"), ("rail-ink", "rail-hi"),
+         ("brass-ink", "bg"), ("brass-ink", "surf"), ("brass-ink", "soft"), ("act-ink", "act")]
 
 
 def test_contrast_aa_light_and_dark():
