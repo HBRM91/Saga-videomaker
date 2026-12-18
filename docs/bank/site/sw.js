@@ -1,6 +1,6 @@
-const VERSION = 'studio-v7';
-const SHELL = ['./', 'index.html', 'tokens.css', 'app.css', 'shell.css', 'ui.js', 'app.js', 'api.js', 'banque.js', 'sources.js', 'studio.js', 'editor.js', 'jaouad-logic.js', 'jaouad.js', 'jaouad.css', 'copilot.js', 'analytics-logic.js', 'analytics.js', 'commentaires-logic.js', 'commentaires.js', 'veille.js', 'cartes-logic.js', 'cartes.js', 'copilot.css', 'guide.css', 'guide.js', 'aide.js', 'fabrique.js',
-  'icons.svg', 'logo.svg', 'favicon.svg', 'fonts/inter-latin-wght-normal.woff2', 'fonts/source-serif-4-latin-wght-normal.woff2',
+const VERSION = 'studio-v8';
+const SHELL = ['./', 'index.html', 'tokens.css', 'app.css', 'shell.css', 'premium.css', 'ui.js', 'app.js', 'api.js', 'banque.js', 'sources.js', 'studio.js', 'editor.js', 'jaouad-logic.js', 'jaouad.js', 'jaouad.css', 'copilot.js', 'analytics-logic.js', 'analytics.js', 'commentaires-logic.js', 'commentaires.js', 'veille.js', 'cartes-logic.js', 'cartes.js', 'copilot.css', 'guide.css', 'guide.js', 'aide.js', 'fabrique.js',
+  'icons.svg', 'logo.svg', 'favicon.svg', 'fonts/inter-latin-wght-normal.woff2', 'fonts/bodoni-moda-latin-opsz-normal.woff2', 'fonts/bodoni-moda-latin-opsz-italic.woff2', 'fonts/source-serif-4-latin-wght-normal.woff2',
   'fonts/noto-naskh-arabic-400.woff2', 'fonts/noto-naskh-arabic-600.woff2'];
 
 self.addEventListener('install', e => {

@@ -43,7 +43,7 @@ function card(e){
   const i=e.idea, s=e.script||{}, fr=s.fr_reference||[];
   const c=el('div','card'); const key=keyOf(e);
   const h=el('button','head'); h.type='button';
-  const t=el('div','t'); t.append(el('span','n','#'+String(e.rank).padStart(2,'0')), document.createTextNode(i.working_title));
+  const t=el('div','t'); t.append(el('span','n',String(e.rank).padStart(2,'0')), document.createTextNode(i.working_title));
   const tags=el('div','tags');
   const stTag=el('span','tag s-'+stateOf(e),ST[stateOf(e)]); stTag.className='tag s-'+stateOf(e); e._stTag=stTag;
   tags.append(stTag, el('span','tag',i.series_fr||i.series), el('span','tag risk-'+i.claim_risk,'risque '+(RISK[i.claim_risk]||i.claim_risk)), el('span','tag',i.publish_window||'toute l’année'));

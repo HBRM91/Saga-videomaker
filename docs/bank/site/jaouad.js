@@ -53,7 +53,7 @@ MOUNT.aujourdhui = async sec => {
     const e = entry();
     if (!e) { root.append(el('h2', '', 'Aujourd’hui'), el('div', 'empty', 'Rien à tourner pour l’instant. Tout est filmé, validé ou en attente de relecture. Ouvre la Banque pour choisir une idée.')); return; }
     const hook = e.script.hook_title && e.script.hook_title.fr;
-    const card = el('div', 'jr-card');
+    const card = el('div', 'jr-card tonight');
     card.append(el('small', 'kicker', 'À tourner maintenant'), el('h2', '', e.idea.working_title));
     if (hook) card.append(el('p', 'jhook', hook));
     card.append(el('p', 'hint', e.idea.why_it_works || ''));

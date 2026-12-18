@@ -30,7 +30,8 @@ def blocks():
 PAIRS = [("ink", "bg"), ("ink", "surf"), ("mute", "bg"), ("mute", "surf"), ("acc", "bg"), ("acc", "surf"),
          ("acc-ink", "acc"), ("gold-ink", "bg"), ("gold-ink", "surf"), ("ok", "ok-bg"), ("warn", "warn-bg"),
          ("bad", "bad-bg"), ("info", "info-bg"), ("violet", "violet-bg"), ("ink", "note-bg"), ("ink", "chip"),
-         ("acc", "acc-soft"), ("mute", "chip")]
+         ("acc", "acc-soft"), ("mute", "chip"),
+         ("rail-ink", "rail"), ("rail-mute", "rail"), ("brass-lt", "rail"), ("rail", "brass-lt"), ("rail-ink", "rail-hi")]
 
 
 def test_contrast_aa_light_and_dark():
@@ -52,7 +53,7 @@ def test_spec_palette_values():
 
 
 def test_no_hex_outside_tokens():
-    for name in ("app.css", "shell.css", "jaouad.css", "copilot.css"):
+    for name in ("app.css", "shell.css", "jaouad.css", "copilot.css", "premium.css"):
         p = SITE / name
         if p.exists():
             assert not HEX.findall(p.read_text(encoding="utf-8")), f"hex en dur dans {name}"
@@ -60,7 +61,8 @@ def test_no_hex_outside_tokens():
 
 def test_fonts_selfhosted_no_google():
     for f in ("inter-latin-wght-normal.woff2", "source-serif-4-latin-wght-normal.woff2",
-              "noto-naskh-arabic-400.woff2", "noto-naskh-arabic-600.woff2"):
+              "noto-naskh-arabic-400.woff2", "noto-naskh-arabic-600.woff2",
+              "bodoni-moda-latin-opsz-normal.woff2", "bodoni-moda-latin-opsz-italic.woff2"):
         assert (SITE / "fonts" / f).stat().st_size > 5000, f
     for p in SITE.glob("*.html"):
         assert "googleapis" not in p.read_text(encoding="utf-8")

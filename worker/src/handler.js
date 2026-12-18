@@ -24,13 +24,18 @@ function readCookie(request) {
 function loginPage(error) {
   return new Response(`<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#7B1E3A"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>Accès privé · Chef Jaouad</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FAF7F2;font:16px/1.5 system-ui,sans-serif;color:#1F2328}
-@media(prefers-color-scheme:dark){body{background:#16120F;color:#F3EEE7}form{background:#1F1A16!important;border-color:#2E2722!important}p{color:#A79F94!important}input{background:#16120F!important;color:#F3EEE7!important;border-color:#2E2722!important}h1{color:#D4728F!important}button{background:#D4728F!important;color:#1A0E12!important}}
-form{background:#fff;border:1px solid #E7E1D6;border-radius:16px;padding:28px;width:min(92vw,360px);box-shadow:0 6px 24px #0001}
-img{width:44px;height:44px;display:block;margin-bottom:12px}h1{margin:0 0 4px;font-size:20px;color:#7B1E3A}p{margin:0 0 16px;color:#5F6673;font-size:14px}
-input,button{font:inherit;width:100%;padding:12px;border-radius:10px;border:1px solid #D9D2C5;box-sizing:border-box}
-button{margin-top:12px;background:#7B1E3A;color:#fff;border:0;cursor:pointer;font-weight:600}.e{color:#B42318;font-size:14px;margin-top:10px}</style></head>
-<body><form method="post" action="/login"><img src="/logo.svg" alt=""><h1>Studio Chef Jaouad</h1><p>Accès privé. Entre ton code.</p>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(120% 90% at 50% 0%,#4A1C2A 0%,#2B0F18 55%,#1B080E 100%);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#F3E9DD}
+form{width:min(100%,380px);padding:36px 30px 30px;border:1px solid #A8823F;outline:1px solid #A8823F33;outline-offset:6px;background:#2B0F18cc;text-align:center}
+.m{width:46px;height:46px;margin:0 auto 16px;border:1px solid #A8823F;border-radius:50%;display:grid;place-items:center}
+.m i{width:22px;height:22px;background:#DDB970;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 5h14v14H5z M12 .8 23.2 12 12 23.2.8 12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 5h14v14H5z M12 .8 23.2 12 12 23.2.8 12z'/%3E%3C/svg%3E") center/contain no-repeat}
+h1{margin:0 0 6px;font:500 30px/1.1 "Bodoni 72","Bodoni MT",Didot,"Playfair Display",Georgia,serif;letter-spacing:-.01em;color:#F3E9DD}
+p{margin:0 0 22px;color:#C7B1AB;font-size:14px}
+input,button{font:inherit;width:100%;padding:13px 14px;border-radius:3px;border:1px solid #A8823F88}
+input{background:#1B080E;color:#F3E9DD;text-align:center;letter-spacing:.08em}input::placeholder{color:#C7B1AB;letter-spacing:0}
+input:focus,button:focus-visible{outline:2px solid #DDB970;outline-offset:2px}
+button{margin-top:12px;background:#DDB970;color:#2B0F18;border:0;cursor:pointer;font-weight:700;letter-spacing:.02em}button:hover{background:#E8C98A}
+.e{color:#F0A99F;font-size:14px;margin-top:14px}</style></head>
+<body><form method="post" action="/login"><div class="m" aria-hidden="true"><i></i></div><h1>Studio Chef Jaouad</h1><p>Accès privé. Entre ton code.</p>
 <input type="password" name="code" placeholder="Code d'accès" autofocus required autocomplete="current-password" aria-label="Code d'accès">
 <button type="submit">Entrer</button>${error ? '<div class="e" role="alert">Code incorrect.</div>' : ''}</form></body></html>`,
     { status: error ? 401 : 200, headers: { ...NO_STORE, 'content-type': 'text/html; charset=utf-8' } });
