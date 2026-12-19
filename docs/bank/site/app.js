@@ -8,7 +8,7 @@ async function copyText(btn, txt, label){
 function copyBtn(label, getText){const b=el('button','btn sm',label); b.type='button'; b.onclick=()=>copyText(b,typeof getText==='function'?getText():getText,label); return b;}
 const SECTIONS=[...document.querySelectorAll('main > section')]; window.SECTIONS=SECTIONS;
 const nav=$('#nav'), side=$('#side'), scrim=$('#scrim'), menuBtn=$('#menu-btn'), themeBtn=$('#theme-btn');
-window.NAV_GROUPS=[['Au quotidien',['aujourdhui','banque','commentaires']],['Créer',['fabrique','reels','linkedin','podcast','editeur']],['Piloter',['statistiques','veille','sources','plan']],['Réglages',['marque','atelier','outils','aide']]];
+window.NAV_GROUPS=[['Le service',['aujourdhui','banque','commentaires']],['La cuisine',['fabrique','reels','linkedin','podcast','editeur']],['La salle',['statistiques','veille','sources','plan']],['La maison',['marque','atelier','outils','aide']]];
 NAV_GROUPS.forEach(([label,ids])=>{
   const g=el('div','nav-group'); g.dataset.group=label; g.append(el('div','nav-label',label));
   ids.forEach(id=>{const s=SECTIONS.find(x=>x.id===id); if(!s) return; const a=el('a',''); a.href='#'+s.id; a.dataset.id=s.id; a.append(iconEl(s.dataset.icon), document.createTextNode(s.dataset.title)); g.append(a);});
@@ -23,7 +23,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape') setDrawer(false);});
 function paintTheme(){const d=THEME.get()==='dark'; withIcon(themeBtn,d?'sun':'moon',d?'Thème clair':'Thème sombre');}
 themeBtn.onclick=()=>{THEME.toggle(); paintTheme();}; paintTheme();
 const tabbar=el('nav','tabbar'); tabbar.setAttribute('aria-label','Accès rapide');
-[['aujourdhui','sun','Aujourd’hui'],['banque','lightbulb','Banque'],['fabrique','wand-sparkles','Fabrique']].forEach(([id,ic,t])=>{
+[['aujourdhui','sun','Aujourd’hui'],['banque','lightbulb','Banque'],['fabrique','wand-sparkles','Mise en place']].forEach(([id,ic,t])=>{
   const a=el('a',''); a.href='#'+id; a.dataset.id=id; a.append(iconEl(ic),el('span','',t)); tabbar.append(a);});
 const menuTab=el('button',''); menuTab.type='button'; menuTab.append(iconEl('menu'),el('span','','Menu')); menuTab.onclick=()=>setDrawer(true); tabbar.append(menuTab);
 document.body.append(tabbar);

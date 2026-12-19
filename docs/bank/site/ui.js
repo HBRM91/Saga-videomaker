@@ -15,7 +15,7 @@
   };
   window.addReserve = titre => {
     let l = []; try { l = JSON.parse(localStorage.getItem('studio.reserve_ajout') || '[]'); } catch (_) {}
-    l.push({ id: 'ia-' + (l.length + 1), titre: String(titre).slice(0, 120), serie: 'reflexe', peur: 'Idée du copilote', preuve: 'À définir avec Jaouad : quel plan réel filmer ?', a_verifier: 'Source officielle à trouver avant d’écrire.', linkedin: 'À définir', vague: 1 });
+    l.push({ id: 'ia-' + (l.length + 1), titre: String(titre).slice(0, 120), serie: 'reflexe', peur: 'Idée du sous-chef', preuve: 'À définir avec Jaouad : quel plan réel filmer ?', a_verifier: 'Source officielle à trouver avant d’écrire.', linkedin: 'À définir', vague: 1 });
     localStorage.setItem('studio.reserve_ajout', JSON.stringify(l));
   };
   window.THEME = {

@@ -40,7 +40,7 @@
     if ((s.a_eviter || []).length) { const b = block('À éviter', list('ul', s.a_eviter)); b.classList.add('avoid'); body.append(b); }
     const acts = el('div', 'btns');
     if (id !== 'aide') { const m = withIcon(el('a', 'btn sm'), 'book-open', 'Ouvrir le manuel complet'); m.href = '#aide'; m.onclick = closeHelp; acts.append(m); }
-    if (window.COPILOT && window.ROLE) { const c = withIcon(el('button', 'btn sm ghost'), 'sparkles', 'Demander au copilote'); c.type = 'button'; c.onclick = () => { closeHelp(); COPILOT.open(); }; acts.append(c); }
+    if (window.COPILOT && window.ROLE) { const c = withIcon(el('button', 'btn sm ghost'), 'sparkles', 'Demander au sous-chef'); c.type = 'button'; c.onclick = () => { closeHelp(); COPILOT.open(); }; acts.append(c); }
     body.append(acts);
     panel.classList.add('open'); panel.removeAttribute('inert'); closeBtn.focus();
   }

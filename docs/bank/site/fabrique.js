@@ -35,7 +35,7 @@
     const reserve = () => { let loc = []; try { loc = JSON.parse(localStorage.getItem('studio.reserve_ajout') || '[]'); } catch (_) {} return [...(studio.idees_reserve || []), ...loc]; };
     let recipes = null, apiStatus = 0, actif = true, runs = [], stopped = false, busy = false, view = 'home';
 
-    const intro = el('div'); intro.append(el('h2', '', 'Fabrique'), el('p', 'lead', 'Choisis une fiche : l’assistant la prépare étape par étape. Tu relis, tu corriges, tu décides. Il ne valide ni ne publie jamais rien.'));
+    const intro = el('div'); intro.append(el('h2', '', 'Mise en place'), el('p', 'lead', 'Choisis une fiche : l’assistant la prépare étape par étape. Tu relis, tu corriges, tu décides. Il ne valide ni ne publie jamais rien.'));
     const slot = el('div'); root.append(intro, slot);
 
     function banner(kind, text, icon) { const b = el('div', 'fab-banner ' + kind); b.setAttribute('role', kind === 'err' ? 'alert' : 'status'); b.append(iconEl(icon || 'info'), el('span', '', text)); return b; }
@@ -51,8 +51,8 @@
     function home() {
       view = 'home'; intro.hidden = false; slot.textContent = '';
       if (recipes === null) {
-        slot.append(banner('warn', 'La Fabrique se prépare depuis l’adresse privée du studio, une fois connecté. Ici, tu peux déjà lire l’aide et la banque.', 'info'));
-        const c = withIcon(el('button', 'btn'), 'sparkles', 'Ouvrir le copilote'); c.type = 'button'; c.onclick = () => window.COPILOT && COPILOT.open(); slot.append(c); return;
+        slot.append(banner('warn', 'La Mise en place se prépare depuis l’adresse privée du studio, une fois connecté. Ici, tu peux déjà lire l’aide et la banque.', 'info'));
+        const c = withIcon(el('button', 'btn'), 'sparkles', 'Ouvrir le sous-chef'); c.type = 'button'; c.onclick = () => window.COPILOT && COPILOT.open(); slot.append(c); return;
       }
       if (!actif) slot.append(banner('warn', 'L’assistant n’est pas encore activé : la clé du fournisseur d’IA doit être ajoutée côté serveur. Tu peux voir les fiches, mais pas les lancer.', 'info'));
       const grid = el('div', 'fab-grid');

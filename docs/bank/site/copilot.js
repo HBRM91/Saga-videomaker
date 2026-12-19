@@ -32,11 +32,11 @@
 
   // ---------- structure ----------
   const fab = el('button', ''); fab.id = 'cp-fab'; fab.type = 'button'; fab.setAttribute('aria-expanded', 'false'); fab.setAttribute('aria-controls', 'cp');
-  fab.append(iconEl('sparkles'), document.createTextNode('Copilote')); fab.title = 'Chef Copilote (Ctrl/Cmd + J)';
-  const panel = el('aside', ''); panel.id = 'cp'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Chef Copilote'); panel.setAttribute('aria-modal', 'false');
-  const head = el('div', 'cp-head'); const h = el('h2'); h.append(iconEl('sparkles'), document.createTextNode('Chef Copilote'));
+  fab.append(iconEl('sparkles'), document.createTextNode('Sous-chef')); fab.title = 'Sous-chef (Ctrl/Cmd + J)';
+  const panel = el('aside', ''); panel.id = 'cp'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Sous-chef'); panel.setAttribute('aria-modal', 'false');
+  const head = el('div', 'cp-head'); const h = el('h2'); h.append(iconEl('sparkles'), document.createTextNode('Sous-chef'));
   const clearBtn = el('button', 'cp-icbtn'); clearBtn.type = 'button'; clearBtn.title = 'Effacer la conversation'; clearBtn.setAttribute('aria-label', 'Effacer la conversation'); clearBtn.append(iconEl('trash-2'));
-  const closeBtn = el('button', 'cp-icbtn'); closeBtn.type = 'button'; closeBtn.title = 'Fermer'; closeBtn.setAttribute('aria-label', 'Fermer le copilote'); closeBtn.append(iconEl('x'));
+  const closeBtn = el('button', 'cp-icbtn'); closeBtn.type = 'button'; closeBtn.title = 'Fermer'; closeBtn.setAttribute('aria-label', 'Fermer le sous-chef'); closeBtn.append(iconEl('x'));
   head.append(h, clearBtn, closeBtn);
   const sub = el('div', 'cp-sub');
   const ctxChip = el('span', 'cp-chip'); const taskChip = el('span', 'cp-chip task'); const capInfo = el('span', 'cp-cap');
@@ -55,7 +55,7 @@
   const tabbar = document.querySelector('.tabbar');
   let tab = null;
   if (tabbar) {
-    tab = el('button', ''); tab.id = 'cp-tab'; tab.type = 'button'; tab.append(iconEl('sparkles'), el('span', '', 'Copilote'));
+    tab = el('button', ''); tab.id = 'cp-tab'; tab.type = 'button'; tab.append(iconEl('sparkles'), el('span', '', 'Sous-chef'));
     tabbar.insertBefore(tab, tabbar.children[2] || null);
   }
 

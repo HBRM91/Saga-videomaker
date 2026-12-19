@@ -162,3 +162,4 @@ main .jr{max-width:720px;margin:0}
   .page-help .ph-txt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .subtabs button{padding:10px 8px;font-size:13.5px}
 }
+@media(max-width:819px){.tabbar a,.tabbar button{white-space:nowrap;font-size:11.5px;letter-spacing:-.01em;padding-inline:2px}}

@@ -1,4 +1,4 @@
-// Onglet Statistiques : import CSV (TikTok Studio, Instagram, YouTube), calculs en code, interprétation par le copilote.
+// Onglet Statistiques : import CSV (TikTok Studio, Instagram, YouTube), calculs en code, interprétation par le sous-chef.
 (function () {
   const pc = x => (x == null ? 'n/d' : (x * 100).toFixed(1).replace('.', ',') + ' %');
   const KEY = 'studio.analytics';
@@ -58,9 +58,9 @@
       const tb = el('div', 'box'); tb.append(el('h3', '', 'Les 20 % qui partagent le plus, et le plus bas'));
       const list = (title, arr) => { const d = el('div'); d.append(el('b', '', title)); arr.forEach(p => d.append(el('div', 'hint', p.title.slice(0, 80) + ' : ' + pc(p.rates.share) + (p.match ? ' · idée n° ' + p.match.rank : '')))); return d; };
       tb.append(list('Haut', s.top), list('Bas', s.bottom)); out.append(tb);
-      const ask = el('button', 'btn pri'); ask.type = 'button'; withIcon(ask, 'sparkles', 'Interpréter avec le copilote');
+      const ask = el('button', 'btn pri'); ask.type = 'button'; withIcon(ask, 'sparkles', 'Interpréter avec le sous-chef');
       ask.onclick = () => COPILOT.ask({ task: 'analyse_stats', message: AL.tableToText(s) });
-      out.append(el('p', 'hint', 'Le copilote reçoit seulement ce tableau calculé et propose : quoi doubler, quoi arrêter, trois expériences, trois prochaines vidéos. Ce sont des brouillons.'), ask);
+      out.append(el('p', 'hint', 'Le sous-chef reçoit seulement ce tableau calculé et propose : quoi doubler, quoi arrêter, trois expériences, trois prochaines vidéos. Ce sont des brouillons.'), ask);
     }
 
     try { const saved = JSON.parse(localStorage.getItem(KEY) || 'null'); if (saved && saved.length) { out.append(el('p', 'hint', 'Données de ta dernière importation (appareil) :')); render({ platform: 'import précédent', missing: [] }, AL.summarize(saved, B)); } } catch (_) {}

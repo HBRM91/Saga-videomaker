@@ -332,7 +332,7 @@ def test_statistiques_import_and_interpretation(browser, base_url):
     page.wait_for_selector("#stats-out .stats-table")
     txt = page.inner_text("#stats-out")
     assert "TikTok" in txt and "Par série" in txt and "Par peur" in txt
-    page.click("text=Interpréter avec le copilote")
+    page.click("text=Interpréter avec le sous-chef")
     page.wait_for_selector("#cp.open")
     page.wait_for_selector("#cp .cp-msg.bot .cp-acts")
     assert sent[0]["task"] == "analyse_stats" and "Par série" in sent[0]["message"]
@@ -443,7 +443,7 @@ def role_page(browser, base_url, hash_, role="operateur", w=1280, h=800, extra=N
 def test_nav_is_grouped_in_four_groups(browser, base_url):
     ctx, page, _ = open_page(browser, base_url, 1280, 800)
     labels = page.eval_on_selector_all("#nav .nav-label", "els => els.map(e => e.textContent)")
-    assert labels == ["Au quotidien", "Créer", "Piloter", "Réglages"]
+    assert labels == ["Le service", "La cuisine", "La salle", "La maison"]
     assert page.inner_text('#nav a[href="#atelier"]') == "Atelier de prompts"
     ctx.close()
 

@@ -9153,12 +9153,12 @@
    },
    {
     "moment": "Avant de publier",
-    "texte": "Relis la vidéo montée. Si c’est bon, appuie sur « Je valide ». Sinon, « À corriger » avec une note. Le « Pack de publication » de la Fabrique prépare la légende et le commentaire épinglé.",
+    "texte": "Relis la vidéo montée. Si c’est bon, appuie sur « Je valide ». Sinon, « À corriger » avec une note. Le « Pack de publication » de la Mise en place prépare la légende et le commentaire épinglé.",
     "section": "fabrique"
    },
    {
     "moment": "Quand tu as 5 minutes",
-    "texte": "Ouvre Commentaires, colle ceux que tu as reçus et appuie sur « Trier ». Les questions qui reviennent deviennent des idées de vidéo.",
+    "texte": "Ouvre Retours de salle, colle ceux que tu as reçus et appuie sur « Trier ». Les questions qui reviennent deviennent des idées de vidéo.",
     "section": "commentaires"
    }
   ],
@@ -9237,7 +9237,7 @@
      "Pour plus de choix, ouvre « Plus de filtres » : série, risque, période, vague, peur et tri. Tu peux l’ignorer au début.",
      "Touche une idée pour l’ouvrir. Tu vois pourquoi elle marche, le plan réel à filmer, les scènes du script, la vérification et les sources.",
      "Dans la fiche, change le statut avec la liste et écris une note (ce que tu corriges, la date de publication…).",
-     "Appuie sur « Créer le dossier de tournage » pour que la Fabrique prépare la fiche complète de cette idée."
+     "Appuie sur « Créer le dossier de tournage » pour que la Mise en place prépare la fiche complète de cette idée."
     ],
     "astuces": [
      "Deux onglets : « Banque » contient les scripts déjà écrits, « Réserve » contient plus de 400 idées à écrire et à sourcer.",
@@ -9250,7 +9250,7 @@
     "temps": "Compte 3 minutes pour trouver une idée."
    },
    "commentaires": {
-    "titre": "Commentaires",
+    "titre": "Retours de salle",
     "sert_a": "Trier les commentaires reçus et préparer des brouillons de réponse.",
     "pour_qui": "les_deux",
     "etapes": [
@@ -9271,11 +9271,11 @@
     "temps": "Compte 2 minutes."
    },
    "fabrique": {
-    "titre": "Fabrique",
+    "titre": "Mise en place",
     "sert_a": "Faire préparer par l’assistant une fiche complète et prête à l’emploi, là où le chat répond en quelques lignes.",
     "pour_qui": "les_deux",
     "etapes": [
-     "Ouvre la Fabrique par la barre du bas, par le menu, ou depuis une idée avec « Créer le dossier de tournage ».",
+     "Ouvre la Mise en place par la barre du bas, par le menu, ou depuis une idée avec « Créer le dossier de tournage ».",
      "Choisis une recette : « Dossier de tournage », « Pack de publication » ou « Plan de la semaine ». L’équipe a aussi « Carrousel LinkedIn ».",
      "Choisis l’idée concernée (ou la semaine pour le plan), puis lance la fabrication.",
      "Regarde les étapes défiler : Lecture de l’idée, Rédaction, Contrôle des règles, Révision si besoin, Assemblage.",
@@ -9285,7 +9285,7 @@
     "astuces": [
      "Le « Dossier de tournage » contient trois accroches, la voix off (48 mots au maximum), le tableau des plans, la preuve réelle, l’emballage générique, la checklist, la légende et les sources.",
      "Les fiches récentes sont gardées dans l’historique : tu peux les retrouver sans les refaire.",
-     "La Fabrique marche une fois l’assistant activé. Sans lui, la page te le dit."
+     "La Mise en place marche une fois l’assistant activé. Sans lui, la page te le dit."
     ],
     "a_eviter": [
      "N’utilise jamais une fiche sans l’avoir relue : l’assistant ne valide rien et ne publie rien.",
@@ -9323,7 +9323,7 @@
      "Dans « Élargir le réseau », prends un segment, lis le message et appuie sur « Copier le message ». La routine quotidienne dure 20 minutes.",
      "Dans « Posts d’autorité », filtre par format, ouvre un post et lis le champ « À vérifier » avant tout.",
      "Appuie sur « Copier le post » une fois le texte relu et validé par Jaouad.",
-     "Les carrousels et la newsletter donnent les plans à suivre. La Fabrique peut préparer un carrousel de 7 pages."
+     "Les carrousels et la newsletter donnent les plans à suivre. La Mise en place peut préparer un carrousel de 7 pages."
     ],
     "astuces": [
      "Le rythme prévu est de 3 publications par semaine : mardi, jeudi et le samedi.",
@@ -9398,7 +9398,7 @@
     "temps": "Compte 5 minutes."
    },
    "veille": {
-    "titre": "Veille",
+    "titre": "Marché du jour",
     "sert_a": "Voir ce qui arrive, ce qui est urgent, et où lire l’information officielle.",
     "pour_qui": "operateur",
     "etapes": [
@@ -9606,18 +9606,18 @@
    },
    {
     "terme": "Dossier de tournage",
-    "definition": "La fiche complète préparée par la Fabrique pour une idée : accroches, voix off, plans, preuve réelle, checklist, légende et sources."
+    "definition": "La fiche complète préparée par la Mise en place pour une idée : accroches, voix off, plans, preuve réelle, checklist, légende et sources."
    },
    {
     "terme": "Pack de publication",
-    "definition": "La fiche de la Fabrique qui prépare la légende, le post LinkedIn, le texte de la carte WhatsApp et le commentaire épinglé."
+    "definition": "La fiche de la Mise en place qui prépare la légende, le post LinkedIn, le texte de la carte WhatsApp et le commentaire épinglé."
    },
    {
-    "terme": "Fabrique",
+    "terme": "Mise en place",
     "definition": "La page où l’assistant prépare une fiche complète en plusieurs étapes visibles, à la différence du chat qui répond en quelques lignes."
    },
    {
-    "terme": "Copilote",
+    "terme": "Sous-chef",
     "definition": "Le chat de l’assistant, accessible par la bulle ou par Ctrl ou Cmd + J. Il répond à une question et reste un brouillon."
    },
    {
@@ -9680,7 +9680,7 @@
    },
    {
     "q": "Puis-je travailler sur mon téléphone ?",
-    "r": "Oui. Aujourd’hui, la Banque, la Fabrique, les Commentaires, les Reels et les Sources sont faits pour le téléphone. Seul l’éditeur vidéo demande un ordinateur."
+    "r": "Oui. Aujourd’hui, la Banque, la Mise en place, les Retours de salle, les Reels et les Sources sont faits pour le téléphone. Seul l’éditeur vidéo demande un ordinateur."
    },
    {
     "q": "Que ne fait jamais l’assistant ?",

@@ -15,11 +15,11 @@ Ce studio t’aide à préparer tes vidéos sur la lecture des étiquettes, une 
 ## Ta journée type
 
 - **Le matin.** Ouvre Aujourd’hui. Lis la vidéo proposée et son plan réel : c’est ce que tu vas filmer. (page : Aujourd'hui)
-- **Avant de filmer.** Depuis la Banque, touche « Créer le dossier de tournage ». Tu obtiens trois accroches, la voix off, les plans, la preuve réelle à filmer et une checklist. Copie ce qui te sert. (page : Fabrique)
+- **Avant de filmer.** Depuis la Banque, touche « Créer le dossier de tournage ». Tu obtiens trois accroches, la voix off, les plans, la preuve réelle à filmer et une checklist. Copie ce qui te sert. (page : Mise en place)
 - **Pendant le tournage.** Dans l’étape « Je filme », coche chaque point de la checklist. Quand c’est fait, appuie sur « C’est filmé ». (page : Aujourd'hui)
 - **Après le tournage.** Lis le texte au téléprompteur, avec tes mots, puis enregistre ta voix. Télécharge-la avec « Télécharger ma voix » et envoie le fichier à l’équipe. (page : Aujourd'hui)
-- **Avant de publier.** Relis la vidéo montée. Si c’est bon, appuie sur « Je valide ». Sinon, « À corriger » avec une note. Le « Pack de publication » de la Fabrique prépare la légende et le commentaire épinglé. (page : Fabrique)
-- **Quand tu as 5 minutes.** Ouvre Commentaires, colle ceux que tu as reçus et appuie sur « Trier ». Les questions qui reviennent deviennent des idées de vidéo. (page : Commentaires)
+- **Avant de publier.** Relis la vidéo montée. Si c’est bon, appuie sur « Je valide ». Sinon, « À corriger » avec une note. Le « Pack de publication » de la Mise en place prépare la légende et le commentaire épinglé. (page : Mise en place)
+- **Quand tu as 5 minutes.** Ouvre Retours de salle, colle ceux que tu as reçus et appuie sur « Trier ». Les questions qui reviennent deviennent des idées de vidéo. (page : Retours de salle)
 
 ## Au quotidien
 
@@ -61,7 +61,7 @@ Comment faire :
 3. Pour plus de choix, ouvre « Plus de filtres » : série, risque, période, vague, peur et tri. Tu peux l’ignorer au début.
 4. Touche une idée pour l’ouvrir. Tu vois pourquoi elle marche, le plan réel à filmer, les scènes du script, la vérification et les sources.
 5. Dans la fiche, change le statut avec la liste et écris une note (ce que tu corriges, la date de publication…).
-6. Appuie sur « Créer le dossier de tournage » pour que la Fabrique prépare la fiche complète de cette idée.
+6. Appuie sur « Créer le dossier de tournage » pour que la Mise en place prépare la fiche complète de cette idée.
 
 Astuces :
 
@@ -73,7 +73,7 @@ Astuces :
 - Ne tourne pas une idée marquée « sans source » avant d’avoir vérifié la page Sources.
 - Ne néglige pas le badge « points à vérifier » : c’est ce qu’il faut contrôler en premier.
 
-### Commentaires
+### Retours de salle
 
 Trier les commentaires reçus et préparer des brouillons de réponse.
 
@@ -99,7 +99,7 @@ Astuces :
 
 ## Créer
 
-### Fabrique
+### Mise en place
 
 Faire préparer par l’assistant une fiche complète et prête à l’emploi, là où le chat répond en quelques lignes.
 
@@ -107,7 +107,7 @@ Faire préparer par l’assistant une fiche complète et prête à l’emploi, l
 
 Comment faire :
 
-1. Ouvre la Fabrique par la barre du bas, par le menu, ou depuis une idée avec « Créer le dossier de tournage ».
+1. Ouvre la Mise en place par la barre du bas, par le menu, ou depuis une idée avec « Créer le dossier de tournage ».
 2. Choisis une recette : « Dossier de tournage », « Pack de publication » ou « Plan de la semaine ». L’équipe a aussi « Carrousel LinkedIn ».
 3. Choisis l’idée concernée (ou la semaine pour le plan), puis lance la fabrication.
 4. Regarde les étapes défiler : Lecture de l’idée, Rédaction, Contrôle des règles, Révision si besoin, Assemblage.
@@ -118,7 +118,7 @@ Astuces :
 
 - Le « Dossier de tournage » contient trois accroches, la voix off (48 mots au maximum), le tableau des plans, la preuve réelle, l’emballage générique, la checklist, la légende et les sources.
 - Les fiches récentes sont gardées dans l’historique : tu peux les retrouver sans les refaire.
-- La Fabrique marche une fois l’assistant activé. Sans lui, la page te le dit.
+- La Mise en place marche une fois l’assistant activé. Sans lui, la page te le dit.
 
 À éviter :
 
@@ -161,7 +161,7 @@ Comment faire :
 2. Dans « Élargir le réseau », prends un segment, lis le message et appuie sur « Copier le message ». La routine quotidienne dure 20 minutes.
 3. Dans « Posts d’autorité », filtre par format, ouvre un post et lis le champ « À vérifier » avant tout.
 4. Appuie sur « Copier le post » une fois le texte relu et validé par Jaouad.
-5. Les carrousels et la newsletter donnent les plans à suivre. La Fabrique peut préparer un carrousel de 7 pages.
+5. Les carrousels et la newsletter donnent les plans à suivre. La Mise en place peut préparer un carrousel de 7 pages.
 
 Astuces :
 
@@ -246,7 +246,7 @@ Astuces :
 
 - Ne tire aucune conclusion avec moins de 8 publications : la page affiche « Pas assez de données ».
 
-### Veille
+### Marché du jour
 
 Voir ce qui arrive, ce qui est urgent, et où lire l’information officielle.
 
@@ -425,10 +425,10 @@ Astuces :
 - **Légende** : Le texte écrit sous la vidéo sur TikTok, Instagram ou YouTube.
 - **Commentaire épinglé** : Le commentaire que tu fixes en haut de la vidéo, par exemple la source ou une précaution.
 - **Carte WhatsApp** : Une image carrée avec un fait clé, sa source et ton nom, à envoyer sur WhatsApp. Elle n’existe que si l’idée a une source officielle.
-- **Dossier de tournage** : La fiche complète préparée par la Fabrique pour une idée : accroches, voix off, plans, preuve réelle, checklist, légende et sources.
-- **Pack de publication** : La fiche de la Fabrique qui prépare la légende, le post LinkedIn, le texte de la carte WhatsApp et le commentaire épinglé.
-- **Fabrique** : La page où l’assistant prépare une fiche complète en plusieurs étapes visibles, à la différence du chat qui répond en quelques lignes.
-- **Copilote** : Le chat de l’assistant, accessible par la bulle ou par Ctrl ou Cmd + J. Il répond à une question et reste un brouillon.
+- **Dossier de tournage** : La fiche complète préparée par la Mise en place pour une idée : accroches, voix off, plans, preuve réelle, checklist, légende et sources.
+- **Pack de publication** : La fiche de la Mise en place qui prépare la légende, le post LinkedIn, le texte de la carte WhatsApp et le commentaire épinglé.
+- **Mise en place** : La page où l’assistant prépare une fiche complète en plusieurs étapes visibles, à la différence du chat qui répond en quelques lignes.
+- **Sous-chef** : Le chat de l’assistant, accessible par la bulle ou par Ctrl ou Cmd + J. Il répond à une question et reste un brouillon.
 - **Téléprompteur** : Le texte qui défile à l’écran pendant que tu lis. Tu règles la vitesse et la taille.
 - **Source** : La page d’où vient un fait. Une source officielle est la meilleure : autorité sanitaire, règlement ou organisme professionnel.
 - **Catégorie** : Le grand rayon d’une idée : épices, huiles, viandes, poissons, produits laitiers, boissons, conserves, Ramadan, étiquettes… Elle sert à filtrer.
@@ -451,7 +451,7 @@ Demande à Hamza de te le redonner. Il ne s’écrit nulle part dans le studio, 
 
 **Puis-je travailler sur mon téléphone ?**
 
-Oui. Aujourd’hui, la Banque, la Fabrique, les Commentaires, les Reels et les Sources sont faits pour le téléphone. Seul l’éditeur vidéo demande un ordinateur.
+Oui. Aujourd’hui, la Banque, la Mise en place, les Retours de salle, les Reels et les Sources sont faits pour le téléphone. Seul l’éditeur vidéo demande un ordinateur.
 
 **Que ne fait jamais l’assistant ?**
 

@@ -1,9 +1,9 @@
-// Boîte à commentaires : tri local, questions qui reviennent, brouillons de réponse par le copilote (jamais publiés seuls).
+// Boîte à commentaires : tri local, questions qui reviennent, brouillons de réponse par le sous-chef (jamais publiés seuls).
 (function () {
   const TYPES = { critique: ['Critiques : à traiter avec soin', 'Vérifie la source avant de répondre. Si l’erreur est la nôtre, reconnais-la simplement.'], question: ['Questions', ''], merci: ['Remerciements', ''], autre: ['Autres', ''], spam: ['Spam probable', 'Ignorés : ne réponds pas.'] };
   MOUNT.commentaires = async function (sec) {
     sec.textContent = '';
-    sec.append(el('h2', '', 'Commentaires'),
+    sec.append(el('h2', '', 'Retours de salle'),
       el('p', 'hint', 'Colle les commentaires reçus (un par ligne, ou un export CSV avec une colonne « comment »). Le tri se fait sur ton appareil. Les réponses sont des brouillons : tu les relis et tu les publies toi-même.'));
     const box = el('div', 'box'); const ta = el('textarea'); ta.rows = 6; ta.placeholder = 'Un commentaire par ligne…'; ta.setAttribute('aria-label', 'Commentaires collés');
     const go = el('button', 'btn pri'); go.type = 'button'; withIcon(go, 'inbox', 'Trier');

@@ -7,7 +7,7 @@
   MOUNT.veille = async function (sec) {
     const [D, B] = await Promise.all([STUDIO, BANQUE]); const V = D.veille;
     sec.textContent = '';
-    sec.append(el('h2', '', 'Veille'), el('p', 'hint', 'Le contenu d’actualité est ce qui fait gagner de la visibilité vite. Ici : ce qui arrive, ce qui est urgent, et où lire l’information officielle.'));
+    sec.append(el('h2', '', 'Marché du jour'), el('p', 'hint', 'Le contenu d’actualité est ce qui fait gagner de la visibilité vite. Ici : ce qui arrive, ce qui est urgent, et où lire l’information officielle.'));
 
     // alerte à traiter
     const al = el('div', 'box'); al.append(el('h3', '', 'Une alerte ou une actualité à traiter'));
