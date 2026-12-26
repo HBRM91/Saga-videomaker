@@ -5869,40 +5869,32 @@
   {
     "rank": 34,
     "idea": {
-      "series": "terroir",
-      "working_title": "Choisir le bon charbon",
-      "product": "Charbon de bois (Fakher)",
-      "angle": "Reconnaître le bon charbon de bois d'agrumes (qui fait une cendre blanche, brûle longtemps et sans fumée noire) pour éviter de donner un goût toxique à la viande.",
-      "why_it_works": "Fierté du terroir et pouvoir d'achat : le Fakher d'agrumes (Lymoun/Limoun) est très prisé au Maroc pour l'Aïd. Éviter d'acheter du charbon de récupération toxique ou qui se consume en 10 minutes.",
+      "series": "reflexe",
+      "working_title": "Brasero dans la maison : le gaz qu'on ne sent pas",
+      "product": "Brasero (majmar)",
+      "angle": "En hiver, le majmar allumé ou rentré dans la maison dégage du monoxyde de carbone, invisible et sans odeur : jamais à l'intérieur, même fenêtre ouverte ; au moindre signe, sortir et appeler le 15 ou le Centre Anti Poison.",
+      "why_it_works": "Sécurité de toute la famille en plein hiver : un objet présent dans beaucoup de maisons et un danger qu'on ne voit pas.",
       "hooks": [
         {
-          "fr": "Ce produit de chez nous est indispensable, mais beaucoup l'achètent mal au marché.",
-          "ary": "هاد المنتوج ديالنا ضروري، ولكن بزاف كيشريوه غالط فالسوق."
-        },
-        {
-          "fr": "Ton charbon donne peut-être un goût chimique à ta viande. Voici comment le savoir.",
-          "ary": "الفاخر ديالك يقدر يعطي مذاق خايب للحم. ها كيفاش تعرف."
-        },
-        {
-          "fr": "Le secret pour un barbecue réussi commence par ce détail, pas par la viande.",
-          "ary": "السر دالشوا الزوين كيبدا بهاد الحاجة، ماشي باللحم."
+          "fr": "Ce brasero, dans la maison, peut tuer.",
+          "ary": "هاد المجمر وسط الدار يقدر يقتل."
         }
       ],
       "search_keywords": [
-        "bon charbon",
-        "فاخر الليمون",
-        "barbecue Aïd",
-        "شواية العيد",
-        "différence charbon"
+        "majmar",
+        "monoxyde de carbone",
+        "المجمر",
+        "الفاخر",
+        "intoxication au CO Maroc"
       ],
       "shots": [
-        "Gros plan sur deux morceaux de charbon : un dense et lourd (agrumes), un léger et friable.",
-        "Plan de braises parfaites recouvertes d'une fine couche de cendre blanche.",
-        "Viande qui grille sans flammes noires qui viennent la lécher."
+        "Très gros plan sur les braises du majmar dans un salon.",
+        "Le majmar posé seul sur une terrasse, loin des murs.",
+        "La porte grande ouverte, lumière du jour."
       ],
-      "claim_risk": "low",
-      "verify": "Rien de spécifique. La combustion du bois d'agrumes est reconnue pour sa qualité lente et saine par rapport aux bois résineux ou de récupération.",
-      "publish_window": "avant l'Aïd al-Adha (avril-mai 2027)",
+      "claim_risk": "high",
+      "verify": "Sujet de sécurité : relecture humaine obligatoire. Revérifier le 15 et le 0801 000 180 avant publication. Ne pas dire que le majmar est interdit par la loi, ne donner aucun chiffre de morts, ne pas dire que le numéro est gratuit, ne pas dire qu'un détecteur ou une fenêtre rend l'usage intérieur sûr. Série à passer de « terroir » à « reflexe ».",
+      "publish_window": "maintenant et tout l'hiver (décembre à février)",
       "season_fit": 3,
       "virality": 7,
       "feasibility": 9,
@@ -5911,68 +5903,75 @@
       "status": "scripted",
       "created": "2026-12-02T17:12:57",
       "project": "2026-12-02_choisir-le-bon-charbon",
-      "commentaire_epingle": "Et toi, tu grilles où pour l'Aïd ?",
+      "commentaire_epingle": "En cas d'urgence : 15, ou le Centre Anti Poison au 0801 000 180.",
       "peur": "Sécurité et conservation",
-      "preuve_reelle": "Filme ton barbecue allumé dehors, à l'air libre.",
-      "vague": 3
+      "preuve_reelle": "Filme ton majmar DEHORS, à l'air libre, loin des portes et des fenêtres. Ne l'allume jamais à l'intérieur pour le tournage.",
+      "vague": 1
     },
     "script": {
-      "title": "Choisir le bon charbon",
-      "series": "terroir",
+      "title": "Brasero dans la maison : le gaz qu'on ne sent pas",
+      "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "CHARBON : DANGER INVISIBLE",
-        "ary": "الفحم: خطر ما كيبانش"
+        "fr": "DEDANS, CE MAJMAR PEUT TUER",
+        "ary": "المجمر وسط الدار يقدر يقتل"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الشواء د العيد: الفحم فيه خطر ما كيبانش.",
+          "text": "هاد المجمر وسط الدار يقدر يقتل.",
           "on_screen": "",
-          "broll_prompt": "Static close-up of glowing red-orange charcoal in an open metal barbecue grill outdoors, a thin haze of heat above it, grey ash on top, warm low evening light. No text, no logos, no brand names."
+          "broll_prompt": "Extreme low close-up of a round terracotta Moroccan charcoal brazier, open top, glowing orange embers only, no pot, no grill, no tall flames, on a zellige floor, a low sofa and wool blanket behind, blue night window, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
-          "text": "الفحم كيطلع غاز خطير، ما كيبانش وما عندو ريحة: CO.",
+          "text": "كيطلع غاز ما كيبانش وما كيتشمش.",
           "on_screen": "MONOXYDE DE CARBONE",
-          "broll_prompt": "Slow push-in on glowing charcoal in a metal grill, a clear shimmering heat haze rising above the embers, dark background, warm orange glow. No text, no logos, no brand names."
+          "broll_prompt": "Macro close-up of glowing charcoal embers in a clay brazier, perfectly clear air above them with a faint heat shimmer, dark indoor background, static camera. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "ما تستعملوش فالدار، حتى مع الباب مفتوح.",
-          "on_screen": "JAMAIS À L'INTÉRIEUR",
-          "broll_prompt": "Static locked-off shot of a small closed room corner with a tiled floor and a half-open wooden door, a metal grill placed outside the doorway on the stone step, soft daylight. No text, no logos, no brand names."
+          "text": "واخا تحل الشرجم، ما تشعلش المجمر لداخل.",
+          "on_screen": "MÊME FENÊTRE OUVERTE : NON",
+          "broll_prompt": "Static wide shot of a lit clay brazier on the tiled floor of a small room, a window standing open behind it onto a dark winter night, the curtain stirring gently. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "شعلو برا، فالهواء الطلق.",
-          "on_screen": "ALLUME-LE DEHORS",
-          "broll_prompt": "Wide static shot of a metal barbecue grill placed on an open stone terrace outdoors with a clear sky behind, thin smoke rising from lit charcoal, soft evening light. No text, no logos, no brand names."
-        },
-        {
-          "role": "step",
-          "visual": "broll",
-          "text": "ما تستعملش البنزين. خدم بأعواد الإشعال.",
-          "on_screen": "JAMAIS D'ESSENCE",
-          "broll_prompt": "Close-up of one hand placing a small white firelighter cube among unlit black charcoal pieces in a metal grill, light-wood table nearby, soft outdoor daylight. No text, no logos, no brand names."
-        },
-        {
-          "role": "step",
-          "visual": "broll",
-          "text": "وما تدخلش المجمر بالفحم للدار، واخا يبان طفى.",
+          "text": "وما تدخّلش المجمر للدار، واخا يبان طفى.",
           "on_screen": "MÊME « ÉTEINT » : DEHORS",
-          "broll_prompt": "Static close-up of a metal grill holding cold grey ash and burnt-out charcoal, standing outdoors on a terrace beside a closed glass door, soft evening light. No text, no logos, no brand names."
+          "broll_prompt": "Static close-up of a clay brazier holding grey ash with a few faint orange spots, standing alone in the middle of an open stone terrace under a dusk sky, far from any wall. No text, no logos, no brand names."
+        },
+        {
+          "role": "step",
+          "visual": "broll",
+          "text": "وما تنعسش والمجمر شاعل.",
+          "on_screen": "NE DORS PAS AVEC",
+          "broll_prompt": "Slow pan across a dim Moroccan living room at night, a folded wool blanket and a cushion on a low sofa, a lit clay brazier glowing on the floor nearby, nobody in the room. No text, no logos, no brand names."
+        },
+        {
+          "role": "step",
+          "visual": "broll",
+          "text": "إلا ضركم الراس ولا دختو، حلو البيبان وخرجو.",
+          "on_screen": "MAL DE TÊTE, VERTIGE : SORTEZ",
+          "broll_prompt": "Static shot from a dim tiled hallway of a wide open wooden front door, bright cold daylight pouring in, a light curtain moving in the breeze, nobody in frame. No text, no logos, no brand names."
+        },
+        {
+          "role": "step",
+          "visual": "broll",
+          "text": "وعيطو على 15 ولا مركز التسمم.",
+          "on_screen": "15 OU 0801 000 180",
+          "broll_prompt": "Close-up of one hand slowly lifting a plain black mobile phone, seen from its blank back, off a low wooden table in soft daylight. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "شاركها فكروب العائلة.",
-          "on_screen": "GROUPE FAMILLE",
-          "broll_prompt": "Slow push-in on skewers of grilled meat on a metal grill outdoors, light smoke curling up, golden evening light, a ceramic plate waiting on a stone table beside it. No text, no logos, no brand names."
+          "text": "صيفطها لداركم فالواتساب.",
+          "on_screen": "ENVOIE À TA FAMILLE",
+          "broll_prompt": "Slow push-in on a glass of mint tea and a folded wool blanket on a low Moroccan table in a cosy living room, warm lamp light, calm winter evening. No text, no logos, no brand names."
         }
       ],
       "claims": [
@@ -5993,44 +5992,81 @@
         }
       ],
       "needs_expert_review": true,
-      "search_keywords": [],
+      "search_keywords": [
+        "majmar",
+        "monoxyde de carbone",
+        "المجمر",
+        "الفاخر",
+        "intoxication au CO Maroc"
+      ],
       "fr_reference": [
-        "Le barbecue de l'Aïd : le charbon a un danger invisible.",
-        "Le charbon dégage un gaz dangereux, invisible et sans odeur : le CO.",
-        "Jamais à l'intérieur, même porte ouverte.",
-        "Allume-le dehors, à l'air libre.",
-        "Jamais d'essence. Utilise des allume-feu.",
-        "Ne rentre pas le barbecue avec son charbon, même s'il a l'air éteint.",
-        "Partage-le dans le groupe de la famille."
+        "Ce brasero, dans la maison, peut tuer.",
+        "Il dégage un gaz qu'on ne voit pas et qu'on ne sent pas.",
+        "Même fenêtre ouverte, n'allume pas le majmar à l'intérieur.",
+        "Et ne rentre pas le majmar, même s'il a l'air éteint.",
+        "Et ne dors pas quand le majmar est allumé.",
+        "Mal de tête ou vertige : ouvrez les portes et sortez.",
+        "Et appelez le 15 ou le Centre Anti Poison.",
+        "Envoie-la à ta famille sur WhatsApp."
       ],
       "factcheck": {
-        "verdict": "revise",
-        "note": "Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.",
+        "verdict": "pass",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "Le charbon produit du monoxyde de carbone : ne jamais l'utiliser à l'intérieur, même avec ventilation",
+            "scene": 1,
+            "claim": "Un brasero au charbon allumé à l'intérieur peut tuer.",
             "status": "supported",
-            "note": "CPSC (US) et CDC"
+            "note": "CPSC (Etats-Unis) ; affiche du ministère de la Santé / CAPM."
+          },
+          {
+            "scene": 2,
+            "claim": "Le charbon dégage du monoxyde de carbone, un gaz invisible et sans odeur.",
+            "status": "supported",
+            "note": "Affiche CAPM ; page CO du ministère de la Santé (sante.gov.ma)."
+          },
+          {
+            "scene": 3,
+            "claim": "Ne pas faire brûler de charbon à l'intérieur, même avec une aération.",
+            "status": "supported",
+            "note": "CPSC (Etats-Unis), rouvert le 26 déc. 2026 ; règle plus stricte que l'affiche marocaine, qui dit « pas sans aération »."
+          },
+          {
+            "scene": 4,
+            "claim": "Ne pas rentrer le brasero tant que le charbon n'est pas complètement éteint, même s'il en a l'air.",
+            "status": "supported",
+            "note": "CPSC (CO produit jusqu'à l'extinction complète)."
           },
           {
             "scene": 5,
-            "claim": "Ne jamais utiliser d'essence pour allumer le charbon ; utiliser des allume-feu adaptés",
+            "claim": "Ne pas dormir en laissant le brasero allumé.",
             "status": "supported",
-            "note": "Recommandations CPSC relayées par Cedars-Sinai"
+            "note": "Affiche CAPM."
           },
           {
             "scene": 6,
-            "claim": "Le charbon produit du CO jusqu'à son extinction complète",
+            "claim": "Maux de tête et vertiges sont des signes d'alerte : aérer et faire sortir tout le monde.",
             "status": "supported",
-            "note": "CPSC"
+            "note": "Affiche CAPM ; communiqué du ministère de la Santé du 13/01/2017."
+          },
+          {
+            "scene": 7,
+            "claim": "Appeler la Protection civile au 15 ou le Centre Anti Poison au 0801 000 180.",
+            "status": "supported",
+            "note": "protectioncivile.ma (15) et sehati.gov.ma (« Allo Intoxication » 0801 000 180), rouverts le 26 déc. 2026."
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
+          "https://www.capm-sante.ma/uploads/documents/6.pdf",
+          "https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=190",
+          "https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20",
+          "https://www.capm-sante.ma/alerte/details/7",
           "https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-Charcoal-Grills-Indoors",
-          "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html"
+          "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "https://sehati.gov.ma/numeros_utiles",
+          "https://protectioncivile.ma/"
         ]
       },
       "approval": "pending"
@@ -8602,58 +8638,58 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "DLC ≠ DDM",
-        "ary": "DLC ≠ DDM"
+        "fr": "DATE PASSÉE, PAS FORCÉMENT POUBELLE",
+        "ary": "ماشي كلشي اللي داز تاريخو يتلاح"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "التاريخ داز ماشي دايما تلوح.",
+          "text": "ماشي كلشي اللي داز تاريخو كيتلاح.",
           "on_screen": "",
-          "broll_prompt": "Static close-up of one hand slowly tipping a plate of untouched sliced bread and cheese into a kitchen bin, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of one hand holding a large clear sealed bag of plain dry spaghetti, no print on the bag, just above an open steel kitchen bin, the bag tilting slightly, strong warm side light against a dark background. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "كاين جوج تواريخ مختلفين.",
+          "text": "كاين جوج تواريخ: واحد للسلامة وواحد للجودة.",
           "on_screen": "DEUX DATES, DEUX SENS",
-          "broll_prompt": "Top-down shot of two plain unlabeled packs side by side on a light-wood counter, one hand slowly pointing a finger at a blank printed band on each, soft daylight from the left, nothing readable, no text, no logos, no brand names."
+          "broll_prompt": "Static top-down shot of a sealed clear tray of raw chicken thighs and a clear sealed bag of dry pasta side by side on a light wooden counter, soft window light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
-          "text": "الأولى، DLC، كتهم السلامة. من بعدها، ما تاكلهاش.",
-          "on_screen": "DLC = SÉCURITÉ",
-          "broll_prompt": "Static close-up of a sealed pack of raw chicken with a blank sticker on a light-wood counter, one hand slowly pushing it toward a kitchen bin, soft light, nothing readable, no text, no logos, no brand names."
+          "text": "DLC، «à consommer jusqu'au»: من بعد هاد التاريخ، ما تاكلوش.",
+          "on_screen": "« JUSQU'AU » = SÉCURITÉ",
+          "broll_prompt": "Static close-up of a sealed clear tray of raw chicken thighs on a refrigerator shelf, cold white light, the camera slowly pushing in. No text, no logos, no brand names."
+        },
+        {
+          "role": "step",
+          "visual": "broll",
+          "text": "«de préférence»: هادي الجودة.",
+          "on_screen": "« DE PRÉFÉRENCE » = QUALITÉ",
+          "broll_prompt": "Close-up of a clear glass jar filled with dry spaghetti standing on a wooden pantry shelf, warm daylight from the left, slow pan to the right. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "DDM كتهم الجودة. من بعدها يقدر يبقى مزيان: شم وشوف.",
-          "on_screen": "DDM = QUALITÉ",
-          "broll_prompt": "Static close-up of one hand slowly opening a plain pack of biscuits on a light-wood counter, a few biscuits sliding out onto a white plate, soft daylight from the left, no text, no logos, no brand names."
+          "text": "داز تاريخ «de préférence»؟ إلا مسدود ومحفوظ مزيان، شوف وشم.",
+          "on_screen": "SEULEMENT « DE PRÉFÉRENCE »",
+          "broll_prompt": "Close-up of one hand slowly turning a clear sealed bag of plain round biscuits on a light wooden counter, soft daylight from the left. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "اللحم والحليب؟ جمدهم قبل DLC.",
-          "on_screen": "CONGÈLE AVANT LA DLC",
-          "broll_prompt": "Top-down shot of one hand slowly placing a plain pack of raw meat into an open freezer drawer next to a plain milk carton, cold light, blank packaging, no text, no logos, no brand names."
-        },
-        {
-          "role": "step",
-          "visual": "broll",
-          "text": "هكاك كتوفر فلوسك.",
-          "on_screen": "TU ÉCONOMISES",
-          "broll_prompt": "Static close-up of one hand slowly closing a freezer drawer full of stacked plain packs and cartons, cold light, blank packaging, nothing readable, no text, no logos, no brand names."
+          "text": "اللحم، جمدو بكري قبل ما توصل DLC.",
+          "on_screen": "VIANDE : CONGÈLE AVANT DLC",
+          "broll_prompt": "Static shot of an open freezer drawer holding a few portions of raw red meat in plain clear sealed freezer bags, light frost, cold blue light. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "text": "صيفطها لعائلتك فالواتساب.",
           "on_screen": "ENVOIE À TA FAMILLE",
-          "broll_prompt": "Slow push-in on a kitchen shelf with several plain unlabeled pantry jars and packs lined up, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
+          "broll_prompt": "Slow push-in on a tidy kitchen shelf with plain glass jars of dry pasta, lentils and couscous, warm afternoon light from a window. No text, no logos, no brand names."
         }
       ],
       "claims": [
@@ -8676,41 +8712,62 @@
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Date passée ne veut pas toujours dire poubelle.",
-        "Il y a deux dates différentes.",
-        "La DLC concerne la sécurité. Après, on ne la mange pas.",
-        "La DDM concerne la qualité. Après, ça peut rester bon : regarde et sens.",
-        "Viande, lait ? Congèle-les avant la DLC.",
-        "Comme ça, tu économises.",
-        "C'est mon réflexe. Envoie-le à ta famille."
+        "Une date passée ne veut pas toujours dire poubelle.",
+        "Il y a deux dates : une pour la sécurité, une pour la qualité.",
+        "DLC, « à consommer jusqu'au » : après cette date, on ne le mange pas.",
+        "« De préférence avant » : c'est la qualité.",
+        "Date « de préférence » passée ? S'il est fermé et bien conservé, regarde et sens.",
+        "La viande ? Congèle-la bien avant la DLC.",
+        "Envoie-la à ta famille sur WhatsApp."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 3,
-            "claim": "La date « use by » (DLC) concerne la sécurité : on ne mange pas après",
+            "scene": 1,
+            "claim": "Une date passée ne signifie pas toujours qu'il faut jeter.",
             "status": "supported",
-            "note": "Food Standards Agency (UK)"
+            "note": "Ministère français de l'Agriculture (après la DDM, pas dangereux) ; gov.uk."
+          },
+          {
+            "scene": 2,
+            "claim": "Il existe deux dates : la DLC (santé) et la DDM (propriétés de l'aliment).",
+            "status": "supported",
+            "note": "Décret marocain n° 2-12-389, art. 2, points 14 et 15."
+          },
+          {
+            "scene": 3,
+            "claim": "DLC, « à consommer jusqu'au » : au-delà, ne pas consommer.",
+            "status": "supported",
+            "note": "Décret n° 2-12-389, art. 2 et 24 ; agriculture.gouv.fr ; gov.uk."
           },
           {
             "scene": 4,
-            "claim": "La date « best before » (DDM) concerne la qualité : l'aliment reste sûr mais peut perdre en qualité",
+            "claim": "« À consommer de préférence avant » est la DDM, une date de qualité.",
             "status": "supported",
-            "note": "Food Standards Agency (UK)"
+            "note": "Décret n° 2-12-389, art. 2 et 24 ; gov.uk."
           },
           {
             "scene": 5,
-            "claim": "Viande et lait peuvent être congelés avant leur date limite",
+            "claim": "Après la DDM seulement, un produit fermé et bien conservé peut encore convenir : regarder et sentir.",
             "status": "supported",
-            "note": "Food Standards Agency (UK)"
+            "note": "gov.uk (date de qualité, souvent encore consommable) ; décret n° 2-12-389 (conditions de conservation appropriées)."
+          },
+          {
+            "scene": 6,
+            "claim": "La viande se congèle avant la DLC.",
+            "status": "supported",
+            "note": "NHS ; gov.uk."
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
-          "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates"
+          "http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES",
+          "https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo",
+          "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
+          "https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/"
         ]
       },
       "approval": "pending"
@@ -9137,8 +9194,8 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "L'ÉVIER N'EST PAS UNE POUBELLE",
-        "ary": "لافابو ماشي زبالة"
+        "fr": "NON, PAS DANS L'ÉVIER",
+        "ary": "لا! ماشي فاللافابو"
       },
       "scenes": [
         {
@@ -9146,14 +9203,21 @@
           "visual": "broll",
           "text": "زيت القلي ما تخويهاش فاللافابو.",
           "on_screen": "",
-          "broll_prompt": "Static close-up of a clean stainless steel kitchen sink with a dry drain, a frying pan of used golden oil resting on the counter beside it, soft daylight, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of a tilted steel pan with dark golden used frying oil gathered at its lip, held just above the black drain of a clean stainless sink, hard warm side light, high contrast, fast push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "ملي كتبرد، تقدر تسد القادوس.",
+          "text": "ملي كتبرد، تقدر تخنق ليك القادوس.",
           "on_screen": "ÇA PEUT BOUCHER",
-          "broll_prompt": "Extreme close-up of a kitchen sink drain opening with a ring of pale solidified fat around its edge, cool side light, static camera, no text, no logos, no brand names."
+          "broll_prompt": "Close-up of cloudy dishwater standing still in a stainless kitchen sink that does not drain, a thin amber oily film floating on top, cool side light, static camera, no text, no logos, no brand names."
+        },
+        {
+          "role": "step",
+          "visual": "broll",
+          "text": "وحتى فالطواليط لا.",
+          "on_screen": "PAS DANS LES TOILETTES",
+          "broll_prompt": "Static shot of a plain white toilet with its lid closed in a clean tiled bathroom, soft daylight from a small window, high contrast. No text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -9167,7 +9231,7 @@
           "visual": "broll",
           "text": "وديرها فقرعة وسدها مزيان.",
           "on_screen": "BOUTEILLE FERMÉE",
-          "broll_prompt": "Close-up of a capped clear plastic bottle filled with amber used oil standing on a light wooden counter, a hand resting on its cap, soft window light, no text, no logos, no brand names."
+          "broll_prompt": "Close-up of a capped clear plastic bottle filled with amber used oil standing on a light wooden counter, one hand resting on its cap, soft window light, no text, no logos, no brand names."
         },
         {
           "role": "result",
@@ -9181,13 +9245,14 @@
           "visual": "broll",
           "text": "صيفطها لعائلتك فواتساب.",
           "on_screen": "ENVOIE À TA FAMILLE",
-          "broll_prompt": "Slow push-in on a clean sink and a tidy counter with a capped bottle of amber oil set aside in the corner, warm daylight, no text, no logos, no brand names."
+          "broll_prompt": "Slow push-in on a clean dry sink and a tidy counter with a capped bottle of amber oil set aside in the corner, warm daylight, no text, no logos, no brand names."
         }
       ],
       "fr_reference": [
         "L'huile de friture ne va pas dans l'évier.",
-        "En refroidissant, elle peut boucher les canalisations.",
-        "Laisse-la refroidir complètement.",
+        "En refroidissant, elle peut boucher ta canalisation.",
+        "Dans les toilettes non plus.",
+        "Laisse-la bien refroidir.",
         "Puis garde-la dans une bouteille bien fermée.",
         "Demande s'il existe une collecte près de chez toi.",
         "Envoie-le à ta famille sur WhatsApp."
@@ -9200,31 +9265,43 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Consigne ADEME (France) rouverte : ni évier ni toilettes, laisser refroidir, bouteille ou bidon fermé, collecte selon les communes. Au Maroc la filière reste à confirmer : la vidéo dit seulement de la chercher.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
-            "claim": "L'huile de friture ne se jette ni dans l'évier ni dans les toilettes",
+            "claim": "L'huile de friture ne se jette pas dans l'évier.",
             "status": "supported",
-            "note": "ADEME, Que faire de mon huile de friture ?"
+            "note": "ADEME, fiche huile de friture, relue le 26 déc. 2026."
           },
           {
             "scene": 2,
-            "claim": "En refroidissant elle peut boucher les canalisations",
+            "claim": "En refroidissant, elle peut provoquer des bouchons dans les canalisations.",
             "status": "supported",
-            "note": "ADEME, même page, questions fréquentes."
+            "note": "ADEME, même fiche."
           },
           {
             "scene": 3,
-            "claim": "La laisser refroidir avant de la mettre en bouteille fermée",
+            "claim": "Elle ne se jette pas non plus dans les toilettes.",
             "status": "supported",
-            "note": "ADEME : une fois refroidie, dans une bouteille ou un bidon fermé."
+            "note": "ADEME, même fiche."
+          },
+          {
+            "scene": 4,
+            "claim": "La laisser refroidir avant de la mettre en bouteille.",
+            "status": "supported",
+            "note": "ADEME, même fiche."
           },
           {
             "scene": 5,
-            "claim": "Chercher un point de collecte local",
+            "claim": "La garder dans une bouteille ou un bidon fermé.",
+            "status": "supported",
+            "note": "ADEME, même fiche."
+          },
+          {
+            "scene": 6,
+            "claim": "Demander s'il existe une collecte près de chez soi.",
             "status": "partly",
-            "note": "ADEME : certaines collectivités françaises en proposent ; existence au Maroc non vérifiée."
+            "note": "ADEME décrit la France (déchèterie, points de collecte) ; aucune filière pour les ménages confirmée au Maroc."
           }
         ],
         "issues": [],
@@ -10047,67 +10124,59 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "APRÈS OUVERTURE : LIS CETTE LIGNE",
-        "ary": "بعد الفتح: قرا السطر"
+        "fr": "OUVERT, LA DATE NE SUFFIT PLUS",
+        "ary": "ملي تحلو، التاريخ ما كيكفيش"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "سطر صغير فالباكيط، مهم بزاف بعد الفتح.",
+          "text": "ملي تحل شي حاجة، التاريخ بوحدو ما كيكفيش.",
           "on_screen": "",
-          "broll_prompt": "Static macro shot of one fingertip slowly underlining a thin blank stripe on the side of a plain white carton, light-wood counter, soft window light from the left, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of one large open glass jar of thick glossy red tomato sauce filling the frame, loose lid lying beside it, one hand bringing an uncapped black marker toward the lid, dark slate, hard side light. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "قلب على «بعد الفتح».",
+          "text": "قلب واش كاين سطر «بعد الفتح».",
           "on_screen": "APRÈS OUVERTURE",
-          "broll_prompt": "Close-up of one hand slowly turning a plain glass jar with a smooth white paper wrap on a kitchen counter, red tomato sauce visible through the glass, soft daylight. No text, no logos, no brand names."
+          "broll_prompt": "Close-up of one hand slowly turning a plain white milk carton to show its smooth blank side panel on a kitchen counter, soft daylight from the left. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "تقدر تقول ليك فين تحطو وشحال يبقى.",
+          "text": "يقدر يقول ليك فين تحط المنتوج وشحال يبقى.",
           "on_screen": "OÙ ET COMBIEN DE TEMPS",
-          "broll_prompt": "Steady shot inside an open refrigerator showing a shelf with a plain white carton and a covered glass jar, gentle cool light, camera slowly pushing in, no text, no logos, no brand names."
+          "broll_prompt": "Steady shot inside an open refrigerator showing a shelf with a plain white carton and a closed glass jar of red sauce, gentle cool light, camera slowly pushing in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "كتب تاريخ الفتح بالفوتر.",
-          "on_screen": "DATE D'OUVERTURE",
-          "broll_prompt": "Top-down shot of one hand holding a black marker just above the lid of a closed glass jar topped with a strip of plain white paper tape, warm kitchen light. No text, no logos, no brand names."
+          "text": "وكتب بالفوتر النهار اللي حليتيه.",
+          "on_screen": "NOTE LA DATE D'OUVERTURE",
+          "broll_prompt": "Top-down close-up of one hand holding a black marker just above the smooth metal lid of a closed glass jar of red sauce, warm kitchen light, the hand moving slowly closer. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "ما تعولش غير على التاريخ المطبوع.",
-          "on_screen": "PAS SEULEMENT LA DATE",
-          "broll_prompt": "Static close-up of a small glass hourglass on a counter beside a plain carton, sand slowly falling, camera holding still, soft morning light. No text, no logos, no brand names."
-        },
-        {
-          "role": "limit",
-          "visual": "broll",
-          "text": "إلا ما لقيتيهاش، رد بالك.",
-          "on_screen": "PAS DE LIGNE : PRUDENCE",
-          "broll_prompt": "Close-up of one hand slowly turning a plain white carton with a blank side panel on a kitchen counter, soft daylight from the left, no text, no logos, no brand names."
+          "text": "ومن بعد، تبع اللي مكتوب على الباكيط.",
+          "on_screen": "SUIS L'EMBALLAGE",
+          "broll_prompt": "Static close-up of a plain white milk carton beside a full glass of milk on a light wooden counter, soft morning light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "صيفطها للدار فالواتساب.",
+          "text": "صيفطها لداركم فالواتساب.",
           "on_screen": "ENVOIE À TA FAMILLE",
-          "broll_prompt": "Slow pull-out from a tidy refrigerator shelf with plain covered containers and jars, soft cool light, kitchen visible around the open door, no text, no logos, no brand names."
+          "broll_prompt": "Slow pull-out from a tidy refrigerator shelf with plain covered containers and closed glass jars, soft cool light, the kitchen visible around the open door. No text, no logos, no brand names."
         }
       ],
       "fr_reference": [
-        "Une petite ligne compte beaucoup après l'ouverture.",
-        "Cherche la mention : après ouverture.",
+        "Quand tu ouvres un produit, la date seule ne suffit pas.",
+        "Regarde s'il y a une ligne « après ouverture ».",
         "Elle peut dire où le garder et combien de temps.",
-        "Note la date d'ouverture au feutre.",
-        "Ne te fie pas qu'à la date imprimée.",
-        "Sans cette ligne, reste prudent.",
+        "Et note dessus, au feutre, le jour où tu l'as ouvert.",
+        "Ensuite, suis ce qui est écrit sur l'emballage.",
         "Envoie-la à ta famille sur WhatsApp."
       ],
       "search_keywords": [
@@ -10118,38 +10187,46 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). La mention « après ouverture » (conditions et délai, le cas échéant) est celle du droit de l'UE ; au Maroc le décret impose les conditions particulières de conservation, sans citer l'ouverture.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "Les conditions de conservation figurent parmi les mentions obligatoires au Maroc.",
+            "scene": 1,
+            "claim": "Après ouverture, la date imprimée ne suffit pas : des conditions et un délai propres peuvent s'appliquer.",
             "status": "supported",
-            "note": "Décret marocain n° 2-12-389, art. 11, point 6 : conditions particulières de conservation (la mention « après ouverture » n'y est pas citée)."
+            "note": "Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr."
+          },
+          {
+            "scene": 2,
+            "claim": "Chercher la mention « après ouverture » (présente le cas échéant).",
+            "status": "partly",
+            "note": "Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture."
           },
           {
             "scene": 3,
-            "claim": "Après ouverture, les conditions de conservation et le délai de consommation sont indiqués le cas échéant.",
-            "status": "partly",
-            "note": "Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; « le cas échéant » : la ligne n'est pas toujours présente."
+            "claim": "La mention peut indiquer où garder le produit et combien de temps.",
+            "status": "supported",
+            "note": "Règlement UE 1169/2011, art. 25, paragraphe 2."
+          },
+          {
+            "scene": 4,
+            "claim": "Noter sur l'emballage la date d'ouverture.",
+            "status": "supported",
+            "note": "sante.fr, petit guide de la conservation des aliments."
           },
           {
             "scene": 5,
-            "claim": "La date imprimée ne remplace pas la consigne après ouverture.",
-            "status": "partly",
-            "note": "Règlement UE 1169/2011, art. 25 (pas une loi marocaine) : conditions après ouverture indiquées à part, en plus de la date."
-          },
-          {
-            "scene": 6,
-            "claim": "En l'absence de consigne, rester prudent avec un produit ouvert.",
-            "status": "partly",
-            "note": "Conseil de prudence, non formulé comme règle."
+            "claim": "Suivre les consignes écrites sur l'emballage.",
+            "status": "supported",
+            "note": "gov.uk ; sante.fr."
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
-          "https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf",
-          "https://publications.europa.eu/resource/celex/32011R1169"
+          "https://publications.europa.eu/resource/celex/32011R1169",
+          "https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene",
+          "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
+          "http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES"
         ]
       }
     }
@@ -10734,8 +10811,8 @@
       "series": "terroir",
       "language": "ary",
       "hook_title": {
-        "fr": "CITRONS CONFITS : BOCAL PROPRE",
-        "ary": "الحامض المصير: بوكال نقي"
+        "fr": "AVANT LE SEL, BOCAL BOUILLI",
+        "ary": "قبل الملحة، غلي البوكال"
       },
       "scenes": [
         {
@@ -10743,35 +10820,35 @@
           "visual": "broll",
           "text": "الحامض المصير كيبدا من البوكال.",
           "on_screen": "",
-          "broll_prompt": "Slow push-in on a plain glass jar filled with whole yellow preserved lemons in cloudy brine on a tiled counter, warm light, no text, no logos, no brand names."
+          "broll_prompt": "Extreme top-down close-up of one vivid yellow lemon, already quartered and lying open, packed with coarse white salt on dark slate, an empty clean glass jar steaming behind it, hard side light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "غلي البوكال عشرة دقايق قبل ما تعمرو.",
-          "on_screen": "BOCAL : 10 MINUTES",
-          "broll_prompt": "Static close-up of an empty plain glass jar standing under boiling water in a steel pot, steam rising, kitchen light, no text, no logos, no brand names."
+          "text": "غلي البوكال على القليلة عشرة دقايق قبل ما تعمرو.",
+          "on_screen": "BOCAL : AU MOINS 10 MIN",
+          "broll_prompt": "Static close-up of a hot empty plain glass jar standing upright on a clean white cloth beside the steel pot, steam rising from it, kitchen light, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
           "text": "دير الملحة وسط الحامض، بلا ما تبخل.",
           "on_screen": "SEL GÉNÉREUX",
-          "broll_prompt": "Top-down shot of a quartered yellow lemon held open and filled with coarse white salt on a wooden board, soft daylight, no text, no logos, no brand names."
+          "broll_prompt": "Top-down shot of a quartered yellow lemon, already cut and lying open, filled with coarse white salt on a wooden board, soft daylight, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
           "text": "وغطي كلشي بعصير الحامض.",
           "on_screen": "COUVERT DE JUS",
-          "broll_prompt": "Extreme close-up of lemon quarters fully submerged in juice inside a plain glass jar, soft backlight, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of lemon quarters fully submerged in juice inside a plain glass jar, soft backlight, static camera, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "جوج سيمانات فبلاصة مظلمة، وحرك البوكال كل نهار.",
-          "on_screen": "DEUX SEMAINES À L'OMBRE",
-          "broll_prompt": "Static shot of a sealed plain glass jar of lemons standing on a shelf inside a dim cupboard, one soft beam of light, no text, no logos, no brand names."
+          "text": "خليه جوج سيمانات فبلاصة مظلمة وباردة، وخض البوكال كل نهار.",
+          "on_screen": "DEUX SEMAINES AU FRAIS, À L'OMBRE",
+          "broll_prompt": "Static shot of a sealed plain glass jar of lemons standing on a shelf inside a dim cool cupboard, one soft beam of light, no text, no logos, no brand names."
         },
         {
           "role": "limit",
@@ -10790,10 +10867,10 @@
       ],
       "fr_reference": [
         "Le citron confit commence par le bocal.",
-        "Fais bouillir le bocal dix minutes avant.",
+        "Fais bouillir le bocal au moins dix minutes avant.",
         "Du sel généreux au cœur des citrons.",
         "Couvre tout avec du jus de citron.",
-        "Deux semaines à l'ombre, secoué chaque jour.",
+        "Deux semaines à l'ombre et au frais, secoué chaque jour.",
         "Ensuite au frigo. Moisissure ou odeur : jette.",
         "Envoie-le sur WhatsApp à qui confit des citrons."
       ],
@@ -10805,37 +10882,43 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources américaines (Université de Californie, Ask Extension) : ce n'est pas du droit marocain. La tradition marocaine laisse souvent le bocal hors du froid : le frigo est ici un conseil de prudence.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "Stériliser le bocal en le faisant bouillir dix minutes",
+            "scene": 1,
+            "claim": "La préparation commence par un bocal stérilisé.",
             "status": "supported",
-            "note": "Université de Californie (UCCE, El Dorado), « Preserving Citrus », 11/10/2025, recette Traditional Preserved Lemons (source : Ball) : 10 minutes, +1 minute par 1000 pieds d'altitude"
+            "note": "UCCE Master Food Preservers, Preserving Citrus."
+          },
+          {
+            "scene": 2,
+            "claim": "Faire bouillir le bocal au moins dix minutes (plus longtemps en altitude).",
+            "status": "supported",
+            "note": "UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m."
           },
           {
             "scene": 3,
-            "claim": "Sel à l'intérieur de chaque citron incisé",
+            "claim": "Mettre du sel au cœur de chaque citron incisé.",
             "status": "supported",
-            "note": "Même recette : une cuillère de sel par citron"
+            "note": "UCCE, Preserving Citrus."
           },
           {
             "scene": 4,
-            "claim": "Couvrir avec du jus de citron, presque jusqu'en haut du bocal",
+            "claim": "Couvrir avec du jus de citron.",
             "status": "supported",
-            "note": "Même recette : jusqu'à environ 1 cm (1/2 pouce) du bord"
+            "note": "UCCE, Preserving Citrus."
           },
           {
             "scene": 5,
-            "claim": "Deux semaines dans un placard sombre et frais, en secouant chaque jour",
+            "claim": "Deux semaines dans un placard sombre et frais, en secouant chaque jour.",
             "status": "supported",
-            "note": "Même recette"
+            "note": "UCCE, Preserving Citrus."
           },
           {
             "scene": 6,
-            "claim": "Puis conserver au réfrigérateur (jusqu'à six mois) ; moisissure ou mauvaise odeur : ne pas consommer",
-            "status": "partly",
-            "note": "UCCE pour le frigo ; Ask Extension #635673 (réponse d'expert) pour moisissure et odeur"
+            "claim": "Puis au réfrigérateur ; au moindre signe de moisissure ou d'odeur anormale, jeter.",
+            "status": "supported",
+            "note": "UCCE ; Ask Extension n° 635673."
           }
         ],
         "issues": [],
@@ -11681,21 +11764,21 @@
       "series": "terroir",
       "language": "ary",
       "hook_title": {
-        "fr": "MAJHOUL DU TAFILALET : LE LOGO",
-        "ary": "المجهول ديال تافيلالت"
+        "fr": "MAJHOUL, OUI. TAFILALET, PAS SÛR",
+        "ary": "اسم المجهول ما كيأكدش تافيلالت"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "المجهول غير صنف، ماشي دليل على تافيلالت.",
+          "text": "المجهول صنف، والسمية بوحدها ما كتأكدش تافيلالت.",
           "on_screen": "",
-          "broll_prompt": "Macro close-up of large glossy brown Medjool dates heaped in a plain wooden bowl on a woven mat, warm side light, slow push-in, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of one glossy amber-brown Medjool date held between thumb and index finger, the fingers slowly turning it, deep blue background, hard warm rim light. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "كاين IGP: مؤشر جغرافي محمي.",
+          "text": "كاين IGP: مجهول تافيلالت، مؤشر جغرافي محمي.",
           "on_screen": "IGP OFFICIELLE AU MAROC",
           "broll_prompt": "Wide static shot of a date palm grove in a Moroccan oasis with earthen walls in the distance, golden late afternoon light, no text, no logos, no brand names."
         },
@@ -11704,28 +11787,28 @@
           "visual": "broll",
           "text": "على العلبة: IGP Dattes Majhoul de Tafilalet.",
           "on_screen": "MENTION IGP COMPLÈTE",
-          "broll_prompt": "Close-up of one finger tracing under a smooth paper strip on a plain cardboard box of Medjool dates, soft daylight. No text, no logos, no brand names."
+          "broll_prompt": "Close-up of two hands slowly turning a closed plain kraft cardboard box, a few Medjool dates on the wooden table beside it, soft daylight, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "ومعاها le logo الرسمي.",
+          "text": "ومعاها اللوغو الرسمي.",
           "on_screen": "LE LOGO OFFICIEL",
-          "broll_prompt": "Macro shot of a hand holding a plain kraft date box, a small plain paper circle on its corner, shallow focus, warm light. No text, no logos, no brand names."
+          "broll_prompt": "Macro shot of one hand lifting a closed plain kraft box from a wooden table, three glossy dates in front of it, shallow focus, warm light, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "وسمية l'organisme اللي كيراقب.",
+          "text": "والمرجع ديال الهيئة اللي كتراقب.",
           "on_screen": "L'ORGANISME DE CONTRÔLE",
-          "broll_prompt": "Static close-up of the blank side panel of a plain date box beside three loose dates on a light-wood table, soft light, no text, no logos, no brand names."
+          "broll_prompt": "Static close-up of a closed plain kraft box standing beside three loose Medjool dates on a light-wood table, soft light, no text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
           "text": "بلا هاد المعلومات، ما تقدرش تقول IGP.",
           "on_screen": "IGP NON ATTESTÉE",
-          "broll_prompt": "Static medium shot of a market stall with open wooden crates of brown dates, soft shade light. No text, no logos, no brand names."
+          "broll_prompt": "Static medium shot of a market stall with open wooden crates of brown dates, soft shade light, no text, no logos, no brand names."
         },
         {
           "role": "cta",
@@ -11736,11 +11819,11 @@
         }
       ],
       "fr_reference": [
-        "Majhoul est une variété, pas une preuve d'origine.",
-        "Il existe une indication géographique protégée.",
+        "Majhoul est une variété : le nom seul ne prouve pas le Tafilalet.",
+        "Le Majhoul du Tafilalet a son indication géographique protégée.",
         "Sur la boîte : la mention IGP complète.",
-        "Avec le logo officiel de l'IGP.",
-        "Et la référence de l'organisme de contrôle.",
+        "Avec le logo officiel.",
+        "Et la référence de l'organisme qui contrôle.",
         "Sans ces mentions, l'IGP n'est pas attestée.",
         "Envoie-le à qui achète les dattes du Ramadan."
       ],
@@ -11752,50 +11835,51 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Arrêtés marocains publiés par l'ONSSA (n° 1356-10, article 7 remplacé par le n° 3586-18) : mention, logo officiel et référence de l'organisme de contrôle.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
-            "claim": "Le nom de variété « Majhoul » ne prouve pas à lui seul l'origine Tafilalet",
+            "claim": "Le nom de variété Majhoul ne prouve pas à lui seul l'origine Tafilalet.",
             "status": "partly",
-            "note": "Déduction de l'arrêté n° 1356-10 : Majhoul est la variété ; l'IGP est réservée à l'aire définie (provinces d'Errachidia et de Tinghir) et à l'étiquetage prévu."
+            "note": "Déduction de l'arrêté n° 1356-10 (IGP réservée à une aire définie)."
           },
           {
             "scene": 2,
-            "claim": "« Dattes Majhoul de Tafilalet » est une indication géographique protégée au Maroc",
+            "claim": "Dattes Majhoul de Tafilalet est une indication géographique protégée au Maroc.",
             "status": "supported",
-            "note": "Arrêté n° 1356-10 du 30 avril 2010, article 1."
+            "note": "Arrêté n° 1356-10, liste ONSSA des indications géographiques."
           },
           {
             "scene": 3,
-            "claim": "L'étiquette des dattes IGP porte la mention dédiée",
+            "claim": "L'étiquette des dattes IGP porte la mention complète.",
             "status": "supported",
-            "note": "Article 7, remplacé par l'arrêté n° 3586-18."
+            "note": "Arrêté n° 1356-10, article 7, modifié par le n° 3586-18."
           },
           {
             "scene": 4,
-            "claim": "L'étiquette porte le logo officiel de l'IGP",
+            "claim": "L'étiquette porte le logo officiel IGP.",
             "status": "supported",
-            "note": "Article 7 : la version 2018 maintient « le logo »."
+            "note": "Arrêtés n° 1356-10 et 3586-18."
           },
           {
             "scene": 5,
-            "claim": "La référence de l'organisme de certification et de contrôle figure sur l'étiquette",
+            "claim": "L'étiquette porte la référence de l'organisme de certification et de contrôle.",
             "status": "supported",
-            "note": "Arrêté n° 3586-18 (article 7 modifié)."
+            "note": "Arrêté n° 3586-18."
           },
           {
             "scene": 6,
-            "claim": "Sans mention ni logo, on ne peut pas affirmer que les dattes sont IGP",
+            "claim": "Sans ces mentions, l'IGP n'est pas attestée.",
             "status": "supported",
-            "note": "Arrêté n° 1356-10, articles 2 et 7."
+            "note": "Arrêté n° 1356-10."
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
           "https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf",
-          "https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf"
+          "https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf",
+          "https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques"
         ]
       }
     }
@@ -13026,68 +13110,68 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "BOÎTE TRÈS CABOSSÉE : LAISSE",
-        "ary": "العلبة المضروبة: خليها"
+        "fr": "SI LE DOIGT ENTRE, LAISSE-LA",
+        "ary": "حفرة غارقة فالحكة: بلاش"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "العلبة المضروبة بزاف، خليها فالرف.",
+          "text": "إلا دخل صبعك فالحفرة، ما تاخدش ديك الحكة.",
           "on_screen": "",
-          "broll_prompt": "Static close-up of a plain silver tin can with a deep crease in its side standing on a wooden shelf next to smooth cans, soft shop light, no text, no logos, no brand names."
+          "broll_prompt": "Extreme macro of one fingertip lying in a deep rounded hollow of an intact bare silver tin can, nail visible, skin and metal clearly separate, no hole, no torn metal, hard side light, deep red background, the fingertip sliding slowly. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "إلا كان صبعك كيدخل فالحفرة، بلاش.",
-          "on_screen": "CREUX PROFOND : NON",
-          "broll_prompt": "Macro shot of one fingertip slowly resting inside a deep dent on a plain silver can, shallow depth of field, soft side light, no text, no logos, no brand names."
+          "text": "والضربة فالسودورة؟ ديك الحكة حتى هي بلاش.",
+          "on_screen": "SUR LA SOUDURE : NON",
+          "broll_prompt": "Extreme close-up of a dent crossing the top seam of a bare silver tin can, soft side light catching the folded metal, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "خصوصا إلا كانت فالسودورة ولا فالحاشية.",
-          "on_screen": "SOUDURE ET REBORD",
-          "broll_prompt": "Slow shot of one hand turning a plain silver can to show its side seam and top rim, soft daylight from the left, no text, no logos, no brand names."
+          "text": "وحتى اللي فيها طوية حادة، بلاش.",
+          "on_screen": "PLI POINTU : NON",
+          "broll_prompt": "Close-up of a bare silver tin can with one sharp pointed fold in the middle of its side, standing on a dark wooden counter, hard side light, slow pan. No text, no logos, no brand names."
         },
         {
-          "role": "step",
+          "role": "result",
           "visual": "broll",
           "text": "المنفوخة ولا اللي كتسيل، رميها.",
-          "on_screen": "BOMBÉE OU QUI FUIT : JETER",
-          "broll_prompt": "Static shot of a plain silver can with a visibly bulging top lid on a sheet of paper on a counter, camera holding still, muted light, no text, no logos, no brand names."
+          "on_screen": "BOMBÉE OU QUI FUIT : JETTE",
+          "broll_prompt": "Static close-up of a bare silver tin can with a visibly domed swollen lid, alone on a dark kitchen counter, hard side light, the camera slowly pushing in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "وما تذوقش باش تتأكد.",
-          "on_screen": "NE GOÛTE PAS",
-          "broll_prompt": "Close-up of a clean spoon lying on a kitchen counter, one hand slowly sliding it away from a damaged plain can, soft light, no text, no logos, no brand names."
+          "text": "وعمرك ما تذوق باش تتأكد.",
+          "on_screen": "NE GOÛTE JAMAIS",
+          "broll_prompt": "Close-up of one hand slowly sliding a clean metal spoon away from a badly dented bare tin can on a kitchen counter, soft light. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "ضربة صغيرة بعيدة على السودورة، غالبا ماشي مشكل.",
-          "on_screen": "PETIT CREUX : POSSIBLE",
-          "broll_prompt": "Static close-up of a plain silver can with a very shallow small dent, otherwise smooth, on a light-wood counter, soft window light, no text, no logos, no brand names."
+          "text": "ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.",
+          "on_screen": "PETIT CREUX : SOUVENT OK",
+          "broll_prompt": "Static close-up of a bare silver tin can with one very shallow small dent in the middle of its side, otherwise smooth, on a light wooden counter, soft window light. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "صيفطها فالواتساب للي كيتقدا فالدار.",
+          "text": "صيفطها للي كيتقضا فالدار.",
           "on_screen": "ENVOIE SUR WHATSAPP",
-          "broll_prompt": "Slow push-in on a woven basket holding smooth plain cans and dry goods on a kitchen table, warm light, no text, no logos, no brand names."
+          "broll_prompt": "Slow push-in on a woven basket holding smooth bare silver tin cans and dry goods on a kitchen table, warm afternoon light. No text, no logos, no brand names."
         }
       ],
       "fr_reference": [
-        "Une boîte très cabossée reste en rayon.",
-        "Si le doigt entre dans le creux, écarte-la.",
-        "Surtout sur la soudure ou le rebord.",
-        "Bombée ou qui fuit : à jeter.",
-        "Ne goûte jamais pour vérifier.",
-        "Petit creux loin des soudures, boîte intacte : souvent acceptable.",
-        "Envoie-la sur WhatsApp à qui fait les courses."
+        "Si ton doigt entre dans le creux, ne prends pas cette boîte.",
+        "Le choc sur la soudure ? Cette boîte-là non plus.",
+        "Et celle avec un pli pointu, non plus.",
+        "Bombée ou qui fuit : jette-la.",
+        "Et ne goûte jamais pour vérifier.",
+        "Petit creux sans pli, loin des soudures : souvent sans problème.",
+        "Envoie-la à la personne qui fait les courses."
       ],
       "search_keywords": [
         "boîte de conserve cabossée",
@@ -13097,45 +13181,57 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Critères de trois universités américaines et des CDC (la page de l'USDA citée au départ a refusé la consultation) ; le petit creux n'est toléré que loin des soudures et sur une boîte intacte.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "Un creux profond est celui où l'on peut poser le doigt : boîte à jeter.",
+            "scene": 1,
+            "claim": "Un creux profond, où le doigt entre, fait écarter la boîte.",
             "status": "supported",
-            "note": "Université Texas A&M (Dinner Tonight) et université du Nebraska (food.unl.edu) ; Penn State Extension."
+            "note": "Texas A&M (Dinner Tonight) ; Penn State Extension."
+          },
+          {
+            "scene": 2,
+            "claim": "Un creux sur la soudure du côté, du haut ou du bas rend la boîte non sûre.",
+            "status": "supported",
+            "note": "Service de santé du comté de Larimer ; Texas A&M ; Penn State Extension."
           },
           {
             "scene": 3,
-            "claim": "Un creux marqué sur la soudure du haut ou du côté peut laisser entrer des bactéries.",
+            "claim": "Un creux au pli pointu rend la boîte non sûre, même loin des soudures.",
             "status": "supported",
-            "note": "Université Texas A&M et université du Nebraska, mêmes pages."
+            "note": "Service de santé du comté de Larimer."
           },
           {
             "scene": 4,
-            "claim": "Les boîtes bombées ou qui fuient doivent être jetées.",
+            "claim": "Une boîte bombée ou qui fuit se jette.",
             "status": "supported",
-            "note": "CDC, « Home-Canned Foods » : vaut aussi pour les produits du commerce."
+            "note": "CDC (Home-Canned Foods, vaut aussi pour le commerce) ; comté de Larimer."
           },
           {
             "scene": 5,
-            "claim": "Ne pas goûter un aliment d'une boîte suspecte.",
+            "claim": "Ne jamais goûter pour vérifier.",
             "status": "supported",
-            "note": "CDC, « Botulism Prevention » : une petite bouchée contaminée peut être mortelle."
+            "note": "CDC."
           },
           {
             "scene": 6,
-            "claim": "Un petit creux sur une boîte par ailleurs en bon état est en général sans danger.",
+            "claim": "Un petit creux sans pli, loin des soudures, sur une boîte intacte, est en général sans danger.",
             "status": "supported",
-            "note": "Université du Nebraska, Texas A&M ; Penn State Extension."
+            "note": "Texas A&M ; comté de Larimer."
+          },
+          {
+            "scene": 5,
+            "claim": "Après un repas, vision double, difficulté à avaler ou faiblesse musculaire : urgence médicale (commentaire épinglé et description).",
+            "status": "supported",
+            "note": "CDC, signes et symptômes du botulisme."
           }
         ],
         "issues": [],
         "required_disclaimer": "Après un repas : vision double ou floue, difficulté à avaler, faiblesse musculaire = urgence médicale.",
         "sources": [
           "https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/",
-          "https://food.unl.edu/article/food-still-safe-eat-frequently-asked-questions",
           "https://extension.psu.edu/making-use-of-canned-foods",
+          "https://www.larimer.gov/sites/default/files/uploads/2017/lcdhe-dented-cans.pdf",
           "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
           "https://www.cdc.gov/botulism/prevention/index.html",
           "https://www.cdc.gov/botulism/signs-symptoms/index.html"
@@ -13298,49 +13394,49 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "BANANES ET POMMES : SÉPARÉES",
-        "ary": "البنان والتفاح: كل واحد بوحدو"
+        "fr": "TA POMME PEUT MÛRIR TES BANANES",
+        "ary": "التفاحة تقدر تطيب ليك البنان"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "البنان والتفاح ماشي ديما صحاب.",
+          "text": "البنان حدا التفاح يقدر يطيب دغيا.",
           "on_screen": "",
-          "broll_prompt": "Slow push-in on a single fruit bowl holding ripe spotted bananas and red apples pressed together, warm window light, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of one glossy red apple touching a yellow banana bunch with only a few brown spots on a deep blue ceramic plate, one hand starting to pull the apple away, hard warm side light, strong colour contrast, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
           "text": "التفاح كيطلق غاز كيطيب الفواكه.",
           "on_screen": "ÉTHYLÈNE : ÇA MÛRIT",
-          "broll_prompt": "Macro close-up of the skin of a red apple with tiny water droplets next to a yellow banana, soft side light, no text, no logos, no brand names."
+          "broll_prompt": "Macro close-up of the skin of a red apple with tiny water droplets next to a yellow banana, soft side light, static camera, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "حداه، البنان يقدر يطيب بزربة.",
-          "on_screen": "MÛRIT PLUS VITE",
-          "broll_prompt": "Static close-up of a very spotted brown banana lying beside apples on a wooden board, soft daylight, no text, no logos, no brand names."
+          "text": "وحتى البنان كيطلق هاد الغاز.",
+          "on_screen": "LA BANANE AUSSI",
+          "broll_prompt": "Macro close-up of a small bunch of yellow bananas with green tips on a light wooden counter, soft daylight, slow push-in, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
           "text": "فرقهم: كل واحد فطبسيل بوحدو.",
           "on_screen": "CHACUN SON PLAT",
-          "broll_prompt": "Top-down shot of two separate ceramic plates, one with bananas and one with apples, a hand sliding the plates apart, no text, no logos, no brand names."
+          "broll_prompt": "Top-down shot of two separate ceramic plates, one with bananas and one with apples, a clear gap between them, soft daylight, no text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
           "text": "واللي بغا يطيب لافوكا قاصحة، يحط حداها تفاحة طايبة.",
           "on_screen": "POMME MÛRE POUR MÛRIR",
-          "broll_prompt": "Static close-up of firm green avocados beside one red apple inside an open brown paper bag lying on a table, daylight, no text, no logos, no brand names."
+          "broll_prompt": "Static close-up of two firm green avocados beside one ripe red apple inside an open brown paper bag lying on a table, daylight, no text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "بعض أنواع التفاح كتطلق غاز قليل.",
+          "text": "كاين شي أنواع د التفاح كيطلقو غير شوية ديال الغاز.",
           "on_screen": "PAS TOUTES PAREILLES",
           "broll_prompt": "Medium shot of green, yellow and red apples lined up on a light-wood counter, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -13349,15 +13445,15 @@
           "visual": "broll",
           "text": "صيفطها فواتساب للي كيرمي البنان.",
           "on_screen": "ENVOIE SUR WHATSAPP",
-          "broll_prompt": "Warm static shot of a kitchen table with a plate of yellow bananas and a separate bowl of apples, evening light, no text, no logos, no brand names."
+          "broll_prompt": "Warm static shot of a kitchen table with a plate of yellow bananas and a separate bowl of apples set far apart, evening light, no text, no logos, no brand names."
         }
       ],
       "fr_reference": [
-        "Bananes et pommes ne sont pas toujours amies.",
+        "Près des pommes, les bananes peuvent mûrir plus vite.",
         "La pomme dégage un gaz qui fait mûrir.",
-        "Tout près, les bananes peuvent mûrir plus vite.",
+        "La banane dégage aussi ce gaz.",
         "Sépare-les : chacun son plat.",
-        "Pour mûrir un avocat dur, une pomme mûre.",
+        "Pour mûrir un avocat dur, mets une pomme mûre à côté.",
         "Certaines variétés de pommes en dégagent peu.",
         "Envoie ça sur WhatsApp à qui jette ses bananes."
       ],
@@ -13369,43 +13465,51 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "La pomme produit de l'éthylène qui accélère la maturation",
+            "scene": 1,
+            "claim": "Près des pommes, les bananes peuvent mûrir plus vite.",
             "status": "supported",
-            "note": "UC Davis Postharvest, « Storing Fresh Fruits and Vegetables for Better Taste »"
+            "note": "StopFoodWaste ; Virginia Cooperative Extension (Virginia Tech)."
+          },
+          {
+            "scene": 2,
+            "claim": "La pomme produit de l'éthylène qui accélère le mûrissement.",
+            "status": "supported",
+            "note": "UC Davis Postharvest."
           },
           {
             "scene": 3,
-            "claim": "Les fruits climactériques continuent à mûrir et l'éthylène accélère le mûrissement des voisins",
+            "claim": "La banane dégage aussi de l'éthylène.",
             "status": "supported",
-            "note": "Iowa State University Extension, « Ripening and Storing Fruit »"
+            "note": "Iowa State Extension ; StopFoodWaste."
           },
           {
             "scene": 4,
-            "claim": "Garder séparés les fruits qui dégagent de l'éthylène des produits sensibles",
-            "status": "partly",
-            "note": "Iowa State recommande de les séparer des produits sensibles à l'éthylène ; la séparation pommes/bananes en découle"
+            "claim": "Garder les bananes à l'écart des pommes (cela ralentit, sans arrêter).",
+            "status": "supported",
+            "note": "StopFoodWaste ; Virginia Tech."
           },
           {
             "scene": 5,
-            "claim": "Une pomme mûre placée avec le fruit, dans un sac en papier ou un bol, accélère son mûrissement",
+            "claim": "Une pomme mûre près d'un fruit à mûrir, dans un bol ou un sac en papier, accélère son mûrissement.",
             "status": "supported",
-            "note": "UC Davis Postharvest, « Storing Fresh Fruits and Vegetables for Better Taste » (les avocats mûrissent d'abord à température ambiante)"
+            "note": "UC Davis Postharvest."
           },
           {
             "scene": 6,
-            "claim": "Certaines variétés (Fuji, Granny Smith) produisent peu d'éthylène",
+            "claim": "Certaines variétés de pommes (Fuji, Granny Smith) produisent peu d'éthylène.",
             "status": "supported",
-            "note": "UC Davis, même fiche"
+            "note": "UC Davis Postharvest."
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
           "https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf",
+          "https://stopfoodwaste.org/tips/store/bananas",
+          "https://news.vt.edu/articles/2024/11/ext-bounty-of-virginia-apples.html",
           "https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking"
         ]
       }
@@ -13435,68 +13539,68 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "POMME DE TERRE VERTE : ATTENTION",
-        "ary": "البطاطا الخضرا: رد بالك"
+        "fr": "CE VERT, NE LE MANGE PAS",
+        "ary": "هاد الخضورية ما تاكلهاش"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "الخضورة فالبطاطا راها كتعني شي حاجة.",
+          "text": "هاد الخضورية فالبطاطا، ما تاكلهاش.",
           "on_screen": "",
-          "broll_prompt": "Slow push-in on a single raw potato with a green patch lying on a dark wooden board, hard side light, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up on black slate, side by side, a clean golden raw potato on the left and a raw potato with natural pale yellow-green skin and a few short pale sprouts on the right, realistic, not mouldy, not painted, hard side light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "إلا خضارت ولا نبتات، رد بالك: سموم طبيعية.",
-          "on_screen": "VERT + GERMES",
-          "broll_prompt": "Macro close-up of pale sprouts growing from the eyes of a raw potato, shallow depth of field, soft window light, no text, no logos, no brand names."
+          "text": "البطاطا الخضرا ولا النابتة يقدر يكون فيها سموم طبيعية.",
+          "on_screen": "TOXINES NATURELLES",
+          "broll_prompt": "Macro close-up of pale sprouts growing from the eyes of a greenish raw potato, shallow depth of field, soft window light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "خضرا بزاف، نابتة ولا مكمشة: لوحها.",
-          "on_screen": "TRÈS ABÎMÉE : JETTE",
-          "broll_prompt": "Static shot of three wrinkled sprouted potatoes set apart on a board next to a steel kitchen bin, cool light, no text, no logos, no brand names."
+          "text": "خضرا فبزاف د البلايص، نابتة ولا مكمشة: لوحها.",
+          "on_screen": "VERTE, GERMÉE, FRIPÉE : JETTE",
+          "broll_prompt": "Static shot of three wrinkled sprouted potatoes with green patches on a wooden board beside a steel kitchen bin, cool light, slow pan. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "بقعة صغيرة: حيدها وحيد حتى اللي حداها.",
+          "text": "بقعة صغيرة وحدة: حيدها وحيد حتى اللي حداها.",
           "on_screen": "RETIRE LARGEMENT",
-          "broll_prompt": "Close-up of a peeled raw potato resting on a board beside a small knife and thick potato peelings, soft daylight, no text, no logos, no brand names."
+          "broll_prompt": "Close-up of a peeled raw potato resting on a wooden board beside a small knife and thick potato peelings, soft daylight. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
           "text": "إلا كانت الماكلة مرّة، ما تاكلهاش.",
           "on_screen": "AMER : NE MANGE PAS",
-          "broll_prompt": "Static close-up of a steaming plate of cooked potato pieces with parsley, a fork resting beside the plate, warm light, no text, no logos, no brand names."
+          "broll_prompt": "Static close-up of a plate of cooked potato pieces with parsley, a fork resting beside the plate, gentle steam rising, warm light. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "خبيها فبلاصة باردة، ناشفة ومظلمة.",
+          "text": "البطاطا خبيها فبلاصة برودية، ناشفة ومظلمة.",
           "on_screen": "FRAIS, SEC, NOIR",
-          "broll_prompt": "Static shot of a burlap sack of sound potatoes standing in a dim dry pantry corner, one shaft of low light, no text, no logos, no brand names."
+          "broll_prompt": "Static shot of an open burlap sack of sound potatoes standing in a dim dry pantry corner, one shaft of low light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "صيفطها فواتساب لداركم.",
+          "text": "صيفطها لداركم فالواتساب.",
           "on_screen": "ENVOIE SUR WHATSAPP",
-          "broll_prompt": "Warm static shot of a few clean firm potatoes in a woven basket on a kitchen table, afternoon window light, no text, no logos, no brand names."
+          "broll_prompt": "Warm slow push-in on a few clean firm golden potatoes in a woven basket on a kitchen table, afternoon window light. No text, no logos, no brand names."
         }
       ],
       "fr_reference": [
-        "Le vert sur la pomme de terre compte.",
-        "Vert ou germes : signe de toxines naturelles.",
-        "Très verte, germée ou fripée : jette-la.",
-        "Un petit point vert : retire-le largement.",
+        "Ce vert sur la pomme de terre, ne le mange pas.",
+        "La pomme de terre verte ou germée peut contenir des toxines naturelles.",
+        "Verte à plusieurs endroits, germée ou fripée : jette-la.",
+        "Une seule petite tache : retire-la largement.",
         "Si le plat est amer, ne le mange pas.",
-        "Range-les au frais, au sec, dans le noir.",
-        "Envoie-le à ta famille sur WhatsApp."
+        "Range les pommes de terre au frais, au sec, dans le noir.",
+        "Envoie-la à ta famille sur WhatsApp."
       ],
       "search_keywords": [
         "pomme de terre germée",
@@ -13506,37 +13610,49 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources européennes (BfR, EFSA) : ce n'est pas du droit marocain. Chaque affirmation retrouvée dans l'avis du BfR.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "Le vert et les germes signalent un risque de glycoalcaloïdes, des toxines naturelles",
+            "scene": 1,
+            "claim": "Les parties vertes de la pomme de terre ne se mangent pas.",
             "status": "supported",
-            "note": "BfR (Allemagne), avis n° 010/2018 du 23/04/2018 ; EFSA, 11/08/2020 (composés naturels)"
+            "note": "BfR (Allemagne), avis n° 010/2018, relu le 26 déc. 2026."
+          },
+          {
+            "scene": 2,
+            "claim": "Les pommes de terre vertes ou germées peuvent contenir des toxines naturelles (glycoalcaloïdes).",
+            "status": "supported",
+            "note": "BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA."
           },
           {
             "scene": 3,
-            "claim": "Les pommes de terre vieilles, desséchées, vertes ou germées ne conviennent pas à la consommation",
+            "claim": "Verte à plusieurs endroits, germée ou fripée : elle ne convient pas à la consommation.",
             "status": "supported",
-            "note": "BfR, même avis"
+            "note": "BfR, avis n° 010/2018."
           },
           {
             "scene": 4,
-            "claim": "Les parties vertes et les yeux doivent être généreusement retirés",
+            "claim": "Une petite partie verte se retire généreusement.",
             "status": "supported",
-            "note": "BfR, même avis ; l'EFSA indique que l'épluchage réduit les glycoalcaloïdes de 25 à 75 %"
+            "note": "BfR, avis n° 010/2018."
           },
           {
             "scene": 5,
-            "claim": "Ne pas consommer un plat de pommes de terre au goût amer",
+            "claim": "Ne pas manger un plat de pommes de terre au goût amer.",
             "status": "supported",
-            "note": "BfR, même avis"
+            "note": "BfR, avis n° 010/2018."
           },
           {
             "scene": 6,
-            "claim": "Conserver dans un endroit frais, sombre et sec",
+            "claim": "Conserver au frais, au sec et à l'abri de la lumière.",
             "status": "supported",
-            "note": "BfR, même avis"
+            "note": "BfR, avis n° 010/2018."
+          },
+          {
+            "scene": 7,
+            "claim": "Les jeunes enfants ne devraient pas manger de pommes de terre non pelées (description YouTube).",
+            "status": "supported",
+            "note": "BfR, avis n° 010/2018."
           }
         ],
         "issues": [],
@@ -14857,42 +14973,42 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "ÉPICES : LOIN DU FEU",
-        "ary": "العطرية: بعيدة على العافية"
+        "fr": "MAUVAISE PLACE POUR TES ÉPICES",
+        "ary": "العطرية ماشي هنا!"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "العطرية فوق البوطة ماشي ف بلاصتها.",
+          "text": "العطرية حدا العافية ماشي فبلاصتها.",
           "on_screen": "",
-          "broll_prompt": "Slow push-in on a shelf of plain spice jars directly above a lit gas stove with a steaming pot, warm light, no text, no logos, no brand names."
+          "broll_prompt": "Extreme close-up of one open glass jar of vivid red ground spice on a narrow tiled ledge just behind a steaming pot, at pot-rim height, blue flame visible only under the pot, steam drifting across the jar mouth, hard side light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
           "text": "السخونية والبخار كيطيرو الريحة واللون.",
           "on_screen": "CHALEUR + VAPEUR",
-          "broll_prompt": "Close-up of steam rising from a steel pot toward a small plain glass spice jar standing nearby, backlight, no text, no logos, no brand names."
+          "broll_prompt": "Close-up of steam rising from a steel pot toward a small plain glass spice jar standing nearby, strong backlight, static camera, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "ما ترشش من البوكال فوق الطنجرة.",
+          "text": "ما ترشش من البوكال فوق الطنجرة، البخار كيدخل ليه.",
           "on_screen": "PAS SUR LA MARMITE",
           "broll_prompt": "Static close-up of a hand holding a plain spice jar upright, well away from a steaming pot on the stove, warm light, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "خود بمعلقة ناشفة.",
+          "text": "خود العطرية بمعلقة ناشفة.",
           "on_screen": "CUILLÈRE SÈCHE",
-          "broll_prompt": "Macro close-up of a dry small spoon holding orange ground spice above a small bowl, soft daylight, no text, no logos, no brand names."
+          "broll_prompt": "Macro close-up of a dry small spoon holding orange ground spice above a small bowl, soft daylight, static camera, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "خبيها ف البلاكار مسدودة، بعيدة على الضو.",
+          "text": "خبيها مسدودة فالبلاكار، بعيدة على الضو.",
           "on_screen": "PLACARD, DANS LE NOIR",
           "broll_prompt": "Static shot of closed plain glass spice jars lined up inside an open dim wooden cupboard, one soft beam of light, no text, no logos, no brand names."
         },
@@ -14901,7 +15017,7 @@
           "visual": "broll",
           "text": "شمها: إلا ضعافت الريحة، بدلها.",
           "on_screen": "SENS L'ARÔME",
-          "broll_prompt": "Close-up of a hand holding a small open dish of red ground spice near a face seen from the chin down, window light, no text, no logos, no brand names."
+          "broll_prompt": "Close-up of one hand slowly lifting a small open dish of red ground spice toward the camera, soft window light, plain kitchen behind, no text, no logos, no brand names."
         },
         {
           "role": "cta",
@@ -14912,11 +15028,11 @@
         }
       ],
       "fr_reference": [
-        "Les épices au-dessus du feu : mauvaise place.",
+        "Des épices près du feu : mauvaise place.",
         "Chaleur et vapeur abîment arôme et couleur.",
-        "Ne saupoudre pas le pot sur la marmite.",
-        "Prends avec une cuillère sèche.",
-        "Range-les au placard, loin de la lumière.",
+        "Ne saupoudre pas au-dessus de la marmite : la vapeur entre.",
+        "Prends les épices avec une cuillère sèche.",
+        "Range-les fermées au placard, loin de la lumière.",
         "Sens-les : arôme faible, remplace-les.",
         "Envoie-le à ta famille sur WhatsApp."
       ],
@@ -14928,37 +15044,43 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines. « Ou ta main » retiré (non sourcé).",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
-            "scene": 2,
-            "claim": "L'air, la lumière, l'humidité et la chaleur accélèrent la perte d'arôme et de couleur",
+            "scene": 1,
+            "claim": "Près de la cuisinière, les épices sont mal rangées.",
             "status": "supported",
-            "note": "University of Georgia, CAES Field Report « Check your cooking staples » (E. Andress, 2010)"
+            "note": "University of Georgia, CAES Field Report."
+          },
+          {
+            "scene": 2,
+            "claim": "La chaleur et l'humidité (ici la vapeur) accélèrent la perte d'arôme et de couleur.",
+            "status": "supported",
+            "note": "University of Georgia ; University of Maine Extension, bulletin 3109."
           },
           {
             "scene": 3,
-            "claim": "Ne pas saupoudrer les épices directement du pot au-dessus d'une marmite fumante",
+            "claim": "Ne pas saupoudrer du pot au-dessus d'une marmite : la vapeur apporte de l'humidité dans le pot.",
             "status": "supported",
-            "note": "University of Georgia ; University of Maine Extension, bulletin 3109 (la vapeur apporte de l'humidité et favorise les moisissures)"
+            "note": "University of Maine Extension, bulletin 3109."
           },
           {
             "scene": 4,
-            "claim": "Utiliser une cuillère sèche",
+            "claim": "Utiliser une cuillère sèche.",
             "status": "supported",
-            "note": "Mêmes sources"
+            "note": "University of Georgia ; University of Maine."
           },
           {
             "scene": 5,
-            "claim": "Garder dans un récipient fermé, dans un endroit sombre, frais et sec, loin de la cuisinière",
+            "claim": "Ranger bien fermé, dans un endroit sombre, frais et sec.",
             "status": "supported",
-            "note": "University of Georgia"
+            "note": "University of Georgia."
           },
           {
             "scene": 6,
-            "claim": "Sentir l'épice pour juger sa force",
+            "claim": "Sentir l'épice pour juger sa force (test de qualité, pas de sécurité).",
             "status": "supported",
-            "note": "University of Georgia"
+            "note": "University of Georgia."
           }
         ],
         "issues": [],

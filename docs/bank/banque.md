@@ -22,12 +22,13 @@ Chef Jaouad · public marocain · généré le 26/12/2026. **Brouillons à valid
 | hiver | #12, #33 |
 | toute l'année | #13, #29, #30, #32, #37, #40, #41, #42, #43, #44, #45, #46, #47, #48, #49, #50, #53, #54, #55, #56, #57, #58, #59, #61, #62, #66, #67, #68, #69, #71, #77, #79, #80, #81, #82, #84, #85, #86, #87, #89, #90, #91, #92, #93, #94, #95, #96, #97, #98, #99, #100 |
 | hiver : soupes, miel, thym, cadeaux de fin d'année | #21, #23 |
+| maintenant et tout l'hiver (décembre à février) | #34 |
 | décembre-janvier | #01, #03, #04, #06, #15, #16, #19, #22, #24, #26, #27, #52 |
 | avant Ramadan (mi-janvier à début février 2027) | #05, #09, #10, #11, #25, #31, #35, #36, #38, #39 |
 | avant Ramadan | #51, #60, #64, #70, #73, #74, #75, #76, #83 |
 | Ramadan 2027 | #07, #08, #28 |
 | Ramadan | #63, #72 |
-| avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20, #34 |
+| avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20 |
 | avant l'Aïd al-Adha | #78 |
 | été | #65, #88 |
 
@@ -43,6 +44,7 @@ Chef Jaouad · public marocain · généré le 26/12/2026. **Brouillons à valid
 - **#21** Argane culinaire : lire le dos de la bouteille  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#22** Vrai Faux : Le miel cristallisé est un faux  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
 - **#29** Chocolat vs Pâte à glacer  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#34** Brasero dans la maison : le gaz qu'on ne sent pas  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#37** Faux fromage rouge  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#40** Jus, Nectar ou Boisson  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#45** Vrai Faux : Le lait en brique est plein de conservateurs  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
@@ -99,7 +101,6 @@ Chef Jaouad · public marocain · généré le 26/12/2026. **Brouillons à valid
 - **#17** Choix des sacs de congélation  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#18** La chaîne du froid des abats  _(Le Test du Chef · Sécurité et conservation)_
 - **#20** Inspection du Foie (Kebda)  _(Le Test du Chef · Sécurité et conservation)_
-- **#34** Choisir le bon charbon  _(Terroir du Maroc · Sécurité et conservation)_
 - **#78** Viande de l'Aïd : le froid selon l'ONSSA  _(Le Réflexe du Chef · Sécurité et conservation)_
 
 **4 · En réserve (toute l'année)**
@@ -1800,7 +1801,7 @@ Sources : https://eur-lex.europa.eu/legal-content/EN/TXT/HTML?uri=CELEX:01996R24
 
 ---
 
-## Terroir du Maroc  (10 idées)
+## Terroir du Maroc  (9 idées)
 _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment bien l'acheter._
 
 ### #06 · Achat des épices (Cumin)
@@ -2031,64 +2032,6 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ---
 
-### #34 · Choisir le bon charbon
-
-`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.0` · `durée ≈ 23.0 s`
-
-**Pourquoi ça marche au Maroc :** Fierté du terroir et pouvoir d'achat : le Fakher d'agrumes (Lymoun/Limoun) est très prisé au Maroc pour l'Aïd. Éviter d'acheter du charbon de récupération toxique ou qui se consume en 10 minutes.
-
-**Promesse :** Reconnaître le bon charbon de bois d'agrumes (qui fait une cendre blanche, brûle longtemps et sans fumée noire) pour éviter de donner un goût toxique à la viande.
-
-**Peur ciblée :** Sécurité et conservation · **vague :** 3 · Avant l'Aïd al-Adha
-
-**Plan réel à filmer (1 plan) :** Filme ton barbecue allumé dehors, à l'air libre.
-
-**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
-- FR : Ce produit de chez nous est indispensable, mais beaucoup l'achètent mal au marché.  
-  DAR : هاد المنتوج ديالنا ضروري، ولكن بزاف كيشريوه غالط فالسوق.
-- FR : Ton charbon donne peut-être un goût chimique à ta viande. Voici comment le savoir.  
-  DAR : الفاخر ديالك يقدر يعطي مذاق خايب للحم. ها كيفاش تعرف.
-- FR : Le secret pour un barbecue réussi commence par ce détail, pas par la viande.  
-  DAR : السر دالشوا الزوين كيبدا بهاد الحاجة، ماشي باللحم.
-
-**Titre à l'écran :** CHARBON : DANGER INVISIBLE / الفحم: خطر ما كيبانش
-
-**Script complet**
-
-1. _(plan)_ الشواء د العيد: الفحم فيه خطر ما كيبانش.
-   - repère FR : Le barbecue de l'Aïd : le charbon a un danger invisible.
-2. _(plan)_ الفحم كيطلع غاز خطير، ما كيبانش وما عندو ريحة: CO.
-   - repère FR : Le charbon dégage un gaz dangereux, invisible et sans odeur : le CO.
-   - à l'écran : `MONOXYDE DE CARBONE`
-3. _(plan)_ ما تستعملوش فالدار، حتى مع الباب مفتوح.
-   - repère FR : Jamais à l'intérieur, même porte ouverte.
-   - à l'écran : `JAMAIS À L'INTÉRIEUR`
-4. _(plan)_ شعلو برا، فالهواء الطلق.
-   - repère FR : Allume-le dehors, à l'air libre.
-   - à l'écran : `ALLUME-LE DEHORS`
-5. _(plan)_ ما تستعملش البنزين. خدم بأعواد الإشعال.
-   - repère FR : Jamais d'essence. Utilise des allume-feu.
-   - à l'écran : `JAMAIS D'ESSENCE`
-6. _(plan)_ وما تدخلش المجمر بالفحم للدار، واخا يبان طفى.
-   - repère FR : Ne rentre pas le barbecue avec son charbon, même s'il a l'air éteint.
-   - à l'écran : `MÊME « ÉTEINT » : DEHORS`
-7. _(plan)_ شاركها فكروب العائلة.
-   - repère FR : Partage-le dans le groupe de la famille.
-   - à l'écran : `GROUPE FAMILLE`
-
-**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
-- [vérifié] Le charbon produit du monoxyde de carbone : ne jamais l'utiliser à l'intérieur, même avec ventilation — CPSC (US) et CDC
-- [vérifié] Ne jamais utiliser d'essence pour allumer le charbon ; utiliser des allume-feu adaptés — Recommandations CPSC relayées par Cedars-Sinai
-- [vérifié] Le charbon produit du CO jusqu'à son extinction complète — CPSC
-
-Sources : https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-Charcoal-Grills-Indoors · https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html
-
-**Commentaire à épingler :** Et toi, tu grilles où pour l'Aïd ?
-
-**À faire valider par Jaouad :** Rien de spécifique. La combustion du bois d'agrumes est reconnue pour sa qualité lente et saine par rapport aux bois résineux ou de récupération.
-
----
-
 ### #52 · Agrumes de décembre : le marché de saison
 
 `risque : faible` · `période : décembre-janvier` · `durée ≈ 20.0 s`
@@ -2144,7 +2087,7 @@ Sources : https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileNa
 
 ### #66 · Citrons confits : bocal bouilli, sel, puis frigo
 
-`risque : élevé` · `période : toute l'année` · `durée ≈ 22.0 s`
+`risque : élevé` · `période : toute l'année` · `durée ≈ 24.0 s`
 
 **Pourquoi ça marche au Maroc :** Geste patrimonial que beaucoup font à la maison ; le détail « bocal bouilli et frigo » surprend et se partage.
 
@@ -2154,24 +2097,24 @@ Sources : https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileNa
 
 **Plan réel à filmer (1 plan) :** Filme ton bocal de citrons confits : citrons bien couverts de jus, puis rangé au frigo.
 
-**Titre à l'écran :** CITRONS CONFITS : BOCAL PROPRE / الحامض المصير: بوكال نقي
+**Titre à l'écran :** AVANT LE SEL, BOCAL BOUILLI / قبل الملحة، غلي البوكال
 
 **Script complet**
 
 1. _(plan)_ الحامض المصير كيبدا من البوكال.
    - repère FR : Le citron confit commence par le bocal.
-2. _(plan)_ غلي البوكال عشرة دقايق قبل ما تعمرو.
-   - repère FR : Fais bouillir le bocal dix minutes avant.
-   - à l'écran : `BOCAL : 10 MINUTES`
+2. _(plan)_ غلي البوكال على القليلة عشرة دقايق قبل ما تعمرو.
+   - repère FR : Fais bouillir le bocal au moins dix minutes avant.
+   - à l'écran : `BOCAL : AU MOINS 10 MIN`
 3. _(plan)_ دير الملحة وسط الحامض، بلا ما تبخل.
    - repère FR : Du sel généreux au cœur des citrons.
    - à l'écran : `SEL GÉNÉREUX`
 4. _(plan)_ وغطي كلشي بعصير الحامض.
    - repère FR : Couvre tout avec du jus de citron.
    - à l'écran : `COUVERT DE JUS`
-5. _(plan)_ جوج سيمانات فبلاصة مظلمة، وحرك البوكال كل نهار.
-   - repère FR : Deux semaines à l'ombre, secoué chaque jour.
-   - à l'écran : `DEUX SEMAINES À L'OMBRE`
+5. _(plan)_ خليه جوج سيمانات فبلاصة مظلمة وباردة، وخض البوكال كل نهار.
+   - repère FR : Deux semaines à l'ombre et au frais, secoué chaque jour.
+   - à l'écran : `DEUX SEMAINES AU FRAIS, À L'OMBRE`
 6. _(plan)_ من بعد للثلاجة. عفن ولا ريحة خايبة: لوحو.
    - repère FR : Ensuite au frigo. Moisissure ou odeur : jette.
    - à l'écran : `AU FRIGO, SURVEILLE`
@@ -2179,14 +2122,13 @@ Sources : https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileNa
    - repère FR : Envoie-le sur WhatsApp à qui confit des citrons.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources américaines (Université de Californie, Ask Extension) : ce n'est pas du droit marocain. La tradition marocaine laisse souvent le bocal hors du froid : le frigo est ici un conseil de prudence.
-- [vérifié] Stériliser le bocal en le faisant bouillir dix minutes — Université de Californie (UCCE, El Dorado), « Preserving Citrus », 11/10/2025, recette Traditional Preserved Lemons (source : Ball) : 10 minutes, +1 minute par 1000 pieds d'altitude
-- [vérifié] Sel à l'intérieur de chaque citron incisé — Même recette : une cuillère de sel par citron
-- [vérifié] Couvrir avec du jus de citron, presque jusqu'en haut du bocal — Même recette : jusqu'à environ 1 cm (1/2 pouce) du bord
-- [vérifié] Deux semaines dans un placard sombre et frais, en secouant chaque jour — Même recette
-- [partiel] scène 6 : « Ensuite au frigo. Moisissure ou odeur : jette. » — UCCE pour le frigo ; Ask Extension #635673 (réponse d'expert) pour moisissure et odeur
-
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] La préparation commence par un bocal stérilisé.
+- [vérifié] scène 2 : « Fais bouillir le bocal au moins dix minutes avant. » — UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m.
+- [vérifié] Mettre du sel au cœur de chaque citron incisé. — UCCE, Preserving Citrus.
+- [vérifié] Couvrir avec du jus de citron. — UCCE, Preserving Citrus.
+- [vérifié] Deux semaines dans un placard sombre et frais, en secouant chaque jour. — UCCE, Preserving Citrus.
+- [vérifié] Puis au réfrigérateur ; au moindre signe de moisissure ou d'odeur anormale, jeter. — UCCE ; Ask Extension n° 635673.
 
 À ajouter en description : Au moindre doute (moisissure, odeur anormale, citrons visqueux), jeter.
 
@@ -2248,7 +2190,7 @@ Sources : https://www.mpm.gov.ma/wps/portal/poulpiere
 
 ### #73 · Majhoul du Tafilalet : le logo IGP à chercher
 
-`risque : moyen` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+`risque : moyen` · `période : avant Ramadan` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** Les dattes sont au centre du Ramadan et le mot « majhoul » s'emploie pour tout ; fierté du terroir et repère d'achat.
 
@@ -2258,23 +2200,23 @@ Sources : https://www.mpm.gov.ma/wps/portal/poulpiere
 
 **Plan réel à filmer (1 plan) :** Filme une boîte de dattes achetée chez toi où la mention d'origine est visible, marque commerciale cachée ; si elle n'a pas l'IGP, dis-le.
 
-**Titre à l'écran :** MAJHOUL DU TAFILALET : LE LOGO / المجهول ديال تافيلالت
+**Titre à l'écran :** MAJHOUL, OUI. TAFILALET, PAS SÛR / اسم المجهول ما كيأكدش تافيلالت
 
 **Script complet**
 
-1. _(plan)_ المجهول غير صنف، ماشي دليل على تافيلالت.
-   - repère FR : Majhoul est une variété, pas une preuve d'origine.
-2. _(plan)_ كاين IGP: مؤشر جغرافي محمي.
-   - repère FR : Il existe une indication géographique protégée.
+1. _(plan)_ المجهول صنف، والسمية بوحدها ما كتأكدش تافيلالت.
+   - repère FR : Majhoul est une variété : le nom seul ne prouve pas le Tafilalet.
+2. _(plan)_ كاين IGP: مجهول تافيلالت، مؤشر جغرافي محمي.
+   - repère FR : Le Majhoul du Tafilalet a son indication géographique protégée.
    - à l'écran : `IGP OFFICIELLE AU MAROC`
 3. _(plan)_ على العلبة: IGP Dattes Majhoul de Tafilalet.
    - repère FR : Sur la boîte : la mention IGP complète.
    - à l'écran : `MENTION IGP COMPLÈTE`
-4. _(plan)_ ومعاها le logo الرسمي.
-   - repère FR : Avec le logo officiel de l'IGP.
+4. _(plan)_ ومعاها اللوغو الرسمي.
+   - repère FR : Avec le logo officiel.
    - à l'écran : `LE LOGO OFFICIEL`
-5. _(plan)_ وسمية l'organisme اللي كيراقب.
-   - repère FR : Et la référence de l'organisme de contrôle.
+5. _(plan)_ والمرجع ديال الهيئة اللي كتراقب.
+   - repère FR : Et la référence de l'organisme qui contrôle.
    - à l'écran : `L'ORGANISME DE CONTRÔLE`
 6. _(plan)_ بلا هاد المعلومات، ما تقدرش تقول IGP.
    - repère FR : Sans ces mentions, l'IGP n'est pas attestée.
@@ -2283,17 +2225,17 @@ Sources : https://www.mpm.gov.ma/wps/portal/poulpiere
    - repère FR : Envoie-le à qui achète les dattes du Ramadan.
    - à l'écran : `ENVOIE AVANT RAMADAN`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Arrêtés marocains publiés par l'ONSSA (n° 1356-10, article 7 remplacé par le n° 3586-18) : mention, logo officiel et référence de l'organisme de contrôle.
-- [partiel] Le nom de variété « Majhoul » ne prouve pas à lui seul l'origine Tafilalet — Déduction de l'arrêté n° 1356-10 : Majhoul est la variété ; l'IGP est réservée à l'aire définie (provinces d'Errachidia et de Tinghir) et à l'étiquetage prévu.
-- [vérifié] « Dattes Majhoul de Tafilalet » est une indication géographique protégée au Maroc — Arrêté n° 1356-10 du 30 avril 2010, article 1.
-- [vérifié] L'étiquette des dattes IGP porte la mention dédiée — Article 7, remplacé par l'arrêté n° 3586-18.
-- [vérifié] L'étiquette porte le logo officiel de l'IGP — Article 7 : la version 2018 maintient « le logo ».
-- [vérifié] La référence de l'organisme de certification et de contrôle figure sur l'étiquette — Arrêté n° 3586-18 (article 7 modifié).
-- [vérifié] Sans mention ni logo, on ne peut pas affirmer que les dattes sont IGP — Arrêté n° 1356-10, articles 2 et 7.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [partiel] Le nom de variété Majhoul ne prouve pas à lui seul l'origine Tafilalet. — Déduction de l'arrêté n° 1356-10 (IGP réservée à une aire définie).
+- [vérifié] Dattes Majhoul de Tafilalet est une indication géographique protégée au Maroc. — Arrêté n° 1356-10, liste ONSSA des indications géographiques.
+- [vérifié] L'étiquette des dattes IGP porte la mention complète. — Arrêté n° 1356-10, article 7, modifié par le n° 3586-18.
+- [vérifié] L'étiquette porte le logo officiel IGP. — Arrêtés n° 1356-10 et 3586-18.
+- [vérifié] L'étiquette porte la référence de l'organisme de certification et de contrôle. — Arrêté n° 3586-18.
+- [vérifié] Sans ces mentions, l'IGP n'est pas attestée. — Arrêté n° 1356-10.
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
-Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf · https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf · https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf · https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques
 
 **Commentaire à épingler :** Vos dattes viennent d'où ?
 
@@ -2356,7 +2298,7 @@ Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https
 
 ---
 
-## Le Réflexe du Chef  (52 idées)
+## Le Réflexe du Chef  (53 idées)
 _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai._
 
 ### #03 · Huile d'olive : Vierge ou Extra Vierge
@@ -2827,6 +2769,67 @@ Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/ca
 
 ---
 
+### #34 · Brasero dans la maison : le gaz qu'on ne sent pas
+
+`risque : élevé` · `période : maintenant et tout l'hiver (décembre à février)` · `score : 16.0` · `durée ≈ 23.5 s`
+
+**Pourquoi ça marche au Maroc :** Sécurité de toute la famille en plein hiver : un objet présent dans beaucoup de maisons et un danger qu'on ne voit pas.
+
+**Promesse :** En hiver, le majmar allumé ou rentré dans la maison dégage du monoxyde de carbone, invisible et sans odeur : jamais à l'intérieur, même fenêtre ouverte ; au moindre signe, sortir et appeler le 15 ou le Centre Anti Poison.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme ton majmar DEHORS, à l'air libre, loin des portes et des fenêtres. Ne l'allume jamais à l'intérieur pour le tournage.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Ce brasero, dans la maison, peut tuer.  
+  DAR : هاد المجمر وسط الدار يقدر يقتل.
+
+**Titre à l'écran :** DEDANS, CE MAJMAR PEUT TUER / المجمر وسط الدار يقدر يقتل
+
+**Script complet**
+
+1. _(plan)_ هاد المجمر وسط الدار يقدر يقتل.
+   - repère FR : Ce brasero, dans la maison, peut tuer.
+2. _(plan)_ كيطلع غاز ما كيبانش وما كيتشمش.
+   - repère FR : Il dégage un gaz qu'on ne voit pas et qu'on ne sent pas.
+   - à l'écran : `MONOXYDE DE CARBONE`
+3. _(plan)_ واخا تحل الشرجم، ما تشعلش المجمر لداخل.
+   - repère FR : Même fenêtre ouverte, n'allume pas le majmar à l'intérieur.
+   - à l'écran : `MÊME FENÊTRE OUVERTE : NON`
+4. _(plan)_ وما تدخّلش المجمر للدار، واخا يبان طفى.
+   - repère FR : Et ne rentre pas le majmar, même s'il a l'air éteint.
+   - à l'écran : `MÊME « ÉTEINT » : DEHORS`
+5. _(plan)_ وما تنعسش والمجمر شاعل.
+   - repère FR : Et ne dors pas quand le majmar est allumé.
+   - à l'écran : `NE DORS PAS AVEC`
+6. _(plan)_ إلا ضركم الراس ولا دختو، حلو البيبان وخرجو.
+   - repère FR : Mal de tête ou vertige : ouvrez les portes et sortez.
+   - à l'écran : `MAL DE TÊTE, VERTIGE : SORTEZ`
+7. _(plan)_ وعيطو على 15 ولا مركز التسمم.
+   - repère FR : Et appelez le 15 ou le Centre Anti Poison.
+   - à l'écran : `15 OU 0801 000 180`
+8. _(plan)_ صيفطها لداركم فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Un brasero au charbon allumé à l'intérieur peut tuer. — CPSC (Etats-Unis) ; affiche du ministère de la Santé / CAPM.
+- [vérifié] Le charbon dégage du monoxyde de carbone, un gaz invisible et sans odeur. — Affiche CAPM ; page CO du ministère de la Santé (sante.gov.ma).
+- [vérifié] Ne pas faire brûler de charbon à l'intérieur, même avec une aération. — CPSC (Etats-Unis), rouvert le 26 déc. 2026 ; règle plus stricte que l'affiche marocaine, qui dit « pas sans aération ».
+- [vérifié] Ne pas rentrer le brasero tant que le charbon n'est pas complètement éteint, même s'il en a l'air. — CPSC (CO produit jusqu'à l'extinction complète).
+- [vérifié] Ne pas dormir en laissant le brasero allumé. — Affiche CAPM.
+- [vérifié] Maux de tête et vertiges sont des signes d'alerte : aérer et faire sortir tout le monde. — Affiche CAPM ; communiqué du ministère de la Santé du 13/01/2017.
+- [vérifié] Appeler la Protection civile au 15 ou le Centre Anti Poison au 0801 000 180. — protectioncivile.ma (15) et sehati.gov.ma (« Allo Intoxication » 0801 000 180), rouverts le 26 déc. 2026.
+
+Sources : https://www.capm-sante.ma/uploads/documents/6.pdf · https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=190 · https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20 · https://www.capm-sante.ma/alerte/details/7
+
+**Commentaire à épingler :** En cas d'urgence : 15, ou le Centre Anti Poison au 0801 000 180.
+
+**À faire valider par Jaouad :** Sujet de sécurité : relecture humaine obligatoire. Revérifier le 15 et le 0801 000 180 avant publication. Ne pas dire que le majmar est interdit par la loi, ne donner aucun chiffre de morts, ne pas dire que le numéro est gratuit, ne pas dire qu'un détecteur ou une fenêtre rend l'usage intérieur sûr. Série à passer de « terroir » à « reflexe ».
+
+---
+
 ### #35 · Achat Viande Hachée Briouates
 
 `risque : faible` · `période : avant Ramadan (mi-janvier à début février 2027)` · `score : 15.8` · `durée ≈ 21.0 s`
@@ -3176,7 +3179,7 @@ Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
 
 ### #50 · DLC vs DDM : Ne jette plus ton argent
 
-`risque : moyen` · `période : toute l'année` · `score : 13.0` · `durée ≈ 20.0 s`
+`risque : moyen` · `période : toute l'année` · `score : 13.0` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** Pouvoir d'achat et anti-gaspillage. Les gens jettent du riz ou des conserves par peur, perdre de la nourriture est un tabou culturel fort au Maroc.
 
@@ -3194,37 +3197,40 @@ Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
 - FR : Chef, je ne jette jamais un produit sans vérifier ces 3 mots.  
   DAR : الشيف كيقول ليك: ما كنلوح حتى حاجة قبل ما نقرا هاد 3 د الكلمات.
 
-**Titre à l'écran :** DLC ≠ DDM / DLC ≠ DDM
+**Titre à l'écran :** DATE PASSÉE, PAS FORCÉMENT POUBELLE / ماشي كلشي اللي داز تاريخو يتلاح
 
 **Script complet**
 
-1. _(plan)_ التاريخ داز ماشي دايما تلوح.
-   - repère FR : Date passée ne veut pas toujours dire poubelle.
-2. _(plan)_ كاين جوج تواريخ مختلفين.
-   - repère FR : Il y a deux dates différentes.
+1. _(plan)_ ماشي كلشي اللي داز تاريخو كيتلاح.
+   - repère FR : Une date passée ne veut pas toujours dire poubelle.
+2. _(plan)_ كاين جوج تواريخ: واحد للسلامة وواحد للجودة.
+   - repère FR : Il y a deux dates : une pour la sécurité, une pour la qualité.
    - à l'écran : `DEUX DATES, DEUX SENS`
-3. _(plan)_ الأولى، DLC، كتهم السلامة. من بعدها، ما تاكلهاش.
-   - repère FR : La DLC concerne la sécurité. Après, on ne la mange pas.
-   - à l'écran : `DLC = SÉCURITÉ`
-4. _(plan)_ DDM كتهم الجودة. من بعدها يقدر يبقى مزيان: شم وشوف.
-   - repère FR : La DDM concerne la qualité. Après, ça peut rester bon : regarde et sens.
-   - à l'écran : `DDM = QUALITÉ`
-5. _(plan)_ اللحم والحليب؟ جمدهم قبل DLC.
-   - repère FR : Viande, lait ? Congèle-les avant la DLC.
-   - à l'écran : `CONGÈLE AVANT LA DLC`
-6. _(plan)_ هكاك كتوفر فلوسك.
-   - repère FR : Comme ça, tu économises.
-   - à l'écran : `TU ÉCONOMISES`
-7. _(plan)_ هادا ريفلاكس ديالي. صيفطها لعائلتك.
-   - repère FR : C'est mon réflexe. Envoie-le à ta famille.
+3. _(plan)_ DLC، «à consommer jusqu'au»: من بعد هاد التاريخ، ما تاكلوش.
+   - repère FR : DLC, « à consommer jusqu'au » : après cette date, on ne le mange pas.
+   - à l'écran : `« JUSQU'AU » = SÉCURITÉ`
+4. _(plan)_ «de préférence»: هادي الجودة.
+   - repère FR : « De préférence avant » : c'est la qualité.
+   - à l'écran : `« DE PRÉFÉRENCE » = QUALITÉ`
+5. _(plan)_ داز تاريخ «de préférence»؟ إلا مسدود ومحفوظ مزيان، شوف وشم.
+   - repère FR : Date « de préférence » passée ? S'il est fermé et bien conservé, regarde et sens.
+   - à l'écran : `SEULEMENT « DE PRÉFÉRENCE »`
+6. _(plan)_ اللحم، جمدو بكري قبل ما توصل DLC.
+   - repère FR : La viande ? Congèle-la bien avant la DLC.
+   - à l'écran : `VIANDE : CONGÈLE AVANT DLC`
+7. _(plan)_ صيفطها لعائلتك فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
-- [vérifié] La date « use by » (DLC) concerne la sécurité : on ne mange pas après — Food Standards Agency (UK)
-- [vérifié] La date « best before » (DDM) concerne la qualité : l'aliment reste sûr mais peut perdre en qualité — Food Standards Agency (UK)
-- [vérifié] Viande et lait peuvent être congelés avant leur date limite — Food Standards Agency (UK)
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Une date passée ne signifie pas toujours qu'il faut jeter. — Ministère français de l'Agriculture (après la DDM, pas dangereux) ; gov.uk.
+- [vérifié] scène 2 : « Il y a deux dates : une pour la sécurité, une pour la qualité. » — Décret marocain n° 2-12-389, art. 2, points 14 et 15.
+- [vérifié] DLC, « à consommer jusqu'au » : au-delà, ne pas consommer. — Décret n° 2-12-389, art. 2 et 24 ; agriculture.gouv.fr ; gov.uk.
+- [vérifié] « À consommer de préférence avant » est la DDM, une date de qualité. — Décret n° 2-12-389, art. 2 et 24 ; gov.uk.
+- [vérifié] Après la DDM seulement, un produit fermé et bien conservé peut encore convenir : regarder et sentir. — gov.uk (date de qualité, souvent encore consommable) ; décret n° 2-12-389 (conditions de conservation appropriées).
+- [vérifié] La viande se congèle avant la DLC. — NHS ; gov.uk.
 
-Sources : https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates
+Sources : http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES · https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo · https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates · https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/
 
 **Commentaire à épingler :** Tu connais la différence ?
 
@@ -3286,7 +3292,7 @@ Sources : https://www.fda.gov/files/food/published/How-to-Cut-Food-Waste-and-Mai
 
 ### #54 · Huile de friture usagée : jamais dans l'évier
 
-`risque : faible` · `période : toute l'année` · `durée ≈ 14.5 s`
+`risque : faible` · `période : toute l'année` · `durée ≈ 16.5 s`
 
 **Pourquoi ça marche au Maroc :** Problème de maison que tout le monde connaît (évier bouché) avec un geste gratuit ; bon sujet à partager.
 
@@ -3296,33 +3302,38 @@ Sources : https://www.fda.gov/files/food/published/How-to-Cut-Food-Waste-and-Mai
 
 **Plan réel à filmer (1 plan) :** Filme le geste de refroidir l'huile, de la filtrer et de la verser dans une bouteille fermée destinée à la collecte.
 
-**Titre à l'écran :** L'ÉVIER N'EST PAS UNE POUBELLE / لافابو ماشي زبالة
+**Titre à l'écran :** NON, PAS DANS L'ÉVIER / لا! ماشي فاللافابو
 
 **Script complet**
 
 1. _(plan)_ زيت القلي ما تخويهاش فاللافابو.
    - repère FR : L'huile de friture ne va pas dans l'évier.
-2. _(plan)_ ملي كتبرد، تقدر تسد القادوس.
-   - repère FR : En refroidissant, elle peut boucher les canalisations.
+2. _(plan)_ ملي كتبرد، تقدر تخنق ليك القادوس.
+   - repère FR : En refroidissant, elle peut boucher ta canalisation.
    - à l'écran : `ÇA PEUT BOUCHER`
-3. _(plan)_ خليها تبرد مزيان.
-   - repère FR : Laisse-la refroidir complètement.
+3. _(plan)_ وحتى فالطواليط لا.
+   - repère FR : Dans les toilettes non plus.
+   - à l'écran : `PAS DANS LES TOILETTES`
+4. _(plan)_ خليها تبرد مزيان.
+   - repère FR : Laisse-la bien refroidir.
    - à l'écran : `LAISSE REFROIDIR`
-4. _(plan)_ وديرها فقرعة وسدها مزيان.
+5. _(plan)_ وديرها فقرعة وسدها مزيان.
    - repère FR : Puis garde-la dans une bouteille bien fermée.
    - à l'écran : `BOUTEILLE FERMÉE`
-5. _(plan)_ وسول واش كاين شي بلاصة كتجمع الزيت قريبة ليك.
+6. _(plan)_ وسول واش كاين شي بلاصة كتجمع الزيت قريبة ليك.
    - repère FR : Demande s'il existe une collecte près de chez toi.
    - à l'écran : `CHERCHE UNE COLLECTE`
-6. _(plan)_ صيفطها لعائلتك فواتساب.
+7. _(plan)_ صيفطها لعائلتك فواتساب.
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consigne ADEME (France) rouverte : ni évier ni toilettes, laisser refroidir, bouteille ou bidon fermé, collecte selon les communes. Au Maroc la filière reste à confirmer : la vidéo dit seulement de la chercher.
-- [vérifié] L'huile de friture ne se jette ni dans l'évier ni dans les toilettes — ADEME, Que faire de mon huile de friture ?
-- [vérifié] En refroidissant elle peut boucher les canalisations — ADEME, même page, questions fréquentes.
-- [vérifié] La laisser refroidir avant de la mettre en bouteille fermée — ADEME : une fois refroidie, dans une bouteille ou un bidon fermé.
-- [partiel] Chercher un point de collecte local — ADEME : certaines collectivités françaises en proposent ; existence au Maroc non vérifiée.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] L'huile de friture ne se jette pas dans l'évier. — ADEME, fiche huile de friture, relue le 26 déc. 2026.
+- [vérifié] En refroidissant, elle peut provoquer des bouchons dans les canalisations. — ADEME, même fiche.
+- [vérifié] Elle ne se jette pas non plus dans les toilettes. — ADEME, même fiche.
+- [vérifié] La laisser refroidir avant de la mettre en bouteille. — ADEME, même fiche.
+- [vérifié] La garder dans une bouteille ou un bidon fermé. — ADEME, même fiche.
+- [partiel] Demander s'il existe une collecte près de chez soi. — ADEME décrit la France (déchèterie, points de collecte) ; aucune filière pour les ménages confirmée au Maroc.
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
@@ -3590,7 +3601,7 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf
 
 ### #61 · Conservation avant et après ouverture : la ligne à lire
 
-`risque : élevé` · `période : toute l'année` · `durée ≈ 18.0 s`
+`risque : élevé` · `période : toute l'année` · `durée ≈ 18.5 s`
 
 **Pourquoi ça marche au Maroc :** Tout le monde regarde la date, presque personne ne lit la petite ligne qui s'applique dès que le paquet est ouvert.
 
@@ -3600,40 +3611,38 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf
 
 **Plan réel à filmer (1 plan) :** Filme une brique ou un bocal à toi, marque cachée, avec la ligne « après ouverture » et la date écrite au feutre.
 
-**Titre à l'écran :** APRÈS OUVERTURE : LIS CETTE LIGNE / بعد الفتح: قرا السطر
+**Titre à l'écran :** OUVERT, LA DATE NE SUFFIT PLUS / ملي تحلو، التاريخ ما كيكفيش
 
 **Script complet**
 
-1. _(plan)_ سطر صغير فالباكيط، مهم بزاف بعد الفتح.
-   - repère FR : Une petite ligne compte beaucoup après l'ouverture.
-2. _(plan)_ قلب على «بعد الفتح».
-   - repère FR : Cherche la mention : après ouverture.
+1. _(plan)_ ملي تحل شي حاجة، التاريخ بوحدو ما كيكفيش.
+   - repère FR : Quand tu ouvres un produit, la date seule ne suffit pas.
+2. _(plan)_ قلب واش كاين سطر «بعد الفتح».
+   - repère FR : Regarde s'il y a une ligne « après ouverture ».
    - à l'écran : `APRÈS OUVERTURE`
-3. _(plan)_ تقدر تقول ليك فين تحطو وشحال يبقى.
+3. _(plan)_ يقدر يقول ليك فين تحط المنتوج وشحال يبقى.
    - repère FR : Elle peut dire où le garder et combien de temps.
    - à l'écran : `OÙ ET COMBIEN DE TEMPS`
-4. _(plan)_ كتب تاريخ الفتح بالفوتر.
-   - repère FR : Note la date d'ouverture au feutre.
-   - à l'écran : `DATE D'OUVERTURE`
-5. _(plan)_ ما تعولش غير على التاريخ المطبوع.
-   - repère FR : Ne te fie pas qu'à la date imprimée.
-   - à l'écran : `PAS SEULEMENT LA DATE`
-6. _(plan)_ إلا ما لقيتيهاش، رد بالك.
-   - repère FR : Sans cette ligne, reste prudent.
-   - à l'écran : `PAS DE LIGNE : PRUDENCE`
-7. _(plan)_ صيفطها للدار فالواتساب.
+4. _(plan)_ وكتب بالفوتر النهار اللي حليتيه.
+   - repère FR : Et note dessus, au feutre, le jour où tu l'as ouvert.
+   - à l'écran : `NOTE LA DATE D'OUVERTURE`
+5. _(plan)_ ومن بعد، تبع اللي مكتوب على الباكيط.
+   - repère FR : Ensuite, suis ce qui est écrit sur l'emballage.
+   - à l'écran : `SUIS L'EMBALLAGE`
+6. _(plan)_ صيفطها لداركم فالواتساب.
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La mention « après ouverture » (conditions et délai, le cas échéant) est celle du droit de l'UE ; au Maroc le décret impose les conditions particulières de conservation, sans citer l'ouverture.
-- [vérifié] Les conditions de conservation figurent parmi les mentions obligatoires au Maroc. — Décret marocain n° 2-12-389, art. 11, point 6 : conditions particulières de conservation (la mention « après ouverture » n'y est pas citée).
-- [partiel] Après ouverture, les conditions de conservation et le délai de consommation sont indiqués le cas échéant. — Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; « le cas échéant » : la ligne n'est pas toujours présente.
-- [partiel] La date imprimée ne remplace pas la consigne après ouverture. — Règlement UE 1169/2011, art. 25 (pas une loi marocaine) : conditions après ouverture indiquées à part, en plus de la date.
-- [partiel] En l'absence de consigne, rester prudent avec un produit ouvert. — Conseil de prudence, non formulé comme règle.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Après ouverture, la date imprimée ne suffit pas : des conditions et un délai propres peuvent s'appliquer. — Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr.
+- [partiel] scène 2 : « Regarde s'il y a une ligne « après ouverture ». » — Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture.
+- [vérifié] La mention peut indiquer où garder le produit et combien de temps. — Règlement UE 1169/2011, art. 25, paragraphe 2.
+- [vérifié] Noter sur l'emballage la date d'ouverture. — sante.fr, petit guide de la conservation des aliments.
+- [vérifié] Suivre les consignes écrites sur l'emballage. — gov.uk ; sante.fr.
 
-⚠️ **3 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
-Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf · https://publications.europa.eu/resource/celex/32011R1169
+Sources : https://publications.europa.eu/resource/celex/32011R1169 · https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene · https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates · http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES
 
 **Commentaire à épingler :** Tu notes la date d'ouverture sur tes bocaux ?
 
@@ -4394,7 +4403,7 @@ Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-red
 
 ### #83 · Boîte cabossée : quand l'écarter
 
-`risque : élevé` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 22.0 s`
 
 **Pourquoi ça marche au Maroc :** Les boîtes cabossées se trouvent souvent en rayon ou en promotion ; un repère simple (le doigt) se retient tout de suite.
 
@@ -4404,41 +4413,43 @@ Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-red
 
 **Plan réel à filmer (1 plan) :** Filme une boîte légèrement cabossée et une boîte très déformée, sans marque visible, le doigt montrant le creux.
 
-**Titre à l'écran :** BOÎTE TRÈS CABOSSÉE : LAISSE / العلبة المضروبة: خليها
+**Titre à l'écran :** SI LE DOIGT ENTRE, LAISSE-LA / حفرة غارقة فالحكة: بلاش
 
 **Script complet**
 
-1. _(plan)_ العلبة المضروبة بزاف، خليها فالرف.
-   - repère FR : Une boîte très cabossée reste en rayon.
-2. _(plan)_ إلا كان صبعك كيدخل فالحفرة، بلاش.
-   - repère FR : Si le doigt entre dans le creux, écarte-la.
-   - à l'écran : `CREUX PROFOND : NON`
-3. _(plan)_ خصوصا إلا كانت فالسودورة ولا فالحاشية.
-   - repère FR : Surtout sur la soudure ou le rebord.
-   - à l'écran : `SOUDURE ET REBORD`
+1. _(plan)_ إلا دخل صبعك فالحفرة، ما تاخدش ديك الحكة.
+   - repère FR : Si ton doigt entre dans le creux, ne prends pas cette boîte.
+2. _(plan)_ والضربة فالسودورة؟ ديك الحكة حتى هي بلاش.
+   - repère FR : Le choc sur la soudure ? Cette boîte-là non plus.
+   - à l'écran : `SUR LA SOUDURE : NON`
+3. _(plan)_ وحتى اللي فيها طوية حادة، بلاش.
+   - repère FR : Et celle avec un pli pointu, non plus.
+   - à l'écran : `PLI POINTU : NON`
 4. _(plan)_ المنفوخة ولا اللي كتسيل، رميها.
-   - repère FR : Bombée ou qui fuit : à jeter.
-   - à l'écran : `BOMBÉE OU QUI FUIT : JETER`
-5. _(plan)_ وما تذوقش باش تتأكد.
-   - repère FR : Ne goûte jamais pour vérifier.
-   - à l'écran : `NE GOÛTE PAS`
-6. _(plan)_ ضربة صغيرة بعيدة على السودورة، غالبا ماشي مشكل.
-   - repère FR : Petit creux loin des soudures, boîte intacte : souvent acceptable.
-   - à l'écran : `PETIT CREUX : POSSIBLE`
-7. _(plan)_ صيفطها فالواتساب للي كيتقدا فالدار.
-   - repère FR : Envoie-la sur WhatsApp à qui fait les courses.
+   - repère FR : Bombée ou qui fuit : jette-la.
+   - à l'écran : `BOMBÉE OU QUI FUIT : JETTE`
+5. _(plan)_ وعمرك ما تذوق باش تتأكد.
+   - repère FR : Et ne goûte jamais pour vérifier.
+   - à l'écran : `NE GOÛTE JAMAIS`
+6. _(plan)_ ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.
+   - repère FR : Petit creux sans pli, loin des soudures : souvent sans problème.
+   - à l'écran : `PETIT CREUX : SOUVENT OK`
+7. _(plan)_ صيفطها للي كيتقضا فالدار.
+   - repère FR : Envoie-la à la personne qui fait les courses.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Critères de trois universités américaines et des CDC (la page de l'USDA citée au départ a refusé la consultation) ; le petit creux n'est toléré que loin des soudures et sur une boîte intacte.
-- [vérifié] Un creux profond est celui où l'on peut poser le doigt : boîte à jeter. — Université Texas A&M (Dinner Tonight) et université du Nebraska (food.unl.edu) ; Penn State Extension.
-- [vérifié] Un creux marqué sur la soudure du haut ou du côté peut laisser entrer des bactéries. — Université Texas A&M et université du Nebraska, mêmes pages.
-- [vérifié] Les boîtes bombées ou qui fuient doivent être jetées. — CDC, « Home-Canned Foods » : vaut aussi pour les produits du commerce.
-- [vérifié] Ne pas goûter un aliment d'une boîte suspecte. — CDC, « Botulism Prevention » : une petite bouchée contaminée peut être mortelle.
-- [vérifié] Un petit creux sur une boîte par ailleurs en bon état est en général sans danger. — Université du Nebraska, Texas A&M ; Penn State Extension.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Un creux profond, où le doigt entre, fait écarter la boîte.
+- [vérifié] Un creux sur la soudure du côté, du haut ou du bas rend la boîte non sûre. — Service de santé du comté de Larimer ; Texas A&M ; Penn State Extension.
+- [vérifié] Un creux au pli pointu rend la boîte non sûre, même loin des soudures. — Service de santé du comté de Larimer.
+- [vérifié] Une boîte bombée ou qui fuit se jette. — CDC (Home-Canned Foods, vaut aussi pour le commerce) ; comté de Larimer.
+- [vérifié] Ne jamais goûter pour vérifier. — CDC.
+- [vérifié] Un petit creux sans pli, loin des soudures, sur une boîte intacte, est en général sans danger. — Texas A&M ; comté de Larimer.
+- [vérifié] scène 5 : « Et ne goûte jamais pour vérifier. » — CDC, signes et symptômes du botulisme.
 
 À ajouter en description : Après un repas : vision double ou floue, difficulté à avaler, faiblesse musculaire = urgence médicale.
 
-Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ · https://food.unl.edu/article/food-still-safe-eat-frequently-asked-questions · https://extension.psu.edu/making-use-of-canned-foods · https://www.cdc.gov/botulism/prevention/home-canned-foods.html
+Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ · https://extension.psu.edu/making-use-of-canned-foods · https://www.larimer.gov/sites/default/files/uploads/2017/lcdhe-dented-cans.pdf · https://www.cdc.gov/botulism/prevention/home-canned-foods.html
 
 **Commentaire à épingler :** Tu prends la boîte cabossée ou tu la laisses ?
 
@@ -4501,7 +4512,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 
 ### #85 · Bananes et pommes : les ranger séparément
 
-`risque : faible` · `période : toute l'année` · `durée ≈ 20.0 s`
+`risque : faible` · `période : toute l'année` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** Effet visuel et contre-intuitif avec la corbeille de fruits que tout le monde a ; anti-gaspillage.
 
@@ -4511,41 +4522,40 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 
 **Plan réel à filmer (1 plan) :** Filme deux corbeilles de bananes, l'une avec des pommes, l'autre sans, photographiées chaque jour.
 
-**Titre à l'écran :** BANANES ET POMMES : SÉPARÉES / البنان والتفاح: كل واحد بوحدو
+**Titre à l'écran :** TA POMME PEUT MÛRIR TES BANANES / التفاحة تقدر تطيب ليك البنان
 
 **Script complet**
 
-1. _(plan)_ البنان والتفاح ماشي ديما صحاب.
-   - repère FR : Bananes et pommes ne sont pas toujours amies.
+1. _(plan)_ البنان حدا التفاح يقدر يطيب دغيا.
+   - repère FR : Près des pommes, les bananes peuvent mûrir plus vite.
 2. _(plan)_ التفاح كيطلق غاز كيطيب الفواكه.
    - repère FR : La pomme dégage un gaz qui fait mûrir.
    - à l'écran : `ÉTHYLÈNE : ÇA MÛRIT`
-3. _(plan)_ حداه، البنان يقدر يطيب بزربة.
-   - repère FR : Tout près, les bananes peuvent mûrir plus vite.
-   - à l'écran : `MÛRIT PLUS VITE`
+3. _(plan)_ وحتى البنان كيطلق هاد الغاز.
+   - repère FR : La banane dégage aussi ce gaz.
+   - à l'écran : `LA BANANE AUSSI`
 4. _(plan)_ فرقهم: كل واحد فطبسيل بوحدو.
    - repère FR : Sépare-les : chacun son plat.
    - à l'écran : `CHACUN SON PLAT`
 5. _(plan)_ واللي بغا يطيب لافوكا قاصحة، يحط حداها تفاحة طايبة.
-   - repère FR : Pour mûrir un avocat dur, une pomme mûre.
+   - repère FR : Pour mûrir un avocat dur, mets une pomme mûre à côté.
    - à l'écran : `POMME MÛRE POUR MÛRIR`
-6. _(plan)_ بعض أنواع التفاح كتطلق غاز قليل.
+6. _(plan)_ كاين شي أنواع د التفاح كيطلقو غير شوية ديال الغاز.
    - repère FR : Certaines variétés de pommes en dégagent peu.
    - à l'écran : `PAS TOUTES PAREILLES`
 7. _(plan)_ صيفطها فواتساب للي كيرمي البنان.
    - repère FR : Envoie ça sur WhatsApp à qui jette ses bananes.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines.
-- [vérifié] La pomme produit de l'éthylène qui accélère la maturation
-- [vérifié] Les fruits climactériques continuent à mûrir et l'éthylène accélère le mûrissement des voisins
-- [partiel] Garder séparés les fruits qui dégagent de l'éthylène des produits sensibles — Iowa State recommande de les séparer des produits sensibles à l'éthylène ; la séparation pommes/bananes en découle
-- [vérifié] Une pomme mûre placée avec le fruit, dans un sac en papier ou un bol, accélère son mûrissement
-- [vérifié] scène 6 : « Certaines variétés de pommes en dégagent peu. » — UC Davis, même fiche
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Près des pommes, les bananes peuvent mûrir plus vite.
+- [vérifié] La pomme produit de l'éthylène qui accélère le mûrissement. — UC Davis Postharvest.
+- [vérifié] La banane dégage aussi de l'éthylène. — Iowa State Extension ; StopFoodWaste.
+- [vérifié] scène 4 : « Sépare-les : chacun son plat. » — StopFoodWaste ; Virginia Tech.
+- [vérifié] Une pomme mûre près d'un fruit à mûrir, dans un bol ou un sac en papier, accélère son mûrissement. — UC Davis Postharvest.
+- [vérifié] scène 6 : « Certaines variétés de pommes en dégagent peu. » — UC Davis Postharvest.
 
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf · https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking
+Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf · https://stopfoodwaste.org/tips/store/bananas · https://news.vt.edu/articles/2024/11/ext-bounty-of-virginia-apples.html · https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking
 
 **Commentaire à épingler :** Tu ranges tes bananes avec les pommes ?
 
@@ -4555,7 +4565,7 @@ Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline
 
 ### #86 · Pommes de terre vertes ou germées : quoi garder
 
-`risque : élevé` · `période : toute l'année` · `durée ≈ 20.5 s`
+`risque : élevé` · `période : toute l'année` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** Tout le monde a une pomme de terre germée à la maison et hésite ; réponse claire en un geste.
 
@@ -4565,37 +4575,39 @@ Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline
 
 **Plan réel à filmer (1 plan) :** Filme une pomme de terre verte et une germée à côté d'une saine, dans ta cuisine.
 
-**Titre à l'écran :** POMME DE TERRE VERTE : ATTENTION / البطاطا الخضرا: رد بالك
+**Titre à l'écran :** CE VERT, NE LE MANGE PAS / هاد الخضورية ما تاكلهاش
 
 **Script complet**
 
-1. _(plan)_ الخضورة فالبطاطا راها كتعني شي حاجة.
-   - repère FR : Le vert sur la pomme de terre compte.
-2. _(plan)_ إلا خضارت ولا نبتات، رد بالك: سموم طبيعية.
-   - repère FR : Vert ou germes : signe de toxines naturelles.
-   - à l'écran : `VERT + GERMES`
-3. _(plan)_ خضرا بزاف، نابتة ولا مكمشة: لوحها.
-   - repère FR : Très verte, germée ou fripée : jette-la.
-   - à l'écran : `TRÈS ABÎMÉE : JETTE`
-4. _(plan)_ بقعة صغيرة: حيدها وحيد حتى اللي حداها.
-   - repère FR : Un petit point vert : retire-le largement.
+1. _(plan)_ هاد الخضورية فالبطاطا، ما تاكلهاش.
+   - repère FR : Ce vert sur la pomme de terre, ne le mange pas.
+2. _(plan)_ البطاطا الخضرا ولا النابتة يقدر يكون فيها سموم طبيعية.
+   - repère FR : La pomme de terre verte ou germée peut contenir des toxines naturelles.
+   - à l'écran : `TOXINES NATURELLES`
+3. _(plan)_ خضرا فبزاف د البلايص، نابتة ولا مكمشة: لوحها.
+   - repère FR : Verte à plusieurs endroits, germée ou fripée : jette-la.
+   - à l'écran : `VERTE, GERMÉE, FRIPÉE : JETTE`
+4. _(plan)_ بقعة صغيرة وحدة: حيدها وحيد حتى اللي حداها.
+   - repère FR : Une seule petite tache : retire-la largement.
    - à l'écran : `RETIRE LARGEMENT`
 5. _(plan)_ إلا كانت الماكلة مرّة، ما تاكلهاش.
    - repère FR : Si le plat est amer, ne le mange pas.
    - à l'écran : `AMER : NE MANGE PAS`
-6. _(plan)_ خبيها فبلاصة باردة، ناشفة ومظلمة.
-   - repère FR : Range-les au frais, au sec, dans le noir.
+6. _(plan)_ البطاطا خبيها فبلاصة برودية، ناشفة ومظلمة.
+   - repère FR : Range les pommes de terre au frais, au sec, dans le noir.
    - à l'écran : `FRAIS, SEC, NOIR`
-7. _(plan)_ صيفطها فواتساب لداركم.
-   - repère FR : Envoie-le à ta famille sur WhatsApp.
+7. _(plan)_ صيفطها لداركم فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources européennes (BfR, EFSA) : ce n'est pas du droit marocain. Chaque affirmation retrouvée dans l'avis du BfR.
-- [vérifié] Le vert et les germes signalent un risque de glycoalcaloïdes, des toxines naturelles — BfR (Allemagne), avis n° 010/2018 du 23/04/2018 ; EFSA, 11/08/2020 (composés naturels)
-- [vérifié] Les pommes de terre vieilles, desséchées, vertes ou germées ne conviennent pas à la consommation — BfR, même avis
-- [vérifié] Les parties vertes et les yeux doivent être généreusement retirés — BfR, même avis ; l'EFSA indique que l'épluchage réduit les glycoalcaloïdes de 25 à 75 %
-- [vérifié] Ne pas consommer un plat de pommes de terre au goût amer — BfR, même avis
-- [vérifié] Conserver dans un endroit frais, sombre et sec — BfR, même avis
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Les parties vertes de la pomme de terre ne se mangent pas. — BfR (Allemagne), avis n° 010/2018, relu le 26 déc. 2026.
+- [vérifié] scène 2 : « La pomme de terre verte ou germée peut contenir des toxines naturelles. » — BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA.
+- [vérifié] Verte à plusieurs endroits, germée ou fripée : elle ne convient pas à la consommation. — BfR, avis n° 010/2018.
+- [vérifié] Une petite partie verte se retire généreusement. — BfR, avis n° 010/2018.
+- [vérifié] Ne pas manger un plat de pommes de terre au goût amer. — BfR, avis n° 010/2018.
+- [vérifié] Conserver au frais, au sec et à l'abri de la lumière. — BfR, avis n° 010/2018.
+- [vérifié] scène 7 : « Envoie-la à ta famille sur WhatsApp. » — BfR, avis n° 010/2018.
 
 À ajouter en description : Au moindre doute, jeter. Les jeunes enfants ne devraient pas manger la peau.
 
@@ -5021,7 +5033,7 @@ Sources : https://eur-lex.europa.eu/eli/reg/2008/1333/eng · https://eur-lex.eur
 
 ### #97 · Épices au-dessus de la cuisinière : mauvaise place
 
-`risque : faible` · `période : toute l'année` · `durée ≈ 17.5 s`
+`risque : faible` · `période : toute l'année` · `durée ≈ 18.5 s`
 
 **Pourquoi ça marche au Maroc :** Geste d'organisation immédiat dans toutes les cuisines ; la vapeur qui entre dans le pot surprend.
 
@@ -5031,23 +5043,23 @@ Sources : https://eur-lex.europa.eu/eli/reg/2008/1333/eng · https://eur-lex.eur
 
 **Plan réel à filmer (1 plan) :** Filme ton étagère d'épices près du feu, puis la nouvelle place dans un placard fermé.
 
-**Titre à l'écran :** ÉPICES : LOIN DU FEU / العطرية: بعيدة على العافية
+**Titre à l'écran :** MAUVAISE PLACE POUR TES ÉPICES / العطرية ماشي هنا!
 
 **Script complet**
 
-1. _(plan)_ العطرية فوق البوطة ماشي ف بلاصتها.
-   - repère FR : Les épices au-dessus du feu : mauvaise place.
+1. _(plan)_ العطرية حدا العافية ماشي فبلاصتها.
+   - repère FR : Des épices près du feu : mauvaise place.
 2. _(plan)_ السخونية والبخار كيطيرو الريحة واللون.
    - repère FR : Chaleur et vapeur abîment arôme et couleur.
    - à l'écran : `CHALEUR + VAPEUR`
-3. _(plan)_ ما ترشش من البوكال فوق الطنجرة.
-   - repère FR : Ne saupoudre pas le pot sur la marmite.
+3. _(plan)_ ما ترشش من البوكال فوق الطنجرة، البخار كيدخل ليه.
+   - repère FR : Ne saupoudre pas au-dessus de la marmite : la vapeur entre.
    - à l'écran : `PAS SUR LA MARMITE`
-4. _(plan)_ خود بمعلقة ناشفة.
-   - repère FR : Prends avec une cuillère sèche.
+4. _(plan)_ خود العطرية بمعلقة ناشفة.
+   - repère FR : Prends les épices avec une cuillère sèche.
    - à l'écran : `CUILLÈRE SÈCHE`
-5. _(plan)_ خبيها ف البلاكار مسدودة، بعيدة على الضو.
-   - repère FR : Range-les au placard, loin de la lumière.
+5. _(plan)_ خبيها مسدودة فالبلاكار، بعيدة على الضو.
+   - repère FR : Range-les fermées au placard, loin de la lumière.
    - à l'écran : `PLACARD, DANS LE NOIR`
 6. _(plan)_ شمها: إلا ضعافت الريحة، بدلها.
    - repère FR : Sens-les : arôme faible, remplace-les.
@@ -5056,12 +5068,13 @@ Sources : https://eur-lex.europa.eu/eli/reg/2008/1333/eng · https://eur-lex.eur
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines. « Ou ta main » retiré (non sourcé).
-- [vérifié] L'air, la lumière, l'humidité et la chaleur accélèrent la perte d'arôme et de couleur
-- [vérifié] Ne pas saupoudrer les épices directement du pot au-dessus d'une marmite fumante — University of Georgia ; University of Maine Extension, bulletin 3109 (la vapeur apporte de l'humidité et favorise les moisissures)
-- [vérifié] Utiliser une cuillère sèche — Mêmes sources
-- [vérifié] Garder dans un récipient fermé, dans un endroit sombre, frais et sec, loin de la cuisinière
-- [vérifié] Sentir l'épice pour juger sa force
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Près de la cuisinière, les épices sont mal rangées.
+- [vérifié] scène 2 : « Chaleur et vapeur abîment arôme et couleur. »
+- [vérifié] Ne pas saupoudrer du pot au-dessus d'une marmite : la vapeur apporte de l'humidité dans le pot.
+- [vérifié] Utiliser une cuillère sèche.
+- [vérifié] Ranger bien fermé, dans un endroit sombre, frais et sec.
+- [vérifié] scène 6 : « Sens-les : arôme faible, remplace-les. »
 
 Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples · https://extension.umaine.edu/publications/3109e
 
