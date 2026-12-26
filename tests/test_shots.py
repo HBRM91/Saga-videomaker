@@ -13,7 +13,7 @@ PROMPT = "Eye level close-up of one small clear glass half filled with hot water
 
 @pytest.fixture(autouse=True)
 def docs_in_test_home():
-    for d in ("fiches", "shots", "studio"):
+    for d in ("fiches", "shots", "studio", "products"):
         shutil.copytree(SRC / "docs" / d, config.ROOT / "docs" / d, dirs_exist_ok=True)
 
 
@@ -88,19 +88,33 @@ def test_motion_text_comes_from_the_action_only():
     assert shots.lint_shot(pour()) == []
 
 
+def catalogue_sizes(item, box, basis="derived"):
+    """A throwaway catalogue category holding one item and one container (sizes in mm)."""
+    src = {"size_url": "https://example.org/spec", "size_quote": "drawing", "size_method": "test drawing"}
+    fmt = lambda ident, size: {"id": ident, "label_fr": ident, "pack": "object", "size_basis": basis,
+                               **({} if basis == "unverified" else {"size_mm": size, **src})}
+    cat = {"slug": "test-tailles", "category_fr": "essai", "searched_on": "2026-12-26", "brands_seen": [],
+           "formats": [fmt("item", {"width": item[0] * 10, "depth": item[1] * 10, "height": item[2] * 10}),
+                       fmt("box", {"opening": box[0] * 10, "inner_depth": box[1] * 10})]}
+    (config.ROOT / "docs" / "products").mkdir(parents=True, exist_ok=True)
+    store.write_json(config.ROOT / "docs" / "products" / "test-tailles.json", cat)
+
+
 @pytest.mark.parametrize("item, box, extra, ok", [
     ((8, 8, 30), (6, 40), {}, False),                                  # the user's example: bottle into a small drawer
     ((8, 8, 30), (15, 12), {}, False),
     ((1, 1, 12), (7, 15), {}, True),
     ((1, 1, 12), (7, 8), {"protrudes": True}, True),
     ((8, 8, 30), (15, 12), {"protrudes": True, "closed": True}, False),
-    ((1, 1, 12), (7, 15), {"no_basis": True}, False),                  # invented sizes
+    ((1, 1, 12), (7, 15), {"typed": True}, False),                     # sizes typed into the shot
     ((1, 1, 12), (7, 15), {"basis": "unverified"}, False),
 ])
-def test_containment_is_checked_against_sourced_sizes(item, box, extra, ok):
-    src = {} if extra.get("no_basis") else {"basis": extra.get("basis", "derived"), "source": "fiche"}
-    objects = [{"id": "stick", "size_cm": list(item), **src},
-               {"id": "jar", "opening_cm": box[0], "depth_cm": box[1], "state": "closed" if extra.get("closed") else "open", **src}]
+def test_containment_is_checked_against_catalogue_sizes(item, box, extra, ok):
+    catalogue_sizes(item, box, extra.get("basis", "derived"))
+    objects = [{"id": "stick", "ref": "test-tailles/item"},
+               {"id": "jar", "ref": "test-tailles/box", "state": "closed" if extra.get("closed") else "open"}]
+    if extra.get("typed"):
+        objects[0] = {"id": "stick", "size_cm": list(item), "basis": "derived", "source": "my guess"}
     shot = still(objects=objects, containment=[{"item": "stick", "into": "jar", "protrudes": extra.get("protrudes", False)}])
     assert (shots.lint_shot(shot) == []) is ok, shots.lint_shot(shot)
 

@@ -1,0 +1,51 @@
+{
+ "slug": "the-vert",
+ "category_fr": "Thé vert de Chine en boîte (usage marocain)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Feuilles vert sombre roulées en petites perles (gunpowder) ou en filaments ; boîte en carton.",
+ "brands_seen": [
+  "Aguelid",
+  "Al Bahia",
+  "Al Itkane",
+  "Annashwa",
+  "Caravane",
+  "Chakour",
+  "Dahmiss",
+  "Diwan",
+  "El Bellar",
+  "Fayz",
+  "Figuig",
+  "Grand Lion",
+  "Janah Frères",
+  "Karam",
+  "Las Palmas",
+  "Lion",
+  "Najma",
+  "Selman",
+  "Sultan"
+ ],
+ "notes": "Vérifié : quantité 200 g (Open Food Facts, Sultan), 8 x 8 x 8 cm (Orientica) et 7 × 7 × 7 cm (Quffa Store) confirmés. Les deux cotes ressemblent à des valeurs arrondies de boutique : à vérifier sur une vraie boîte. Non confirmé : « 200 g domine puis 500 g » et la matière carton.",
+ "formats": [
+  {
+   "id": "boite-200g",
+   "label_fr": "Boîte en carton cubique de 200 g",
+   "market": "Maroc / France",
+   "net_value": 200,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111069004855.json",
+   "net_quote": "\"quantity\":\"200 g\"",
+   "pack": "box",
+   "material": "carton",
+   "size_mm": {
+    "width": 80,
+    "depth": 80,
+    "height": 80
+   },
+   "size_basis": "derived",
+   "size_method": "Cotes d'une autre boîte de thé vert de Chine de 200 g vendue comme thé marocain (Aguelid, pas la boîte Sultan du code-barres cité). Un autre vendeur affiche 7 × 7 × 7 cm pour 200 g (https://quffastore.com/en/product/sultan-green-tea-200g).",
+   "size_url": "https://www.orientica.com/24372",
+   "size_quote": "200 g - Boite : 8 x 8 x 8 cm",
+   "name_en": "green tea box"
+  }
+ ]
+}

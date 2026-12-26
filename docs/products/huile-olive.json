@@ -1,0 +1,90 @@
+{
+ "slug": "huile-olive",
+ "category_fr": "Huile d'olive en bouteille (750 ml / 1 L)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Liquide jaune doré à vert olive, limpide ou légèrement trouble. Visible dans le plastique ou le verre clair, à peine visible dans le verre vert foncé. Bouchon à vis, emballage sans marque ni texte.",
+ "brands_seen": [
+  "Al Horra",
+  "Al Maasra",
+  "Annor",
+  "Atlas",
+  "Atlas Olive Oils",
+  "El Maestro",
+  "El Ouazzania",
+  "Gourmès",
+  "Lousra",
+  "Mabrouka",
+  "Marjane",
+  "Massa",
+  "Nasma",
+  "Oued Souss",
+  "Wilor",
+  "Zaytouni"
+ ],
+ "notes": "Vérifié : citation Open Food Facts, cotes Nudisco, fiches Polsinelli. Corrigé : matière 'PET' remplacée par 'plastique' (la fiche dit seulement plastic bottle). Les Marasca passent de diamètre à largeur x profondeur (base carrée confirmée par Fidel Fillaud). Non revérifié : la domination du 1 L au Maroc et la présence de 50 cl / 2 L.",
+ "formats": [
+  {
+   "id": "bouteille-pet-1l",
+   "label_fr": "Bouteille plastique 1 L",
+   "market": "Maroc",
+   "pack": "bottle",
+   "material": "plastique",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111099000254.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"packaging\":\"en:plastic bottle\",\"product_name\":\"Huile d'olive\",\"product_quantity\":1000,\"quantity\":\"1 L\"",
+   "size_mm": {
+    "width": 70,
+    "depth": 70,
+    "height": 275
+   },
+   "size_url": "https://www.nudisco.com/web/index.php/diamir/dm123-aceites/7736.html?___store=nd_fr&___from_store=nd_es",
+   "size_quote": "Largeur(a): Longueur(l): Hauteur(h): **7** cm **7** cm **27,5** cm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à la fiche logistique d'une bouteille d'huile de tournesol 1 L (Diamir) : même volume, huile alimentaire. La page ne précise pas la matière. Aucune cote d'une bouteille marocaine d'huile d'olive.",
+   "name_en": "olive oil bottle"
+  },
+  {
+   "id": "bouteille-verre-750ml",
+   "label_fr": "Bouteille Marasca en verre 750 ml (section carrée)",
+   "market": "generic",
+   "pack": "bottle",
+   "material": "verre",
+   "net_value": 750,
+   "net_unit": "ml",
+   "net_url": "https://www.polsinelli.it/fr/bouteille-marasca-750-ml-uvag-24-pcs-P570.htm",
+   "net_quote": "Capacité: 750 ml (75 cl)",
+   "size_mm": {
+    "width": 66,
+    "depth": 66,
+    "height": 276
+   },
+   "size_url": "https://www.fidel-fillaud.com/en/reference/glass-bottle-750ml-square-o-38319",
+   "size_quote": "Length (mm) : 66 Width (mm) : 66 Height (mm) : 276",
+   "size_basis": "verified",
+   "size_method": "Fiche fournisseur d'une Marasca 750 ml à base carrée (verre). La fiche Polsinelli du modèle vert concorde (Hauteur: 277 mm, Diamètre: 66 mm).",
+   "name_en": "olive oil bottle"
+  },
+  {
+   "id": "bouteille-verre-1l",
+   "label_fr": "Bouteille Marasca en verre 1 L (section carrée)",
+   "market": "generic",
+   "pack": "bottle",
+   "material": "verre",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://www.polsinelli.it/fr/bouteille-marasca-1000-ml-uvag-12-pcs-P571.htm",
+   "net_quote": "Capacité: 1 L (1000 ml)",
+   "size_mm": {
+    "width": 73,
+    "depth": 73,
+    "height": 300
+   },
+   "size_url": "https://www.fidel-fillaud.com/en/reference/glass-bottle-1000ml-marasca-38321",
+   "size_quote": "Length (mm) : 73 Width (mm) : 73 Height (mm) : 300",
+   "size_basis": "verified",
+   "size_method": "Fiche fournisseur d'une Marasca 1 L à base carrée. La fiche Polsinelli (verre transparent) donne Hauteur : 302 mm, Diamètre : 75 mm.",
+   "name_en": "olive oil bottle"
+  }
+ ]
+}

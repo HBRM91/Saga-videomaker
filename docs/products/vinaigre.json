@@ -1,0 +1,39 @@
+{
+ "slug": "vinaigre",
+ "category_fr": "Vinaigre en bouteille",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Vinaigre blanc : liquide incolore comme de l'eau. Vinaigre coloré ou de cidre : ambré. Petite bouteille plastique transparente à bouchon à vis, sans marque ni texte.",
+ "brands_seen": [
+  "Efor",
+  "El Baraka",
+  "Fayz",
+  "Gourmes",
+  "National",
+  "Pikarome",
+  "Star",
+  "VCR Sodalmu"
+ ],
+ "notes": "Format 25 cl retiré : sa seule citation (\"quantity\":\"250ml\") n'a pas pu être vérifiée. Le service de recherche public (search.openfoodfacts.org, requêtes vinaigre et vinaigre cidre) n'a montré aucun 250 ml marocain. La domination du 50 cl n'est donc pas confirmée non plus.",
+ "formats": [
+  {
+   "id": "bouteille-50cl",
+   "label_fr": "Bouteille 50 cl",
+   "market": "Maroc",
+   "pack": "bottle",
+   "material": "PET",
+   "net_value": 500,
+   "net_unit": "ml",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111184001661.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Star vinaigre de table BLANC\",\"product_quantity\":\"500\",\"quantity\":\"50cl\"",
+   "size_mm": {
+    "diameter": 68,
+    "height": 185
+   },
+   "size_url": "https://www.instagrume.com/98-bouteilles-pet-cristal-50cl-palette.html",
+   "size_quote": "Contenance théorique bouteille (L) : 0.5 Diamètre produit (mm) : 68 Diamètre col bouteille - Intérieur/Extérieur (mm) : 33.4/38 (+/- 0.2) Hauteur produit (cm) : 18.5",
+   "size_basis": "derived",
+   "size_method": "Emprunté à une bouteille PET 50 cl générique (jus, lait). Aucune cote d'une bouteille de vinaigre ; la matière PET du vinaigre marocain est supposée.",
+   "name_en": "vinegar bottle"
+  }
+ ]
+}

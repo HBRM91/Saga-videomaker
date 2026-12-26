@@ -1,0 +1,84 @@
+{
+ "slug": "margarine",
+ "category_fr": "Margarine (barquette ou plaquette)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Matière grasse jaune pâle à jaune, lisse ; cachée sous le couvercle ou l'emballage.",
+ "brands_seen": [
+  "Amarine",
+  "Atlas",
+  "Familia",
+  "Ideal",
+  "La Prairie",
+  "Ledda",
+  "Lilia",
+  "Magdor",
+  "Margafrique",
+  "Vital"
+ ],
+ "notes": "CORRIGÉ d'après les photos Open Food Facts marocaines. La margarine de table (Lilia, Familia, La Prairie, Vital, Amarine) est en barquette à couvercle, rectangulaire ou ovale. La margarine pâtissière (Atlas, Ledda) est en plaquette emballée. L'ancienne « plaquette La Prairie 250 g » est fausse : la photo de ce code montre une barquette marquée « Poids net:500g » (la fiche dit 250 g). La « barquette Atlas 500 g » est fausse : Atlas 500 g est une plaquette. Une plaquette Ledda 250 g existe aussi. Les hauteurs de barquettes viennent d'un fournisseur d'emballages et peuvent être surestimées pour le contenu (boîtes génériques). Citations imlsupplier confirmées (lecture via un outil de recherche, le téléchargement direct ayant échoué).",
+ "formats": [
+  {
+   "id": "barquette-250g",
+   "label_fr": "Barquette rectangulaire 250 g",
+   "market": "MA (format) / générique (cotes)",
+   "pack": "tray",
+   "material": "Plastique avec couvercle",
+   "net_value": 250,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111203002242.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"packaging\":\"Boîte\",\"product_name\":\"La Prairie\",\"quantity\":\"250 g\"",
+   "size_mm": {
+    "length": 124.3,
+    "width": 95.3,
+    "height": 41.8
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.imlsupplier.com/es/products/iml-margarine-container/",
+   "size_quote": "Dimensions: 124.3*95.3*41.8mm",
+   "size_method": "Barquette « 250g Rectangular IML Plastic Container » d'un fournisseur d'emballages, empruntée pour le produit marocain.",
+   "name_en": "margarine tub"
+  },
+  {
+   "id": "barquette-500g",
+   "label_fr": "Barquette 500 g",
+   "market": "MA (format) / générique (cotes)",
+   "pack": "tray",
+   "material": "Plastique avec couvercle",
+   "net_value": 500,
+   "net_unit": "g",
+   "net_url": "https://images.openfoodfacts.org/images/products/611/120/300/1474/front_fr.15.400.jpg",
+   "net_quote": "Poids net:500g",
+   "size_mm": {
+    "length": 124.3,
+    "width": 95.3,
+    "height": 75.7
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.imlsupplier.com/es/products/iml-margarine-container/",
+   "size_quote": "500g Square Plastic IML Spread Container These are strong and wide square container, ideal for spreads or dairy products with IML labelling for branding Dimensions: 124.3*95.3*75.7mm",
+   "size_method": "Barquette 500 g d'un fournisseur d'emballages. Le poids net est lu sur la photo de la barquette marocaine.",
+   "name_en": "margarine tub"
+  },
+  {
+   "id": "plaquette-500g",
+   "label_fr": "Plaquette de margarine pâtissière 500 g",
+   "market": "MA (format) / FR (cotes)",
+   "pack": "block",
+   "material": "Papier ou film d'emballage",
+   "net_value": 500,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111203001207.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Margarine atlas 500g\",\"quantity\":\"500 grammes \"",
+   "size_mm": {
+    "length": 135,
+    "width": 75,
+    "height": 55
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.briois.fr/plaquettes-de-beurre",
+   "size_quote": "Dimensions : 117x58x38mm / 135x75x55mm / 175x90x75mm",
+   "size_method": "Cotes d'une plaquette de beurre 500 g (deuxième valeur), pas de margarine.",
+   "name_en": "margarine block"
+  }
+ ]
+}

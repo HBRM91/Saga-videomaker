@@ -1,0 +1,65 @@
+{
+ "slug": "pot-de-yaourt",
+ "category_fr": "Pot de yaourt individuel",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Yaourt blanc ou légèrement teinté, lisse et ferme ; invisible tant que le pot opaque est operculé.",
+ "brands_seen": [
+  "Assil",
+  "Cheeslé",
+  "Chergui",
+  "Danino",
+  "Danone",
+  "Gervais",
+  "Goldium",
+  "Jamila",
+  "Jaouda",
+  "Jouda Tendre",
+  "Milky Food Professional",
+  "Muscly",
+  "Perly",
+  "Silda"
+ ],
+ "notes": "CORRIGÉ. Les photos de pots marocains 110 g (Jaouda, Danone) montrent un pot rond aussi haut ou un peu plus haut que large, à fond arrondi. L'ancienne cote 74x53 mm (page made-in-china relue et confirmée) donne un pot large et bas : remplacée par un pot 125 ml de 68 x 75,7 mm. Le pot 125 g à fond carré est confirmé sur la page fournisseur, mais n'a pas été observé au Maroc. Le décompte « 26 fiches sur 100 » n'a pas été revérifié.",
+ "formats": [
+  {
+   "id": "pot-110g",
+   "label_fr": "Pot de yaourt 110 g, rond, un peu plus haut que large",
+   "market": "MA (format et forme) / générique (cotes)",
+   "pack": "cup",
+   "material": "Plastique, opercule",
+   "net_value": 110,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111242100206.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Le nature\",\"quantity\":\"110 g\"",
+   "size_mm": {
+    "diameter": 68,
+    "height": 75.7
+   },
+   "size_basis": "derived",
+   "size_url": "https://catalog.paccor.com/p/221-ps-cup/57",
+   "size_quote": "Height (mm): 75.7\nTop Diameter (mm): 68.0",
+   "size_method": "Pot laitier Paccor de 125 ml (volume de remplissage), emprunté pour le 110 g ; diamètre en haut.",
+   "name_en": "yogurt cup"
+  },
+  {
+   "id": "pot-125g",
+   "label_fr": "Pot de yaourt 125 g (haut rond, bas carré)",
+   "market": "générique",
+   "pack": "cup",
+   "material": "Plastique PP avec étiquette dans le moule",
+   "net_value": 125,
+   "net_unit": "g",
+   "net_url": "https://www.imlpackagings.com/iml-yogurt-packaging/125g-iml-plastic-yogurt-container-round-top.html",
+   "net_quote": "Serving Capacity: 125g",
+   "size_mm": {
+    "diameter": 71.5,
+    "height": 60.3
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.imlpackagings.com/iml-yogurt-packaging/125g-iml-plastic-yogurt-container-round-top.html",
+   "size_quote": "Caliber Diameter: Φ62mm, Max External Diameter: Φ71.5mm, height 60.3mm",
+   "size_method": "Fiche fournisseur d'un pot 125 g ; diamètre extérieur maximal. Cotes vérifiées pour ce pot-là, pas pour un produit marocain.",
+   "name_en": "yogurt cup"
+  }
+ ]
+}

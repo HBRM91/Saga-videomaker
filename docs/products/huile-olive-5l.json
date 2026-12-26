@@ -1,0 +1,55 @@
+{
+ "slug": "huile-olive-5l",
+ "category_fr": "Huile d'olive en bidon 5 L",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Huile jaune-vert visible à travers le plastique transparent. Bidon haut avec poignée et bouchon à vis, sans marque ni texte.",
+ "brands_seen": [
+  "El Ouazzania",
+  "Nasma"
+ ],
+ "notes": "Toutes les citations confirmées. Matière du bidon marocain : 'plastique' seulement ; la poignée et la transparence sont des hypothèses.",
+ "formats": [
+  {
+   "id": "bidon-pet-5l",
+   "label_fr": "Bidon plastique 5 L avec poignée (haut)",
+   "market": "Maroc",
+   "pack": "jerrycan",
+   "material": "plastique",
+   "net_value": 5,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111248430048.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"packaging\":\"Plastique\",\"product_name\":\"NASMA HUILE D'OLIVE EXTRA VIERGE\",\"product_quantity\":5000,\"quantity\":\"5 L\"",
+   "size_mm": {
+    "width": 130,
+    "depth": 140,
+    "height": 370
+   },
+   "size_url": "https://www.nudisco.com/web/index.php/7742.html?___store=nd_fr&___from_store=nd_en",
+   "size_quote": "Largeur(a): Longueur(l): Hauteur(h): **13** cm **14** cm **37** cm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à la fiche d'un bidon d'huile de tournesol 5 L (Diamir). La page ne mentionne ni la poignée, ni la matière, ni la transparence.",
+   "name_en": "large oil jerrycan"
+  },
+  {
+   "id": "jerrican-rectangulaire-5l",
+   "label_fr": "Jerrican rectangulaire 5 L",
+   "market": "France",
+   "pack": "jerrycan",
+   "material": "PE",
+   "net_value": 5,
+   "net_unit": "L",
+   "net_url": "https://cvp-packaging.com/238-bidon-rectangle-5l.html",
+   "net_quote": "5 L PE 281,6 x 183,5 x 133",
+   "size_mm": {
+    "height": 281.6,
+    "length": 183.5,
+    "width": 133
+   },
+   "size_url": "https://cvp-packaging.com/238-bidon-rectangle-5l.html",
+   "size_quote": "Dimension (mm) (Hxø) (HxLxl) ... 5 L PE 281,6 x 183,5 x 133",
+   "size_basis": "derived",
+   "size_method": "Fiche d'un jerrican 5 L générique en PE, non spécifique à l'huile.",
+   "name_en": "large oil jerrycan"
+  }
+ ]
+}

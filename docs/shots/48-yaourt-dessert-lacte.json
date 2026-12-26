@@ -15,7 +15,8 @@
           "state": "closed",
           "opaque": true
         }
-      ]
+      ],
+      "format": "pot-de-yaourt/pot-110g"
     },
     "2": {
       "mode": "still",
@@ -30,7 +31,8 @@
           "state": "closed",
           "opaque": true
         }
-      ]
+      ],
+      "format": "pot-de-yaourt/pot-110g"
     },
     "3": {
       "mode": "still",
@@ -38,14 +40,19 @@
       "fiche": "yaourt-et-dessert-lacte",
       "camera": "push_in",
       "shows_fr": "du yaourt nature dans son petit pot",
-      "hands": 1
+      "hands": 1,
+      "format": "pot-de-yaourt/pot-110g"
     },
     "4": {
       "mode": "still",
-      "still_prompt": "Overhead view of a small saucer with a neat pile of white sugar between one open cup of white yogurt and one open cup of brown chocolate cream",
+      "still_prompt": "Three-quarter view from about forty five degrees of a small saucer with a neat pile of white sugar between one open cup of white yogurt and one open cup of brown chocolate cream",
       "fiche": "yaourt-et-dessert-lacte",
       "camera": "pan_right",
-      "shows_fr": "un yaourt nature, un dessert au chocolat et du sucre"
+      "shows_fr": "un yaourt nature, un dessert au chocolat et du sucre",
+      "format": [
+        "pot-de-yaourt/pot-110g",
+        "pot-dessert-lacte/pot-80g"
+      ]
     },
     "5": {
       "mode": "still",
@@ -59,7 +66,8 @@
           "state": "closed",
           "opaque": true
         }
-      ]
+      ],
+      "format": "pot-de-yaourt/pot-110g"
     },
     "6": {
       "mode": "still",
@@ -67,13 +75,15 @@
       "fiche": "yaourt-et-dessert-lacte",
       "camera": "push_in",
       "hands": 1,
-      "shows_fr": "des petits pots de yaourt dans un panier de courses"
+      "shows_fr": "des petits pots de yaourt dans un panier de courses",
+      "format": "pot-de-yaourt/pot-110g"
     },
     "7": {
       "mode": "still",
-      "still_prompt": "Moroccan family breakfast table seen from above with a glass of mint tea, round flat bread, and two small ceramic bowls of white yogurt with spoons",
+      "still_prompt": "Three-quarter view from about forty five degrees of a Moroccan family breakfast table with a glass of mint tea, round flat bread, and two small ceramic bowls of white yogurt with spoons",
       "product": false,
-      "camera": "pull_out"
+      "camera": "pull_out",
+      "format": "reperes/beldi-15cl"
     }
   }
 }

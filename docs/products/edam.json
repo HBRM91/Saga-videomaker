@@ -1,0 +1,73 @@
+{
+ "slug": "edam",
+ "category_fr": "Fromage Edam à croûte rouge",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Boule aux faces aplaties sous cire ou film rouge, pâte jaune pâle à l'intérieur (visible seulement sur une boule déjà coupée).",
+ "brands_seen": [
+  "Al Raii",
+  "Frico",
+  "Gayo Azul",
+  "Gestam",
+  "Gran Coeur",
+  "Kroon",
+  "Or Blanc",
+  "President",
+  "Victoria"
+ ],
+ "notes": "CORRIGÉ. Deux cotes rejetées car physiquement impossibles (calcul géométrique) : 13 x 12,5 cm pour 1,8 kg (avedemil, citation confirmée mais un cylindre de cette taille fait à peine 1,66 L) et environ 10 x 11 cm pour 900 g (goudacheeseshop, citation confirmée mais trop petit pour une boule). Grande boule remplacée par 14 x 13 cm pour 1,7 kg. La petite boule 850 g est calculée à partir de celle-ci. Plaquette 235 g : forme rectangulaire plate vue en photo, aucune cote. Les portions 105, 135, 145 g et le râpé 150 g n'ont pas été revérifiés.",
+ "formats": [
+  {
+   "id": "boule-850g",
+   "label_fr": "Petite boule 850 g",
+   "market": "MA (format) / NL (cotes calculées)",
+   "pack": "ball",
+   "material": "Cire ou cellophane rouge",
+   "net_value": 850,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111245342009.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Boul baby edam boule or blanc 850g\",\"quantity\":\"850g\"",
+   "size_mm": {
+    "diameter": 111,
+    "height": 103
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.fromagegouda.fr/edam-cheese-red.html",
+   "size_quote": "Dimension fromage entier \n14 x 13 cm",
+   "size_method": "Calcul : boule de 1,7 kg (14 x 13 cm) réduite à 850 g en gardant la même forme, soit un facteur racine cubique de 0,5 = 0,794. Ce n'est pas une mesure.",
+   "name_en": "red-rind cheese ball"
+  },
+  {
+   "id": "boule-1700g",
+   "label_fr": "Grande boule 1,7 kg",
+   "market": "FR / NL",
+   "pack": "ball",
+   "material": "Cire rouge",
+   "net_value": 1.7,
+   "net_unit": "kg",
+   "net_url": "https://www.fromagegouda.fr/edam-cheese-red.html",
+   "net_quote": "Fromage Edam rouge - Poids 1,7 kg",
+   "size_mm": {
+    "diameter": 140,
+    "height": 130
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.fromagegouda.fr/edam-cheese-red.html",
+   "size_quote": "Dimension fromage entier \n14 x 13 cm",
+   "size_method": "Fiche boutique ; on lit 14 cm de diamètre et 13 cm de hauteur (l'ordre n'est pas précisé sur la page).",
+   "name_en": "red-rind cheese ball"
+  },
+  {
+   "id": "plaquette-235g",
+   "label_fr": "Plaquette (bloc) 235 g",
+   "market": "MA",
+   "pack": "block",
+   "net_value": 235,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111245342634.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Edam plaquette or blanc\",\"quantity\":\"235g\"",
+   "size_basis": "unverified",
+   "size_method": "Aucune dimension trouvée.",
+   "name_en": "cheese block"
+  }
+ ]
+}

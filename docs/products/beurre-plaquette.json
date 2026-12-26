@@ -1,0 +1,71 @@
+{
+ "slug": "beurre-plaquette",
+ "category_fr": "Beurre en plaquette",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Pavé jaune pâle enveloppé de papier ou d'aluminium ; la matière n'est visible que déballée.",
+ "brands_seen": [
+  "Alain Ledanec",
+  "Arla",
+  "Badaouia",
+  "Briois",
+  "Centrale",
+  "Colainord",
+  "Coprima",
+  "Elle & Vire",
+  "Grancoeur",
+  "Jaouda",
+  "Jibal",
+  "Le Berger",
+  "Lescure",
+  "Lilia",
+  "Lurpak",
+  "Marjane",
+  "Or Blanc",
+  "Polmlek"
+ ],
+ "notes": "Citations Polmlek, Briois et Open Food Facts confirmées. Les photos des beurres marocains 200 g montrent des plaques plates et larges emballées en papier métallisé. Réserve sur Briois : 117x58x38 mm fait environ 258 cm3, un peu juste pour 250 g de beurre (environ 260 à 275 cm3 selon la densité retenue, non sourcée ici) ; cotes nominales à 5 % près. La fiche avidoc.fr et le décompte « 17 fiches » n'ont pas été revérifiés.",
+ "formats": [
+  {
+   "id": "plaquette-200g",
+   "label_fr": "Plaquette 200 g",
+   "market": "MA (format) / PL (cotes)",
+   "pack": "block",
+   "material": "Papier ou aluminium paraffiné",
+   "net_value": 200,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111242105331.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"packaging\":\"Papier\",\"product_name\":\"Beurre Frais Pasteurisé\",\"quantity\":\"200g\"",
+   "size_mm": {
+    "length": 100,
+    "width": 75,
+    "height": 30
+   },
+   "size_basis": "derived",
+   "size_url": "https://polmlek.com/wp-content/uploads/2026/06/karta-logistyczna-POLMLEK-Maslo-Ekstra-200g-tl.-82.pdf",
+   "size_quote": "1                    0,200      0,204       100          75        30",
+   "size_method": "Fiche logistique d'un beurre 200 g polonais (ligne unité : poids net, brut, longueur, largeur, hauteur en mm), empruntée pour la plaquette marocaine.",
+   "name_en": "butter block"
+  },
+  {
+   "id": "plaquette-250g",
+   "label_fr": "Plaquette 250 g",
+   "market": "FR",
+   "pack": "block",
+   "material": "Papier ou aluminium paraffiné",
+   "net_value": 250,
+   "net_unit": "g",
+   "net_url": "https://www.briois.fr/plaquettes-de-beurre",
+   "net_quote": "Poids net : 250g / 500g / 1kg",
+   "size_mm": {
+    "length": 117,
+    "width": 58,
+    "height": 38
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.briois.fr/plaquettes-de-beurre",
+   "size_quote": "Dimensions : 117x58x38mm / 135x75x55mm / 175x90x75mm",
+   "size_method": "Page fabricant ; la première valeur correspond au 250 g.",
+   "name_en": "butter block"
+  }
+ ]
+}

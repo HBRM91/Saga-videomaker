@@ -1,0 +1,83 @@
+{
+ "slug": "safran",
+ "category_fr": "Safran (flacon, tube ou petite boîte)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Quelques filaments rouge sombre, visibles à travers le contenant transparent ; très peu de matière pour 1 g.",
+ "brands_seen": [
+  "Ana Saffron",
+  "Dahabi",
+  "Dar Azaâfaran",
+  "Fidari Market",
+  "Filière M",
+  "La Carrasca",
+  "SadafPack",
+  "Safran des Aulnes",
+  "Sir Francis",
+  "Talisa"
+ ],
+ "notes": "Vérifié : citations et cotes confirmées sur les quatre pages. Changé : le 3e format n'est plus présenté comme une « boîte plastique en polystyrène » (la page ne donne aucune matière, elle parle d'un « crystal container/jar/bottle ») ; pack passé à jar, id et libellé ajustés, et la source est un vendeur de safran, pas un fournisseur d'emballage. Aucune cote ne vient d'un emballage marocain mesuré. Open Food Facts 6111265340047 (Talisa, 1g) confirmé ; la fiche le situe en Allemagne et aux États-Unis. « 1 g format le plus rencontré au Maroc » non démontré.",
+ "formats": [
+  {
+   "id": "flacon-verre-1g",
+   "label_fr": "Petit flacon en verre de 1 g",
+   "market": "Maroc",
+   "net_value": 1,
+   "net_unit": "g",
+   "net_url": "https://www.marjanemall.ma/p/safran-de-taliouine-flacon-en-verre-1g-dar-azaafaran-aaaaa45712",
+   "net_quote": "Présenté dans un flacon en verre de 1g",
+   "pack": "jar",
+   "material": "verre, bouchon",
+   "size_mm": {
+    "width": 40,
+    "depth": 40,
+    "height": 58
+   },
+   "size_basis": "derived",
+   "size_method": "Le flacon marocain n'a pas de cotes publiées. Cotes empruntées à un pot en verre espagnol de 1 g à bouchon de liège (5,8 × 4 × 4 cm ; hauteur supposée être 5,8).",
+   "size_url": "https://www.saffronspainteruel.com/en/online-shop/traditional-saffron-jar-1-g",
+   "size_quote": "5.8×4×4 cm",
+   "name_en": "saffron vial"
+  },
+  {
+   "id": "tube-verre-1g",
+   "label_fr": "Tube en verre de 1 g",
+   "market": "France",
+   "net_value": 1,
+   "net_unit": "g",
+   "net_url": "https://safrandesaulnes.fr/produit/safran-bio-1-g-en-tube",
+   "net_quote": "1 g de safran en pistils\n\nConditionné en tube en verre hermétique",
+   "pack": "bottle",
+   "material": "verre",
+   "size_mm": {
+    "diameter": 22,
+    "height": 90
+   },
+   "size_basis": "derived",
+   "size_method": "La page donne 9 × 2.2 × 2.2 cm dans les informations complémentaires ; interprété comme hauteur 90 mm et diamètre 22 mm.",
+   "size_url": "https://safrandesaulnes.fr/produit/safran-bio-1-g-en-tube",
+   "size_quote": "|Dimensions |9 × 2.2 × 2.2 cm |",
+   "name_en": "saffron vial"
+  },
+  {
+   "id": "flacon-cristal-1g",
+   "label_fr": "Petit flacon « cristal » transparent de 1 g",
+   "market": "générique (vendeur de safran)",
+   "net_value": 1,
+   "net_unit": "g",
+   "net_url": "https://anasaffron.com/product/gohar-saffron-bottle",
+   "net_quote": "– Capacity: 1 gram",
+   "pack": "jar",
+   "material": "transparent « cristal » (matière non précisée par la page)",
+   "size_mm": {
+    "width": 34,
+    "depth": 34,
+    "height": 74
+   },
+   "size_basis": "verified",
+   "size_method": "Cotes publiées pour le petit modèle Gohar (1 g) lui-même.",
+   "size_url": "https://anasaffron.com/product/gohar-saffron-bottle",
+   "size_quote": "– Dimensions: 34 × 34 × 74 mm  \n– Capacity: 1 gram",
+   "name_en": "saffron vial"
+  }
+ ]
+}

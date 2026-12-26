@@ -1,0 +1,62 @@
+{
+ "slug": "dattes-boite",
+ "category_fr": "Dattes en boîte",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Dattes brunes brillantes rangées dans une boîte plate, fenêtre transparente possible.",
+ "brands_seen": [
+  "Al-Rwad",
+  "Barari",
+  "Bateel",
+  "Bennu Dates",
+  "El Rowad",
+  "Les Domaines",
+  "Medilife",
+  "Natural Delights",
+  "Palm Frutt",
+  "RMD Dates",
+  "UAPCO"
+ ],
+ "notes": "Vérifié : les deux cotes sont sur la page SMJL (Barari Deglet Nour 1 kg ; Natural Delights Medjool 1 kg), et la référence Bennu Dates 23 × 15 × 6 cm est confirmée (https://bennudates.com/pages/dates). Non confirmé : la matière (carton) et la fenêtre transparente ne sont pas dites. Aucune boîte marocaine avec cotes.",
+ "formats": [
+  {
+   "id": "boite-1kg-deglet",
+   "label_fr": "Boîte plate de 1 kg (Deglet Nour)",
+   "market": "Algérie (catalogue d'un importateur indonésien)",
+   "net_value": 1,
+   "net_unit": "kg",
+   "net_url": "https://smjl.co.id/en/products",
+   "net_quote": "1 kg box, processed",
+   "pack": "box",
+   "material": "carton",
+   "size_mm": {
+    "length": 275,
+    "width": 145,
+    "height": 40
+   },
+   "size_basis": "verified",
+   "size_url": "https://smjl.co.id/en/products",
+   "size_quote": "1 kg box, processed\nBox dimensions\n27.5 × 14.5 × 4 cm",
+   "name_en": "box of dates"
+  },
+  {
+   "id": "boite-1kg-medjool",
+   "label_fr": "Boîte de 1 kg (Medjool)",
+   "market": "générique",
+   "net_value": 1,
+   "net_unit": "kg",
+   "net_url": "https://smjl.co.id/en/products",
+   "net_quote": "**6 × 1 kg** per carton\nPackaging\n1 kg box",
+   "pack": "box",
+   "material": "carton",
+   "size_mm": {
+    "length": 220,
+    "width": 160,
+    "height": 60
+   },
+   "size_basis": "verified",
+   "size_url": "https://smjl.co.id/en/products",
+   "size_quote": "Box dimensions\n22 × 16 × 6 cm",
+   "name_en": "box of dates"
+  }
+ ]
+}

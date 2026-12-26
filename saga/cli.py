@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
+from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, products, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -236,6 +236,33 @@ def cmd_fiche(a) -> None:
         sys.exit(1)
 
 
+def cmd_product(a) -> None:
+    if a.action == "search":
+        if not a.words:
+            raise SystemExit('saga product search "lait UHT" [--save slug]')
+        result = products.search_formats(" ".join(a.words))
+        if a.save:
+            print("saved:", products.save_search(a.save, result))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        print("Net contents only: find each size on a manufacturer or shop page and write it, with the quoted line, "
+              "in docs/products/<category>.json")
+        return
+    slugs = a.words or products.categories()
+    bad = 0
+    for slug in slugs:
+        path = products.folder() / f"{slug}.json"
+        c = _load_json(str(path))
+        err = products.validate_category(c)
+        bad += bool(err)
+        print(f"{slug}: " + ("OK" if not err else "\n  - " + "\n  - ".join(err)))
+        for f in c.get("formats", []) if not err else []:
+            print("    " + products.size_fr(f"{slug}/{f['id']}"))
+        if a.online:
+            print("\n".join("    " + line for line in products.check_online(c)))
+    if bad:
+        sys.exit(1)
+
+
 def cmd_shots(a) -> None:
     p = _p(a.project)
     for w in scr.apply_shots(p, _load_json(a.file)["scenes"]):
@@ -404,6 +431,10 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")
     sp = add("cost", cmd_cost, "estimate the generation cost"); sp.add_argument("project")
     sp = add("fiche", cmd_fiche, "validate product fiche(s)"); sp.add_argument("files", nargs="+")
+    sp = add("product", cmd_product, "real pack formats: search them, check the catalogue")
+    sp.add_argument("action", choices=["search", "check"]); sp.add_argument("words", nargs="*")
+    sp.add_argument("--save", help="keep the search result as evidence under this category slug")
+    sp.add_argument("--online", action="store_true", help="open each cited page and look for the quote")
     sp = add("shots", cmd_shots, "attach shot specs to a project and lint them"); sp.add_argument("project"); sp.add_argument("file")
     sp = add("stills", cmd_stills, "stills to generate: prompt, pinned engine args, checklist"); sp.add_argument("project")
     sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")

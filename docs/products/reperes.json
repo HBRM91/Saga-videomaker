@@ -1,0 +1,423 @@
+{
+ "slug": "reperes",
+ "category_fr": "Repères d'échelle (main, cuillères, verre, assiette, tiroir, œuf, fruits, pain, planche)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "",
+ "brands_seen": [],
+ "notes": "main-adulte: Aucune mesure marocaine. cuillere-a-cafe: REMPLACÉ. Nouvelles valeurs lues sur des fiches IKEA (Belgique et Maroc). cuillere-a-soupe: REMPLACÉ. Nouvelles valeurs lues sur ikea.com/ma (articles nommés « Spoon », la grande cuillère de la série). verre-a-the: Seul changement : marques de mise en forme retirées des citations. assiette-plate: REMPLACÉ. Nouvelles valeurs lues sur ikea.com/ma (27 cm) et ikea.com/fr (25 cm). La matière n'a pas été vérifiée. Le plat commun marocain (plus grand) n'est pas couvert. tiroir-cuisine: IKEA 60x60 confirmé (tiroirs MAXIMERA). sac-congelation: Pour le sac zip, l'orientation hauteur/largeur reste supposée. oeuf: Œuf moyen confirmé. orange: Corrigé : la description de la bande 'Medium' était inexacte. clementine: Calibre minimal des clémentines : 35 mm. khobz: 12 cm confirmé. Aucune dimension officielle ; l'épaisseur varie selon les sources. planche-a-decouper: REMPLACÉ. Nouvelles valeurs lues sur des fiches IKEA (Irlande, Belgique) ; aucune fiche marocaine.",
+ "formats": [
+  {
+   "id": "main-adulte",
+   "label_fr": "Main d'adulte (repère d'échelle)",
+   "pack": "object",
+   "name_en": "adult hand",
+   "size_mm": {
+    "length": 186.5
+   },
+   "size_basis": "derived",
+   "size_url": "https://madegooddesigns.com/tools/hand-size-chart",
+   "size_quote": "In ANSUR II the median hand length is 193 mm (7.6 in) for men and 180 mm (7.1 in) for women, measured from the wrist crease to the tip of the middle finger. Median hand breadth across the knuckles is 88 mm for men and 78 mm for women.",
+   "size_method": "Moyenne des deux médianes citées (193 et 180 mm). Mesures de militaires américains, à titre de repère."
+  },
+  {
+   "id": "main-homme",
+   "label_fr": "Main d'homme (médiane)",
+   "pack": "object",
+   "material": "peau",
+   "size_mm": {
+    "length": 193,
+    "width": 88
+   },
+   "size_basis": "derived",
+   "size_method": "Valeur empruntée : médiane ANSUR II (soldats américains), approximation d'un adulte marocain. Longueur du pli du poignet au bout du majeur ; largeur aux articulations.",
+   "size_url": "https://madegooddesigns.com/tools/hand-size-chart",
+   "size_quote": "In ANSUR II the median hand length is 193 mm (7.6 in) for men and 180 mm (7.1 in) for women, measured from the wrist crease to the tip of the middle finger. Median hand breadth across the knuckles is 88 mm for men and 78 mm for women.",
+   "name_en": "adult hand"
+  },
+  {
+   "id": "main-femme",
+   "label_fr": "Main de femme (médiane)",
+   "pack": "object",
+   "material": "peau",
+   "size_mm": {
+    "length": 180,
+    "width": 78
+   },
+   "size_basis": "derived",
+   "size_method": "Valeur empruntée : médiane ANSUR II (militaires américaines), approximation pour une adulte marocaine.",
+   "size_url": "https://madegooddesigns.com/tools/hand-size-chart",
+   "size_quote": "In ANSUR II the median hand length is 193 mm (7.6 in) for men and 180 mm (7.1 in) for women, measured from the wrist crease to the tip of the middle finger. Median hand breadth across the knuckles is 88 mm for men and 78 mm for women.",
+   "name_en": "adult hand"
+  },
+  {
+   "id": "cuillere-cafe-13cm",
+   "label_fr": "Petite cuillère 13 cm",
+   "pack": "object",
+   "material": "inox",
+   "size_mm": {
+    "length": 130
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/be/fr/p/dragon-petite-cuillere-acier-inoxydable-30515521/",
+   "size_quote": "Longueur 13 cm",
+   "name_en": "teaspoon"
+  },
+  {
+   "id": "cuillere-moka-11cm",
+   "label_fr": "Cuillère à café courte 11 cm (vendue au Maroc)",
+   "pack": "object",
+   "material": "inox",
+   "size_mm": {
+    "length": 110
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/ma/en/p/dragon-coffee-spoon-stainless-steel-50091762/",
+   "size_quote": "Length 11 cm",
+   "name_en": "small coffee spoon"
+  },
+  {
+   "id": "cuillere-soupe-19cm",
+   "label_fr": "Cuillère de table 19 cm (vendue au Maroc)",
+   "pack": "object",
+   "material": "inox",
+   "size_mm": {
+    "length": 190
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/ma/en/p/foernuft-spoon-stainless-steel-90428489/",
+   "size_quote": "Length 19 cm",
+   "name_en": "tablespoon"
+  },
+  {
+   "id": "cuillere-soupe-17cm",
+   "label_fr": "Cuillère de table 17 cm (vendue au Maroc)",
+   "pack": "object",
+   "material": "inox",
+   "size_mm": {
+    "length": 170
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/ma/en/p/dragon-spoon-stainless-steel-30091763/",
+   "size_quote": "Length 17 cm",
+   "name_en": "tablespoon"
+  },
+  {
+   "id": "beldi-15cl",
+   "label_fr": "Verre beldi 15 cl",
+   "pack": "object",
+   "material": "verre soufflé",
+   "net_value": 150,
+   "net_unit": "ml",
+   "net_url": "https://intervalledeco.ma/produit/verre-the-beldi-marocain-transparent",
+   "net_quote": "Capacité : 15 cl",
+   "size_mm": {
+    "height": 90,
+    "diameter": 55
+   },
+   "size_basis": "verified",
+   "size_url": "https://intervalledeco.ma/produit/verre-the-beldi-marocain-transparent",
+   "size_quote": "Chaque verre mesure 9 cm de hauteur pour un diamètre de 5,5 cm.",
+   "name_en": "Moroccan tea glass"
+  },
+  {
+   "id": "beldi-17cl",
+   "label_fr": "Verre beldi 17 cl (haut)",
+   "pack": "object",
+   "material": "verre soufflé",
+   "net_value": 170,
+   "net_unit": "ml",
+   "net_url": "https://intervalledeco.ma/produit/verre-a-the-marocain-beldi-transparent",
+   "net_quote": "Capacité : 17cl",
+   "size_mm": {
+    "height": 105,
+    "diameter": 55
+   },
+   "size_basis": "verified",
+   "size_url": "https://intervalledeco.ma/produit/verre-a-the-marocain-beldi-transparent",
+   "size_quote": "Dimensions : Hauteur de 10,5 cm, diamètre de 5,5 cm",
+   "name_en": "Moroccan tea glass"
+  },
+  {
+   "id": "assiette-27cm",
+   "label_fr": "Assiette plate 27 cm (vendue au Maroc)",
+   "pack": "object",
+   "material": "feldspath porcelaine ou grès",
+   "size_mm": {
+    "diameter": 270,
+    "height": 30
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/ma/en/p/ikea-365-plate-white-70258949/",
+   "size_quote": "Height: 3 cm Weight: 0.77 kg Diameter: 27 cm",
+   "name_en": "dinner plate"
+  },
+  {
+   "id": "assiette-25cm",
+   "label_fr": "Assiette plate 25 cm",
+   "pack": "object",
+   "material": "verre opale ou céramique",
+   "size_mm": {
+    "diameter": 250
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/fr/fr/p/oftast-assiette-blanc-30258913/",
+   "size_quote": "Diamètre 25 cm",
+   "name_en": "dinner plate"
+  },
+  {
+   "id": "tiroir-ikea-60x60",
+   "label_fr": "Tiroir 60x60, largeur et profondeur intérieures",
+   "pack": "object",
+   "material": "métal",
+   "size_mm": {
+    "width": 480,
+    "depth": 504
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/in/en/customer-service/knowledge/articles/c718e240-bf24-4535-847d-31071f7cb9a2.html",
+   "size_quote": "Drawer 60 x 60 cm: inner dimensions 48.0 cm x 50.4 cm",
+   "name_en": "kitchen drawer"
+  },
+  {
+   "id": "sac-1l",
+   "label_fr": "Sac congélation 1 L à lien (24 x 16 cm)",
+   "pack": "bag",
+   "material": "LDPE",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://www.thouy.net/fr/produit/sac-congelation-24x16cm",
+   "net_quote": "Contenance à ras bord : 1 L",
+   "size_mm": {
+    "height": 240,
+    "width": 160
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.thouy.net/fr/produit/sac-congelation-24x16cm",
+   "size_quote": "Dimensions : 24 x 16 cm",
+   "name_en": "freezer bag"
+  },
+  {
+   "id": "sac-3l",
+   "label_fr": "Sac congélation 3 L à lien (32 x 25 cm)",
+   "pack": "bag",
+   "material": "LDPE",
+   "net_value": 3,
+   "net_unit": "L",
+   "net_url": "https://www.thouy.net/fr/produit/sac-congelation-32x25cm",
+   "net_quote": "Contenance à ras bord : 3 L",
+   "size_mm": {
+    "height": 320,
+    "width": 250
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.thouy.net/fr/produit/sac-congelation-32x25cm",
+   "size_quote": "Dimensions : 32 x 25 cm",
+   "name_en": "freezer bag"
+  },
+  {
+   "id": "sac-zip-1l",
+   "label_fr": "Sac congélation 1 L à zip (20 x 18 cm)",
+   "pack": "bag",
+   "material": "plastique",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://www.papstar-shop.fr/produits/emballages-jetables/sacs-sachets/sacs-congelation.htm",
+   "net_quote": "Sacs de congélation \"Quicksnap\" 1 l 20 cm x 18 cm transparent en boîte",
+   "size_mm": {
+    "width": 200,
+    "height": 180
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.papstar-shop.fr/produits/emballages-jetables/sacs-sachets/sacs-congelation.htm",
+   "size_quote": "Sacs de congélation \"Quicksnap\" 1 l 20 cm x 18 cm transparent en boîte",
+   "name_en": "freezer bag"
+  },
+  {
+   "id": "oeuf-moyen",
+   "label_fr": "Œuf moyen (environ 58 g)",
+   "pack": "object",
+   "material": "coquille",
+   "net_value": 58,
+   "net_unit": "g",
+   "net_url": "http://jwpr.science-line.com/attachments/article/79/JWPR14(2)%20154-159,%202024.pdf",
+   "net_quote": "Egg weight (g) 48.60 66.84 58.24 3.98 15.85",
+   "size_mm": {
+    "length": 57,
+    "diameter": 43
+   },
+   "size_basis": "derived",
+   "size_method": "Moyennes arrondies (56,95 mm et 43,07 mm) sur 300 œufs de Leghorn blanche (Afrique du Sud), pas des œufs marocains.",
+   "size_url": "http://jwpr.science-line.com/attachments/article/79/JWPR14(2)%20154-159,%202024.pdf",
+   "size_quote": "Egg length (mm) 53.53 63.26 56.95 1.82 3.32 [...] Egg width (mm) 40.13 45.28 43.07 1.02 1.04",
+   "name_en": "egg"
+  },
+  {
+   "id": "oeuf-gros",
+   "label_fr": "Gros œuf",
+   "pack": "object",
+   "material": "coquille",
+   "size_basis": "unverified",
+   "size_method": "Source non relue : aucune dimension retenue.",
+   "name_en": "egg"
+  },
+  {
+   "id": "orange-moyenne",
+   "label_fr": "Orange moyenne (calibres 4 à 6)",
+   "pack": "object",
+   "material": "fruit",
+   "size_mm": {
+    "diameter": 79
+   },
+   "size_basis": "derived",
+   "size_method": "Milieu de l'intervalle 70 à 88 mm couvert par les codes 4 à 6. La bande 'Medium' de la page va en réalité du code 4 au code 9 (62 à 88 mm) ; aucune source ne dit quel calibre est le plus vendu.",
+   "size_url": "https://orangesfromspain.com/sizes",
+   "size_quote": "Code 4 Diameter 77–88 mm Size band Medium [...] Code 6 Diameter 70–80 mm Size band Medium",
+   "name_en": "orange"
+  },
+  {
+   "id": "orange-grosse",
+   "label_fr": "Grosse orange (calibre 2)",
+   "pack": "object",
+   "material": "fruit",
+   "size_mm": {
+    "diameter": 90
+   },
+   "size_basis": "derived",
+   "size_method": "Milieu du code 2 (84 à 96 mm).",
+   "size_url": "https://orangesfromspain.com/sizes",
+   "size_quote": "Code 2 Diameter 84–96 mm Size band Large",
+   "name_en": "orange"
+  },
+  {
+   "id": "clementine-moyenne",
+   "label_fr": "Clémentine moyenne (calibre 2)",
+   "pack": "object",
+   "material": "fruit",
+   "size_mm": {
+    "diameter": 63
+   },
+   "size_basis": "derived",
+   "size_method": "Milieu du calibre 2 (58 à 69 mm) ; la source ne désigne pas de calibre le plus courant.",
+   "size_url": "https://www.ctifl.fr/media/contentmanager/content/editions/02FP_clementines_mandarines25.pdf",
+   "size_quote": "2 : 58 - 69 mm",
+   "name_en": "clementine"
+  },
+  {
+   "id": "clementine-petite",
+   "label_fr": "Petite clémentine (calibre 4)",
+   "pack": "object",
+   "material": "fruit",
+   "size_mm": {
+    "diameter": 55
+   },
+   "size_basis": "derived",
+   "size_method": "Milieu du calibre 4 (50 à 60 mm).",
+   "size_url": "https://www.ctifl.fr/media/contentmanager/content/editions/02FP_clementines_mandarines25.pdf",
+   "size_quote": "4 : 50 - 60 mm",
+   "name_en": "clementine"
+  },
+  {
+   "id": "khobz-courant",
+   "label_fr": "Khobz courant (environ 21 cm)",
+   "pack": "object",
+   "material": "pain",
+   "size_mm": {
+    "diameter": 210,
+    "height": 30
+   },
+   "size_basis": "derived",
+   "size_method": "Diamètre : milieu de 20 à 22 cm (disque de pâte d'une recette maison). Hauteur : plafond de 3 cm d'après https://tasteofmaroc.com/moroccan-bread-khobz-recipe/ : « generally khobz will not be more than one-inch (3 cm) high ».",
+   "size_url": "https://themoroccanexperience.substack.com/p/you-only-need-6-ingredients-to-make",
+   "size_quote": "Shape each piece into a smooth ball, then press flat into a disc 20 to 22cm / 8 to 9 inches wide and 1.5 to 2cm / half an inch thick.",
+   "name_en": "round Moroccan bread"
+  },
+  {
+   "id": "khobz-petit",
+   "label_fr": "Petit khobz (12 cm)",
+   "pack": "object",
+   "material": "pain",
+   "size_mm": {
+    "diameter": 120
+   },
+   "size_basis": "derived",
+   "size_method": "Rendement d'une recette maison (la page qualifie ces pains de 'medium').",
+   "size_url": "https://www.marrakech-riad.co.uk/cook-moroccan-recipe/khobz-moroccan-bread",
+   "size_quote": "Makes 4 medium 12 centimeters ( 5 inch) loaves",
+   "name_en": "round Moroccan bread"
+  },
+  {
+   "id": "khobz-familial",
+   "label_fr": "Grand khobz familial (30 cm)",
+   "pack": "object",
+   "material": "pain",
+   "size_mm": {
+    "diameter": 300
+   },
+   "size_basis": "derived",
+   "size_method": "Taille haute citée par la source (façonnage à la maison).",
+   "size_url": "https://tasteofmaroc.com/moroccan-bread-khobz-recipe/",
+   "size_quote": "loaves can be shaped anywhere from petite rounds on up to family-sized loaves of 12-inches (30 cm) or more in diameter.",
+   "name_en": "round Moroccan bread"
+  },
+  {
+   "id": "planche-45x28",
+   "label_fr": "Planche en bambou 45 x 28 cm",
+   "pack": "object",
+   "material": "bambou",
+   "size_mm": {
+    "length": 450,
+    "width": 280,
+    "height": 16
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/ie/en/p/aptitlig-chopping-board-bamboo-80233430/",
+   "size_quote": "Length 45 cm Width 28 cm Thickness 16 mm",
+   "name_en": "cutting board"
+  },
+  {
+   "id": "planche-34x24",
+   "label_fr": "Planche blanche 34 x 24 cm",
+   "pack": "object",
+   "material": "plastique",
+   "size_mm": {
+    "length": 340,
+    "width": 240,
+    "height": 8
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ikea.com/be/fr/p/legitim-planche-a-decouper-blanc-90202268/",
+   "size_quote": "Longueur 34 cm Largeur 24 cm Epaisseur 8 mm",
+   "name_en": "cutting board"
+  },
+  {
+   "id": "tiroir-haut",
+   "label_fr": "Tiroir à couverts (peu profond), intérieur",
+   "pack": "object",
+   "name_en": "kitchen drawer",
+   "size_mm": {
+    "width": 480,
+    "opening": 76,
+    "inner_depth": 504
+   },
+   "size_basis": "derived",
+   "size_url": "https://cabinetune.com/standard-kitchen-drawer-size-in-mm-and-inches-cm/",
+   "size_quote": "The internal box height would be slightly less, around 3 to 4.5 inches (76 to 114 mm).",
+   "size_method": "Hauteur intérieure type de ce guide ; largeur et profondeur d'un tiroir IKEA 60x60 (https://www.ikea.com/in/en/customer-service/knowledge/articles/c718e240-bf24-4535-847d-31071f7cb9a2.html)."
+  },
+  {
+   "id": "tiroir-bas",
+   "label_fr": "Tiroir à casseroles (profond), intérieur",
+   "pack": "object",
+   "name_en": "kitchen drawer",
+   "size_mm": {
+    "width": 480,
+    "opening": 203,
+    "inner_depth": 504
+   },
+   "size_basis": "derived",
+   "size_url": "https://cabinetune.com/standard-kitchen-drawer-size-in-mm-and-inches-cm/",
+   "size_quote": "Internal box heights usually range from 8 to 13 inches (203 to 330 mm).",
+   "size_method": "Hauteur intérieure type de ce guide ; largeur et profondeur d'un tiroir IKEA 60x60 (https://www.ikea.com/in/en/customer-service/knowledge/articles/c718e240-bf24-4535-847d-31071f7cb9a2.html)."
+  }
+ ]
+}

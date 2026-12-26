@@ -10,7 +10,8 @@ and only pay for motion when something has to move.**
 | # | Stage | Who | Output | Cost |
 |---|---|---|---|---|
 | 1 | Script + fact-check + approval | Claude, then human | `script.json` | 0 |
-| 2 | **Fiche produit**: search the real product, write what is physically true | Claude | `docs/fiches/<slug>.json` | web search only |
+| 2a | **Real formats and sizes**: search them, keep the quoted line | `saga product search` + Claude | `docs/products/<category>.json` | web search only |
+| 2b | **Fiche produit**: what the product looks like, what is physically true | Claude | `docs/fiches/<slug>.json` | web search only |
 | 3 | **Shot spec** per scene + linter | Claude, `saga shots` | `scene.shot` | 0 |
 | 4 | **Stills** + checklist + contact sheet + **human approval** | Kling image, Claude, user | `stills/sNN.png` | ~1 credit each |
 | 5 | Voice (Jaouad records, or draft voice) | Jaouad | `voice/` | voice only |
@@ -32,15 +33,45 @@ Projects made before this change keep working: clips already on disk are used as
   This keeps the 6 December rule and meets the new one. Morocco's trademark law also protects packaging shapes and colours.
 - `prompt_block` holds only what is true in every shot (size, material). Open or closed, full or empty, colour of one
   variety: that goes in the shot.
-- A size is `verified` (source URL), `derived` (say from what), or `unverified`.
+
+## Real formats and sizes (the catalogue)
+One file per category in `docs/products/`. It is a library: search once, reuse in every video.
+
+1. `saga product search "lait UHT" --save lait-uht` reads Open Food Facts and lists the net contents actually sold,
+   Moroccan barcodes (611) first, with the brand names to ban. That database has **no dimensions**.
+2. Each size is then looked up on a manufacturer, packaging-supplier or shop page. The record keeps the URL and the line
+   copied from it.
+3. `saga product check [category] [--online]` refuses a `verified` size whose numbers are not in the quote, an outer size
+   smaller than what the pack holds, and numbers on an `unverified` entry. `--online` reopens each page and reports
+   whether the quote is still there (many shops cannot be read this way).
+
+| Basis | Meaning |
+|---|---|
+| `verified` | the page states these numbers |
+| `derived` | computed or borrowed from a comparable pack; `size_method` says how |
+| `unverified` | nobody found it: no number is written, and the person judges the picture by eye |
+
+A shot with a product names `format: "category/id"` (one or two). From it the pipeline:
+- adds the size to the image prompt **in words** ("a little longer than an adult hand"), never digits, which image
+  models tend to paint into the picture;
+- asks "is the pack the real format and size?" in the checklist, with the sourced centimetres;
+- prints those sizes under the contact sheet you approve;
+- uses them for every "fits inside" check. A shot cannot type a size of its own.
+
+A size in words guides an image model; it does not control it. The checklist and your eyes still decide.
 
 ## What the linter refuses
 1. A brand name, a surface with writing (label, ingredient list, logo, dial, screen, sign, menu...), French wording.
 2. Free motion text. The video prompt is built from `action` (`camera`, `steam`, `flame`, `bubbles`, `pour`,
    `slow_hand`) and a `subject` of a few words, so nothing is inserted, opened, cut or squeezed on screen. Show a change
    of state as a before still and an after still.
-3. Containment: wording such as "inside" or "in a drawer" needs a `containment` entry; both sizes need a basis and a
-   source; the item must pass the opening and fit the depth, or stick out of an open container.
+3. Containment: wording such as "inside" or "in a drawer" needs a `containment` entry whose two objects point to the
+   catalogue (`ref`); the item must pass the opening and fit the depth, or stick out of an open container. In a drawer it
+   is taken as standing (`pose: upright`) unless the entry says `pose: lying` and the prompt says so (lying, laid,
+   on its side). The still checklist then asks where the thing is and how it sits. What goes in must
+   be one of the shot's own formats. A thing whose catalogue entry lacks three outer dimensions cannot be declared inside
+   anything: add the sourced figure or show it outside.
+   A product shot without a `format`, or with one that is not in the catalogue, is refused.
 4. A pour needs an open source and a receiver that can hold the amount.
 5. More than one hand in a video shot, two in a still; an opaque closed pack with visible contents.
 
@@ -76,6 +107,8 @@ ElevenLabs is voice only and is not part of any visual stage.
 
 ## Commands
 ```
+saga product search "<words>" --save <category>   # net contents sold + brands to ban
+saga product check [<category>] [--online]      # sizes must match their quote and be physically possible
 saga fiche docs/fiches/<slug>.json
 saga shots <project> docs/shots/<file>.json     # attach shot specs, lint, check the cap
 saga cost <project>                             # credits spent + left

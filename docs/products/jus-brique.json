@@ -1,0 +1,87 @@
+{
+ "slug": "jus-brique",
+ "category_fr": "Jus de fruits en brique",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Jus coloré (orange, pêche, cocktail) entièrement caché dans la brique fermée ; petite brique avec paille.",
+ "brands_seen": [
+  "Agrojus",
+  "Al Boustane",
+  "Jaouda",
+  "Juper",
+  "Jutos",
+  "Marrakech",
+  "Mon Jus",
+  "Plein Fruit",
+  "Press Up",
+  "Tetra Pak",
+  "Toquelia",
+  "Valencia",
+  "Vitamont"
+ ],
+ "notes": "CORRIGÉ. Les photos de jus marocains 1 L (Valencia, Jutos, Jaouda Press Up, Marrakech, Al Boustane, Juper) montrent des cartons hauts, souvent avec bouchon, d'environ 2,2 à 3 fois plus hauts que larges (estimation à l'oeil). La brique trapue 95x64x167 (chiffres Oranka confirmés, concentré allemand) est retirée. Les fiches Toquelia et dielinemaker 200 ml sont confirmées. « Ice » retiré des marques (mot courant, marque non confirmée). Les cotes Plein Fruit et Vitamont citées auparavant n'ont pas été revérifiées.",
+ "formats": [
+  {
+   "id": "brique-1l",
+   "label_fr": "Carton 1 L haut à base presque carrée",
+   "market": "MA (format et forme) / FR (cotes)",
+   "pack": "brick",
+   "material": "Carton multicouche",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111251750720.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Valencia 100% jus orange 1l\",\"quantity\":\"1 l\"",
+   "size_mm": {
+    "depth": 72,
+    "width": 70,
+    "height": 201
+   },
+   "size_basis": "derived",
+   "size_url": "https://cdn.api.groupe-pomona.fr/public/products/0091760/branch/es/medias/pur-jus-d-orange-en-brique-1-l-toquelia_0091760_es_technical.pdf",
+   "size_quote": "Brique                 1.04              1.06                  1              Brique                              72x70x201",
+   "size_method": "Fiche technique d'une brique française 1 L (colonne en mm, PxlxH), empruntée pour le carton marocain aux proportions proches.",
+   "name_en": "juice carton"
+  },
+  {
+   "id": "brique-1l-fine",
+   "label_fr": "Brique 1 L fine rectangulaire",
+   "market": "générique",
+   "pack": "brick",
+   "material": "Carton multicouche aseptique",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111251750720.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"quantity\":\"1 l\"",
+   "size_mm": {
+    "width": 89.9,
+    "depth": 59.4,
+    "height": 195.9
+   },
+   "size_basis": "derived",
+   "size_url": "https://dielinemaker.com/dielines/brick-carton--brick-1l-slim",
+   "size_quote": "Outside 89.9 × 59.4 × 195.9 mm",
+   "size_method": "Gabarit de découpe générique d'une brique 1 L fine.",
+   "name_en": "juice carton"
+  },
+  {
+   "id": "brique-200ml",
+   "label_fr": "Briquette 200 ml fine avec paille",
+   "market": "MA (format) / générique (cotes)",
+   "pack": "brick",
+   "material": "Carton multicouche aseptique",
+   "net_value": 200,
+   "net_unit": "ml",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111251752748.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"packaging\":\"Tetra Pak\",\"product_name\":\"Jus d'orange\",\"quantity\":\"200ml\"",
+   "size_mm": {
+    "width": 46.9,
+    "depth": 37.9,
+    "height": 118.9
+   },
+   "size_basis": "derived",
+   "size_url": "https://dielinemaker.com/dielines/brick-carton--brick-200-slim",
+   "size_quote": "Outside 46.9 × 37.9 × 118.9 mm",
+   "size_method": "Gabarit générique (brique fine 200 ml) ; la photo de la Valencia 200 ml avec paille a des proportions concordantes.",
+   "name_en": "small juice carton"
+  }
+ ]
+}

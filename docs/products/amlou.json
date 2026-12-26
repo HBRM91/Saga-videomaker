@@ -1,0 +1,74 @@
+{
+ "slug": "amlou",
+ "category_fr": "Amlou / pâte à tartiner aux amandes ou cacahuètes",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Pâte brune, lisse et coulante, avec parfois un film d'huile en surface, visible à travers un pot en verre à couvercle à vis. Amandes entières à côté. Sans marque ni texte. L'aspect n'a pas été vérifié sur une source.",
+ "brands_seen": [
+  "Amagor",
+  "Coopérative APIA",
+  "Ifoulky"
+ ],
+ "notes": "Cotes remplacées par des fiches SVP Négoce et Boboco ouvertes. Citations de poids net confirmées. La matière verre reste une hypothèse.",
+ "formats": [
+  {
+   "id": "pot-500g",
+   "label_fr": "Pot en verre 500 g",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 500,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111260900611.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"amlou sans miel 500g\"",
+   "size_mm": {
+    "diameter": 86,
+    "height": 127
+   },
+   "size_url": "https://www.svpnegoce.com/catalogue/bocal-pot-bouteille-verre-capsule/bocaux-capsules/bocal-en-verre-580ml-to82",
+   "size_quote": "Hauteur (mm) 127 Diamètre (mm) 86",
+   "size_basis": "derived",
+   "size_method": "Bocal en verre 580 ml TO82 (vendu pour la confiture), choisi pour contenir 500 g d'amlou avec marge. Aucune cote d'un pot d'amlou ; le pot réel peut être un peu plus petit.",
+   "name_en": "jar of almond spread"
+  },
+  {
+   "id": "pot-300g",
+   "label_fr": "Pot en verre 300 à 345 g",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 345,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111258651549.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Amlou\",\"product_quantity\":345,\"quantity\":\"345g\"",
+   "size_mm": {
+    "diameter": 71.8,
+    "height": 118.7
+   },
+   "size_url": "https://www.boboco.fr/pots-et-bocaux-en-verre-vides/121-pot-standard-cylindrique-37cl-3597380104857.html",
+   "size_quote": "Bague TO63 Hauteur (mm) 118,7 Diamètre (mm) 71,8",
+   "size_basis": "derived",
+   "size_method": "Pot en verre 37 cl TO63 (fournisseur d'emballage), choisi pour 300 à 345 g d'amlou.",
+   "name_en": "jar of almond spread"
+  },
+  {
+   "id": "pot-200g",
+   "label_fr": "Petit pot en verre 200 g",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 200,
+   "net_unit": "g",
+   "net_url": "https://search.openfoodfacts.org/search?q=amlou&page_size=100",
+   "net_quote": "\"product_name\":\"amlou avec miel 200g\"",
+   "size_mm": {
+    "diameter": 66.4,
+    "height": 85.5
+   },
+   "size_url": "https://midiverreemballages.com/produit/pot-212-ml-standard-to63/",
+   "size_quote": "Hauteur 85.5 mm Poids 130 gr Diamètre 66.4 mm",
+   "size_basis": "derived",
+   "size_method": "Pot standard 212 ml TO63, choisi pour 200 g d'amlou.",
+   "name_en": "jar of almond spread"
+  }
+ ]
+}

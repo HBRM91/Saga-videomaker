@@ -8,70 +8,70 @@
       "hands": 1,
       "action": "slow_hand",
       "move": "turn",
-      "subject": "cinnamon stick"
+      "subject": "cinnamon stick",
+      "format": "cannelle-batons/ceylan-12cm"
     },
     "2": {
       "mode": "still",
       "still_prompt": "Two cinnamon sticks side by side on a plain white plate, the left one a thin light brown roll of many layers, the right one twice as thick, dark and rough",
       "fiche": "cannelle-en-batons",
-      "camera": "pan_right"
+      "camera": "pan_right",
+      "format": [
+        "cannelle-batons/ceylan-12cm",
+        "cannelle-batons/casse-chine-diametre"
+      ]
     },
     "3": {
       "mode": "still",
       "still_prompt": "Macro photograph of the end of a thin light brown cinnamon quill, about as thick as a pencil, showing many very thin concentric layers packed tightly, soft side light",
       "fiche": "cannelle-en-batons",
-      "camera": "push_in"
+      "camera": "push_in",
+      "format": "cannelle-batons/ceylan-diametre"
     },
     "4": {
       "mode": "still",
       "still_prompt": "Macro photograph of the end of a dark reddish brown cinnamon stick about two centimetres across, showing one thick bark curled inward around a hollow centre",
       "fiche": "cannelle-en-batons",
-      "camera": "push_in"
+      "camera": "push_in",
+      "format": "cannelle-batons/casse-chine-diametre"
     },
     "5": {
       "mode": "still",
       "still_prompt": "Two small ceramic bowls of ground cinnamon side by side, a thin light brown layered stick lying in front of the left bowl, a thick dark rough stick in front of the right bowl",
       "fiche": "cannelle-en-batons",
-      "camera": "pan_left"
+      "camera": "pan_left",
+      "format": [
+        "cannelle-batons/ceylan-12cm",
+        "cannelle-batons/casse-chine-diametre"
+      ]
     },
     "6": {
       "mode": "still",
-      "still_prompt": "Close-up of one hand holding a small clear glass spice jar with its cork lid closed, whole cinnamon sticks standing upright, its front turned to the camera",
+      "still_prompt": "Close-up of one hand holding a small clear glass spice jar full of ground cinnamon with its lid closed, turned squarely toward the camera, two thin whole cinnamon sticks lying on the counter beside it",
       "fiche": "cannelle-en-batons",
       "camera": "push_in",
       "hands": 1,
+      "shows_fr": "un petit pot de cannelle moulue avec deux bâtons à côté",
       "objects": [
         {
-          "id": "stick",
-          "size_cm": [
-            1,
-            1,
-            12
-          ],
-          "basis": "derived",
-          "source": "fiche: longueur 12 cm coupée, diamètre Ceylan 1 cm"
-        },
-        {
           "id": "jar",
-          "opening_cm": 7,
-          "depth_cm": 15,
-          "state": "closed",
-          "basis": "derived",
-          "source": "taille retenue pour ce plan : un bocal qui tient dans la main, à vérifier sur l'image"
+          "state": "closed"
         }
       ],
-      "containment": [
-        {
-          "item": "stick",
-          "into": "jar"
-        }
+      "format": [
+        "epices-moulues/pot-verre-100ml",
+        "cannelle-batons/ceylan-12cm"
       ]
     },
     "7": {
       "mode": "still",
-      "still_prompt": "Overhead view of a glass of Moroccan tea on a small round tray with two thin cinnamon sticks beside it and a small saucer of ground cinnamon",
+      "still_prompt": "Three-quarter view from about forty five degrees of a glass of Moroccan tea on a small round tray with two thin cinnamon sticks beside it and a small saucer of ground cinnamon",
       "product": false,
-      "camera": "pull_out"
+      "camera": "pull_out",
+      "format": [
+        "cannelle-batons/ceylan-12cm",
+        "reperes/beldi-15cl"
+      ]
     }
   }
 }

@@ -5,26 +5,7 @@
   "format": "petit sachet individuel de 7 à 11 g, vendu par lot de 6 à 10",
   "material": "sachet thermoscellé, ne se referme pas une fois déchiré",
   "content_look": "poudre blanche très fine, qui mousse dans l'eau chaude",
-  "dims_cm": {
-    "lot_de_6_sachets": {
-      "value": [
-        2,
-        6.6,
-        9.5
-      ],
-      "basis": "verified",
-      "source": "https://files.meilleurduchef.com/mdc/pdf/produit/lap/levure-chimique-la-pateliere/Fiche_technique.pdf"
-    },
-    "sachet_seul": {
-      "value": [
-        6.6,
-        9.5
-      ],
-      "basis": "derived",
-      "source": "borne haute tirée du lot"
-    }
-  },
-  "prompt_block": "Baking powder for home use in Morocco comes in very small flat heat-sealed sachets of plain off-white paper, about the size of a child's palm",
+  "prompt_block": "Baking powder for home use in Morocco comes in very small flat heat-sealed sachets of plain off-white paper",
   "forbidden": [
     "a pink or brightly coloured sachet",
     "a box, jar or tin instead of a small flat sachet"

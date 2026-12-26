@@ -5,30 +5,7 @@
   "format": "bâtons entiers, en vrac ou en bocal ; Ceylan souvent coupée à 12 cm",
   "material": "écorce séchée roulée",
   "content_look": "Ceylan : nombreuses couches très fines roulées serrées, brun clair, cassante, fine comme un crayon. Cassia : écorce plus épaisse et grossière, enroulée en un ou deux tuyaux, plus foncée et dure, environ 2 cm de diamètre",
-  "dims_cm": {
-    "longueur_ceylan_coupee": {
-      "value": [
-        12
-      ],
-      "basis": "verified",
-      "source": "https://www.goji.ma/fr-ma/products/batons-de-cannelle-de-ceylan"
-    },
-    "diametre_ceylan": {
-      "value": [
-        1
-      ],
-      "basis": "derived",
-      "source": "https://cdn.standards.iteh.ai/samples/64797/c7325e9819ff4138a345cff44982e61f/ISO-6539-2014.pdf"
-    },
-    "diametre_cassia": {
-      "value": [
-        2
-      ],
-      "basis": "verified",
-      "source": "https://cdn.standards.iteh.ai/samples/22118/32f7afaebdab4d258be11eb3195e6921/SIST-ISO-6538-1998.pdf"
-    }
-  },
-  "prompt_block": "Cinnamon sticks are lengths of dried rolled tree bark with a matte surface and visible grain",
+  "prompt_block": "Cinnamon is dried tree bark with a warm reddish brown colour and a matte surface",
   "forbidden": [
     "vanilla pods, wooden dowels or cigars instead of bark"
   ],

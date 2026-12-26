@@ -9,6 +9,7 @@ The pipeline (`saga make`) stops with "clip(s) waiting for an external engine" w
 Your job: turn each pending job into an mp4 using the Kling MCP tools, then resume the pipeline.
 
 ## Shot-spec projects (pipeline v2, `docs/PIPELINE_V2.md`): use this when the script has `scene.shot`
+Every product shot names a `format` from `docs/products/`. A missing one is searched first (saga-session skill).
 The script must be approved first. Never call a model without `model` and, for video, `duration`, `resolution` and
 `enable_audio`: the MCP default video is 30 s.
 1. `saga cost <project>` -> `kling_credits`. Query the balance, tell the user both numbers, wait for an explicit OK.

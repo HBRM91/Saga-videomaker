@@ -1,0 +1,59 @@
+{
+ "slug": "haricots-blancs-secs",
+ "category_fr": "Haricots blancs secs en sachet",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Grains blanc ivoire, ovales et mats, visibles à travers un sachet plastique transparent.",
+ "brands_seen": [
+  "Duru",
+  "Golden Shore",
+  "Grain de Frais",
+  "Haricot Tarbais",
+  "Le Bon Semeur",
+  "Legumor",
+  "Sabarot"
+ ],
+ "notes": "Vérifié : les deux citations et les cotes sont sur les pages. Non confirmé : la page Bulk Star ne dit pas que le sachet est transparent ni à quoi correspondent les trois axes. Aucune cote d'un sachet marocain ; la couverture Open Food Facts Maroc n'a pas été revérifiée.",
+ "formats": [
+  {
+   "id": "sachet-1kg",
+   "label_fr": "Sachet de 1 kg",
+   "market": "générique",
+   "net_value": 1,
+   "net_unit": "kg",
+   "net_url": "https://bulkstar.com.au/product/gs-white-beans-1kg",
+   "net_quote": "Pack size: 1kg pack",
+   "pack": "bag",
+   "material": "plastique transparent",
+   "size_mm": {
+    "depth": 100,
+    "width": 140,
+    "height": 240
+   },
+   "size_basis": "derived",
+   "size_method": "La fiche d'un paquet de haricots blancs de 1 kg donne 10 × 14 × 24 cm sans préciser les axes ; affectés ici en profondeur, largeur, hauteur. Le volume est large pour 1 kg (il peut s'agir d'un encombrement d'expédition).",
+   "size_url": "https://bulkstar.com.au/product/gs-white-beans-1kg",
+   "size_quote": "**Dimensions:** 10 × 14 × 24 cm",
+   "name_en": "bag of dried beans"
+  },
+  {
+   "id": "sachet-500g",
+   "label_fr": "Sachet de 500 g",
+   "market": "générique",
+   "net_value": 500,
+   "net_unit": "g",
+   "net_url": "https://haoxiang2005.com/stand-up-pouch-sizes-fill-weight-chart",
+   "net_quote": "454–500 g (16 oz / 1.1 lb)",
+   "pack": "pouch",
+   "material": "plastique",
+   "size_mm": {
+    "width": 140,
+    "height": 215
+   },
+   "size_basis": "derived",
+   "size_method": "Grille d'un fabricant pour produits secs denses (riz, sucre, lentilles) : 140 × 215 mm + soufflet 80 mm. Pas un paquet de haricots mesuré.",
+   "size_url": "https://haoxiang2005.com/stand-up-pouch-sizes-fill-weight-chart",
+   "size_quote": "|454–500 g (16 oz / 1.1 lb) |140 × 215 + 80 mm |160 × 240 + 80 mm |180 × 280 + 100 mm |6.3 × 9.4 in |",
+   "name_en": "bag of dried beans"
+  }
+ ]
+}

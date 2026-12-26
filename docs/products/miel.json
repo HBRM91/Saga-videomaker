@@ -1,0 +1,82 @@
+{
+ "slug": "miel",
+ "category_fr": "Miel en pot",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Miel ambré clair à brun foncé visible à travers le pot en verre transparent, couvercle métallique à vis. Aucune étiquette lisible ; on peut ajouter une cuillère à miel à côté.",
+ "brands_seen": [
+  "Achifaa",
+  "Al Janoub",
+  "Dar Essalam",
+  "Dar al Aassal",
+  "El Aâssal",
+  "Fayz",
+  "Khayrat Souss",
+  "Marjene",
+  "Miel Diva",
+  "Riad El Aassal",
+  "Zemzami"
+ ],
+ "notes": "net_value passe de 500 à 400 g pour correspondre à la citation. La fréquence relative des formats au Maroc n'a pas été revérifiée.",
+ "formats": [
+  {
+   "id": "pot-900g-1kg",
+   "label_fr": "Grand pot 900 g à 1 kg",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 900,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111243380072.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Miel d'Eucalyptus\",\"product_quantity\":900,\"quantity\":\"900 g\"",
+   "size_mm": {
+    "diameter": 88,
+    "height": 149
+   },
+   "size_url": "https://www.latiendadelapicultor.com/fr/pots-en-verre-pour-miel/pot-en-verre-apiari-1kg-miel.html",
+   "size_quote": "Dimensions Ø 88 mm × 149 mm de haut",
+   "size_basis": "derived",
+   "size_method": "Pot en verre de 746 ml à ras bord vendu pour 1 kg de miel, appliqué aux pots marocains de 900 g. Matière réelle du pot marocain non vérifiée.",
+   "name_en": "honey jar"
+  },
+  {
+   "id": "pot-250g",
+   "label_fr": "Petit pot 250 g",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 250,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111270420031.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Al janoub honey\",\"product_quantity\":\"250\",\"quantity\":\"250g\"",
+   "size_mm": {
+    "diameter": 66.4,
+    "height": 85.5
+   },
+   "size_url": "https://midiverreemballages.com/produit/pot-212-ml-standard-to63/",
+   "size_quote": "Hauteur 85.5 mm Poids 130 gr Diamètre 66.4 mm",
+   "size_basis": "derived",
+   "size_method": "Pot standard 212 ml TO63 (fournisseur d'emballage), choisi pour contenir 250 g de miel ; la page ne parle pas de miel.",
+   "name_en": "honey jar"
+  },
+  {
+   "id": "pot-500g",
+   "label_fr": "Pot moyen 400 à 500 g (cylindre trapu)",
+   "market": "Maroc",
+   "pack": "jar",
+   "material": "verre",
+   "net_value": 400,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111267140195.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Miel de thym\",\"product_quantity\":400,\"quantity\":\"400g\"",
+   "size_mm": {
+    "diameter": 84,
+    "height": 88
+   },
+   "size_url": "https://www.apiculture.net/pots-format-familial/8492-120-pots-verre-500g-bas-390-ml-to82.html",
+   "size_quote": "Hauteur 88 mm Capacité 390 ml Diamètre du pot 84 mm",
+   "size_basis": "derived",
+   "size_method": "Pot rond bas en verre 390 ml TO82 vendu pour 500 g de miel, appliqué au format marocain de 400 g.",
+   "name_en": "honey jar"
+  }
+ ]
+}

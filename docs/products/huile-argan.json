@@ -1,0 +1,56 @@
+{
+ "slug": "huile-argan",
+ "category_fr": "Huile d'argan alimentaire",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Huile ambrée à brun doré (argan alimentaire torréfié), petite bouteille élancée à bouchon à vis, sans marque ni texte. La couleur n'a pas été vérifiée sur une source.",
+ "brands_seen": [
+  "Dar Assafwa",
+  "Domaine Villa Maroc",
+  "Kaouki",
+  "La Cave à Huile",
+  "Marjana"
+ ],
+ "notes": "Toutes les citations confirmées. La matière verre du 250 ml reste une hypothèse. Ne pas confondre avec les flacons d'argan cosmétique.",
+ "formats": [
+  {
+   "id": "bouteille-250ml",
+   "label_fr": "Bouteille 250 ml (type Dorica en verre)",
+   "market": "Maroc",
+   "pack": "bottle",
+   "material": "verre",
+   "net_value": 250,
+   "net_unit": "ml",
+   "net_url": "https://cooperativekaouki.com/product/huile-dargan-alimentaire-250-ml/",
+   "net_quote": "Huile D’Argan Alimentaire de 250 ml",
+   "size_mm": {
+    "diameter": 50.3,
+    "height": 231
+   },
+   "size_url": "https://www.bouteilles-et-bocaux.com/bouteille-en-verre-250-ml-dorica-vert-antique-ouverture-pp-31-5-100039430",
+   "size_quote": "Diamètre - Extérieur 50,3 mm Forme - Zone De Base Rond Hauteur 231 mm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à une bouteille d'huile Dorica 250 ml en verre vert. La page de la coopérative ne précise ni la forme ni la matière de sa bouteille.",
+   "name_en": "argan oil bottle"
+  },
+  {
+   "id": "bouteille-500ml",
+   "label_fr": "Bouteille plastique 500 ml",
+   "market": "Maroc",
+   "pack": "bottle",
+   "material": "plastique",
+   "net_value": 500,
+   "net_unit": "ml",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111260160992.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"packaging\":\"en:Plastic\",\"product_name\":\"huile d'argan alimentaire\",\"product_quantity\":\"500\",\"quantity\":\"500ml\"",
+   "size_mm": {
+    "diameter": 68,
+    "height": 185
+   },
+   "size_url": "https://www.instagrume.com/98-bouteilles-pet-cristal-50cl-palette.html",
+   "size_quote": "Contenance théorique bouteille (L) : 0.5 Diamètre produit (mm) : 68 Diamètre col bouteille - Intérieur/Extérieur (mm) : 33.4/38 (+/- 0.2) Hauteur produit (cm) : 18.5",
+   "size_basis": "derived",
+   "size_method": "Emprunté à une bouteille PET 50 cl générique.",
+   "name_en": "argan oil bottle"
+  }
+ ]
+}

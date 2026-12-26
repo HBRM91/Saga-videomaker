@@ -1,0 +1,65 @@
+{
+ "slug": "huile-de-table",
+ "category_fr": "Huile de table / de friture (1 L et 5 L)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Liquide jaune pâle, très limpide, dans une bouteille plastique transparente. 1 L : bouteille élancée ; 5 L : grand bidon avec poignée. Sans marque ni texte.",
+ "brands_seen": [
+  "Afia",
+  "Chams",
+  "Cristal",
+  "Diamir",
+  "Huilor",
+  "Lesieur",
+  "Lesieur Cristal",
+  "Lio",
+  "Lousra",
+  "Mabrouka",
+  "Oléor",
+  "Raouia"
+ ],
+ "notes": "Citations confirmées. Corrigé : 'PET' remplacé par 'plastique'. Non revérifié : la répartition 1 L / 5 L / 2 L au Maroc.",
+ "formats": [
+  {
+   "id": "bouteille-1l",
+   "label_fr": "Bouteille plastique 1 L",
+   "market": "Maroc",
+   "pack": "bottle",
+   "material": "plastique",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111024001516.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"product_name\":\"Huile de table équilibrée riche en vitamines A,E,D3\",\"product_quantity\":1000,\"quantity\":\"1l\"",
+   "size_mm": {
+    "width": 70,
+    "depth": 70,
+    "height": 275
+   },
+   "size_url": "https://www.nudisco.com/web/index.php/diamir/dm123-aceites/7736.html?___store=nd_fr&___from_store=nd_es",
+   "size_quote": "Largeur(a): Longueur(l): Hauteur(h): **7** cm **7** cm **27,5** cm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à la fiche d'une bouteille d'huile de tournesol 1 L (Diamir). Matière plastique supposée : ni la fiche Open Food Facts ni la page de cotes ne l'indiquent.",
+   "name_en": "cooking oil bottle"
+  },
+  {
+   "id": "bidon-5l",
+   "label_fr": "Bidon plastique 5 L avec poignée",
+   "market": "Maroc",
+   "pack": "jerrycan",
+   "material": "plastique",
+   "net_value": 5,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111245470030.json?fields=code,product_name,brands,quantity,packaging,product_quantity",
+   "net_quote": "\"packaging\":\"Plastique\",\"product_name\":\"Afia huile de table\",\"product_quantity\":5000,\"quantity\":\"5 litres\"",
+   "size_mm": {
+    "width": 130,
+    "depth": 140,
+    "height": 370
+   },
+   "size_url": "https://www.nudisco.com/web/index.php/7742.html?___store=nd_fr&___from_store=nd_en",
+   "size_quote": "Largeur(a): Longueur(l): Hauteur(h): **13** cm **14** cm **37** cm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à la fiche d'un bidon d'huile de tournesol 5 L (Diamir). Poignée non écrite sur la page.",
+   "name_en": "large oil jerrycan"
+  }
+ ]
+}

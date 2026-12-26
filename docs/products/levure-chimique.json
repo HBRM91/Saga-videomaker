@@ -1,0 +1,61 @@
+{
+ "slug": "levure-chimique",
+ "category_fr": "Levure chimique (poudre à lever)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Poudre blanche fine et mate dans un petit sachet plat soudé, non transparent.",
+ "brands_seen": [
+  "Alsa",
+  "Belle France",
+  "Cebon",
+  "Francine",
+  "Idéal",
+  "La Pâtelière",
+  "Sainte Lucie",
+  "Vahiné"
+ ],
+ "notes": "Vérifié : toutes les citations (Berraka, fiche Alsa, plage yltpacking) sont sur les pages. Changé : la source des cotes du sachet passe d'atelier-de-la-gourmandise.fr (la citation 2 × 6,5 × 9,5 cm y est bien, mais le site semble être un contenu affilié peu fiable) à la fiche du fabricant Alsa, mêmes valeurs. 65 × 95 mm est un maximum, pas une mesure. Open Food Facts 6111005054081 (Alsa, Maroc/France) : quantité 70 g, portion 7 g (la portion ne prouve pas à elle seule un sachet de 7 g). En France le sachet courant est de 11 g.",
+ "formats": [
+  {
+   "id": "sachet-8g",
+   "label_fr": "Petit sachet plat de 8 g (format marocain)",
+   "market": "Maroc",
+   "net_value": 8,
+   "net_unit": "g",
+   "net_url": "https://berraka.fr/products/ideal-levure-patissiere",
+   "net_quote": "**Format :** Boîte de 10 sachets de 8 g",
+   "pack": "sachet",
+   "material": "film ou papier soudé, opaque",
+   "size_mm": {
+    "width": 65,
+    "height": 95
+   },
+   "size_basis": "derived",
+   "size_method": "Aucune cote d'un sachet seul trouvée. Borne haute tirée de la face de l'étui Alsa 8 × 11 g (largeur 65, hauteur 95 mm) qui contient les sachets : le sachet réel est probablement plus petit. Compatible avec la plage d'un fabricant pour les sachets 3 soudures de 2 à 10 g (50 × 70 à 80 × 110 mm, https://yltpacking.com/spice-bags).",
+   "size_url": "https://sifu.unileversolutions.com/pdf/get/FR/fr?cuEanCode=8712100724572&name=alsa-levure-chimique-alsacienne-x-8-sachets",
+   "size_quote": "UNITE CONSOMMATEUR **8712100724572 ALSA LEVURE CHIMIQUE CT10x18 LOT8 0,088 0,097 20 65 95 0,124**",
+   "name_en": "baking powder sachet",
+   "upper_bound": true
+  },
+  {
+   "id": "etui-sachets",
+   "label_fr": "Étui carton de plusieurs sachets (environ 80 g)",
+   "market": "Maroc / France",
+   "net_value": 80,
+   "net_unit": "g",
+   "net_url": "https://berraka.fr/products/ideal-levure-patissiere",
+   "net_quote": "**Format :** Boîte de 10 sachets de 8 g",
+   "pack": "box",
+   "material": "carton",
+   "size_mm": {
+    "depth": 20,
+    "width": 65,
+    "height": 95
+   },
+   "size_basis": "derived",
+   "size_method": "Cotes empruntées à l'étui comparable Alsa 8 × 11 g (88 g net), fiche de palettisation du fabricant : longueur/profondeur 20, largeur 65, hauteur 95 mm. L'étui marocain 10 × 8 g n'a pas été mesuré.",
+   "size_url": "https://sifu.unileversolutions.com/pdf/get/FR/fr?cuEanCode=8712100724572&name=alsa-levure-chimique-alsacienne-x-8-sachets",
+   "size_quote": "UNITE CONSOMMATEUR **8712100724572 ALSA LEVURE CHIMIQUE CT10x18 LOT8 0,088 0,097 20 65 95 0,124**",
+   "name_en": "small carton of sachets"
+  }
+ ]
+}

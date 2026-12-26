@@ -1,0 +1,61 @@
+{
+ "slug": "thon-conserve",
+ "category_fr": "Thon en conserve",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Boîte métallique ronde et basse ; une fois ouverte, chair beige rosé en bloc ou en miettes dans l'huile.",
+ "brands_seen": [
+  "Doha",
+  "Fayz",
+  "Joly",
+  "Mario",
+  "Miro",
+  "Oceanos",
+  "Pescada",
+  "Pescamar",
+  "Princes",
+  "Tamima",
+  "Tamina"
+ ],
+ "notes": "Vérifié : toutes les citations et cotes confirmées (brochure 211 x 106 = 80 g, tableau RCI 65 x 35 mm, cahier des charges Princes 83 x 38 mm). Changé : le marché du 160 g n'est plus « France » (document britannique). Open Food Facts Maroc : 6111250471862 (Oceanos, 3 x 80 g) et 6111250477086 (Oceanos, 400g) confirmés. La « dominance » du 80 g au Maroc n'a pas été recomptée.",
+ "formats": [
+  {
+   "id": "boite-80g",
+   "label_fr": "Petite boîte ronde de 80 g (souvent par lot de 3)",
+   "market": "Maroc",
+   "net_value": 80,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111250471862.json",
+   "net_quote": "\"quantity\":\"3 x 80 g\"",
+   "pack": "can",
+   "material": "métal",
+   "size_mm": {
+    "diameter": 65,
+    "height": 35
+   },
+   "size_basis": "derived",
+   "size_method": "Un fabricant associe 80 g net au format 211 x 106 (http://pickandpeel.com/wp-content/uploads/2025/05/Tuna_Brochure.pdf : « 211 x 106 80 g 56 g ») ; le tableau d'un boîtier donne 211 x 106 = 65 x 35 mm. Pas la boîte marocaine elle-même.",
+   "size_url": "https://rcithailand.com/en/products-en",
+   "size_quote": "| 211 x 106 | 65 x 35 | 3.3 | 93 |",
+   "name_en": "tuna can"
+  },
+  {
+   "id": "boite-160g",
+   "label_fr": "Boîte ronde de 160 g",
+   "market": "générique (cahier des charges britannique)",
+   "net_value": 160,
+   "net_unit": "g",
+   "net_url": "https://freestons.co.uk/files//dae26a2b-39ec-457a-b03c-a74500e8eae6/tuna%20-%20canned.pdf",
+   "net_quote": "2 piece drawn can (150g, 160g, 185g & 200g)",
+   "pack": "can",
+   "material": "métal",
+   "size_mm": {
+    "diameter": 83,
+    "height": 38
+   },
+   "size_basis": "verified",
+   "size_url": "https://freestons.co.uk/files//dae26a2b-39ec-457a-b03c-a74500e8eae6/tuna%20-%20canned.pdf",
+   "size_quote": "Dimensions - 83 x 38mm (150g&160g)",
+   "name_en": "tuna can"
+  }
+ ]
+}

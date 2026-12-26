@@ -1,0 +1,76 @@
+{
+ "slug": "epices-moulues",
+ "category_fr": "Épices moulues (sachet et petit pot)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Poudre mate de couleur franche (rouge paprika, ocre cumin, jaune curcuma), graines ou morceaux entiers posés à côté pour l'identification.",
+ "brands_seen": [
+  "Abido",
+  "Al Atria",
+  "Alimani",
+  "Cook",
+  "Ducros",
+  "Espig",
+  "Filière M",
+  "Samia",
+  "Sultan"
+ ],
+ "notes": "Vérifié : toutes les citations et les cotes sont confirmées sur les pages (yltpacking, Stoelzle, Gerresheimer, NKOSI). Les tailles de sachets viennent d'un fabricant d'emballage (tailles de départ), pas d'un sachet marocain mesuré. Le sachet de 100 g existe au Maroc (Open Food Facts 6111250470377, Al Atria, 100g, confirmé).",
+ "formats": [
+  {
+   "id": "sachet-100g",
+   "label_fr": "Sachet debout de 100 g",
+   "market": "Maghreb / France",
+   "net_value": 100,
+   "net_unit": "g",
+   "net_url": "https://www.nkosiagro.com/products/cumin-moulu-100-g-samia",
+   "net_quote": "Vendu en sachet de 100 g.",
+   "pack": "pouch",
+   "material": "plastique ou complexe laminé, kraft possible",
+   "size_mm": {
+    "width": 120,
+    "height": 180
+   },
+   "size_basis": "derived",
+   "size_method": "Taille de départ d'un fabricant de sachets à épices pour 100 g (120 × 180 mm + soufflet de fond 70 mm). Ce n'est pas la mesure d'un produit marocain précis.",
+   "size_url": "https://yltpacking.com/spice-bags",
+   "size_quote": "|100 g · 3.5 oz Stand-up pouch |120 × 180 + 70 mm 4\\.7 × 7.1 + 2.8 in |",
+   "name_en": "spice pouch"
+  },
+  {
+   "id": "sachet-petit-2-10g",
+   "label_fr": "Petit sachet plat (2 à 10 g)",
+   "market": "générique",
+   "pack": "sachet",
+   "material": "complexe aluminium ou plastique, 3 soudures",
+   "size_mm": {
+    "width": 50,
+    "height": 70
+   },
+   "size_basis": "derived",
+   "size_method": "Borne basse de la plage d'un fabricant (50 × 70 à 80 × 110 mm, sachet plat 3 soudures).",
+   "size_url": "https://yltpacking.com/spice-bags",
+   "size_quote": "|2–10 g Three-side-seal sachet |50 × 70 to 80 × 110 mm 2 × 2.8 to 3.1 × 4.3 in · flat |",
+   "name_en": "spice pouch"
+  },
+  {
+   "id": "pot-verre-100ml",
+   "label_fr": "Petit pot à épices en verre (100 ml)",
+   "market": "générique",
+   "net_value": 100,
+   "net_unit": "ml",
+   "net_url": "https://www.stoelzle.com/consumer/product/spice-jar-100-ml-35204",
+   "net_quote": "Spice jar 100 ml",
+   "pack": "jar",
+   "material": "verre transparent, couvercle à vis",
+   "size_mm": {
+    "diameter": 44,
+    "height": 112.4
+   },
+   "size_basis": "derived",
+   "size_method": "Fiche d'un verrier pour un pot à épices vide de 100 ml ; le poids d'épice vendu dans ce pot n'est pas indiqué. Autre modèle 100 ml : Ø 48,9 × H 106,5 mm (https://www.gerresheimer.com/catalogue/products/food-beverage/spice-jars.html).",
+   "size_url": "https://www.stoelzle.com/consumer/product/spice-jar-100-ml-35204",
+   "size_quote": "Height\n        \n        112.4 mm\n        \n        Size / Ø\n        \n        44 mm",
+   "name_en": "spice jar"
+  }
+ ]
+}

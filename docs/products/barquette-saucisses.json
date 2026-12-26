@@ -1,0 +1,66 @@
+{
+ "slug": "barquette-saucisses",
+ "category_fr": "Saucisses en barquette",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Barquette rectangulaire peu profonde en plastique sous film transparent, saucisses alignées côte à côte, sans étiquette lisible.",
+ "brands_seen": [
+  "Aswak Assalam",
+  "Carrefour",
+  "Dindy",
+  "Koutoubia",
+  "Lionor",
+  "NEXT",
+  "Saveurs d'été"
+ ],
+ "notes": "Poids 500 g et 1 kg confirmés. Catalogue Dindy non vérifié : poids 250/450 g retirés.",
+ "formats": [
+  {
+   "id": "barquette-500g",
+   "label_fr": "Barquette de saucisses 500 g",
+   "pack": "tray",
+   "material": "PET et film",
+   "net_value": 500,
+   "net_unit": "g",
+   "net_url": "https://www.bringo.ma/fr_MA/stores/carrefour-hypermarket/volaille-22",
+   "net_quote": "Saucisses Barbecue Marocain 500g.",
+   "size_mm": {
+    "length": 193,
+    "width": 144,
+    "height": 30
+   },
+   "size_basis": "derived",
+   "size_method": "Format standard de barquette à saucisses d'un fournisseur français (NEXT) ; hauteur 30 mm choisie dans la plage 20 à 70 mm. La source ne donne pas de poids net : l'association avec 500 g est une hypothèse.",
+   "size_url": "https://www.next-emballage.com/emballage-grillades-quelle-barquette-choisir",
+   "size_quote": "La 193×144 est un best-seller, format que l’on retrouve dans tous les circuits de GMS : 1 compartiment, de 20 à 70 mm de hauteur.",
+   "name_en": "sausage tray"
+  },
+  {
+   "id": "barquette-1kg",
+   "label_fr": "Saucisses 1 kg (grande barquette)",
+   "pack": "tray",
+   "material": "PET et film",
+   "net_value": 1,
+   "net_unit": "kg",
+   "net_url": "https://aswakassalam.com/produit/saucisse-de-dinde-1kg",
+   "net_quote": "SAUCISSE DE DINDE 1KG",
+   "size_mm": {
+    "length": 235,
+    "width": 188,
+    "height": 50
+   },
+   "size_basis": "derived",
+   "size_method": "Grand format NEXT (version classique 30 à 50 mm ; 50 retenu). La page marocaine ne dit pas que le produit est en barquette, et le fournisseur ne donne pas de poids : association supposée.",
+   "size_url": "https://www.next-emballage.com/emballage-grillades-quelle-barquette-choisir",
+   "size_quote": "La 235×188 existe en version classique (30 à 50 mm) et en version Split",
+   "name_en": "sausage tray"
+  },
+  {
+   "id": "saucisses-cuites-250g",
+   "label_fr": "Saucisses cuites (petit format)",
+   "pack": "tray",
+   "size_basis": "unverified",
+   "size_method": "Catalogue Dindy non relu (page de vérification anti-robot) : ni poids ni dimension retenus.",
+   "name_en": "sausage tray"
+  }
+ ]
+}

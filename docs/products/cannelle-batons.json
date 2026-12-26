@@ -1,0 +1,90 @@
+{
+ "slug": "cannelle-batons",
+ "category_fr": "Bâtons de cannelle (Ceylan et casse)",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Ceylan : rouleau fin brun clair fait de plusieurs couches minces serrées. Casse : écorce plus épaisse, brun rouge, enroulée en un ou deux tubes.",
+ "brands_seen": [
+  "Druera",
+  "Orlandosidee",
+  "RKR Exports",
+  "Swarna Agro",
+  "TH Spices"
+ ],
+ "notes": "Vérifié : les deux spécifications et la page sri-lankaise sont confirmées. Changé : retrait de la mention ISO 6538 (aucune URL ni citation fournie) et correction de la plage des grades sri-lankais (6 à 18 mm, et non 6 à 12 mm « de détail »). Ce sont des spécifications d'exportateurs ; les bâtons du souk marocain n'ont pas été mesurés.",
+ "formats": [
+  {
+   "id": "baton-ceylan-8cm",
+   "label_fr": "Bâton de cannelle de Ceylan, coupe détail",
+   "market": "générique",
+   "pack": "object",
+   "material": "écorce séchée",
+   "size_mm": {
+    "length": 80,
+    "diameter": 10
+   },
+   "size_basis": "derived",
+   "size_method": "Spécification exportateur : longueur 8 à 15 cm, diamètre 0,7 à 1,2 cm. Retenu : longueur basse de 80 mm et diamètre 10 mm dans la plage. Le service sri-lankais de la cannelle donne 6 mm (Alba) à 18 mm (C3) pour les grades Alba et Continental, et des tuyaux entiers de 105 cm (https://cinnamon.gov.lk/en/about-cinnamon/post-harvest-technology).",
+   "size_url": "http://rkrexports.com/cinnamon.html",
+   "size_quote": "**Length:** 8-15 cm\n**Diameter:** 0.7 – 1.2 cm",
+   "name_en": "cinnamon stick"
+  },
+  {
+   "id": "baton-casse-8cm",
+   "label_fr": "Bâton de casse (cannelle cassia), coupe 8 cm",
+   "market": "générique",
+   "pack": "object",
+   "material": "écorce séchée",
+   "size_mm": {
+    "length": 80,
+    "diameter": 12
+   },
+   "size_basis": "derived",
+   "size_method": "Spécification vietnamienne : coupe 70 à 80 mm, diamètre rond 10 à 15 mm. Retenu : 80 mm et environ 12 mm.",
+   "size_url": "https://ecvn.com/product/new-season-finest-grade-vietnam-stick-cinnamon-cassia/eccee718-cc92-409e-a3f1-4c8b0e23e013",
+   "size_quote": "| Length Size: cut 70mm~80mm | Diameter: round 10mm~15mm |",
+   "name_en": "cassia stick"
+  },
+  {
+   "id": "ceylan-12cm",
+   "label_fr": "Bâton de Ceylan 12 cm (vendu au Maroc)",
+   "market": "MA",
+   "pack": "object",
+   "name_en": "Ceylon cinnamon stick",
+   "size_mm": {
+    "length": 120,
+    "diameter": 10
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.goji.ma/fr-ma/products/batons-de-cannelle-de-ceylan",
+   "size_quote": "Format : Bâtons courts de 12 cm",
+   "size_method": "Longueur lue sur la boutique marocaine ; diamètre de 10 mm pris dans la plage 0,7 à 1,2 cm d'un exportateur (http://rkrexports.com/cinnamon.html)."
+  },
+  {
+   "id": "casse-chine-diametre",
+   "label_fr": "Cassia type Chine, diamètre",
+   "market": "norme",
+   "pack": "object",
+   "name_en": "cassia stick",
+   "size_mm": {
+    "diameter": 20
+   },
+   "size_basis": "verified",
+   "size_url": "https://cdn.standards.iteh.ai/samples/22118/32f7afaebdab4d258be11eb3195e6921/SIST-ISO-6538-1998.pdf",
+   "size_quote": "Chinese type cassia occurs in pieces of varying lengths from about 250 mm to 380 mm, and of diameter about 20 mm."
+  },
+  {
+   "id": "ceylan-diametre",
+   "label_fr": "Bâton de Ceylan, diamètre (gros plan)",
+   "market": "générique",
+   "pack": "object",
+   "name_en": "Ceylon cinnamon stick",
+   "size_mm": {
+    "diameter": 10
+   },
+   "size_basis": "derived",
+   "size_url": "http://rkrexports.com/cinnamon.html",
+   "size_quote": "Diameter: 0.7 – 1.2 cm",
+   "size_method": "10 mm pris dans la plage de l'exportateur, pour les plans où seule l'extrémité du bâton est visible."
+  }
+ ]
+}

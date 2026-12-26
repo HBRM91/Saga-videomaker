@@ -13,7 +13,7 @@ import json
 import shutil
 from pathlib import Path
 
-from . import config, credits, media, shots, store
+from . import config, credits, media, products, shots, store
 
 IMAGES = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -44,7 +44,9 @@ def spec_hash(shot: dict) -> str:
     """Everything that was looked at when the still was approved (the camera move is free and may change)."""
     spec = {k: v for k, v in shot.items() if k != "camera"}
     prompt = shots.still_prompt(shot) if shot.get("mode") != "real" else shot.get("film_note_fr", "")
-    return sha(f"{credits.kling()['image_model']}|{prompt}|{json.dumps(spec, sort_keys=True, ensure_ascii=False)}")
+    refs = [*shots.formats_of(shot), *(o["ref"] for o in shot.get("objects", []) if o.get("ref"))] if shot.get("mode") != "real" else []
+    sizes = [{k: f.get(k) for k in ("pack", "size_basis", "size_mm")} for f in (products.get(r)[1] for r in refs)]     # shown to the approver
+    return sha(f"{credits.kling()['image_model']}|{prompt}|{json.dumps([spec, sizes], sort_keys=True, ensure_ascii=False)}")
 
 
 def ledger(proj: store.Project) -> dict:
@@ -268,16 +270,24 @@ def sheet_code(items: list[tuple[str, str, Path, str]]) -> str:
     return sha("|".join(f"{i}:{sha(p.read_bytes()) if s != 'missing' else '-'}:{s}" for i, _k, p, s in items))[:6]
 
 
+def _font(size: int):
+    """The studio's own font: Pillow's built-in one draws French accents and Ø as empty boxes."""
+    from PIL import ImageFont
+    path = config.ROOT / "assets" / "fonts" / "NotoSans-Bold.ttf"
+    return ImageFont.truetype(str(path), size) if path.exists() else ImageFont.load_default(size=size)
+
+
 def contact_sheet(proj: store.Project) -> tuple[Path, str]:
     """One labelled picture of all stills and real footage: what the human approves."""
-    from PIL import Image, ImageDraw, ImageFont
+    from PIL import Image, ImageDraw
     items = _approvable(proj)
     if not items:
         raise SystemExit("nothing to show yet: attach stills first")
     code, w, h, bar, cols = sheet_code(items), 360, 640, 40, 4
     rows = (len(items) + cols - 1) // cols
-    sheet = Image.new("RGB", (w * cols, (h + bar) * rows + bar), "black")
-    draw, font = ImageDraw.Draw(sheet), ImageFont.load_default(size=24)
+    legend = [f"{sid(n)}  {products.size_fr(ref)}" for n, shot in shot_scenes(proj.script) for ref in shots.formats_of(shot)]
+    sheet = Image.new("RGB", (w * cols, (h + bar) * rows + bar + (30 * len(legend) + 10 if legend else 0)), "black")
+    draw, font = ImageDraw.Draw(sheet), _font(24)
     draw.text((10, 6), f"{proj.id}   sheet code {code}", fill="white", font=font)
     for k, (ident, kind, path, state) in enumerate(items):
         x, y = (k % cols) * w, bar + (k // cols) * (h + bar)
@@ -293,6 +303,8 @@ def contact_sheet(proj: store.Project) -> tuple[Path, str]:
             im = im.convert("RGB")
             im.thumbnail((w, h))
             sheet.paste(im, (x + (w - im.width) // 2, y + bar + (h - im.height) // 2))
+    for k, line in enumerate(legend):
+        draw.text((10, bar + rows * (h + bar) + 6 + 30 * k), line, fill="white", font=_font(20))
     out = proj.path("qa", "contact_sheet.png")
     out.parent.mkdir(exist_ok=True)
     sheet.save(out)

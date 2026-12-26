@@ -1,0 +1,72 @@
+{
+ "slug": "lait-uht",
+ "category_fr": "Lait UHT en brique",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Liquide blanc opaque, entièrement caché dans la brique carton fermée (on ne le voit que versé).",
+ "brands_seen": [
+  "Albane",
+  "Centrale",
+  "Chergui",
+  "Colaimo",
+  "Colainord",
+  "Cremo",
+  "Dost",
+  "Gervais",
+  "Gran Coeur",
+  "GrandLait",
+  "Jaouda",
+  "Jibal",
+  "La Vache",
+  "Le Lait d'Ici",
+  "Salim",
+  "Souhoul",
+  "Tetra Brik",
+  "Tetra Pak",
+  "Viva"
+ ],
+ "notes": "CORRIGÉ. Les photos Open Food Facts de produits marocains (Jaouda, Jibal, Salim, Dost, Albane, Gran Coeur, Centrale...) montrent des briques hautes et étroites. En 1 L, la hauteur vaut environ 2 à 2,7 fois la largeur de face ; en 500 ml, environ 2 fois (estimation à l'oeil, pas une mesure). L'ancienne 1 L trapue 95x63x170 (fiche Sodiaal relue et confirmée, mais produit français) et l'ancienne 500 ml basse 95x64x88 (concentré de jus Oranka, chiffres confirmés) ne correspondent pas : retirées. Les nouvelles cotes viennent de gabarits génériques, aucune brique marocaine n'a été mesurée. Certaines briques Jaouda (1 L, 500 ml sans lactose) ont un bouchon et d'autres proportions.",
+ "formats": [
+  {
+   "id": "brique-1l",
+   "label_fr": "Brique 1 L haute et fine",
+   "market": "MA (format et forme) / générique (cotes)",
+   "pack": "brick",
+   "material": "Carton multicouche aseptique",
+   "net_value": 1,
+   "net_unit": "L",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111242101180.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Lait entier UHT\",\"quantity\":\"1L\"",
+   "size_mm": {
+    "width": 89.9,
+    "depth": 59.4,
+    "height": 195.9
+   },
+   "size_basis": "derived",
+   "size_url": "https://dielinemaker.com/dielines/brick-carton--brick-1l-slim",
+   "size_quote": "Outside 89.9 × 59.4 × 195.9 mm",
+   "size_method": "Gabarit de découpe générique d'une brique 1 L fine, choisi parce que ses proportions sont proches de celles des photos de briques marocaines.",
+   "name_en": "milk carton"
+  },
+  {
+   "id": "brique-500ml",
+   "label_fr": "Brique 500 ml haute",
+   "market": "MA (format et forme) / générique (cotes)",
+   "pack": "brick",
+   "material": "Carton multicouche aseptique",
+   "net_value": 500,
+   "net_unit": "ml",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111242100817.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Le Lait demi écrémé\",\"quantity\":\"500 ml\"",
+   "size_mm": {
+    "width": 70.9,
+    "depth": 50.9,
+    "height": 150.9
+   },
+   "size_basis": "derived",
+   "size_url": "https://dielinemaker.com/dielines/brick-carton--brick-500",
+   "size_quote": "Outside 70.9 × 50.9 × 150.9 mm",
+   "size_method": "Gabarit générique d'une brique 500 ml ; la photo de la Jaouda 500 ml montre bien une brique haute d'environ 2 fois sa largeur.",
+   "name_en": "small milk carton"
+  }
+ ]
+}

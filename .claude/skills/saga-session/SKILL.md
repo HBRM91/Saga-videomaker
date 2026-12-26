@@ -11,6 +11,14 @@ If a `saga` command prints `SESSION MODE: text step ...` (exit 3) it needs text 
 
 New videos use the stills-first flow (`docs/PIPELINE_V2.md`): after the script, search the real product (web, never a brand in a prompt), write `docs/fiches/<slug>.json` (`saga fiche`), write one shot spec per scene and attach it with `saga shots`.
 
+**Before the fiche, search the real format and size** (never from memory):
+1. `saga product check` lists what the catalogue already has; reuse it.
+2. Missing: `saga product search "<words>" --save <category>` (net contents, brands to ban).
+3. Web-search each size on a manufacturer, packaging-supplier or shop page and open the page. Write
+   `docs/products/<category>.json` (copy the shape of an existing file) with `size_url` and `size_quote` copied word for
+   word. No page: `size_basis: "unverified"` and no numbers. Never fill a gap with an estimate marked `verified`.
+4. `saga product check <category> --online`. Put `format: "<category>/<id>"` in each product shot.
+
 Spending that still needs the user's explicit OK: Kling credits (`saga cost <project>` first), HeyGen lip-sync (OpenRouter). ElevenLabs is voice only: never its video, image, lip-sync, music or sound tools.
 Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; units are Moroccan (°C, g/kg, ml/L, DH).
 

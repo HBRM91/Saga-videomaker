@@ -1,0 +1,41 @@
+{
+ "slug": "chocolat-patissier",
+ "category_fr": "Chocolat pâtissier en tablette",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Tablette rectangulaire brun foncé à carrés, sous papier et feuille aluminium, sans marque.",
+ "brands_seen": [
+  "Aiguebelle",
+  "Cémoi",
+  "Dardenne",
+  "Macao",
+  "Maison Montfève",
+  "Menier",
+  "Nestlé Dessert",
+  "Nooco",
+  "Sergio",
+  "Villars"
+ ],
+ "notes": "Vérifié : poids et cotes Dardenne confirmés, ainsi que le contrôle croisé du moule 200 g (20,7 × 8,8 × 1,04 cm, https://couteauxduchef.com/products/moule-tablette-chocolat-200g-207mm-x-88mm-p11089). Non confirmé : la matière d'emballage (papier + aluminium) n'est pas dite par la page ; les poids des marques leaders (200/205 g) n'ont pas été vérifiés. Aucune cote d'une tablette marocaine.",
+ "formats": [
+  {
+   "id": "tablette-200g",
+   "label_fr": "Tablette de 200 g",
+   "market": "France",
+   "net_value": 200,
+   "net_unit": "g",
+   "net_url": "https://www.ankorstore.com/brand/dardenne-20349/tablette-chocolat-noir-71-cacao-200g-6748078",
+   "net_quote": "## Net weight\n200g",
+   "pack": "block",
+   "material": "aluminium et papier",
+   "size_mm": {
+    "length": 195,
+    "width": 95,
+    "height": 11
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.ankorstore.com/brand/dardenne-20349/tablette-chocolat-noir-71-cacao-200g-6748078",
+   "size_quote": "## Dimensions\n19.5 x 9.5 x 1.1 cm",
+   "name_en": "baking chocolate bar"
+  }
+ ]
+}

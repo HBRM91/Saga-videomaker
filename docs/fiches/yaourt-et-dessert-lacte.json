@@ -5,23 +5,7 @@
   "format": "petit pot individuel d'environ 100 à 125 g, couvercle operculé",
   "material": "plastique thermoformé blanc, opercule fin à tirer",
   "content_look": "yaourt nature : blanc, ferme et lisse ; dessert lacté au chocolat : brun, épais, brillant. La forme du pot ne les distingue pas, le contenu oui",
-  "dims_cm": {
-    "hauteur": {
-      "value": [
-        6.0
-      ],
-      "basis": "unverified",
-      "source": "https://mecagent.com/fr/how-its-made/yogurt-cup"
-    },
-    "dessert_hauteur": {
-      "value": [
-        5.3
-      ],
-      "basis": "verified",
-      "source": "https://www.cadi.re/uploads/products-file/FT-435000.pdf"
-    }
-  },
-  "prompt_block": "The dairy pots are small individual cups of plain white plastic with a round slightly tapered body, small enough to fit in one hand",
+  "prompt_block": "The dairy pots are small individual cups of plain white plastic with a round slightly tapered body",
   "forbidden": [
     "a coloured or decorated pot",
     "a large family tub or a glass jar"

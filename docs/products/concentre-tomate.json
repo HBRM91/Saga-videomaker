@@ -1,0 +1,73 @@
+{
+ "slug": "concentre-tomate",
+ "category_fr": "Concentré de tomate en boîte",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Pâte rouge foncé, dense et lisse.",
+ "brands_seen": [
+  "Aicha",
+  "Delicia",
+  "Khayrat",
+  "Mabrouka",
+  "Mido",
+  "Olla",
+  "Rojin",
+  "Soraya"
+ ],
+ "notes": "Changé : 70 g passé de « verified » à « derived » (boîte d'un fabricant tiers) ; l'URL du 140 g pointe maintenant sur la page 140 g elle-même (l'ancienne était la page 70 g). Vérifié : autres citations et cotes confirmées. Open Food Facts 6111021090049 (Aicha, 370 g, verre/bocal) confirmé. Grands formats Aicha vus : 730 g (Bringo) et 850 g (Aswak Assalam). Le 380 g n'a pas été vérifié.",
+ "formats": [
+  {
+   "id": "boite-70g",
+   "label_fr": "Mini boîte de 70 g",
+   "market": "Maroc",
+   "net_value": 70,
+   "net_unit": "g",
+   "net_url": "https://www.bringo.ma/fr_MA/stores/carrefour-supermarket/pulpes-coulis-concentres-de-tomates-1/products/conserve-de-concentre-de-tomates-aicha-70g-vendor-1-1307/21736",
+   "net_quote": "Conserve de 70g",
+   "pack": "can",
+   "material": "métal",
+   "size_mm": {
+    "diameter": 52.3,
+    "height": 39
+   },
+   "size_basis": "derived",
+   "size_method": "Empruntée à la fiche d'un fabricant de boîtes vides pour 70 g de concentré (pas la boîte Aicha elle-même).",
+   "size_url": "https://m.made-in-china.com/product/70g-539-Tinplate-Printed-Cans-for-Tomato-Paste-913652805.html",
+   "size_quote": "Specification\nD52.3mmxH39mm",
+   "name_en": "tomato paste can"
+  },
+  {
+   "id": "boite-140g",
+   "label_fr": "Boîte de 140 g",
+   "market": "Maroc",
+   "net_value": 140,
+   "net_unit": "g",
+   "net_url": "https://aswakassalam.com/produit/concentre-de-tomate-140g-aicha/",
+   "net_quote": "CONCENTRE DE TOMATE 140G AICHA",
+   "pack": "can",
+   "material": "métal",
+   "size_basis": "unverified",
+   "size_method": "Aucune cote trouvée pour 140 g.",
+   "name_en": "tomato paste can"
+  },
+  {
+   "id": "boite-400g",
+   "label_fr": "Boîte cylindrique haute de 400 g",
+   "market": "générique",
+   "net_value": 400,
+   "net_unit": "g",
+   "net_url": "http://iranco.com/en/products/rojin-tomato-paste-400g",
+   "net_quote": "Net weight\n400 g",
+   "pack": "can",
+   "material": "métal",
+   "size_mm": {
+    "diameter": 73,
+    "height": 100.9
+   },
+   "size_basis": "verified",
+   "size_method": "Cote d'une boîte de 400 g iranienne (fiche d'un grossiste) ; le diamètre 73 mm pour 400 g est aussi indiqué par https://unimpack.nl/product/o73mm-3-piece-welded-round-tomato.",
+   "size_url": "http://iranco.com/en/products/rojin-tomato-paste-400g",
+   "size_quote": "400 g can height of 100.9 mm, opening diameter of 73 mm",
+   "name_en": "tomato paste can"
+  }
+ ]
+}

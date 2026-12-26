@@ -1,0 +1,64 @@
+{
+ "slug": "sac-charbon",
+ "category_fr": "Sac de charbon de bois",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Grand sac en papier kraft épais, haut fermé par couture ou pli, poussière noire ; morceaux noirs irréguliers ou briquettes visibles à côté, sans marque ni texte.",
+ "brands_seen": [
+  "Adorla",
+  "Bordet",
+  "Carrefour",
+  "Charbon Tagant",
+  "Flamino",
+  "GiFi",
+  "Mr.Bricolage",
+  "Olivette",
+  "Olivie",
+  "SOL",
+  "Tassaft",
+  "Tcharbon",
+  "Valbois",
+  "Weber"
+ ],
+ "notes": "Dimensions du 3 kg confirmées. Remplacés par une fiche technique 6 kg (les dimensions sont celles du sac à plat à soufflets ; rempli, il bombe).",
+ "formats": [
+  {
+   "id": "sac-briquettes-3kg",
+   "label_fr": "Sac de briquettes 3 kg",
+   "pack": "bag",
+   "material": "papier",
+   "net_value": 3,
+   "net_unit": "kg",
+   "net_url": "https://www.adorla.com/charbon-barbecue/briquettes-de-charbon-de-bois-sac-de-3-kilos.html",
+   "net_quote": "Quantité par sac : 3 kilos de boulets",
+   "size_mm": {
+    "depth": 150,
+    "width": 250,
+    "height": 350
+   },
+   "size_basis": "derived",
+   "size_method": "Sac d'un vendeur français, utilisé comme approximation du sac marocain. Du charbon en morceaux, moins dense, donne un sac plus grand.",
+   "size_url": "https://www.adorla.com/charbon-barbecue/briquettes-de-charbon-de-bois-sac-de-3-kilos.html",
+   "size_quote": "Longeur : 150 mm Largeur : 250 mm Hauteur : 350 mm",
+   "name_en": "charcoal bag"
+  },
+  {
+   "id": "sac-charbon-6kg",
+   "label_fr": "Sac de charbon de bois en morceaux 6 kg (France)",
+   "pack": "bag",
+   "material": "papier",
+   "net_value": 6,
+   "net_unit": "kg",
+   "net_url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_167968.pdf",
+   "net_quote": "CHARBON DE BOIS QUALITE RESTAURANT 6KG",
+   "size_mm": {
+    "width": 320,
+    "height": 675,
+    "depth": 150
+   },
+   "size_basis": "verified",
+   "size_url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_167968.pdf",
+   "size_quote": "Dimensions 320 x 675 x 150 mm",
+   "name_en": "charcoal bag"
+  }
+ ]
+}

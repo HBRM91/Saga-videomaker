@@ -1,0 +1,76 @@
+{
+ "slug": "pot-dessert-lacte",
+ "category_fr": "Pot de dessert lacté individuel",
+ "searched_on": "2026-12-26",
+ "content_look_fr": "Crème lisse (chocolat brun, vanille jaune pâle, caramel) ; visible seulement si le pot est transparent ou ouvert.",
+ "brands_seen": [
+  "Betty Crocker",
+  "Danette",
+  "Danone",
+  "Ideal",
+  "Jaouda"
+ ],
+ "notes": "Toutes les citations Amcor et Open Food Facts sont confirmées ; Amcor précise que les valeurs sont indicatives. Aucune cote d'un pot marocain 80 g. Les photos montrent des petits pots bas (Danino 80 g ; lot Jaouda choco 80 g, qui semble avoir un opercule carré). Les formats 100 g et 125 g sont génériques et n'ont pas été observés au Maroc.",
+ "formats": [
+  {
+   "id": "pot-80g",
+   "label_fr": "Pot dessert bas 80 g",
+   "market": "MA (format) / générique (cotes)",
+   "pack": "cup",
+   "material": "Plastique thermoformé",
+   "net_value": 80,
+   "net_unit": "g",
+   "net_url": "https://world.openfoodfacts.org/api/v2/product/6111032006718.json?fields=product_name,brands,quantity,packaging",
+   "net_quote": "\"product_name\":\"Danette\",\"quantity\":\"80g\"",
+   "size_mm": {
+    "diameter": 70.7,
+    "height": 46
+   },
+   "size_basis": "derived",
+   "size_url": "https://www.amcor.com/product-listing/cup-100g-clear-pp",
+   "size_quote": "Diameter 70.7 mm\nHeight 46 mm",
+   "size_method": "Cotes du gobelet dessert Amcor 100 g, emprunté pour un pot de 80 g ; le pot réel peut être plus petit.",
+   "name_en": "dessert cup"
+  },
+  {
+   "id": "pot-100g",
+   "label_fr": "Pot dessert bas 100 g",
+   "market": "générique",
+   "pack": "cup",
+   "material": "Plastique PP transparent",
+   "net_value": 100,
+   "net_unit": "g",
+   "net_url": "https://www.amcor.com/product-listing/cup-100g-clear-pp",
+   "net_quote": "100g 70.7mm Dessert Cup PP",
+   "size_mm": {
+    "diameter": 70.7,
+    "height": 46
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.amcor.com/product-listing/cup-100g-clear-pp",
+   "size_quote": "Diameter 70.7 mm\nHeight 46 mm",
+   "size_method": "Fiche fournisseur (valeurs indicatives selon la page).",
+   "name_en": "dessert cup"
+  },
+  {
+   "id": "pot-125g-haut",
+   "label_fr": "Pot dessert haut 125 g",
+   "market": "générique",
+   "pack": "cup",
+   "material": "Plastique PP transparent",
+   "net_value": 125,
+   "net_unit": "g",
+   "net_url": "https://www.amcor.com/product-listing/cup-125g-pp-clear",
+   "net_quote": "125g 70.7mm Dessert Cup PP",
+   "size_mm": {
+    "diameter": 70.7,
+    "height": 78
+   },
+   "size_basis": "verified",
+   "size_url": "https://www.amcor.com/product-listing/cup-125g-pp-clear",
+   "size_quote": "Diameter 70.7 mm\nHeight 78 mm",
+   "size_method": "Fiche fournisseur (valeurs indicatives selon la page).",
+   "name_en": "dessert cup"
+  }
+ ]
+}
