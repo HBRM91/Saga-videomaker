@@ -1,8 +1,7 @@
 # SAGA_PROFILE=human  ->  Jaouad records the voice; we lip-sync with his real audio.
-#   avatar lip-sync: handed to Claude Code (ElevenLabs creative connector: heygen-avatar6-turbo / OmniHuman) or, if you have
-#   OpenRouter credit, switch avatar.provider to `openrouter` (HeyGen Avatar IV) for fully automatic runs.
+#   avatar lip-sync: needs avatar.provider `openrouter` (HeyGen Avatar IV). ElevenLabs is voice only (CLAUDE.md).
 #   b-roll: Kling subscription via Claude Code.
 voice: {provider: human}
 visuals:
-  avatar: {provider: external, mode: lipsync}
+  avatar: {provider: openrouter, mode: lipsync}
   broll:  {provider: external}

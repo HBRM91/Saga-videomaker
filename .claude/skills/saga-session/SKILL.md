@@ -9,7 +9,7 @@ description: Run the Saga pipeline inside the Claude Code session, on the user's
 *You* (Claude in this session) write them, then hand them to the CLI with the `saga import-*` commands.
 If a `saga` command prints `SESSION MODE: text step ...` (exit 3) it needs text from you, not credit.
 
-Spending that still needs the user's explicit OK: Kling credits (`saga cost <project>` first), ElevenLabs/HeyGen lip-sync.
+Spending that still needs the user's explicit OK: Kling credits (`saga cost <project>` first), HeyGen lip-sync (OpenRouter). ElevenLabs is voice only: never its video, image, lip-sync, music or sound tools.
 Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; units are Moroccan (°C, g/kg, ml/L, DH).
 
 ## When the user launches an idea ("fais une vidéo sur le safran")
@@ -54,4 +54,4 @@ Write scripts one by one with the same procedure (no external API, so no surpris
 
 ## Don't
 - Don't call `saga bank`, `saga script`, `saga batch` or `saga localize` for text generation in session mode: they need an API (they exit with code 3).
-- Don't approve scripts yourself, don't spend Kling/ElevenLabs credits without telling the user the estimate, don't put secrets in the repo.
+- Don't approve scripts yourself, don't use ElevenLabs for anything but voice, don't spend Kling/ElevenLabs credits without telling the user the estimate, don't put secrets in the repo.

@@ -44,7 +44,7 @@ To use API models instead (unattended batches), set `llm.provider: openrouter` o
 | Ideas, scripts, fact-check (web search), post copy | **Claude in the Claude Code session** (your subscription, no API) or, with `llm.provider: openrouter`, `anthropic/claude-sonnet-5.5` | any OpenRouter model, or Gemini direct (`llm.provider: gemini`) |
 | Voice | **Jaouad's own recording** (`voice.provider: human`, the default): `saga record` -> phone -> `saga voice-import` | synthetic: `elevenlabs/eleven-v3` stock voices, your own ElevenLabs key (cloned voice), Gemini TTS. They were judged not good enough for the main audience |
 | Word timing for captions | `elevenlabs/scribe-v2` | ElevenLabs direct, or none (even spacing) |
-| Talking avatar **lip-synced to his recording** | `heygen/avatar-iv` via OpenRouter (~$0.05/s, automatic) **or** ElevenLabs connector via Claude Code (`heygen-avatar6-turbo`, ~$0.06/s, priced at $0.39 for 6 s; not yet run, needs your OK) | `presenter` mode (below) |
+| Talking avatar **lip-synced to his recording** (not used by the default, avatar-free format) | `heygen/avatar-iv` via OpenRouter (~$0.05/s) | ElevenLabs is voice only |
 | B-roll | `google/veo-3.1-lite` (~$0.03/s) | **Kling subscription** (`SAGA_PROFILE=kling`), your own footage (`local`) |
 
 A typical 35 s video: **~$1-2** on the default engines (`saga cost <video>` prints the estimate; `budget.max_usd_per_video` blocks overspend).
@@ -74,7 +74,7 @@ Everything addressed to Jaouad (`docs/FOR_JAOUAD.md`, the teleprompter page) is 
 |---|---|
 | **Kling** (Omni-Ref with audio) | Ignores our audio as lip-sync source and invents its own speech (tested). |
 | **Kling native speech** (`enable_audio`, speaking a given line) | **French: faithful** (near word-for-word, lip-synced). **Darija: it translated the line into English and spoke English** (tested). Voice is Kling's, not Jaouad's, and not guaranteed identical between clips. Fine for quick French drafts, not for the brand. |
-| **HeyGen Avatar** (OpenRouter `heygen/avatar-iv`, or ElevenLabs connector `heygen-avatar6-turbo`) | Purpose-built: photo + audio -> talking head. ElevenLabs connector price: ~$0.39 for 6 s. **Not run yet** (needs a go-ahead to spend ElevenLabs credits / OpenRouter top-up). Other models on the connector: OmniHuman 1.5, Aurora, MiniMax lip-sync, Sync/Veed lip-sync (re-sync an existing Kling video to new audio). |
+| **HeyGen Avatar** (OpenRouter `heygen/avatar-iv`) | Purpose-built: photo + audio -> talking head. Not run with a real recording. ElevenLabs is voice only, so it is not used for lip-sync. |
 | **Presenter mode** | Kling shows Jaouad reacting (mouth closed) while his voice narrates, mixed with b-roll. Works today with zero lip-sync risk. |
 
 Kling for b-roll stays excellent: `SAGA_PROFILE=kling` (Kling does b-roll + presenter) or `SAGA_PROFILE=human` (his voice + external lip-sync + Kling b-roll).
@@ -137,7 +137,7 @@ Verified in this repository's build session (real services, real media):
 - Human-voice import (single file and per scene), scene finding, subtitle export and caption-language variants: tested offline and on the real poultry video (French/English subtitles from Gemini, French burned variant).
 - 31 automated tests (offline, mock media, fake LLM): `pytest -q`.
 
-**Not verified live:** Jaouad's recording on the real lip-sync engines (no real recording yet; the ElevenLabs lip-sync run was blocked pending your approval to spend its credits); and (implemented from OpenRouter's published OpenAPI spec and covered by mocked tests only, because the OpenRouter
+**Not verified live:** Jaouad's recording on the real lip-sync engines (no real recording yet; lip-sync was never run with a real recording); and (implemented from OpenRouter's published OpenAPI spec and covered by mocked tests only, because the OpenRouter
 account connected during the build had < $0.50 credit): OpenRouter chat/TTS/STT calls, **HeyGen lip-sync** and **Veo b-roll** jobs,
 including passing the photo/audio as `data:` URIs (if OpenRouter requires public URLs, host the files and adjust `_run_openrouter`). Run one
 test video after topping up and check `saga doctor` first. The default Claude model vs Gemini quality for Darija was not compared;

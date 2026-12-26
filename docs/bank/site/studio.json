@@ -1105,9 +1105,9 @@
   {
    "cat": "Génération",
    "nom": "ElevenLabs",
-   "usage": "Voix provisoire pour les brouillons ; la voix finale est celle de Jaouad.",
+   "usage": "Voix uniquement : voix provisoire des brouillons et minutage des sous-titres ; la voix finale est celle de Jaouad.",
    "statut": "intégré",
-   "note": "Dépense de crédits soumise à l'accord de l'utilisateur."
+   "note": "Jamais de vidéo, d'image, de lip-sync, de musique ni de bruitage avec ElevenLabs."
   },
   {
    "cat": "Texte et idées",

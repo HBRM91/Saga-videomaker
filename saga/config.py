@@ -81,7 +81,18 @@ def settings() -> dict:
         s["stt"]["provider"] = "none"
         s["visuals"]["avatar"]["provider"] = "mock"
         s["visuals"]["broll"]["provider"] = "mock"
+    voice_only_guard(s)
     return s
+
+
+def voice_only_guard(s: dict) -> None:
+    """Rule (CLAUDE.md): ElevenLabs is used for voice only, never to make pictures or video."""
+    for kind, cfg in (s.get("visuals") or {}).items():
+        if not isinstance(cfg, dict):
+            continue
+        for key in ("provider", "model"):
+            if "eleven" in str(cfg.get(key, "")).lower():
+                raise SystemExit(f"visuals.{kind}.{key} = '{cfg[key]}': ElevenLabs is for voice only (see CLAUDE.md).")
 
 
 def reset_caches() -> None:
