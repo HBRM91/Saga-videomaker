@@ -1536,7 +1536,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #46 · L'hygiène des planches à découper
 
-`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 19.0 s`
+`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** Au Maroc, on utilise souvent une seule planche en bois (garrada) pour tout couper. Le risque de contamination croisée volaille -> légumes crus est réel. Le côté 'secret de brigade' fascine.
 
@@ -1554,12 +1554,12 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 - FR : Ton poulet cru peut contaminer tes légumes. Voici la règle des pros en 10 secondes.  
   DAR : الدجاج خضر يقدر يلوث ليك الخضرة. هادي هي القاعدة د الشيفان.
 
-**Titre à l'écran :** MÊME PLANCHE : ERREUR / نفس الپلانش: غلطة
+**Titre à l'écran :** PLANCHE PAS LAVÉE : ERREUR / پلانش ما تغسلاتش: غلطة
 
 **Script complet**
 
-1. _(plan)_ تقطع كولشي فنفس الپلانش: غلطة.
-   - repère FR : Tout couper sur la même planche : c'est une erreur.
+1. _(plan)_ نفس الپلانش للحم النيئ والشلاضة بلا غسيل: غلطة.
+   - repère FR : La même planche pour la viande crue puis la salade, sans la laver : erreur.
 2. _(plan)_ اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.
    - repère FR : La viande crue d'un côté, légumes et fruits de l'autre.
    - à l'écran : `VIANDE CRUE À PART`
@@ -1569,9 +1569,9 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 4. _(plan)_ باش الجراثيم ما توصلش للسلطة.
    - repère FR : Pour que les bactéries n'arrivent pas jusqu'à la salade.
    - à l'écran : `LES BACTÉRIES VOYAGENT`
-5. _(plan)_ الخطوط عميقة وظفرك كيتعلق؟ بدلها.
-   - repère FR : Des rainures profondes où ton ongle s'accroche ? Remplace-la.
-   - à l'écran : `TEST DE L'ONGLE`
+5. _(plan)_ الخطوط عميقة وصعيب تنقيها؟ بدلها.
+   - repère FR : Des rainures profondes, difficiles à nettoyer ? Remplace-la.
+   - à l'écran : `RAINURES PROFONDES`
 6. _(plan)_ لون لكل استعمال كيسهل. ماشي لازم غالية.
    - repère FR : Une couleur par usage, ça aide. Pas besoin qu'elle soit chère.
    - à l'écran : `UNE COULEUR PAR USAGE`
@@ -1579,14 +1579,11 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
    - repère FR : Partage-le dans le groupe de la famille.
    - à l'écran : `GROUPE FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
-- [vérifié] Utiliser des planches différentes pour cru et prêt à manger, ou nettoyer soigneusement entre les usages
-- [vérifié] Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche — Plusieurs agences et universités (Illinois Extension, etc.)
-- [partiel] Le test de l'ongle pour juger des rainures — Astuce pratique issue d'un blog de sécurité alimentaire
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé.
+- [vérifié] Utiliser des planches différentes pour cru et prêt à manger, ou nettoyer soigneusement entre les usages — sources citées : USDA, FSIS
+- [vérifié] Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche — sources citées : USDA, FSIS
 
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
-
-Sources : https://www.food.gov.uk/print/pdf/node/20566 · https://extension.illinois.edu/meat-safety/cutting-boards
+Sources : https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards · https://www.foodauthority.nsw.gov.au/retail/cafes-restaurants-and-retail-outlets/cutting-and-serving-boards · https://extension.illinois.edu/meat-safety/cutting-boards
 
 **Commentaire à épingler :** Combien de planches as-tu à la maison ?
 
@@ -1631,7 +1628,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/20566 · https://extension.illi
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré.
 - [vérifié] Ne jamais mettre d'eau sur un feu d'huile — Gouvernement du Québec ; West Yorkshire Fire and Rescue, Chip pans.
 - [vérifié] Garder le couvercle à portée de main — Gouvernement du Québec, Protecting against fire hazards when cooking.
 - [vérifié] Couvrir avec un couvercle métallique — Santé Canada, Cooking safety (couvercle métallique) ; Québec : couvercle de taille adaptée.
@@ -1639,7 +1636,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/20566 · https://extension.illi
 - [vérifié] Ne pas déplacer une casserole en feu — Gouvernement du Québec : ne jamais déplacer un récipient en flammes.
 - [vérifié] Sortir et appeler les secours — Santé Canada : mettre tout le monde à l'abri puis appeler les secours. Numéro marocain à confirmer.
 
-Sources : https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/cooking · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html · https://www.westyorksfire.gov.uk/safety/chip-pans-deep-fat-fryers
+Sources : https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/cooking · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html
 
 **Commentaire à épingler :** Tu gardes un couvercle à côté quand tu fais frire ?
 
@@ -2341,7 +2338,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pd
    - repère FR : Envoie-le à qui fait la chebakia.
    - à l'écran : `ENVOIE AU CUISINIER`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avis français (ANSES) et européen (EFSA) sur l'acrylamide ; rien n'a été mesuré sur la chebakia : c'est une application prudente aux pâtes frites.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avis français (ANSES) et européen (EFSA) sur l'acrylamide ; rien n'a été mesuré sur la chebakia : c'est une application prudente aux pâtes frites. 26/12/2026 : source FDA ajoutée. Les sources parlent de pommes de terre et de pain, pas de la chebakia.
 - [partiel] Les zones les plus brunies contiennent le plus d'acrylamide — ANSES, « L'acrylamide dans les aliments » : zones les plus brunies « les plus riches en acrylamide » ; la chebakia n'est pas citée.
 - [vérifié] Ne pas laisser l'huile de friture surchauffer — ANSES, même page : « surveiller l'huile de friture ou de cuisson pour ne pas la laisser surchauffer ».
 - [vérifié] Ne pas dorer à l'excès — ANSES : « ne pas faire dorer à l'excès les produits » ; EFSA : « dorez-les légèrement ».
@@ -2351,7 +2348,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pd
 
 À ajouter en description : Conseil de cuisson ; aucune promesse de santé.
 
-Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https://www.efsa.europa.eu/sites/default/files/assets/acrylamide_fr.pdf
+Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https://www.efsa.europa.eu/sites/default/files/assets/acrylamide_fr.pdf · https://www.fda.gov/food/process-contaminants-food/acrylamide-and-diet-food-storage-and-food-preparation
 
 **Commentaire à épingler :** Votre chebakia, plutôt dorée ou brune ?
 
@@ -3120,7 +3117,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 
 ### #48 · Yaourt vs Dessert lacté
 
-`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 22.0 s`
+`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** Habitude quotidienne (enfants, dessert familial). Les industriels rusent beaucoup avec les packagings. Révéler que ce n'est techniquement pas un yaourt choque.
 
@@ -3138,7 +3135,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 - FR : 3 mots sur le pot qui prouvent que ce n'est pas un vrai yaourt.  
   DAR : 3 د الكلمات فالحك كيأكدو بلي هادا ماشي دانون حقيقي.
 
-**Titre à l'écran :** YAOURT ≠ DESSERT LACTÉ / ياوورت ≠ dessert lacté
+**Titre à l'écran :** DESSERT LACTÉ N'EST PAS YAOURT / dessert lacté ماشي ياوورت
 
 **Script complet**
 
@@ -3147,11 +3144,11 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 2. _(plan)_ شوف السمية: ياوورت ماشي بحال dessert lacté.
    - repère FR : Regarde le nom sur le devant : yaourt, ce n'est pas dessert lacté.
    - à l'écran : `LE NOM SUR LE DEVANT`
-3. _(plan)_ الياوورت: حليب و ferments. قرا المكونات.
-   - repère FR : Le yaourt : du lait et des ferments. Lis les ingrédients.
-   - à l'écran : `LAIT + FERMENTS`
-4. _(plan)_ قارن السكر فكل 100 غرام. كيختلف بزاف.
-   - repère FR : Compare le sucre pour 100 grammes : ça varie beaucoup.
+3. _(plan)_ الياوورت الطبيعي: حليب و ferments. قرا المكونات إلا كانو مكتوبين.
+   - repère FR : Le yaourt nature : du lait et des ferments. Lis la liste, quand elle est là.
+   - à l'écran : `NATURE : LAIT + FERMENTS`
+4. _(plan)_ السكر مكتوب؟ قارنو فكل 100 غرام.
+   - repère FR : Le sucre est indiqué ? Compare pour 100 grammes.
    - à l'écran : `SUCRE / 100 G`
 5. _(plan)_ والثمن على الكيلو، ماشي على الباكيط.
    - repère FR : Et le prix au kilo, pas au paquet.
@@ -3163,8 +3160,8 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
    - repère FR : C'est mon réflexe. Envoie-le à ta famille.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
-- [vérifié] scène 3 : « Le yaourt : du lait et des ferments. Lis les ingrédients. » — Codex STAN 243-2003
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés.
+- [vérifié] scène 3 : « Le yaourt nature : du lait et des ferments. Lis la liste, quand elle est là. » — Codex STAN 243-2003
 - [partiel] « Dessert lacté » est une autre dénomination : la recette n'est pas la même — La définition précise d'un dessert lacté n'a pas été retrouvée ; la vidéo reste sur « lis le nom et les ingrédients »
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
@@ -4081,7 +4078,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 
 ### #77 · Herbes fraîches : la botte comme un bouquet
 
-`risque : faible` · `période : toute l'année` · `durée ≈ 18.0 s`
+`risque : faible` · `période : toute l'année` · `durée ≈ 16.5 s`
 
 **Pourquoi ça marche au Maroc :** Tout le monde jette une botte flétrie ; geste visuel, immédiat, anti-gaspillage.
 
@@ -4109,14 +4106,14 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 5. _(plan)_ الحبق لا: كيبغي الحرارة ديال الدار.
    - repère FR : Le basilic, lui, reste hors du frigo.
    - à l'écran : `BASILIC : HORS DU FRIGO`
-6. _(plan)_ وشري طري: المدة كتبدل على حساب القبطة.
-   - repère FR : Achète frais : la durée dépend de la botte.
-   - à l'écran : `ACHÈTE FRAIS`
+6. _(plan)_ وشري قبطة خضرا وطرية.
+   - repère FR : Et achète des bottes bien vertes.
+   - à l'écran : `BIEN VERTE`
 7. _(plan)_ صيفطها فواتساب للي كيرمي القزبر.
    - repère FR : Envoie ça sur WhatsApp à qui jette sa coriandre.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée.
 - [vérifié] Tiges dans un verre avec un peu d'eau
 - [vérifié] Couvrir d'un sachet et mettre au réfrigérateur — Même page
 - [vérifié] Changer l'eau chaque jour — Même page

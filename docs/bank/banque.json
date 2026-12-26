@@ -7931,14 +7931,14 @@
       "series": "coulisses_chef",
       "language": "ary",
       "hook_title": {
-        "fr": "MÊME PLANCHE : ERREUR",
-        "ary": "نفس الپلانش: غلطة"
+        "fr": "PLANCHE PAS LAVÉE : ERREUR",
+        "ary": "پلانش ما تغسلاتش: غلطة"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "تقطع كولشي فنفس الپلانش: غلطة.",
+          "text": "نفس الپلانش للحم النيئ والشلاضة بلا غسيل: غلطة.",
           "on_screen": "",
           "broll_prompt": "Static medium shot of a wooden cutting board with a sliced tomato on a light-wood counter, a knife resting beside it, one hand slowly sliding the board forward, soft daylight from a window on the left, no text, no logos, no brand names."
         },
@@ -7966,9 +7966,9 @@
         {
           "role": "step",
           "visual": "broll",
-          "text": "الخطوط عميقة وظفرك كيتعلق؟ بدلها.",
-          "on_screen": "TEST DE L'ONGLE",
-          "broll_prompt": "Extreme close-up of a thumbnail slowly dragging across a deep groove in an old plastic cutting board, the groove clearly visible in side light, light-wood counter, no faces, no text, no logos, no brand names."
+          "text": "الخطوط عميقة وصعيب تنقيها؟ بدلها.",
+          "on_screen": "RAINURES PROFONDES",
+          "broll_prompt": "Extreme close-up of deep knife grooves across an old plastic cutting board, clearly visible in side light, one hand slowly tilting the board, light-wood counter, no faces, no text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -7995,51 +7995,41 @@
           "claim": "Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche",
           "kind": "fact",
           "confidence": "high"
-        },
-        {
-          "claim": "Le test de l'ongle pour juger des rainures",
-          "kind": "fact",
-          "confidence": "medium"
         }
       ],
       "needs_expert_review": false,
       "search_keywords": [],
       "fr_reference": [
-        "Tout couper sur la même planche : c'est une erreur.",
+        "La même planche pour la viande crue puis la salade, sans la laver : erreur.",
         "La viande crue d'un côté, légumes et fruits de l'autre.",
         "Ou lave-la à l'eau chaude et au savon après la viande.",
         "Pour que les bactéries n'arrivent pas jusqu'à la salade.",
-        "Des rainures profondes où ton ongle s'accroche ? Remplace-la.",
+        "Des rainures profondes, difficiles à nettoyer ? Remplace-la.",
         "Une couleur par usage, ça aide. Pas besoin qu'elle soit chère.",
         "Partage-le dans le groupe de la famille."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé.",
         "claims": [
           {
             "scene": 2,
             "claim": "Utiliser des planches différentes pour cru et prêt à manger, ou nettoyer soigneusement entre les usages",
             "status": "supported",
-            "note": "Food Standards Agency (UK), NSW Food Authority"
+            "note": "USDA FSIS, NSW Food Authority"
           },
           {
             "scene": 5,
             "claim": "Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche",
             "status": "supported",
-            "note": "Plusieurs agences et universités (Illinois Extension, etc.)"
-          },
-          {
-            "scene": 5,
-            "claim": "Le test de l'ongle pour juger des rainures",
-            "status": "partly",
-            "note": "Astuce pratique issue d'un blog de sécurité alimentaire"
+            "note": "USDA FSIS, NSW Food Authority"
           }
         ],
         "issues": [],
         "required_disclaimer": "",
         "sources": [
-          "https://www.food.gov.uk/print/pdf/node/20566",
+          "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards",
+          "https://www.foodauthority.nsw.gov.au/retail/cafes-restaurants-and-retail-outlets/cutting-and-serving-boards",
           "https://extension.illinois.edu/meat-safety/cutting-boards"
         ]
       },
@@ -8272,8 +8262,8 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "YAOURT ≠ DESSERT LACTÉ",
-        "ary": "ياوورت ≠ dessert lacté"
+        "fr": "DESSERT LACTÉ N'EST PAS YAOURT",
+        "ary": "dessert lacté ماشي ياوورت"
       },
       "scenes": [
         {
@@ -8293,14 +8283,14 @@
         {
           "role": "step",
           "visual": "broll",
-          "text": "الياوورت: حليب و ferments. قرا المكونات.",
-          "on_screen": "LAIT + FERMENTS",
+          "text": "الياوورت الطبيعي: حليب و ferments. قرا المكونات إلا كانو مكتوبين.",
+          "on_screen": "NATURE : LAIT + FERMENTS",
           "broll_prompt": "Static close-up of a spoon slowly lifting thick white plain yogurt from a small white bowl, cream tiles behind, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "قارن السكر فكل 100 غرام. كيختلف بزاف.",
+          "text": "السكر مكتوب؟ قارنو فكل 100 غرام.",
           "on_screen": "SUCRE / 100 G",
           "broll_prompt": "Top-down shot of a kitchen scale with a small white bowl on it, one hand slowly spooning white yogurt into the bowl, blank display, light-wood counter, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -8343,15 +8333,15 @@
       "fr_reference": [
         "Yaourt et dessert lacté, ce n'est pas la même chose.",
         "Regarde le nom sur le devant : yaourt, ce n'est pas dessert lacté.",
-        "Le yaourt : du lait et des ferments. Lis les ingrédients.",
-        "Compare le sucre pour 100 grammes : ça varie beaucoup.",
+        "Le yaourt nature : du lait et des ferments. Lis la liste, quand elle est là.",
+        "Le sucre est indiqué ? Compare pour 100 grammes.",
         "Et le prix au kilo, pas au paquet.",
         "C'est mon réflexe courses : le nom, les ingrédients, le sucre.",
         "C'est mon réflexe. Envoie-le à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés.",
         "claims": [
           {
             "scene": 3,
@@ -9075,7 +9065,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré.",
         "claims": [
           {
             "scene": 1,
@@ -9118,8 +9108,7 @@
         "required_disclaimer": "",
         "sources": [
           "https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/cooking",
-          "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html",
-          "https://www.westyorksfire.gov.uk/safety/chip-pans-deep-fat-fryers"
+          "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html"
         ]
       }
     }
@@ -12184,7 +12173,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avis français (ANSES) et européen (EFSA) sur l'acrylamide ; rien n'a été mesuré sur la chebakia : c'est une application prudente aux pâtes frites.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avis français (ANSES) et européen (EFSA) sur l'acrylamide ; rien n'a été mesuré sur la chebakia : c'est une application prudente aux pâtes frites. 26/12/2026 : source FDA ajoutée. Les sources parlent de pommes de terre et de pain, pas de la chebakia.",
         "claims": [
           {
             "scene": 2,
@@ -12215,7 +12204,8 @@
         "required_disclaimer": "Conseil de cuisson ; aucune promesse de santé.",
         "sources": [
           "https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments",
-          "https://www.efsa.europa.eu/sites/default/files/assets/acrylamide_fr.pdf"
+          "https://www.efsa.europa.eu/sites/default/files/assets/acrylamide_fr.pdf",
+          "https://www.fda.gov/food/process-contaminants-food/acrylamide-and-diet-food-storage-and-food-preparation"
         ]
       }
     }
@@ -12286,8 +12276,8 @@
         {
           "role": "step",
           "visual": "broll",
-          "text": "وشري طري: المدة كتبدل على حساب القبطة.",
-          "on_screen": "ACHÈTE FRAIS",
+          "text": "وشري قبطة خضرا وطرية.",
+          "on_screen": "BIEN VERTE",
           "broll_prompt": "Medium shot of bright green bunches of parsley and mint on a market stall, one hand lifting a bunch, morning light, no text, no logos, no brand names."
         },
         {
@@ -12304,7 +12294,7 @@
         "Couvre d'un sachet et mets au frigo.",
         "Et change l'eau chaque jour.",
         "Le basilic, lui, reste hors du frigo.",
-        "Achète frais : la durée dépend de la botte.",
+        "Et achète des bottes bien vertes.",
         "Envoie ça sur WhatsApp à qui jette sa coriandre."
       ],
       "search_keywords": [
@@ -12315,7 +12305,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées).",
+        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée.",
         "claims": [
           {
             "scene": 2,
