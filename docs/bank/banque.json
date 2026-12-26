@@ -7938,42 +7938,42 @@
         {
           "role": "hook",
           "visual": "broll",
-          "text": "نفس الپلانش للحم النيئ والشلاضة بلا غسيل: غلطة.",
+          "text": "نفس الپلانش للحم النّي والشلاضة بلا ما تغسلها: غلطة.",
           "on_screen": "",
-          "broll_prompt": "Static medium shot of a wooden cutting board with a sliced tomato on a light-wood counter, a knife resting beside it, one hand slowly sliding the board forward, soft daylight from a window on the left, no text, no logos, no brand names."
+          "broll_prompt": "Static medium shot of one wooden cutting board on a light-wood counter with a piece of raw red meat on one half and a sliced tomato on the other, a knife resting between them, one hand slowly sliding the board forward, soft daylight from a window on the left, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.",
+          "text": "اللحم النّي بوحدو، والخضرة والفواكه بوحدهم.",
           "on_screen": "VIANDE CRUE À PART",
           "broll_prompt": "Top-down shot of two cutting boards side by side on a light-wood counter, raw red meat on the left board and sliced cucumbers on the right, one hand slowly moving a knife, soft daylight from the left, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "ولا غسلها بالما السخون والصابون بعد اللحم.",
+          "text": "ولا غسل الپلانش بالما السخون والصابون من بعد اللحم.",
           "on_screen": "EAU CHAUDE + SAVON",
           "broll_prompt": "Static close-up of a plastic cutting board under a gentle stream of hot water with white soap foam in a steel sink, one hand slowly scrubbing it with a sponge, soft light, no text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "باش الجراثيم ما توصلش للسلطة.",
+          "text": "باش الجراثيم ما توصلش للشلاضة.",
           "on_screen": "LES BACTÉRIES VOYAGENT",
           "broll_prompt": "Top-down shot of one hand slowly carrying a knife from a piece of raw meat toward a bowl of fresh salad on a light-wood counter, soft daylight from the left, no faces, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "الخطوط عميقة وصعيب تنقيها؟ بدلها.",
+          "text": "الپلانش فيها خطوط غارقين وصعيب تنقاها؟ بدلها.",
           "on_screen": "RAINURES PROFONDES",
           "broll_prompt": "Extreme close-up of deep knife grooves across an old plastic cutting board, clearly visible in side light, one hand slowly tilting the board, light-wood counter, no faces, no text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "لون لكل استعمال كيسهل. ماشي لازم غالية.",
+          "text": "لون لكل استعمال كيسهّل. ماشي ضروري تكون غالية.",
           "on_screen": "UNE COULEUR PAR USAGE",
           "broll_prompt": "Top-down shot of three cutting boards in different colours fanned out on a light-wood counter, one hand slowly placing the last board down, soft daylight from the left, no text, no logos, no brand names."
         },
@@ -8010,7 +8010,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,
@@ -8304,14 +8304,14 @@
         {
           "role": "step",
           "visual": "broll",
-          "text": "هادي ريفلاكس ديالي: السمية، المكونات، السكر.",
+          "text": "هادا ريفلاكس ديالي: السمية، المكونات، السكر.",
           "on_screen": "NOM, INGRÉDIENTS, SUCRE",
           "broll_prompt": "Slow push-in on a hand holding a plain yogurt cup upside down to show its blank base, light-wood counter, soft daylight from the left, nothing readable, no text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "هادا ريفلاكس ديالي. صيفطها لعائلتك.",
+          "text": "صيفطها لعائلتك.",
           "on_screen": "ENVOIE À TA FAMILLE",
           "broll_prompt": "Static close-up of a small white bowl of plain yogurt with a spoon resting in it and a fresh fig beside it, light-wood counter, soft daylight from a window on the left, no text, no logos, no brand names."
         }
@@ -8337,11 +8337,11 @@
         "Le sucre est indiqué ? Compare pour 100 grammes.",
         "Et le prix au kilo, pas au paquet.",
         "C'est mon réflexe courses : le nom, les ingrédients, le sucre.",
-        "C'est mon réflexe. Envoie-le à ta famille."
+        "Envoie-la à ta famille."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 3,
@@ -8776,7 +8776,7 @@
           "role": "limit",
           "visual": "broll",
           "text": "فناقص 18 درجة، مع الوقت المذاق كينقص.",
-          "on_screen": "−18 °C : LA QUALITÉ BAISSE",
+          "on_screen": "AVEC LE TEMPS, MOINS BON",
           "broll_prompt": "Macro shot of small ice crystals on the surface of a frozen flat bag of vegetables, camera slowly pushing in, cool blue-white light, no text, no logos, no brand names."
         },
         {
@@ -8803,7 +8803,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). La baisse de qualité avec le temps vient du tableau de conservation joint au document de la FDA (la page de l'USDA citée au départ a refusé la consultation). « Dimanche » et « nom » sont une méthode de rangement, pas une règle.",
+        "note": "Rédigé et vérifié par Claude (recherche web). La baisse de qualité avec le temps vient du tableau de conservation joint au document de la FDA (la page de l'USDA citée au départ a refusé la consultation). « Dimanche » et « nom » sont une méthode de rangement, pas une règle. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,
@@ -9023,13 +9023,13 @@
           "role": "step",
           "visual": "broll",
           "text": "وطفي الگاز إيلا كان بلا خطر.",
-          "on_screen": "COUPE LE GAZ",
+          "on_screen": "COUPE LE GAZ SI SANS DANGER",
           "broll_prompt": "Extreme close-up of fingers turning a plain unmarked stove knob to the off position, soft side light, static camera, no text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "وما تحركش الطنجرة وهي شاعلة.",
+          "text": "وما تهزش الطنجرة من بلاصتها وهي شاعلة.",
           "on_screen": "NE LA DÉPLACE PAS",
           "broll_prompt": "Static shot of a covered frying pot sitting still on an unlit stove with its handle turned toward the wall, calm kitchen, soft daylight, no text, no logos, no brand names."
         },
@@ -9065,7 +9065,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 1,
@@ -10309,8 +10309,8 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "RESTES DE TAJINE : AU FROID",
-        "ary": "بقايا الطاجين: للبرد"
+        "fr": "RESTES DE TAJINE : AU FRIGO",
+        "ary": "بقايا الطاجين: للتلاجة"
       },
       "scenes": [
         {
@@ -10324,7 +10324,7 @@
           "role": "step",
           "visual": "broll",
           "text": "دخلها للتلاجة قبل ما دوز ساعتين.",
-          "on_screen": "AU FRIGO SOUS 2 H",
+          "on_screen": "2 H MAXI, 1 H L'ÉTÉ",
           "broll_prompt": "Steady shot of one hand holding a covered glass container of vegetable stew in front of an open refrigerator, cool gentle light from inside, no text, no logos, no brand names."
         },
         {
@@ -10380,7 +10380,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Délais et températures de Santé Canada ; aucun texte marocain sur les restes à la maison n'est cité. Les pages de l'USDA citées au départ ont refusé la consultation et ont été retirées. Par temps chaud : 1 heure au lieu de 2.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Délais et températures de Santé Canada ; aucun texte marocain sur les restes à la maison n'est cité. Les pages de l'USDA citées au départ ont refusé la consultation et ont été retirées. Par temps chaud : 1 heure au lieu de 2. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,
@@ -11323,13 +11323,13 @@
           "role": "step",
           "visual": "broll",
           "text": "خليهم يغليو مزيان على الأقل نص ساعة.",
-          "on_screen": "BOUILLIR 30 MINUTES",
+          "on_screen": "BOUILLIR 30 MIN MINIMUM",
           "broll_prompt": "Close-up of a pot of beans boiling vigorously on a gas stove, large rolling bubbles and steam, warm kitchen light, no text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
-          "text": "القطاني النية ولا اللي ما طابتش تقدر تمرّض.",
+          "text": "القطاني النية ولا اللي ما طابتش تقدر تمرّضك.",
           "on_screen": "MAL CUITS : RISQUE",
           "broll_prompt": "Macro shot of hard dry red beans on a dark slate board, crisp side light, shallow focus, no text, no logos, no brand names."
         },
@@ -11365,7 +11365,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web), 26 déc. 2026. Conseils de l'EFSA (2026) sur les lectines ; applicables surtout aux haricots.",
+        "note": "Rédigé et vérifié par Claude (recherche web), 26 déc. 2026. Conseils de l'EFSA (2026) sur les lectines ; applicables surtout aux haricots. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 1,
@@ -11824,8 +11824,8 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "UNE LISTE AVANT LE SOUK",
-        "ary": "ليستة قبل السوق"
+        "fr": "RAMADAN : LA LISTE D'ABORD",
+        "ary": "رمضان: الليستة قبل السوق"
       },
       "scenes": [
         {
@@ -11859,7 +11859,7 @@
         {
           "role": "step",
           "visual": "broll",
-          "text": "وفالسوق، تبّع الليستة، واخا تكون promo.",
+          "text": "وفالسوق، تبّع الليستة، واخا تكون شي promo.",
           "on_screen": "ATTENTION AUX PROMOS",
           "broll_prompt": "Static medium shot of a hand holding a paper list in front of a colourful vegetable stall with unmarked price boards, daylight, no text, no logos, no brand names."
         },
@@ -11895,7 +11895,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Conseils de la FAO contre le gaspillage à la maison.",
+        "note": "Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Conseils de la FAO contre le gaspillage à la maison. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,
@@ -12111,14 +12111,14 @@
           "visual": "broll",
           "text": "الشباكية خليها دهبية، ماشي قهوية غامقة.",
           "on_screen": "",
-          "broll_prompt": "Macro close-up of one golden sesame-topped chebakia flower pastry on a white ceramic plate, warm side light, slow push-in, no text, no logos, no brand names."
+          "broll_prompt": "Static close-up of two sesame-topped chebakia flower pastries side by side on a white ceramic plate, one light golden and one very dark brown, warm side light, slow push-in, no text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
           "text": "البلايص المحمّرين بزاف فيهم أكثر acrylamide.",
           "on_screen": "TRÈS BRUN, PLUS D'ACRYLAMIDE",
-          "broll_prompt": "Static top-down shot of two chebakia pastries side by side on a white plate, one light golden and one very dark brown, even daylight, no text, no logos, no brand names."
+          "broll_prompt": "Macro close-up of one very dark brown sesame-topped chebakia pastry on a white ceramic plate, a golden one soft and blurred behind it, even daylight, slow push-in, no text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -12234,8 +12234,8 @@
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "HERBES : COMME UN BOUQUET",
-        "ary": "الربيع: بحال الورد"
+        "fr": "GARDE TA CORIANDRE EN BOUQUET",
+        "ary": "خلي القزبر بحال الورد"
       },
       "scenes": [
         {
@@ -12305,7 +12305,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,
@@ -14372,7 +14372,7 @@
           "role": "result",
           "visual": "broll",
           "text": "فالمغرب، poids net ما خاصوش يحسب التلج.",
-          "on_screen": "POIDS NET SANS GLACE",
+          "on_screen": "RÈGLE : POIDS NET SANS GLACE",
           "broll_prompt": "Static shot of one frozen fish fillet beside a small pile of broken ice pieces on a white tray, cool daylight, no text, no logos, no brand names."
         },
         {
@@ -14392,7 +14392,7 @@
         {
           "role": "cta",
           "visual": "broll",
-          "text": "صيفطها للي كيشري المجمد فواتساب.",
+          "text": "صيفطها فواتساب للي كيشري المجمد.",
           "on_screen": "ENVOIE SUR WHATSAPP",
           "broll_prompt": "Slow push-in on a cooked fish fillet with lemon and parsley on a white plate on a family table, warm light, no text, no logos, no brand names."
         }
@@ -14413,7 +14413,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). La version d'origine citait seulement la règle européenne : une règle marocaine existe (arrêté n° 3871-15, article 6) et remplace la mention « En Europe ».",
+        "note": "Rédigé et vérifié par Claude (recherche web). La version d'origine citait seulement la règle européenne : une règle marocaine existe (arrêté n° 3871-15, article 6) et remplace la mention « En Europe ». Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).",
         "claims": [
           {
             "scene": 2,

@@ -1536,7 +1536,7 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 ### #46 · L'hygiène des planches à découper
 
-`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 20.5 s`
+`risque : moyen` · `période : toute l'année` · `score : 14.2` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** Au Maroc, on utilise souvent une seule planche en bois (garrada) pour tout couper. Le risque de contamination croisée volaille -> légumes crus est réel. Le côté 'secret de brigade' fascine.
 
@@ -1558,28 +1558,28 @@ Sources : https://www.gov.uk/government/publications/how-to-chill-freeze-and-def
 
 **Script complet**
 
-1. _(plan)_ نفس الپلانش للحم النيئ والشلاضة بلا غسيل: غلطة.
+1. _(plan)_ نفس الپلانش للحم النّي والشلاضة بلا ما تغسلها: غلطة.
    - repère FR : La même planche pour la viande crue puis la salade, sans la laver : erreur.
-2. _(plan)_ اللحم النيئ بوحدو، والخضرة والفاكية بوحدهم.
+2. _(plan)_ اللحم النّي بوحدو، والخضرة والفواكه بوحدهم.
    - repère FR : La viande crue d'un côté, légumes et fruits de l'autre.
    - à l'écran : `VIANDE CRUE À PART`
-3. _(plan)_ ولا غسلها بالما السخون والصابون بعد اللحم.
+3. _(plan)_ ولا غسل الپلانش بالما السخون والصابون من بعد اللحم.
    - repère FR : Ou lave-la à l'eau chaude et au savon après la viande.
    - à l'écran : `EAU CHAUDE + SAVON`
-4. _(plan)_ باش الجراثيم ما توصلش للسلطة.
+4. _(plan)_ باش الجراثيم ما توصلش للشلاضة.
    - repère FR : Pour que les bactéries n'arrivent pas jusqu'à la salade.
    - à l'écran : `LES BACTÉRIES VOYAGENT`
-5. _(plan)_ الخطوط عميقة وصعيب تنقيها؟ بدلها.
+5. _(plan)_ الپلانش فيها خطوط غارقين وصعيب تنقاها؟ بدلها.
    - repère FR : Des rainures profondes, difficiles à nettoyer ? Remplace-la.
    - à l'écran : `RAINURES PROFONDES`
-6. _(plan)_ لون لكل استعمال كيسهل. ماشي لازم غالية.
+6. _(plan)_ لون لكل استعمال كيسهّل. ماشي ضروري تكون غالية.
    - repère FR : Une couleur par usage, ça aide. Pas besoin qu'elle soit chère.
    - à l'écran : `UNE COULEUR PAR USAGE`
 7. _(plan)_ شاركها فكروب العائلة.
    - repère FR : Partage-le dans le groupe de la famille.
    - à l'écran : `GROUPE FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : le test de l'ongle est retiré (sans source officielle), l'accroche précise « sans la laver », lien britannique mort remplacé. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] Utiliser des planches différentes pour cru et prêt à manger, ou nettoyer soigneusement entre les usages — sources citées : USDA, FSIS
 - [vérifié] Les rainures profondes abritent des bactéries et rendent le nettoyage difficile : remplacer la planche — sources citées : USDA, FSIS
 
@@ -1593,7 +1593,7 @@ Sources : https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparati
 
 ### #53 · Friture : le couvercle à portée de main
 
-`risque : élevé` · `période : toute l'année` · `durée ≈ 19.5 s`
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.5 s`
 
 **Pourquoi ça marche au Maroc :** Peur vraie de la cuisine (l'huile en feu) et un réflexe d'une seconde que tout le monde peut adopter avant la friture des fêtes ou du ftour.
 
@@ -1617,8 +1617,8 @@ Sources : https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparati
    - à l'écran : `COUVRE AVEC LE MÉTAL`
 4. _(plan)_ وطفي الگاز إيلا كان بلا خطر.
    - repère FR : Coupe le gaz, seulement si c'est sans danger.
-   - à l'écran : `COUPE LE GAZ`
-5. _(plan)_ وما تحركش الطنجرة وهي شاعلة.
+   - à l'écran : `COUPE LE GAZ SI SANS DANGER`
+5. _(plan)_ وما تهزش الطنجرة من بلاصتها وهي شاعلة.
    - repère FR : Ne déplace jamais la casserole en feu.
    - à l'écran : `NE LA DÉPLACE PAS`
 6. _(plan)_ إيلا كبرات العافية، خرج وعيط للوقاية المدنية.
@@ -1628,7 +1628,7 @@ Sources : https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparati
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine. 26/12/2026 : lien mort retiré. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] Ne jamais mettre d'eau sur un feu d'huile — Gouvernement du Québec ; West Yorkshire Fire and Rescue, Chip pans.
 - [vérifié] Garder le couvercle à portée de main — Gouvernement du Québec, Protecting against fire hazards when cooking.
 - [vérifié] Couvrir avec un couvercle métallique — Santé Canada, Cooking safety (couvercle métallique) ; Québec : couvercle de taille adaptée.
@@ -3117,7 +3117,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 
 ### #48 · Yaourt vs Dessert lacté
 
-`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 23.5 s`
+`risque : faible` · `période : toute l'année` · `score : 13.6` · `durée ≈ 22.0 s`
 
 **Pourquoi ça marche au Maroc :** Habitude quotidienne (enfants, dessert familial). Les industriels rusent beaucoup avec les packagings. Révéler que ce n'est techniquement pas un yaourt choque.
 
@@ -3153,14 +3153,14 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746
 5. _(plan)_ والثمن على الكيلو، ماشي على الباكيط.
    - repère FR : Et le prix au kilo, pas au paquet.
    - à l'écran : `PRIX AU KILO`
-6. _(plan)_ هادي ريفلاكس ديالي: السمية، المكونات، السكر.
+6. _(plan)_ هادا ريفلاكس ديالي: السمية، المكونات، السكر.
    - repère FR : C'est mon réflexe courses : le nom, les ingrédients, le sucre.
    - à l'écran : `NOM, INGRÉDIENTS, SUCRE`
-7. _(plan)_ هادا ريفلاكس ديالي. صيفطها لعائلتك.
-   - repère FR : C'est mon réflexe. Envoie-le à ta famille.
+7. _(plan)_ صيفطها لعائلتك.
+   - repère FR : Envoie-la à ta famille.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci. Corrigé le 26/12/2026 : précisé « nature » ; la liste d'ingrédients et le sucre ne sont pas présentés comme toujours affichés. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] scène 3 : « Le yaourt nature : du lait et des ferments. Lis la liste, quand elle est là. » — Codex STAN 243-2003
 - [partiel] « Dessert lacté » est une autre dénomination : la recette n'est pas la même — La définition précise d'un dessert lacté n'a pas été retrouvée ; la vidéo reste sur « lis le nom et les ingrédients »
 
@@ -3261,12 +3261,12 @@ Sources : https://www.gov.uk/understanding-food-labelling/best-before-and-use-by
    - à l'écran : `ANCIEN DEVANT`
 5. _(plan)_ فناقص 18 درجة، مع الوقت المذاق كينقص.
    - repère FR : À −18 °C, avec le temps, le goût baisse.
-   - à l'écran : `−18 °C : LA QUALITÉ BAISSE`
+   - à l'écran : `AVEC LE TEMPS, MOINS BON`
 6. _(plan)_ صيفطها فالواتساب للي كيرتب الكونجيلاتور.
    - repère FR : Envoie-la sur WhatsApp à qui range le congélateur.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La baisse de qualité avec le temps vient du tableau de conservation joint au document de la FDA (la page de l'USDA citée au départ a refusé la consultation). « Dimanche » et « nom » sont une méthode de rangement, pas une règle.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La baisse de qualité avec le temps vient du tableau de conservation joint au document de la FDA (la page de l'USDA citée au départ a refusé la consultation). « Dimanche » et « nom » sont une méthode de rangement, pas une règle. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [partiel] Vérifier chaque semaine ce qui reste au congélateur. — Méthode d'organisation, aucune règle officielle ; la FDA conseille de vérifier souvent le frigo.
 - [vérifié] Écrire la date de congélation sur le sachet. — FAO, « How to reduce your food waste » : écrire la date de mise au congélateur.
 - [vérifié] scène 4 : « Le plus ancien devant, on le mange d'abord. » — FAO, même page : FIFO, y compris au congélateur.
@@ -3708,7 +3708,7 @@ Sources : https://www.onssa.gov.ma/communiques-de-presse · https://www.onssa.go
 
 **Plan réel à filmer (1 plan) :** Filme un petit récipient en verre de restes avec la date écrite au feutre, rangé au frigo.
 
-**Titre à l'écran :** RESTES DE TAJINE : AU FROID / بقايا الطاجين: للبرد
+**Titre à l'écran :** RESTES DE TAJINE : AU FRIGO / بقايا الطاجين: للتلاجة
 
 **Script complet**
 
@@ -3716,7 +3716,7 @@ Sources : https://www.onssa.gov.ma/communiques-de-presse · https://www.onssa.go
    - repère FR : Les restes de tajine ne passent pas la nuit dehors.
 2. _(plan)_ دخلها للتلاجة قبل ما دوز ساعتين.
    - repère FR : Au frigo en moins de deux heures.
-   - à l'écran : `AU FRIGO SOUS 2 H`
+   - à l'écran : `2 H MAXI, 1 H L'ÉTÉ`
 3. _(plan)_ قسمها فبواطات صغار باش تبرد دغيا.
    - repère FR : En petits récipients, ça refroidit plus vite.
    - à l'écran : `PETITS RÉCIPIENTS`
@@ -3733,7 +3733,7 @@ Sources : https://www.onssa.gov.ma/communiques-de-presse · https://www.onssa.go
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Délais et températures de Santé Canada ; aucun texte marocain sur les restes à la maison n'est cité. Les pages de l'USDA citées au départ ont refusé la consultation et ont été retirées. Par temps chaud : 1 heure au lieu de 2.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Délais et températures de Santé Canada ; aucun texte marocain sur les restes à la maison n'est cité. Les pages de l'USDA citées au départ ont refusé la consultation et ont été retirées. Par temps chaud : 1 heure au lieu de 2. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] scène 2 : « Au frigo en moins de deux heures. »
 - [vérifié] Les répartir en récipients peu profonds les refroidit plus vite. — Santé Canada, même page.
 - [vérifié] Au frigo, les restes se consomment sous deux à quatre jours ; les étiqueter et les dater. — Santé Canada, même page : « trois jours » reste dans la fourchette.
@@ -3971,7 +3971,7 @@ Sources : https://www.who.int/docs/default-source/wpro---documents/posters/food-
 
 ### #74 · Courses du Ramadan : une liste avant le marché
 
-`risque : faible` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+`risque : faible` · `période : avant Ramadan` · `durée ≈ 20.0 s`
 
 **Pourquoi ça marche au Maroc :** Juste avant le Ramadan les achats s'emballent ; une méthode en trois gestes, sans parler argent.
 
@@ -3981,7 +3981,7 @@ Sources : https://www.who.int/docs/default-source/wpro---documents/posters/food-
 
 **Plan réel à filmer (1 plan) :** Filme ta vraie liste de courses écrite à la main posée devant ton placard ouvert, sans noms de marques visibles.
 
-**Titre à l'écran :** UNE LISTE AVANT LE SOUK / ليستة قبل السوق
+**Titre à l'écran :** RAMADAN : LA LISTE D'ABORD / رمضان: الليستة قبل السوق
 
 **Script complet**
 
@@ -3996,7 +3996,7 @@ Sources : https://www.who.int/docs/default-source/wpro---documents/posters/food-
 4. _(plan)_ كتب غير اللي ناقصك.
    - repère FR : Écris seulement ce qui manque.
    - à l'écran : `SEULEMENT CE QUI MANQUE`
-5. _(plan)_ وفالسوق، تبّع الليستة، واخا تكون promo.
+5. _(plan)_ وفالسوق، تبّع الليستة، واخا تكون شي promo.
    - repère FR : Au marché, suis ta liste, même face aux promos.
    - à l'écran : `ATTENTION AUX PROMOS`
 6. _(plan)_ إلا قدرتي، تسوق من بعد الفطور.
@@ -4006,7 +4006,7 @@ Sources : https://www.who.int/docs/default-source/wpro---documents/posters/food-
    - repère FR : Envoie-le à qui fait les courses.
    - à l'écran : `ENVOIE AU RESPONSABLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Conseils de la FAO contre le gaspillage à la maison.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Conseils de la FAO contre le gaspillage à la maison. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] Vérifier ce qu'on a déjà avant d'acheter — FAO, « Réduire le gaspillage alimentaire à la maison », point 1 « Planifier avant d'acheter ».
 - [vérifié] Planifier les repas — FAO, même page, point 1.
 - [vérifié] La liste aide à se limiter à ce dont on a besoin — FAO, même page, point 1.
@@ -4088,7 +4088,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 
 **Plan réel à filmer (1 plan) :** Filme deux bottes de coriandre après trois jours : une dans l'eau au frigo, une dans son sachet.
 
-**Titre à l'écran :** HERBES : COMME UN BOUQUET / الربيع: بحال الورد
+**Titre à l'écran :** GARDE TA CORIANDRE EN BOUQUET / خلي القزبر بحال الورد
 
 **Script complet**
 
@@ -4113,7 +4113,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
    - repère FR : Envoie ça sur WhatsApp à qui jette sa coriandre.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées). Corrigé le 26/12/2026 : la phrase sur la durée, sans source, est retirée. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] Tiges dans un verre avec un peu d'eau
 - [vérifié] Couvrir d'un sachet et mettre au réfrigérateur — Même page
 - [vérifié] Changer l'eau chaque jour — Même page
@@ -4886,18 +4886,18 @@ Sources : https://www.anses.fr/sites/default/files/2026-05/Anses-Toxi-poisson.pd
    - à l'écran : `UNE COUCHE DE GLACE`
 3. _(plan)_ فالمغرب، poids net ما خاصوش يحسب التلج.
    - repère FR : Au Maroc, le poids net ne doit pas inclure la glace.
-   - à l'écran : `POIDS NET SANS GLACE`
+   - à l'écran : `RÈGLE : POIDS NET SANS GLACE`
 4. _(plan)_ قرا مزيان poids net اللي على الساشي.
    - repère FR : Lis bien le poids net sur le sachet.
    - à l'écran : `LIS LE POIDS NET`
 5. _(plan)_ وقارن الثمن على الكيلو ديال الحوت.
    - repère FR : Puis compare le prix au kilo de poisson.
    - à l'écran : `PRIX AU KILO`
-6. _(plan)_ صيفطها للي كيشري المجمد فواتساب.
+6. _(plan)_ صيفطها فواتساب للي كيشري المجمد.
    - repère FR : Envoie à qui achète du surgelé, sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La version d'origine citait seulement la règle européenne : une règle marocaine existe (arrêté n° 3871-15, article 6) et remplace la mention « En Europe ».
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La version d'origine citait seulement la règle européenne : une règle marocaine existe (arrêté n° 3871-15, article 6) et remplace la mention « En Europe ». Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] scène 2 : « Certains filets sont enrobés d'une couche de glace. » — Arrêté marocain n° 3871-15, article 6 ; règlement (UE) 1169/2011, annexe IX.
 - [vérifié] Au Maroc, le poids net étiqueté d'un produit glazuré ne comprend pas la glace — Arrêté n° 3871-15 du 20 novembre 2015 (BO n° 6466 du 19/05/2016), article 6, texte lu sur le site de l'ONSSA. Même règle dans l'UE (règlement 1169/2011, annexe IX, point 5).
 - [vérifié] Le poids net se lit sur l'étiquette du sachet — Décret n° 2-12-389, article 11 (mentions obligatoires des produits préemballés) et arrêté n° 3871-15 pris pour son application.
@@ -5679,8 +5679,8 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.cdc.gov/fo
    - à l'écran : `DE L'EAU NEUVE`
 4. _(plan)_ خليهم يغليو مزيان على الأقل نص ساعة.
    - repère FR : Fais bouillir au moins une demi-heure.
-   - à l'écran : `BOUILLIR 30 MINUTES`
-5. _(plan)_ القطاني النية ولا اللي ما طابتش تقدر تمرّض.
+   - à l'écran : `BOUILLIR 30 MIN MINIMUM`
+5. _(plan)_ القطاني النية ولا اللي ما طابتش تقدر تمرّضك.
    - repère FR : Crus ou mal cuits, ils peuvent rendre malade.
    - à l'écran : `MAL CUITS : RISQUE`
 6. _(plan)_ البخار بوحدو ما كيخدمش بحال الغليان.
@@ -5690,7 +5690,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.cdc.gov/fo
    - repère FR : Envoie-le à qui prépare les pois chiches.
    - à l'écran : `ENVOIE AU CUISINIER`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web), 26 déc. 2026. Conseils de l'EFSA (2026) sur les lectines ; applicables surtout aux haricots.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web), 26 déc. 2026. Conseils de l'EFSA (2026) sur les lectines ; applicables surtout aux haricots. Relu le 26/12/2026 : darija et mots à l'écran corrigés (à relire par Jaouad).
 - [vérifié] Changer l'eau après le trempage — sources citées : EFSA
 - [vérifié] Tremper 6 à 12 heures — sources citées : EFSA
 - [vérifié] Faire bouillir au moins une demi-heure à 100 °C — EFSA, même page.
