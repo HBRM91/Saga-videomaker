@@ -1458,7 +1458,8 @@
         "allergènes",
         "étiquette",
         "liste d'ingrédients"
-      ]
+      ],
+      "banque": 99
     },
     {
       "id": "rs-03",
@@ -1586,7 +1587,8 @@
         "tajine",
         "restes",
         "frigo"
-      ]
+      ],
+      "banque": 63
     },
     {
       "id": "rs-11",
@@ -1794,7 +1796,8 @@
         "poisson frais",
         "fraîcheur",
         "signes"
-      ]
+      ],
+      "banque": 90
     },
     {
       "id": "rs-24",
@@ -1873,7 +1876,8 @@
         "lait cru",
         "lait pasteurisé",
         "souk"
-      ]
+      ],
+      "banque": 68
     },
     {
       "id": "rs-29",
@@ -2007,7 +2011,8 @@
       "preuve": "Filme trois rangements de la même botte (verre d'eau, papier absorbant, boîte) au jour 1 puis au jour 5, même cadrage.",
       "a_verifier": "Aucune promesse chiffrée sans test filmé ; conseils de conservation d'une source professionnelle.",
       "linkedin": "Post : le test de trois rangements, résultat filmé",
-      "vague": 2
+      "vague": 2,
+      "banque": 77
     },
     {
       "id": "rs-37",
@@ -2143,7 +2148,8 @@
       "preuve": "Filme un thermomètre plongé dans l'huile, cadran lisible en °C, avant l'ajout des aliments.",
       "a_verifier": "Plage de température de friture recommandée par une source professionnelle ; point de fumée selon l'huile.",
       "linkedin": "Post : l'outil à 10 dirhams qui change la friture",
-      "vague": 2
+      "vague": 2,
+      "banque": 67
     },
     {
       "id": "rs-45",
@@ -2228,7 +2234,8 @@
       "preuve": "Filme la sonde plantée dans la cuisse, cadran lisible en °C, sans toucher l'os.",
       "a_verifier": "Température à cœur recommandée par l'autorité sanitaire (ONSSA ou référence internationale) en °C.",
       "linkedin": "Carrousel : un geste, une cuisson sûre",
-      "vague": 1
+      "vague": 1,
+      "banque": 58
     },
     {
       "id": "rs-50",
@@ -2330,7 +2337,8 @@
       "preuve": "Filme un filet congelé avec sa glace, puis son poids après décongélation sur une balance.",
       "a_verifier": "Glaçage et poids net égoutté sur l'emballage (règle d'étiquetage).",
       "linkedin": "Post : payer de la glace au prix du poisson",
-      "vague": 4
+      "vague": 4,
+      "banque": 93
     },
     {
       "id": "rs-56",
@@ -2517,7 +2525,8 @@
       "preuve": "Filme la préparation d'une mayonnaise maison puis son rangement immédiat au frigo, thermomètre visible.",
       "a_verifier": "Recommandation de l'autorité sanitaire sur les préparations à base d'œuf cru.",
       "linkedin": "Post : la mayonnaise maison se range tout de suite au froid",
-      "vague": 4
+      "vague": 4,
+      "banque": 88
     },
     {
       "id": "rs-67",
@@ -2585,7 +2594,8 @@
       "preuve": "Filme des pois chiches secs puis trempés toute une nuit, même bol, même cadrage.",
       "a_verifier": "Durées de trempage et de cuisson d'une source professionnelle ; pas de chiffres sans test filmé.",
       "linkedin": "Post : préparer la veille pour cuire vite",
-      "vague": 2
+      "vague": 2,
+      "banque": 70
     },
     {
       "id": "rs-71",
@@ -2687,7 +2697,8 @@
       "preuve": "Filme une pomme de terre verte et une germée côte à côte, puis le geste d'enlever les parties abîmées.",
       "a_verifier": "Recommandation sanitaire sur les pommes de terre vertes ou germées (autorité sanitaire).",
       "linkedin": "Post : les pommes de terre se rangent à l'abri de la lumière",
-      "vague": 4
+      "vague": 4,
+      "banque": 86
     },
     {
       "id": "rs-77",
@@ -2721,7 +2732,8 @@
       "preuve": "Filme la préparation du bocal : citrons, sel, bocal stérilisé à l'eau bouillante.",
       "a_verifier": "Règles de stérilisation et de conservation des conserves maison (autorité sanitaire).",
       "linkedin": "Carrousel : réussir ses citrons confits en toute sécurité",
-      "vague": 2
+      "vague": 2,
+      "banque": 66
     },
     {
       "id": "rs-79",
@@ -2789,7 +2801,8 @@
       "preuve": "Filme le test maison (une cuillère de miel dans un verre d'eau) sans conclure, avec la mention qu'un laboratoire seul tranche.",
       "a_verifier": "Fiabilité des tests maison du miel (source officielle ou apicole).",
       "linkedin": "Post : un test de cuisine ne remplace pas un labo",
-      "vague": 4
+      "vague": 4,
+      "banque": 95
     },
     {
       "id": "rs-83",
@@ -2840,7 +2853,8 @@
       "preuve": "Filme un paquet de décors en sucre et la ligne de colorants avec le code E visible, marque masquée.",
       "a_verifier": "Liste des colorants autorisés et mention obligatoire sur l'étiquette.",
       "linkedin": "Post : lire les colorants d'un décor de gâteau",
-      "vague": 4
+      "vague": 4,
+      "banque": 96
     },
     {
       "id": "rs-86",
@@ -2925,7 +2939,8 @@
       "preuve": "Filme trois étiquettes d'eau génériques, mention de nom de vente en gros plan.",
       "a_verifier": "Dénominations légales : eau minérale naturelle, eau de source, eau de table.",
       "linkedin": "Carrousel : trois mentions, trois eaux",
-      "vague": 4
+      "vague": 4,
+      "banque": 80
     },
     {
       "id": "rs-91",
@@ -2976,7 +2991,8 @@
       "preuve": "Filme une canette générique avec la ligne de caféine et l'avertissement en gros plan.",
       "a_verifier": "Réglementation sur les mentions d'avertissement et la teneur en caféine (UE et Maroc).",
       "linkedin": "Post : la ligne d'avertissement sur une boisson énergisante",
-      "vague": 4
+      "vague": 4,
+      "banque": 81
     },
     {
       "id": "rs-94",
@@ -3146,7 +3162,8 @@
       "preuve": "Filme une table de ftour et un minuteur de cuisine posé près des plats chauds.",
       "a_verifier": "Règle des deux heures de l'autorité sanitaire (à confirmer pour le Maroc).",
       "linkedin": "Post : la règle des deux heures à table",
-      "vague": 2
+      "vague": 2,
+      "banque": 72
     },
     {
       "id": "rs-104",
@@ -3163,7 +3180,8 @@
       "preuve": "Filme trois variétés de dattes en vrac avec l'étiquette d'origine visible.",
       "a_verifier": "Différences de variétés et mention d'origine ; indication géographique si elle existe.",
       "linkedin": "Carrousel : trois dattes, trois origines",
-      "vague": 2
+      "vague": 2,
+      "banque": 73
     },
     {
       "id": "rs-105",
@@ -3197,7 +3215,8 @@
       "preuve": "Filme une liste de courses papier posée sur le plan de travail, puis un caddie avec des produits génériques.",
       "a_verifier": "Aucun chiffre de budget sans source (HCP ou enquête officielle).",
       "linkedin": "Post : une liste par semaine, moins de gaspillage",
-      "vague": 2
+      "vague": 2,
+      "banque": 74
     },
     {
       "id": "rs-107",
@@ -3248,7 +3267,8 @@
       "preuve": "Filme un étal de pâtisseries et l'étiquette de date si elle est présente.",
       "a_verifier": "Mentions obligatoires sur les denrées préemballées et en vrac.",
       "linkedin": "Post : une étiquette de date sur un étal",
-      "vague": 2
+      "vague": 2,
+      "banque": 75
     },
     {
       "id": "rs-110",
@@ -3265,7 +3285,8 @@
       "preuve": "Filme un thermomètre posé dans le frigo, cadran lisible, porte fermée puis ouverte.",
       "a_verifier": "Température maximale recommandée du frigo (ONSSA, autorité sanitaire) en °C.",
       "linkedin": "Post : un thermomètre de frigo coûte quelques dirhams",
-      "vague": 1
+      "vague": 1,
+      "banque": 55
     },
     {
       "id": "rs-111",
@@ -3282,7 +3303,8 @@
       "preuve": "Filme le lavage complet des mains avec un chronomètre visible.",
       "a_verifier": "Durée de lavage recommandée par l'OMS ou l'autorité sanitaire.",
       "linkedin": "Post : le geste qui ouvre chaque service",
-      "vague": 1
+      "vague": 1,
+      "banque": 56
     },
     {
       "id": "rs-112",
@@ -3333,7 +3355,8 @@
       "preuve": "Filme le geste d'écrire la date et le contenu sur un ruban collé sur un bac.",
       "a_verifier": "Durée maximale de conservation des restes cuits au frigo (ONSSA, règle UE).",
       "linkedin": "Post : un ruban, un feutre, plus de restes oubliés",
-      "vague": 1
+      "vague": 1,
+      "banque": 57
     },
     {
       "id": "rs-115",
@@ -3401,7 +3424,8 @@
       "preuve": "Filme une étiquette générique avec le doigt qui suit les ingrédients du premier au dernier.",
       "a_verifier": "Règle de l'ordre décroissant des ingrédients (règlement UE 1169/2011 et norme marocaine).",
       "linkedin": "Carrousel : lire une liste d'ingrédients dans l'ordre",
-      "vague": 1
+      "vague": 1,
+      "banque": 59
     },
     {
       "id": "rs-119",
@@ -3469,7 +3493,8 @@
       "preuve": "Filme l'étiquette de rayon avec prix et prix au kilo, deux produits côte à côte.",
       "a_verifier": "Obligation d'affichage du prix au kilo au Maroc.",
       "linkedin": "Post : comparer au kilo, pas au paquet",
-      "vague": 1
+      "vague": 1,
+      "banque": 60
     },
     {
       "id": "rs-123",
@@ -3537,7 +3562,8 @@
       "preuve": "Filme le congélateur ouvert et la liste papier collée sur la porte.",
       "a_verifier": "Durée maximale de congélation par catégorie (autorité sanitaire).",
       "linkedin": "Post : un inventaire de cinq minutes",
-      "vague": 1
+      "vague": 1,
+      "banque": 51
     },
     {
       "id": "rs-127",
@@ -3826,7 +3852,8 @@
       "preuve": "Filme une casserole de friture avec un couvercle posé à côté sur le plan, et le geste de couper le feu.",
       "a_verifier": "Consignes de sécurité des pompiers ou de la protection civile sur le feu d'huile.",
       "linkedin": "Post : le geste de sécurité avant la première friture",
-      "vague": 1
+      "vague": 1,
+      "banque": 53
     },
     {
       "id": "rs-144",
@@ -4064,7 +4091,8 @@
       "preuve": "Filme l'étiquette d'un poisson d'élevage et d'un poisson de pêche, mentions en gros plan, marques masquées.",
       "a_verifier": "Mentions obligatoires de méthode de production et de zone de capture (Maroc, UE).",
       "linkedin": "Post : deux poissons, deux mentions",
-      "vague": 4
+      "vague": 4,
+      "banque": 89
     },
     {
       "id": "rs-158",
@@ -4353,7 +4381,8 @@
       "preuve": "Filme deux corbeilles de fruits séparées sur un plan de travail, avec un fruit mûr dans chacune.",
       "a_verifier": "Mécanisme de maturation par l'éthylène et conseil d'une source horticole.",
       "linkedin": "Post : deux corbeilles, deux maturations",
-      "vague": 4
+      "vague": 4,
+      "banque": 85
     },
     {
       "id": "rs-175",
@@ -4472,7 +4501,8 @@
       "preuve": "Filme un étal d'agrumes de saison au marché, les prix à l'affiche et la balance.",
       "a_verifier": "Calendrier de saison des agrumes au Maroc (source agricole officielle).",
       "linkedin": "Post : l'agrume du mois",
-      "vague": 1
+      "vague": 1,
+      "banque": 52
     },
     {
       "id": "rs-182",
@@ -4812,7 +4842,8 @@
       "preuve": "Filme un bocal stérilisé, la saumure versée, les légumes immergés.",
       "a_verifier": "Règles de stérilisation et de conservation des conserves maison (autorité sanitaire).",
       "linkedin": "Carrousel : réussir ses pickles en sécurité",
-      "vague": 2
+      "vague": 2,
+      "banque": 64
     },
     {
       "id": "rs-202",
@@ -4914,7 +4945,8 @@
       "preuve": "Filme une carcasse de mouton au frais et le thermomètre de la chambre froide.",
       "a_verifier": "Recommandations de l'autorité sanitaire sur la conservation de la carcasse avant découpe.",
       "linkedin": "Post : la viande de l'Aïd, le froid d'abord",
-      "vague": 3
+      "vague": 3,
+      "banque": 78
     },
     {
       "id": "rs-208",
@@ -5169,7 +5201,8 @@
       "preuve": "Filme une étiquette avec la ligne de conservation avant et après ouverture, en gros plan.",
       "a_verifier": "Mention obligatoire des conditions de conservation (règlement UE 1169/2011 ; équivalent marocain).",
       "linkedin": "Post : la ligne que personne ne lit",
-      "vague": 1
+      "vague": 1,
+      "banque": 61
     },
     {
       "id": "rs-223",
@@ -5186,7 +5219,8 @@
       "preuve": "Filme un code-barres en gros plan et la mention d'origine à côté, sans suggestion de lien.",
       "a_verifier": "Signification du préfixe de code-barres (organisme GS1) ; mention d'origine seule fait foi.",
       "linkedin": "Post : un code-barres n'est pas une origine",
-      "vague": 4
+      "vague": 4,
+      "banque": 100
     },
     {
       "id": "rs-224",
@@ -5323,7 +5357,8 @@
       "preuve": "Filme deux pots identiques, l'un sur l'étagère au-dessus de la cuisinière, l'autre dans un placard frais, avec un thermomètre posé à côté de chacun.",
       "a_verifier": "Effet de la chaleur et de l'humidité sur l'arôme des épices (source professionnelle) ; aucune durée sans mesure filmée.",
       "linkedin": "Post : où ranger ses épices dans une cuisine",
-      "vague": 4
+      "vague": 4,
+      "banque": 97
     },
     {
       "id": "rs-232",
@@ -5521,7 +5556,8 @@
       "preuve": "Filme une étiquette générique avec la mention « épices » surlignée et une liste de références d'étiquetage en incrustation.",
       "a_verifier": "Règles d'étiquetage des épices et mélanges d'épices dans les listes d'ingrédients (règlement UE 1169/2011 ; équivalent marocain).",
       "linkedin": "Post : « épices », un mot qui en cache plusieurs",
-      "vague": 4
+      "vague": 4,
+      "banque": 98
     },
     {
       "id": "rs-243",
@@ -5683,7 +5719,8 @@
       "preuve": "Filme le geste de refroidir l'huile, de la filtrer et de la verser dans une bouteille fermée destinée à la collecte.",
       "a_verifier": "Filière de collecte des huiles usagées au Maroc (commune, association, entreprise de recyclage) ; ne pas inventer de points de collecte.",
       "linkedin": "Post : que faire de l'huile de friture usagée",
-      "vague": 1
+      "vague": 1,
+      "banque": 54
     },
     {
       "id": "rs-252",
@@ -6133,7 +6170,8 @@
       "preuve": "Filme un étal de poissons de saison et un calendrier affiché au mur.",
       "a_verifier": "Calendrier de pêche et périodes de repos biologique (INRH, ministère de la Pêche).",
       "linkedin": "Post : le poisson du mois",
-      "vague": 2
+      "vague": 2,
+      "banque": 71
     },
     {
       "id": "rs-277",
@@ -6151,7 +6189,8 @@
       "preuve": "Filme un poisson mesuré avec un mètre-ruban sur une planche à poisson, la taille lue en cm.",
       "a_verifier": "Tailles minimales de capture fixées par la réglementation marocaine (ministère de la Pêche, INRH).",
       "linkedin": "Post : une taille minimale protège la ressource",
-      "vague": 4
+      "vague": 4,
+      "banque": 91
     },
     {
       "id": "rs-278",
@@ -6223,7 +6262,8 @@
       "preuve": "Filme un filet de poisson congelé étiqueté avec la date, puis le geste de le décongeler au frigo.",
       "a_verifier": "Recommandations de l'autorité sanitaire sur la congélation des poissons destinés à être consommés crus (durée et température).",
       "linkedin": "Post : cru à la maison, une règle d'abord",
-      "vague": 4
+      "vague": 4,
+      "banque": 92
     },
     {
       "id": "rs-282",
@@ -6493,7 +6533,8 @@
       "preuve": "Filme une crème pâtissière étalée dans un bac peu profond, filmée à plat, couvercle posé au contact, puis au frigo.",
       "a_verifier": "Règles de refroidissement des préparations à base de lait et d'œufs (autorité sanitaire).",
       "linkedin": "Post : refroidir une crème sans délai",
-      "vague": 2
+      "vague": 2,
+      "banque": 69
     },
     {
       "id": "rs-297",
@@ -6565,7 +6606,8 @@
       "preuve": "Filme deux œufs de calibres différents posés sur une balance, le poids lu en grammes.",
       "a_verifier": "Poids par calibre d'œuf (règlement UE, norme marocaine) ; équivalence de recette d'une source culinaire.",
       "linkedin": "Post : peser l'œuf, ajuster la recette",
-      "vague": 4
+      "vague": 4,
+      "banque": 87
     },
     {
       "id": "rs-301",
@@ -7069,7 +7111,8 @@
       "preuve": "Filme des bocaux de tomates plongés dans l'eau bouillante, un minuteur visible, puis le refroidissement.",
       "a_verifier": "Règles de stérilisation des conserves maison (autorité sanitaire, ONSSA) ; risque botulique des conserves peu acides.",
       "linkedin": "Carrousel : réussir une conserve de tomates en sécurité",
-      "vague": 2
+      "vague": 2,
+      "banque": 65
     },
     {
       "id": "rs-329",
@@ -7141,7 +7184,8 @@
       "preuve": "Filme un pot de miel avec l'avertissement lisible sur l'étiquette, en gros plan.",
       "a_verifier": "Recommandation officielle de ne pas donner de miel avant un certain âge (source de santé publique) ; ne rien ajouter d'autre.",
       "linkedin": "Post : une mention officielle sur le miel",
-      "vague": 4
+      "vague": 4,
+      "banque": 94
     },
     {
       "id": "rs-333",
@@ -7465,7 +7509,8 @@
       "preuve": "Filme le geste de changer la cartouche d'une cruche filtrante et d'inscrire la date sur le couvercle.",
       "a_verifier": "Durée de vie de la cartouche indiquée par le fabricant.",
       "linkedin": "Post : noter la date de la cartouche",
-      "vague": 4
+      "vague": 4,
+      "banque": 79
     },
     {
       "id": "rs-351",
@@ -7681,7 +7726,8 @@
       "preuve": "Filme une boîte de conserve légèrement cabossée au rayon, puis une boîte très déformée, le doigt qui suit le pli.",
       "a_verifier": "Critères de rejet des boîtes déformées de l'autorité sanitaire (ONSSA, Codex).",
       "linkedin": "Post : les boîtes à laisser en rayon",
-      "vague": 4
+      "vague": 4,
+      "banque": 83
     },
     {
       "id": "rs-363",
@@ -7789,7 +7835,8 @@
       "preuve": "Filme une boîte générique de plat cuisiné, la ligne de teneur en viande et la liste en gros plan.",
       "a_verifier": "Teneur minimale en viande des plats cuisinés en conserve (règle légale).",
       "linkedin": "Post : la viande d'un plat en boîte",
-      "vague": 4
+      "vague": 4,
+      "banque": 84
     },
     {
       "id": "rs-369",
@@ -7879,7 +7926,8 @@
       "preuve": "Filme des chebakias frites, plongées dans le miel chaud, égouttées sur une grille puis rangées en boîte.",
       "a_verifier": "Technique et recette de référence d'une source culinaire marocaine ; aucune durée sans minuteur filmé.",
       "linkedin": "Carrousel : trois étapes de la chebakia",
-      "vague": 2
+      "vague": 2,
+      "banque": 76
     },
     {
       "id": "rs-374",
@@ -8473,7 +8521,8 @@
       "preuve": "Filme un écran affichant la page des avis de rappel d'une autorité sanitaire, le fil de lecture défilé.",
       "a_verifier": "Canal officiel de publication des rappels de produits au Maroc (ONSSA) ; ne pas inventer d'URL.",
       "linkedin": "Post : où lire un rappel de produit",
-      "vague": 1
+      "vague": 1,
+      "banque": 62
     },
     {
       "id": "rs-407",
@@ -8743,7 +8792,8 @@
       "preuve": "Filme des légumes un peu mous, lavés et coupés, cuits en soupe, la marmite sur le feu.",
       "a_verifier": "Critères de rejet des légumes abîmés (autorité sanitaire) ; aucune promesse santé.",
       "linkedin": "Post : une soupe avec les légumes de la semaine",
-      "vague": 4
+      "vague": 4,
+      "banque": 82
     },
     {
       "id": "rs-422",
@@ -9077,7 +9127,57 @@
     "47": "Viandes et volailles",
     "48": "Lait, œufs et fromages",
     "49": "Hygiène, froid et matériel",
-    "50": "Étiquettes et réglementation"
+    "50": "Étiquettes et réglementation",
+    "51": "Budget et anti-gaspillage",
+    "52": "Fruits et légumes",
+    "53": "Huiles et matières grasses",
+    "54": "Huiles et matières grasses",
+    "55": "Hygiène, froid et matériel",
+    "56": "Hygiène, froid et matériel",
+    "57": "Hygiène, froid et matériel",
+    "58": "Viandes et volailles",
+    "59": "Étiquettes et réglementation",
+    "60": "Étiquettes et réglementation",
+    "61": "Étiquettes et réglementation",
+    "62": "Étiquettes et réglementation",
+    "63": "Budget et anti-gaspillage",
+    "64": "Conserves et épicerie",
+    "65": "Fruits et légumes",
+    "66": "Fruits et légumes",
+    "67": "Huiles et matières grasses",
+    "68": "Lait, œufs et fromages",
+    "69": "Lait, œufs et fromages",
+    "70": "Pain, céréales et légumineuses",
+    "71": "Poissons et fruits de mer",
+    "72": "Ramadan et fêtes",
+    "73": "Ramadan et fêtes",
+    "74": "Ramadan et fêtes",
+    "75": "Ramadan et fêtes",
+    "76": "Ramadan et fêtes",
+    "77": "Épices et aromates",
+    "78": "Ramadan et fêtes",
+    "79": "Boissons, thé et eau",
+    "80": "Boissons, thé et eau",
+    "81": "Boissons, thé et eau",
+    "82": "Budget et anti-gaspillage",
+    "83": "Conserves et épicerie",
+    "84": "Conserves et épicerie",
+    "85": "Fruits et légumes",
+    "86": "Fruits et légumes",
+    "87": "Lait, œufs et fromages",
+    "88": "Lait, œufs et fromages",
+    "89": "Poissons et fruits de mer",
+    "90": "Poissons et fruits de mer",
+    "91": "Poissons et fruits de mer",
+    "92": "Poissons et fruits de mer",
+    "93": "Poissons et fruits de mer",
+    "94": "Sucre, miel et pâtisserie",
+    "95": "Sucre, miel et pâtisserie",
+    "96": "Sucre, miel et pâtisserie",
+    "97": "Épices et aromates",
+    "98": "Épices et aromates",
+    "99": "Étiquettes et réglementation",
+    "100": "Étiquettes et réglementation"
   },
   "aide": {
     "bienvenue": {

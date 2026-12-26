@@ -219,10 +219,10 @@ def export(items: list[dict], outdir: Path) -> dict:
         for e in ent:
             i, s = e["idea"], e["script"]
             h = (i.get("hooks") or [{}])[0]
-            w.writerow([e["rank"], i["working_title"], ser[i["series"]]["name_fr"], RISK_FR.get(i.get("claim_risk"), i.get("claim_risk")), window_fr(i.get("publish_window")), i["score"], h.get("fr", ""),
+            w.writerow([e["rank"], i["working_title"], ser[i["series"]]["name_fr"], RISK_FR.get(i.get("claim_risk"), i.get("claim_risk")), window_fr(i.get("publish_window")), i.get("score", ""), h.get("fr", ""),
                         h.get("ary", ""), (s or {}).get("factcheck", {}).get("verdict", "—") if s else "ÉCHEC", scr.est_seconds(s) if s else "", i.get("verify", ""), i.get("peur", ""), VAGUE_FR.get(i.get("vague"), "")])
     # Markdown for Jaouad (French)
-    L = ["# Banque de 50 idées virales + scripts complets", "",
+    L = [f"# Banque de {len(ent)} idées virales + scripts complets", "",
          f"Chef Jaouad · public marocain · généré le {dt.date.today():%d/%m/%Y}. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**", "",
          "## Comment lire ce document",
          "- **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.",
@@ -235,7 +235,7 @@ def export(items: list[dict], outdir: Path) -> dict:
          "- **Étude de marché (6 déc. 2026)** : les accroches sont des **affirmations ou des phrases entre guillemets** (jamais une question) ; chaque idée cible **une peur** (artificiel, santé, fraude, gaspillage…) et propose **un plan réel à filmer** (étiquette, produit, geste) : les images IA ne servent jamais de preuve.",
          "- **Fin de vidéo = partage WhatsApp** ; la question qui engageait la discussion est devenue le **commentaire à épingler**.",
          f"- **Origine des vérifications** : {sum(1 for e in ent if e['script'] and 'Rédigé et vérifié par Claude' not in ((e['script'].get('factcheck') or {}).get('note') or ''))} scripts ont passé le vérificateur automatique ; "
-         f"{sum(1 for e in ent if e['script'] and 'Rédigé et vérifié par Claude' in ((e['script'].get('factcheck') or {}).get('note') or ''))} ont été rédigés et vérifiés à la main par recherche web (le crédit du service automatique s'est épuisé en cours de route). "
+         f"{sum(1 for e in ent if e['script'] and 'Rédigé et vérifié par Claude' in ((e['script'].get('factcheck') or {}).get('note') or ''))} ont été rédigés et vérifiés par Claude avec recherche web. "
          "Les sources sont listées dans chaque fiche.",
          "- **⚠️ Points à vérifier en priorité** : affirmations marquées `partiel` / `non étayé` / `pratique risquée` (une « croyance fausse » dans une vidéo *Vrai ou Faux* est celle que la vidéo démonte).", ""]
     L += ["## Calendrier de publication", "", "| Fenêtre | Idées |", "|---|---|"]
@@ -272,7 +272,8 @@ def export(items: list[dict], outdir: Path) -> dict:
 def _entry_md(e: dict) -> list[str]:
     i, s = e["idea"], e["script"]
     L = [f"### #{e['rank']:02d} · {i['working_title']}", "",
-         f"`risque : {RISK_FR.get(i.get('claim_risk'), i.get('claim_risk'))}` · `période : {window_fr(i.get('publish_window'))}` · `score : {i['score']}`" + (f" · `durée ≈ {scr.est_seconds(s)} s`" if s else ""), "",
+         f"`risque : {RISK_FR.get(i.get('claim_risk'), i.get('claim_risk'))}` · `période : {window_fr(i.get('publish_window'))}`" + (f" · `score : {i['score']}`" if i.get("score") is not None else "")
+         + (f" · `durée ≈ {scr.est_seconds(s)} s`" if s else ""), "",
          f"**Pourquoi ça marche au Maroc :** {i.get('why_it_works', '')}", "", f"**Promesse :** {i.get('angle', '')}", ""]
     if i.get("statut"):
         L += [f"**Statut :** {i['statut']}", ""]

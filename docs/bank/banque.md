@@ -1,6 +1,6 @@
-# Banque de 50 idées virales + scripts complets
+# Banque de 100 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 26/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -12,7 +12,7 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 - Il peut **reformuler avec ses propres mots** : c'est son avis d'expert qui prime.
 - **Étude de marché (6 déc. 2026)** : les accroches sont des **affirmations ou des phrases entre guillemets** (jamais une question) ; chaque idée cible **une peur** (artificiel, santé, fraude, gaspillage…) et propose **un plan réel à filmer** (étiquette, produit, geste) : les images IA ne servent jamais de preuve.
 - **Fin de vidéo = partage WhatsApp** ; la question qui engageait la discussion est devenue le **commentaire à épingler**.
-- **Origine des vérifications** : 23 scripts ont passé le vérificateur automatique ; 27 ont été rédigés et vérifiés à la main par recherche web (le crédit du service automatique s'est épuisé en cours de route). Les sources sont listées dans chaque fiche.
+- **Origine des vérifications** : 20 scripts ont passé le vérificateur automatique ; 80 ont été rédigés et vérifiés par Claude avec recherche web. Les sources sont listées dans chaque fiche.
 - **⚠️ Points à vérifier en priorité** : affirmations marquées `partiel` / `non étayé` / `pratique risquée` (une « croyance fausse » dans une vidéo *Vrai ou Faux* est celle que la vidéo démonte).
 
 ## Calendrier de publication
@@ -20,12 +20,16 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 | Fenêtre | Idées |
 |---|---|
 | hiver | #12, #33 |
-| toute l'année | #13, #29, #30, #32, #37, #40, #41, #42, #43, #44, #45, #46, #47, #48, #49, #50 |
+| toute l'année | #13, #29, #30, #32, #37, #40, #41, #42, #43, #44, #45, #46, #47, #48, #49, #50, #53, #54, #55, #56, #57, #58, #59, #61, #62, #66, #67, #68, #69, #71, #77, #79, #80, #81, #82, #84, #85, #86, #87, #89, #90, #91, #92, #93, #94, #95, #96, #97, #98, #99, #100 |
 | hiver : soupes, miel, thym, cadeaux de fin d'année | #21, #23 |
-| décembre-janvier | #01, #03, #04, #06, #15, #16, #19, #22, #24, #26, #27 |
+| décembre-janvier | #01, #03, #04, #06, #15, #16, #19, #22, #24, #26, #27, #52 |
 | avant Ramadan (mi-janvier à début février 2027) | #05, #09, #10, #11, #25, #31, #35, #36, #38, #39 |
+| avant Ramadan | #51, #60, #64, #70, #73, #74, #75, #76, #83 |
 | Ramadan 2027 | #07, #08, #28 |
+| Ramadan | #63, #72 |
 | avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20, #34 |
+| avant l'Aïd al-Adha | #78 |
+| été | #65, #88 |
 
 ## Ordre de tournage conseillé
 
@@ -36,13 +40,25 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 - **#04** Le stockage des gros bidons d'huile  _(Dans la cuisine d'un chef · Sécurité et conservation)_
 - **#05** Beurre vs Margarine pour Sellou  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#19** Vrai Faux : Le test du frigo pour l'huile d'olive  _(Vrai ou Faux avec le Chef · Fraude et authenticité)_
-- **#21** Argane culinaire : Le sceau ONSSA  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#21** Argane culinaire : lire le dos de la bouteille  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#22** Vrai Faux : Le miel cristallisé est un faux  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
 - **#29** Chocolat vs Pâte à glacer  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#37** Faux fromage rouge  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#40** Jus, Nectar ou Boisson  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#45** Vrai Faux : Le lait en brique est plein de conservateurs  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
 - **#48** Yaourt vs Dessert lacté  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#51** Congélateur : l'inventaire du dimanche  _(Le Réflexe du Chef · Anti-gaspillage)_
+- **#52** Agrumes de décembre : le marché de saison  _(Terroir du Maroc · Bon choix et budget)_
+- **#53** Friture : le couvercle à portée de main  _(Dans la cuisine d'un chef · Sécurité et conservation)_
+- **#54** Huile de friture usagée : jamais dans l'évier  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#55** Le frigo : un thermomètre, pas une impression  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#56** Les mains du chef : le geste complet  _(Dans la cuisine d'un chef · Gestes de pro)_
+- **#57** Restes : une date sur chaque boîte  _(Le Réflexe du Chef · Anti-gaspillage)_
+- **#58** Poulet : la sonde dans la cuisse  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#59** Liste d'ingrédients : l'ordre décroissant  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#60** Prix au kilo : comparer deux emballages  _(Le Réflexe du Chef · Bon choix et budget)_
+- **#61** Conservation avant et après ouverture : la ligne à lire  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#62** Rappel de produit : où lire l'avis officiel  _(Le Réflexe du Chef · Sécurité et conservation)_
 
 **2 · Avant le Ramadan**
 
@@ -60,6 +76,21 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 - **#36** Levure chimique : le test de l'eau chaude  _(Le Test du Chef · Geste de chef)_
 - **#38** Le secret du 'Food Cost' : La règle FIFO  _(Dans la cuisine d'un chef · Anti-gaspillage)_
 - **#39** Cannelle : le test du bâton  _(Le Test du Chef · Décoder l'étiquette)_
+- **#63** Les restes de tajine : combien de temps au frigo  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#64** Pickles maison : le bocal, la saumure, le vinaigre  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#65** Tomates en bocal maison : acidité et ouverture  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#66** Citrons confits : bocal bouilli, sel, puis frigo  _(Terroir du Maroc · Sécurité et conservation)_
+- **#67** Frites : surveille la température de l'huile  _(Dans la cuisine d'un chef · Gestes de pro)_
+- **#68** Lait cru du souk : le bouillir avant de le boire  _(Vrai ou Faux avec le Chef · Sécurité et conservation)_
+- **#69** Crème pâtissière : refroidir vite, garder au froid  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#70** Légumes secs : jeter l'eau de trempage et bien faire bouillir  _(Recette express + secret de chef · Gestes de pro)_
+- **#71** Poulpe : la pêche a deux arrêts dans l'année  _(Terroir du Maroc · Bon choix et budget)_
+- **#72** Ftour : pas plus de deux heures hors du frigo  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#73** Majhoul du Tafilalet : le logo IGP à chercher  _(Terroir du Maroc · Fraude et authenticité)_
+- **#74** Courses du Ramadan : une liste avant le marché  _(Le Réflexe du Chef · Bon choix et budget)_
+- **#75** Pâtisseries préemballées : quoi lire avant d'acheter  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#76** Chebakia : dorée, pas brune  _(Terroir du Maroc · Gestes de pro)_
+- **#77** Herbes fraîches : la botte comme un bouquet  _(Le Réflexe du Chef · Anti-gaspillage)_
 
 **3 · Avant l'Aïd al-Adha**
 
@@ -69,6 +100,7 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 - **#18** La chaîne du froid des abats  _(Le Test du Chef · Sécurité et conservation)_
 - **#20** Inspection du Foie (Kebda)  _(Le Test du Chef · Sécurité et conservation)_
 - **#34** Choisir le bon charbon  _(Terroir du Maroc · Sécurité et conservation)_
+- **#78** Viande de l'Aïd : le froid selon l'ONSSA  _(Le Réflexe du Chef · Sécurité et conservation)_
 
 **4 · En réserve (toute l'année)**
 
@@ -90,6 +122,28 @@ Chef Jaouad · public marocain · généré le 08/12/2026. **Brouillons à valid
 - **#47** Saucisses industrielles : Le % de viande  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#49** Vrai Faux : Recongeler un produit décongelé  _(Vrai ou Faux avec le Chef · Sécurité et conservation)_
 - **#50** DLC vs DDM : Ne jette plus ton argent  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#79** Carafe filtrante : au frigo et dans les 24 heures  _(Le Réflexe du Chef · Gestes de pro)_
+- **#80** Eau minérale, eau de source, eau de table : trois noms  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#81** Boisson énergisante : la mention sur la caféine  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#82** Légumes flétris : la soupe qui les sauve  _(Le Réflexe du Chef · Anti-gaspillage)_
+- **#83** Boîte cabossée : quand l'écarter  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#84** Plat cuisiné en boîte : la part de viande  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#85** Bananes et pommes : les ranger séparément  _(Le Réflexe du Chef · Anti-gaspillage)_
+- **#86** Pommes de terre vertes ou germées : quoi garder  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#87** Œufs M ou L : le poids n'est pas le même  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#88** Mayonnaise maison : œuf cru, froid et 24 heures  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#89** Poisson d'élevage ou de pêche : lis la mention  _(Le Réflexe du Chef · Fraude et authenticité)_
+- **#90** Poisson frais : l'œil, les ouïes, l'odeur  _(Dans la cuisine d'un chef · Fraude et authenticité)_
+- **#91** Poisson trop petit : il y a une taille minimale  _(Le Réflexe du Chef · Fraude et authenticité)_
+- **#92** Poisson cru à la maison : d'abord le congélateur  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#93** Poisson congelé : la glace n'est pas du poisson  _(Le Réflexe du Chef · Bon choix et budget)_
+- **#94** Miel : pas avant 1 an  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#95** Vrai Faux : le verre d'eau prouve que le miel est pur  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
+- **#96** Colorants des décors de gâteau : la mention européenne  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#97** Épices au-dessus de la cuisinière : mauvaise place  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#98** Mention « épices » : ce que ce mot peut regrouper  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#99** Allergènes : où les trouver sur une étiquette  _(Le Réflexe du Chef · Décoder l'étiquette)_
+- **#100** Code-barres : le préfixe n'indique pas où le produit est fabriqué  _(Vrai ou Faux avec le Chef · Rumeur à démentir)_
 
 ## Le Test du Chef  (5 idées)
 _Un test de 10 secondes à faire chez toi pour mieux choisir (safran, miel, huile d'olive, argan, épices, chocolat, lait...)._
@@ -383,7 +437,7 @@ Sources : https://www.tastingtable.com/2011347/snap-test-cinnamon-stick-high-qua
 
 ---
 
-## Vrai ou Faux avec le Chef  (10 idées)
+## Vrai ou Faux avec le Chef  (13 idées)
 _Je tranche une croyance de cuisine ou de conservation très répandue au Maroc._
 
 ### #01 · Vrai Faux : Le miel dans le thé brûlant
@@ -566,7 +620,7 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 
 ### #19 · Vrai Faux : Le test du frigo pour l'huile d'olive
 
-`risque : élevé` · `période : décembre-janvier` · `score : 16.9` · `durée ≈ 23.0 s`
+`risque : élevé` · `période : décembre-janvier` · `score : 16.9` · `durée ≈ 23.5 s`
 
 **Pourquoi ça marche au Maroc :** C'est la saison de l'huile d'olive (novembre-janvier). Le prix est très élevé (100+ DH/L) et le 'test du frigo' circule partout sur WhatsApp. Expliquer ses limites affirme l'expertise du chef.
 
@@ -599,9 +653,9 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 4. _(plan)_ هادشي غير فكرة، ماشي تحليل ديال labo.
    - repère FR : C'est juste un indice, pas une analyse de labo.
    - à l'écran : `UN INDICE, PAS UNE ANALYSE`
-5. _(plan)_ الريفلاكس: قلب على التيكيتا، ONSSA، والثمن.
-   - repère FR : Mon réflexe : l'étiquette, le logo ONSSA et un prix logique.
-   - à l'écran : `ÉTIQUETTE, ONSSA, PRIX LOGIQUE`
+5. _(plan)_ الريفلاكس: قلب على التيكيتا، رقم ONSSA، والثمن.
+   - repère FR : Mon réflexe : l'étiquette, le numéro ONSSA et un prix logique.
+   - à l'écran : `ÉTIQUETTE, N° ONSSA, PRIX`
 6. _(plan)_ ولا شري من معصرة كتيق فيها.
    - repère FR : Ou achète dans un moulin de confiance.
    - à l'écran : `MOULIN DE CONFIANCE`
@@ -609,13 +663,17 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
    - repère FR : Avant qu'ils n'achètent, envoie-le à ta famille.
    - à l'écran : `AVANT D'ACHETER, ENVOIE`
 
-**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
 - [vérifié] scène 1 : « On dit que la vraie huile d'olive fige au frigo. Ce test seul ne suffit pas. »
 - [vérifié] scène 2 : « Si elle fige, beaucoup disent qu'elle est pure. »
 - [vérifié] scène 3 : « Mais d'autres huiles mélangées peuvent aussi figer. »
 - [vérifié] scène 4 : « C'est juste un indice, pas une analyse de labo. »
-- [vérifié] scène 5 : « Mon réflexe : l'étiquette, le logo ONSSA et un prix logique. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires) consumer advisory.
+- [partiel] Le numéro d'autorisation ONSSA et un prix cohérent aident à choisir, mais ne prouvent pas la pureté. — Le numéro est obligatoire sur les produits préemballés (décret 2-12-389, art. 11.14) : c'est une autorisation sanitaire.
 - [vérifié] scène 6 : « Ou achète dans un moulin de confiance. »
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
 
 **Commentaire à épingler :** Et toi, tu achètes où ton huile d'olive ?
 
@@ -655,9 +713,9 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
 3. _(plan)_ حسب الوردة. عسل الحوامض كيجمد بالزربة.
    - repère FR : Ça dépend des fleurs : le miel d'agrumes durcit très vite.
    - à l'écran : `SELON LES FLEURS`
-4. _(plan)_ الجمود ماشي اختبار. قلب على label ONSSA فالقرعة.
-   - repère FR : Durcir n'est pas un test. Cherche le label ONSSA sur le pot.
-   - à l'écran : `LABEL ONSSA`
+4. _(plan)_ الجمود ماشي اختبار. شري من عند بائع كتعرفو.
+   - repère FR : Durcir n'est pas un test. Achète chez un vendeur connu.
+   - à l'écran : `VENDEUR CONNU`
 5. _(plan)_ جمد؟ حط القرعة ف bain-marie بما دافي، ماشي سخون.
    - repère FR : Il a durci ? Mets le pot au bain-marie, eau tiède, pas bouillante.
    - à l'écran : `BAIN-MARIE : EAU TIÈDE`
@@ -668,13 +726,15 @@ Sources : https://pmc.ncbi.nlm.nih.gov/articles/PMC9737681 · https://grist.org/
    - repère FR : Envoie-le à celui qui y croit encore.
    - à l'écran : `ENVOIE À CELUI QUI Y CROIT`
 
-**Vérification :** `validé` —  Texte corrigé à la main après contrôle critique. Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
 - [vérifié] scène 1 : « On t'a dit que le miel qui durcit est faux. » — sources citées : Codex
 - [vérifié] scène 2 : « Faux. Le vrai miel durcit, et c'est naturel. » — sources citées : Codex
 - [vérifié] scène 3 : « Ça dépend des fleurs : le miel d'agrumes durcit très vite. »
-- [vérifié] scène 4 : « Durcir n'est pas un test. Cherche le label ONSSA sur le pot. » — ONSSA (Office National de Sécurité Sanitaire des Produits Alimentaires, Morocco).
+- [partiel] La cristallisation n'est pas un test de pureté ; acheter chez un vendeur connu.
 - [vérifié] scène 5 : « Il a durci ? Mets le pot au bain-marie, eau tiède, pas bouillante. »
 - [vérifié] scène 6 : « Il redevient liquide sans perdre son goût. » — sources citées : EFSA
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
 Sources : https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIB6goBHPrCu-zcDvlEzThSEJjqGnws7I0ue695xSWpOVo3VNYS7lvCJAyV5sMmoi8Mrdg-ZyokvM2uF9bPUtcYZRodyIbzkZZoNCLZ1V9IvYFJ3eN9bTu4M5f3XIPOTIRDDUR54xrMJfhf1skH09l6V_GqnOfJoDVqt0=
 
@@ -982,7 +1042,163 @@ Sources : https://extension.psu.edu/freezing-and-refreezing-meat · https://www.
 
 ---
 
-## Dans la cuisine d'un chef  (7 idées)
+### #68 · Lait cru du souk : le bouillir avant de le boire
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Croyance répandue sur le lait « naturel » ; geste unique, simple et immédiat.
+
+**Promesse :** Faux de croire que le lait frais du souk se boit tel quel : le lait cru peut porter des microbes et se fait bouillir.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme une casserole de lait cru qui monte à ébullition sur ton feu, en plan fixe.
+
+**Titre à l'écran :** LAIT CRU : À FAIRE BOUILLIR / الحليب الطري: خاصو يغلي
+
+**Script complet**
+
+1. _(plan)_ الحليب الطري ماشي يعني خالي من الميكروب.
+   - repère FR : Lait frais ne veut pas dire sans microbes.
+2. _(plan)_ غلط تشربو بلا ما تغليه.
+   - repère FR : Faux : on ne le boit pas cru.
+   - à l'écran : `FAUX : PAS CRU`
+3. _(plan)_ الحليب النّي يقدر يكون فيه ميكروبات بحال البروسيلا.
+   - repère FR : Le lait cru peut porter des microbes, comme Brucella.
+   - à l'écran : `MICROBES POSSIBLES`
+4. _(plan)_ غليه قبل ما تشربو ولا تطيب بيه.
+   - repère FR : Fais-le bouillir avant de boire ou cuisiner.
+   - à l'écran : `PORTE À ÉBULLITION`
+5. _(plan)_ ومن بعد للثلاجة، وما تخليهش بزاف.
+   - repère FR : Puis au frigo, sans le garder longtemps.
+   - à l'écran : `AU FRIGO, PAS LONGTEMPS`
+6. _(plan)_ الحليب المبستر تسخن من قبل فالمعمل.
+   - repère FR : Le pasteurisé est déjà chauffé à la laiterie.
+   - à l'écran : `PASTEURISÉ : DÉJÀ CHAUFFÉ`
+7. _(plan)_ صيفطها للوالدة فواتساب.
+   - repère FR : Envoie-le à ta mère sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources belges et OMS : ce n'est pas du droit marocain. La page de l'AFSCA citée à l'origine affiche un test anti-robot : remplacée par l'avis de son Comité scientifique et une brochure publique wallonne. À confirmer par un humain : la position de l'ONSSA.
+- [vérifié] Le lait cru doit être porté à ébullition avant d'être consommé — AFSCA (Belgique), Comité scientifique, avis 15-2011 (copie sur Zenodo) : chauffer jusqu'à ébullition avant consommation ; brochure « À propos du lait cru » (agriculture.wallonie.be, 2014) qui reprend la recommandation
+- [vérifié] Le lait cru peut porter des microbes, dont Brucella — OMS, aide-mémoire « Brucellose » : dans la population générale, la plupart des cas sont dus au lait cru ou à ses dérivés
+- [vérifié] Porter à ébullition avant de boire ou d'utiliser — Même avis belge ; « cuisiner » est une extension de prudence
+- [partiel] Mettre au réfrigérateur et consommer rapidement — OMS, Cinq clefs (réfrigérer rapidement les aliments cuits) ; la brochure wallonne donne 3 jours à 6 °C maximum pour le lait cru, pas pour le lait bouilli
+- [vérifié] Le lait pasteurisé a déjà subi un traitement thermique — Brochure wallonne (définition du lait pasteurisé) ; OMS sur la pasteurisation
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Jeunes enfants, femmes enceintes, personnes âgées ou fragiles : jamais de lait cru non bouilli.
+
+Sources : https://zenodo.org/records/438974/files/risk-benefit%20evaluation%20of%20raw%20cow%20milk%20consuption%20and%20the%20effect%20of%20heat%20treatment%20on%20these%20risks%20and%20benefits_OP_BE_fr_14-09-2012.pdf · https://agriculture.wallonie.be/files/20182/21894/A-propos-du-lait-cru.pdf · https://www.who.int/fr/news-room/fact-sheets/detail/brucellosis · https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-fr.pdf
+
+**Commentaire à épingler :** Chez toi, on fait bouillir le lait ?
+
+**À faire valider par Jaouad :** Position actuelle de l'ONSSA et du ministère sur le lait cru vendu hors unités agréées (faut-il aussi conseiller de ne pas l'acheter ?) et conseil officiel marocain d'ébullition. Des mises en garde d'avril 2025 sur la tuberculose bovine ont été rapportées par la presse : non vérifiées ici.
+
+---
+
+### #95 · Vrai Faux : le verre d'eau prouve que le miel est pur
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Croyance qu'on entend au souk et sur les réseaux ; la nuancer sans accuser personne positionne le Chef comme source fiable.
+
+**Promesse :** Le test du verre d'eau ne permet pas de conclure : détecter un ajout de sirop demande des analyses de laboratoire, et aucune analyse unique ne suffit à elle seule.
+
+**Peur ciblée :** Rumeur à démentir · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une cuillère de miel tombant au fond d'un verre d'eau chez toi, puis le pot et son étiquette, sans donner de conclusion sur ce miel.
+
+**Titre à l'écran :** LE TEST DU VERRE D'EAU / تجربة الكاس ديال الما
+
+**Script complet**
+
+1. _(plan)_ تجربة الكاس ديال الما ما كتأكدش بلي العسل صافي.
+   - repère FR : Le test du verre d'eau ne prouve pas la pureté.
+2. _(plan)_ بعض السيرو ديال السكر كيتصاوب باش يشبه العسل.
+   - repère FR : Certains sirops de sucre sont faits pour imiter le miel.
+   - à l'écran : `DES SIROPS QUI IMITENT`
+3. _(plan)_ حتى فالمختبر، تحليل واحد ما كيكفيش.
+   - repère FR : Même en laboratoire, un seul test ne suffit pas.
+   - à l'écran : `UN TEST NE SUFFIT PAS`
+4. _(plan)_ داكشي علاش الكاس ديال الما ماشي تحليل.
+   - repère FR : Le verre d'eau n'est donc pas une analyse.
+   - à l'écran : `PAS UNE ANALYSE`
+5. _(plan)_ شري من عند بياع كتعرفو، وقرا l'étiquette.
+   - repère FR : Achète chez un vendeur connu et lis l'étiquette.
+   - à l'écran : `VENDEUR ET ÉTIQUETTE`
+6. _(plan)_ صيفطها للي كيدير هاد التجربة فالدار.
+   - repère FR : Envoie-le à qui fait ce test à la maison.
+   - à l'écran : `ENVOIE AU TESTEUR`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. À confirmer par Jaouad : ni le JRC ni la FSA n'ont testé le verre d'eau ; la conclusion sur le test maison est une déduction.
+- [partiel] Le test du verre d'eau ne prouve pas la pureté du miel — sources citées : FSA
+- [vérifié] Des sirops de sucre sont conçus pour imiter le miel
+- [vérifié] Un seul test, même en laboratoire, ne suffit pas à confirmer l'authenticité — Blog officiel de la FSA, 17 fév. 2025 ; JRC : méthodes à améliorer et à harmoniser.
+- [partiel] Acheter chez un vendeur connu et lire l'étiquette — Conseil de prudence, pas une garantie d'authenticité.
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Un test fait à la maison n'est pas une analyse.
+
+Sources : https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/food-fraud-how-genuine-your-honey-2023-03-23_en · https://food.blog.gov.uk/2025/02/17/exploring-new-methods-to-protect-honey-authenticity-in-the-uk
+
+**Commentaire à épingler :** Vous avez déjà fait le test du verre d'eau ?
+
+**À faire valider par Jaouad :** Aucune source ouverte n'a évalué le verre d'eau lui-même : la conclusion est déduite des avis JRC et FSA sur les analyses. Jaouad valide la formulation ; ne rien dire sur un vendeur ou un miel précis.
+
+---
+
+### #100 · Code-barres : le préfixe n'indique pas où le produit est fabriqué
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 18.0 s`
+
+**Pourquoi ça marche au Maroc :** Une croyance très partagée sur les réseaux, qu'on peut corriger en montrant deux endroits sur son propre paquet.
+
+**Promesse :** Le préfixe d'un code-barres indique l'organisation GS1 qui a attribué le numéro, pas le pays de fabrication : on regarde la mention d'origine écrite.
+
+**Peur ciblée :** Rumeur à démentir · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme le code-barres d'un paquet à toi puis la mention du pays d'origine, marque cachée.
+
+**Titre à l'écran :** CODE-BARRES ≠ PAYS DE FABRICATION / الكود بار ماشي بلاد الصنع
+
+**Script complet**
+
+1. _(plan)_ الكود بار ما كيقولش فين تصنع المنتوج.
+   - repère FR : Le code-barres ne dit pas où c'est fabriqué.
+2. _(plan)_ الأرقام اللولين كيبينو شكون عطى الرقم.
+   - repère FR : Les premiers chiffres disent qui a attribué le numéro.
+   - à l'écran : `QUI A DONNÉ LE NUMÉRO`
+3. _(plan)_ المنتوج يقدر يتصنع فبلاصة خرى.
+   - repère FR : Le produit peut être fabriqué ailleurs.
+   - à l'écran : `PEUT VENIR D'AILLEURS`
+4. _(plan)_ شوف البلاد المكتوبة فالباكيط.
+   - repère FR : Regarde plutôt le pays d'origine écrit.
+   - à l'écran : `PAYS D'ORIGINE ÉCRIT`
+5. _(plan)_ إلا ما كانتش، ما تعولش على الكود بار.
+   - repère FR : Sans origine écrite, ne te fie pas au code.
+   - à l'écran : `NE DEVINE PAS`
+6. _(plan)_ صيفطها فالواتساب لصاحبك اللي كيتيق فالكود.
+   - repère FR : Envoie-la sur WhatsApp à qui croit ce code.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Le cœur (le préfixe n'indique pas le pays de fabrication) est confirmé par le support GS1. Le chiffre 611 a été retiré : la liste officielle des préfixes GS1 n'a pas pu être ouverte.
+- [vérifié] Le préfixe GS1 n'indique pas le pays où le produit est fabriqué.
+- [vérifié] Le code commence par le préfixe de l'organisation membre GS1 qui a attribué le numéro. — Support GS1, même article.
+- [vérifié] Le produit peut avoir été fabriqué n'importe où dans le monde. — Support GS1, même article.
+- [vérifié] La mention du pays d'origine ou de provenance est obligatoire sur les préemballés au Maroc. — Décret n° 2-12-389, art. 11, point 8 (sous réserve des exceptions du décret).
+
+Sources : https://support.gs1.org/support/solutions/articles/43000734188 · https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Tu pensais que le code-barres donnait le pays ?
+
+**À faire valider par Jaouad :** Jaouad filme une mention d'origine réellement imprimée. Ne pas citer « 611 = Maroc » sans avoir ouvert soi-même la liste officielle des préfixes GS1 (page refusée pendant la vérification). Ne pas transformer la vidéo en appel au boycott d'un pays. Série vrai_faux : validation humaine obligatoire.
+
+---
+
+## Dans la cuisine d'un chef  (11 idées)
 _Ce que les clients ne voient pas : hygiène, coût matière, stockage, brigade._
 
 ### #02 · Congélation à plat
@@ -1378,7 +1594,216 @@ Sources : https://www.food.gov.uk/print/pdf/node/20566 · https://extension.illi
 
 ---
 
-## Terroir du Maroc  (5 idées)
+### #53 · Friture : le couvercle à portée de main
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Peur vraie de la cuisine (l'huile en feu) et un réflexe d'une seconde que tout le monde peut adopter avant la friture des fêtes ou du ftour.
+
+**Promesse :** Avant la première friture, on pose un couvercle métallique à côté de la casserole : en cas de flammes, jamais d'eau, on couvre et on coupe le feu si c'est sans danger.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme une casserole de friture avec un couvercle métallique posé à côté sur le plan, puis ta main qui coupe le gaz, feu éteint et huile froide.
+
+**Titre à l'écran :** HUILE EN FEU, PAS D'EAU / زيت شاعلة، ما تصبش الما
+
+**Script complet**
+
+1. _(plan)_ الزيت إيلا شعلات، عمرك تصب عليها الما.
+   - repère FR : Sur une huile en feu, jamais d'eau.
+2. _(plan)_ قبل ما تقلي، وجد الغطا حداك.
+   - repère FR : Avant la friture, garde le couvercle tout près.
+   - à l'écran : `COUVERCLE TOUT PRÈS`
+3. _(plan)_ إيلا شعلات، غطيها بالغطا المعدني.
+   - repère FR : En cas de flammes, couvre avec le couvercle métallique.
+   - à l'écran : `COUVRE AVEC LE MÉTAL`
+4. _(plan)_ وطفي الگاز إيلا كان بلا خطر.
+   - repère FR : Coupe le gaz, seulement si c'est sans danger.
+   - à l'écran : `COUPE LE GAZ`
+5. _(plan)_ وما تحركش الطنجرة وهي شاعلة.
+   - repère FR : Ne déplace jamais la casserole en feu.
+   - à l'écran : `NE LA DÉPLACE PAS`
+6. _(plan)_ إيلا كبرات العافية، خرج وعيط للوقاية المدنية.
+   - repère FR : Si le feu grandit, sors et appelle les pompiers.
+   - à l'écran : `SORS ET APPELLE`
+7. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consignes concordantes (Gouvernement du Québec, Santé Canada, pompiers du West Yorkshire) sur l'eau et le couvercle. Aucune n'est marocaine.
+- [vérifié] Ne jamais mettre d'eau sur un feu d'huile — Gouvernement du Québec ; West Yorkshire Fire and Rescue, Chip pans.
+- [vérifié] Garder le couvercle à portée de main — Gouvernement du Québec, Protecting against fire hazards when cooking.
+- [vérifié] Couvrir avec un couvercle métallique — Santé Canada, Cooking safety (couvercle métallique) ; Québec : couvercle de taille adaptée.
+- [vérifié] Couper la source de chaleur si c'est possible sans danger — Gouvernement du Québec : éteindre les feux si possible.
+- [vérifié] Ne pas déplacer une casserole en feu — Gouvernement du Québec : ne jamais déplacer un récipient en flammes.
+- [vérifié] Sortir et appeler les secours — Santé Canada : mettre tout le monde à l'abri puis appeler les secours. Numéro marocain à confirmer.
+
+Sources : https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/cooking · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html · https://www.westyorksfire.gov.uk/safety/chip-pans-deep-fat-fryers
+
+**Commentaire à épingler :** Tu gardes un couvercle à côté quand tu fais frire ?
+
+**À faire valider par Jaouad :** Consignes de pompiers et de santé publique étrangères (Québec, Canada, Royaume-Uni) : confirme le numéro et la consigne de la protection civile marocaine avant de publier. Attention : la page du Québec déconseille de frire dans une casserole (elle préfère une friteuse à thermostat) ; décide si tu le dis. Ne simule jamais un feu pour la vidéo.
+
+---
+
+### #56 · Les mains du chef : le geste complet
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Coulisses de cuisine pro faciles à reproduire à la maison, avec un chrono à l'écran qui retient l'attention.
+
+**Promesse :** Le lavage des mains en cuisine en entier : mouiller, savonner, frotter le dos, entre les doigts et les pouces, rincer, sécher avec un linge à usage unique.
+
+**Peur ciblée :** Gestes de pro · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme le lavage complet de tes mains avec un chronomètre visible, du mouillage au séchage.
+
+**Titre à l'écran :** TES MAINS, JUSQU'AUX POUCES / يديك حتى للباهم
+
+**Script complet**
+
+1. _(plan)_ فالكوزينة، يديك كيقيسو كلشي.
+   - repère FR : En cuisine, tes mains touchent tout.
+2. _(plan)_ فزّگهم، دير الصابون، وحك مزيان.
+   - repère FR : Mouille, savonne et frotte bien.
+   - à l'écran : `MOUILLE, SAVONNE, FROTTE`
+3. _(plan)_ ما تنساش ظهر اليد، بين الصباع، والباهم.
+   - repère FR : Pense au dos, entre les doigts, aux pouces.
+   - à l'écran : `DOS, DOIGTS, POUCES`
+4. _(plan)_ فالسبيطار، OMS كتقول: 40 حتى 60 ثانية.
+   - repère FR : En milieu de soins, l'OMS dit 40 à 60 secondes.
+   - à l'écran : `SOINS : 40-60 SECONDES`
+5. _(plan)_ شلّل، ونشّف بورق كيترمى.
+   - repère FR : Rince, puis sèche avec du papier jetable.
+   - à l'écran : `SÈCHE, PAPIER JETABLE`
+6. _(plan)_ وغسلهم قبل الطياب، ومورا ما تقيس اللحم النيّ.
+   - repère FR : Avant de cuisiner et après la viande crue.
+   - à l'écran : `AVANT ET APRÈS`
+7. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Technique de l'affiche OMS, moments clés d'après l'ANSES. La durée de 40 à 60 secondes est attribuée au milieu de soins, pas à la cuisine.
+- [vérifié] Les mains sont un vecteur majeur de micro-organismes en cuisine — ANSES, En cuisine le meilleur ingrédient c'est l'hygiène.
+- [vérifié] Mouiller, savonner et frotter — sources citées : OMS
+- [vérifié] Frotter le dos des mains, entre les doigts et les pouces — OMS, affiche How to Handwash (étapes du lavage eau et savon).
+- [vérifié] En milieu de soins, l'OMS indique 40 à 60 secondes — OMS, affiche 2009 (sécurité des patients). Les lignes OMS 2025 pour les foyers ne fixent pas de durée.
+- [vérifié] Rincer puis sécher avec une serviette à usage unique — sources citées : OMS
+- [vérifié] Se laver les mains avant la préparation et après la viande crue — ANSES : avant et pendant la préparation des repas ; la viande crue est une application de cette consigne.
+
+Sources : https://www.who.int/docs/default-source/patient-safety/how-to-handwash-poster.pdf?sfvrsn=7004a09d_2 · https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene · https://www.who.int/news/item/15-10-2025-new-guidelines-on-community-hand-hygiene-to-help-governments-reduce-the-spread-of-infectious-diseases
+
+**Commentaire à épingler :** Combien de secondes tu te laves les mains avant de cuisiner ?
+
+**À faire valider par Jaouad :** Les 40-60 secondes viennent de l'affiche OMS destinée aux soignants (2009) ; les recommandations OMS 2025 pour les foyers ne fixent pas de durée (assez longtemps pour couvrir et frotter les deux mains). Confirme la consigne que tu appliques en cuisine.
+
+---
+
+### #67 · Frites : surveille la température de l'huile
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 17.5 s`
+
+**Pourquoi ça marche au Maroc :** Outil simple et visuel ; la couleur des frites montre le résultat à l'écran.
+
+**Promesse :** Un thermomètre dans l'huile aide à ne pas trop chauffer : pour les frites, on reste à 175 °C au maximum, en petites quantités, jusqu'à une couleur dorée.
+
+**Peur ciblée :** Gestes de pro · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme un thermomètre de friture plongé dans l'huile, cadran lisible en °C, avant l'ajout des aliments.
+
+**Titre à l'écran :** FRITES : MAXIMUM 175 °C / البطاطا المقلية: 175 هي الحد
+
+**Script complet**
+
+1. _(plan)_ الزيت اللي كتدخن راها سخونة بزاف.
+   - repère FR : Une huile qui fume est déjà trop chaude.
+2. _(plan)_ دير تيرمومتر ديال القلي فالزيت.
+   - repère FR : Mets un thermomètre de friture dans l'huile.
+   - à l'écran : `UN THERMOMÈTRE`
+3. _(plan)_ فالبطاطا المقلية، ما تفوتش 175 درجة.
+   - repère FR : Pour les frites, reste à 175 °C au maximum.
+   - à l'écran : `175 °C MAXIMUM`
+4. _(plan)_ الحرارة العالية كتزيد l'acrylamide.
+   - repère FR : Trop chaud, la friture forme plus d'acrylamide.
+   - à l'écran : `PAS TROP CHAUD`
+5. _(plan)_ وخرج البطاطا ملي تولي ذهبية.
+   - repère FR : Sors les frites quand elles sont dorées.
+   - à l'écran : `COULEUR DORÉE`
+6. _(plan)_ وما تعمرش المقلة بزاف، الحرارة كتطيح.
+   - repère FR : N'en mets pas trop, l'huile refroidit.
+   - à l'écran : `PETITES QUANTITÉS`
+7. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Le repère de 175 °C concerne les frites : titre, accroche et phrase 3 limités aux frites. Conseils AFSCA pour la maison, règlement UE 2017/2158 pour les professionnels. Aucune promesse santé.
+- [vérifié] Une huile qui fume est trop chaude — Gouvernement du Québec : la fumée indique que la graisse commence à se dégrader, baisser la température.
+- [vérifié] Un thermomètre permet de suivre la température de l'huile — Santé Canada, Cooking safety : utiliser un thermomètre pour suivre la température de l'huile.
+- [vérifié] Pour les frites, 175 °C au maximum — AFSCA, La préparation des frites (175 °C) ; règlement UE 2017/2158 (frites, professionnels). Non marocain.
+- [vérifié] Une température trop élevée favorise l'acrylamide — AFSCA, même page.
+- [vérifié] Cuire jusqu'à une couleur jaune dorée — AFSCA ; règlement UE 2017/2158.
+- [vérifié] Trop d'aliments à la fois font baisser la température de l'huile — AFSCA : ne pas cuire trop de frites à la fois.
+
+Sources : https://favv-afsca.be/fr/la-preparation-des-frites · https://eur-lex.europa.eu/eli/reg/2017/2158/oj · https://www.quebec.ca/en/public-safety-emergencies/fire-safety/fire-prevention/cooking · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html
+
+**Commentaire à épingler :** Tu mesures la température de ton huile ou tu devines ?
+
+**À faire valider par Jaouad :** Le maximum de 175 °C vaut pour les frites (pommes de terre) : AFSCA (Belgique) et règlement UE 2017/2158 (professionnels ; 160-175 °C indiqués pour les produits préfrits). Ce n'est pas une règle marocaine. Ne l'étends pas aux autres fritures sans vérifier.
+
+---
+
+### #90 · Poisson frais : l'œil, les ouïes, l'odeur
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 17.0 s`
+
+**Pourquoi ça marche au Maroc :** Très visuel au marché et utile à tous ceux qui achètent du poisson ; chacun peut tester la prochaine fois.
+
+**Promesse :** Trois signes à regarder ensemble au marché : œil bombé et brillant, branchies de couleur vive, odeur de mer.
+
+**Peur ciblée :** Fraude et authenticité · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme un poisson entier à l'étal avec l'accord du vendeur : l'œil en gros plan, puis les branchies.
+
+**Titre à l'écran :** L'ŒIL, LES OUÏES, L'ODEUR / العين، الخياشم، الريحة
+
+**Script complet**
+
+1. _(plan)_ قبل الثمن، شوف ثلاثة ديال العلامات.
+   - repère FR : Avant le prix, regarde trois signes.
+2. _(plan)_ العين بارزة، كتلمع، والنقطة ديالها كحلة.
+   - repère FR : L'œil est bombé, brillant, à pupille noire.
+   - à l'écran : `ŒIL BOMBÉ`
+3. _(plan)_ الخياشم لونها حي، بلا مخاط تقيل.
+   - repère FR : Branchies de couleur vive, sans mucus épais.
+   - à l'écran : `BRANCHIES VIVES`
+4. _(plan)_ الريحة ديال البحر، ماشي حامضة.
+   - repère FR : Une odeur de mer, pas aigre.
+   - à l'écran : `ODEUR DE MER`
+5. _(plan)_ علامة وحدة ما كتكفيش، شوف كلشي.
+   - repère FR : Un seul signe ne suffit pas, regarde tout.
+   - à l'écran : `LES TROIS ENSEMBLE`
+6. _(plan)_ صيفطها للي كيشري الحوت فواتساب.
+   - repère FR : Envoie à qui achète le poisson, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Barème de fraîcheur de l'Union européenne (annexe I du règlement CE 2406/96) et annexe C du document FAO, rouverts.
+- [vérifié] Poisson très frais : œil bombé, pupille noire brillante — Règlement (CE) 2406/96, annexe I ; FAO, annexe C (reprend les grades européens).
+- [vérifié] Branchies de couleur vive, sans mucus — Même annexe.
+- [vérifié] Odeur d'algue ou de mer, pas aigre — Règlement (CE) 2406/96 et FAO : une odeur aigre correspond à un poisson non admis.
+- [partiel] Un seul signe ne suffit pas, il faut tout regarder — Déduction prudente : la FAO indique que les caractéristiques sont des guides et ne se présentent pas forcément toutes ensemble.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://eur-lex.europa.eu/legal-content/EN/TXT/HTML?uri=CELEX:01996R2406-20050602 · https://openknowledge.fao.org/server/api/core/bitstreams/e4f57c4e-b670-45fd-9f41-d12d3c3811af/content/V7180E14.HTM
+
+**Commentaire à épingler :** Tu regardes quoi en premier sur un poisson ?
+
+**À faire valider par Jaouad :** Critères tirés du barème européen de fraîcheur (règlement CE 2406/96, repris par la FAO) ; ce n'est pas une règle marocaine et les critères varient un peu selon le groupe de poissons (poissons blancs, poissons bleus). Vérifie auprès de l'ONSSA ou d'un professionnel pour les espèces locales ; demande l'accord du vendeur avant de filmer.
+
+---
+
+## Terroir du Maroc  (10 idées)
 _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment bien l'acheter._
 
 ### #06 · Achat des épices (Cumin)
@@ -1611,7 +2036,7 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 
 ### #34 · Choisir le bon charbon
 
-`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.0` · `durée ≈ 21.5 s`
+`risque : faible` · `période : avant l'Aïd al-Adha (avril-mai 2027)` · `score : 16.0` · `durée ≈ 23.0 s`
 
 **Pourquoi ça marche au Maroc :** Fierté du terroir et pouvoir d'achat : le Fakher d'agrumes (Lymoun/Limoun) est très prisé au Maroc pour l'Aïd. Éviter d'acheter du charbon de récupération toxique ou qui se consume en 10 minutes.
 
@@ -1647,14 +2072,14 @@ _Un produit du terroir marocain : d'où il vient, ce qui fait sa valeur, comment
 5. _(plan)_ ما تستعملش البنزين. خدم بأعواد الإشعال.
    - repère FR : Jamais d'essence. Utilise des allume-feu.
    - à l'écran : `JAMAIS D'ESSENCE`
-6. _(plan)_ وما تدخلو حتى يطفى مزيان.
-   - repère FR : Et ne le rentre pas avant qu'il soit bien éteint.
-   - à l'écran : `ATTENDS QU'IL SOIT ÉTEINT`
+6. _(plan)_ وما تدخلش المجمر بالفحم للدار، واخا يبان طفى.
+   - repère FR : Ne rentre pas le barbecue avec son charbon, même s'il a l'air éteint.
+   - à l'écran : `MÊME « ÉTEINT » : DEHORS`
 7. _(plan)_ شاركها فكروب العائلة.
    - repère FR : Partage-le dans le groupe de la famille.
    - à l'écran : `GROUPE FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
 - [vérifié] Le charbon produit du monoxyde de carbone : ne jamais l'utiliser à l'intérieur, même avec ventilation — CPSC (US) et CDC
 - [vérifié] Ne jamais utiliser d'essence pour allumer le charbon ; utiliser des allume-feu adaptés — Recommandations CPSC relayées par Cedars-Sinai
 - [vérifié] Le charbon produit du CO jusqu'à son extinction complète — CPSC
@@ -1667,7 +2092,274 @@ Sources : https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-
 
 ---
 
-## Le Réflexe du Chef  (15 idées)
+### #52 · Agrumes de décembre : le marché de saison
+
+`risque : faible` · `période : décembre-janvier` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Achat de saison très concret, au moment exact où les étals débordent d'agrumes ; fierté du terroir et budget.
+
+**Promesse :** En décembre et janvier, clémentine, Navel et sanguine sont en saison au Maroc ; la Maroc Late arrive plus tard, à partir de mars.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme un étal d'agrumes de saison au marché, les prix à l'affiche et la balance.
+
+**Titre à l'écran :** DÉCEMBRE, SAISON DES AGRUMES / دجنبر، وقت الحوامض
+
+**Script complet**
+
+1. _(plan)_ فدجنبر، السوق عامر بالحوامض.
+   - repère FR : En décembre, le marché déborde d'agrumes.
+2. _(plan)_ الكليمانتين: من أكتوبر حتى ليناير.
+   - repère FR : La clémentine : d'octobre à janvier.
+   - à l'écran : `CLÉMENTINE : OCTOBRE-JANVIER`
+3. _(plan)_ النافيل و la sanguine: دجنبر ويناير.
+   - repère FR : Navel et sanguine : décembre et janvier.
+   - à l'écran : `NAVEL ET SANGUINE`
+4. _(plan)_ Maroc Late كتجي من مارس.
+   - repère FR : La Maroc Late arrive à partir de mars.
+   - à l'écran : `MAROC LATE : MARS`
+5. _(plan)_ هاد الشهور غير تقريبا: كتبدل على حساب العام والبلاصة.
+   - repère FR : Ces mois sont indicatifs : année et région comptent.
+   - à l'écran : `MOIS INDICATIFS`
+6. _(plan)_ قارن الثمن ديال الكيلو قبل ما تشري.
+   - repère FR : Compare le prix au kilo avant d'acheter.
+   - à l'écran : `PRIX AU KILO`
+7. _(plan)_ صيفط هادا فواتساب لداركم.
+   - repère FR : Envoie ça sur WhatsApp à la famille.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Calendrier tiré d'un rapport USDA de 2015 citant le ministère marocain : à reconfirmer pour la saison en cours. La page du ministère marocain (agriculture.gov.ma) ne répondait pas : retirée des sources.
+- [vérifié] La clémentine se récolte au Maroc d'octobre à janvier — Rapport USDA FAS « Citrus Annual », Rabat, 10/12/2015, tableau 16 « Morocco Harvest Period for Citrus » (source citée : ministère marocain de l'Agriculture)
+- [vérifié] Navel et sanguine se récoltent en décembre et janvier — Même tableau 16
+- [vérifié] La Maroc Late se récolte de mars à juin — Même tableau 16
+- [partiel] Le calendrier exact peut varier selon l'année et la région — Réserve de prudence : le tableau ne détaille ni l'année ni la région
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Citrus%20Annual_Rabat_Morocco_12-10-2015.pdf
+
+**Commentaire à épingler :** Tu préfères la clémentine ou la Navel ?
+
+**À faire valider par Jaouad :** Confirmer le calendrier de récolte de l'année auprès d'une source agricole marocaine récente : la source utilisée (rapport USDA) date de 2015.
+
+---
+
+### #66 · Citrons confits : bocal bouilli, sel, puis frigo
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 22.0 s`
+
+**Pourquoi ça marche au Maroc :** Geste patrimonial que beaucoup font à la maison ; le détail « bocal bouilli et frigo » surprend et se partage.
+
+**Promesse :** La recette universitaire : bocal bouilli dix minutes, sel, citrons couverts de jus, deux semaines à l'ombre, puis au frigo ; moisissure ou odeur : jeter.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme ton bocal de citrons confits : citrons bien couverts de jus, puis rangé au frigo.
+
+**Titre à l'écran :** CITRONS CONFITS : BOCAL PROPRE / الحامض المصير: بوكال نقي
+
+**Script complet**
+
+1. _(plan)_ الحامض المصير كيبدا من البوكال.
+   - repère FR : Le citron confit commence par le bocal.
+2. _(plan)_ غلي البوكال عشرة دقايق قبل ما تعمرو.
+   - repère FR : Fais bouillir le bocal dix minutes avant.
+   - à l'écran : `BOCAL : 10 MINUTES`
+3. _(plan)_ دير الملحة وسط الحامض، بلا ما تبخل.
+   - repère FR : Du sel généreux au cœur des citrons.
+   - à l'écran : `SEL GÉNÉREUX`
+4. _(plan)_ وغطي كلشي بعصير الحامض.
+   - repère FR : Couvre tout avec du jus de citron.
+   - à l'écran : `COUVERT DE JUS`
+5. _(plan)_ جوج سيمانات فبلاصة مظلمة، وحرك البوكال كل نهار.
+   - repère FR : Deux semaines à l'ombre, secoué chaque jour.
+   - à l'écran : `DEUX SEMAINES À L'OMBRE`
+6. _(plan)_ من بعد للثلاجة. عفن ولا ريحة خايبة: لوحو.
+   - repère FR : Ensuite au frigo. Moisissure ou odeur : jette.
+   - à l'écran : `AU FRIGO, SURVEILLE`
+7. _(plan)_ صيفطها فواتساب للي كيصير الحامض.
+   - repère FR : Envoie-le sur WhatsApp à qui confit des citrons.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources américaines (Université de Californie, Ask Extension) : ce n'est pas du droit marocain. La tradition marocaine laisse souvent le bocal hors du froid : le frigo est ici un conseil de prudence.
+- [vérifié] Stériliser le bocal en le faisant bouillir dix minutes — Université de Californie (UCCE, El Dorado), « Preserving Citrus », 11/10/2025, recette Traditional Preserved Lemons (source : Ball) : 10 minutes, +1 minute par 1000 pieds d'altitude
+- [vérifié] Sel à l'intérieur de chaque citron incisé — Même recette : une cuillère de sel par citron
+- [vérifié] Couvrir avec du jus de citron, presque jusqu'en haut du bocal — Même recette : jusqu'à environ 1 cm (1/2 pouce) du bord
+- [vérifié] Deux semaines dans un placard sombre et frais, en secouant chaque jour — Même recette
+- [partiel] scène 6 : « Ensuite au frigo. Moisissure ou odeur : jette. » — UCCE pour le frigo ; Ask Extension #635673 (réponse d'expert) pour moisissure et odeur
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Au moindre doute (moisissure, odeur anormale, citrons visqueux), jeter.
+
+Sources : https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf · https://ask.extension.org/kb/faq.php?id=635673
+
+**Commentaire à épingler :** Chez toi, le bocal reste dehors ou au frigo ?
+
+**À faire valider par Jaouad :** La tradition marocaine laisse souvent le bocal hors du froid : la source universitaire américaine conseille le frigo. Vérifier une consigne ONSSA avant publication.
+
+---
+
+### #71 · Poulpe : la pêche a deux arrêts dans l'année
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 15.5 s`
+
+**Pourquoi ça marche au Maroc :** Sujet du terroir marocain peu connu ; donne envie de demander d'où vient le poulpe et depuis quand.
+
+**Promesse :** Au Maroc, la pêche au poulpe s'organise en deux campagnes, hiver et été, séparées par deux arrêts, au printemps et à l'automne.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme un étal avec du poulpe, avec l'accord du vendeur, et demande la date d'arrivée à voix haute.
+
+**Titre à l'écran :** LE POULPE A SES PAUSES / حتى البولبو كيرتاح
+
+**Script complet**
+
+1. _(plan)_ فالمغرب، صيد البولبو كيوقف جوج مرات فالعام.
+   - repère FR : Au Maroc, le poulpe connaît deux arrêts de pêche.
+2. _(plan)_ وقفة فالربيع، ووقفة فالخريف.
+   - repère FR : Un arrêt au printemps, un autre à l'automne.
+   - à l'écran : `PRINTEMPS ET AUTOMNE`
+3. _(plan)_ وبيناتهم جوج مواسم: الشتا والصيف.
+   - repère FR : Entre les deux, campagnes d'hiver et d'été.
+   - à l'écran : `HIVER ET ÉTÉ`
+4. _(plan)_ التواريخ كيتبدلو حسب القرارات.
+   - repère FR : Les dates exactes changent selon les décisions.
+   - à l'écran : `DATES QUI CHANGENT`
+5. _(plan)_ سول الحوات منين جا البولبو، وإمتا.
+   - repère FR : Demande au poissonnier d'où il vient et depuis quand.
+   - à l'écran : `D'OÙ ET DEPUIS QUAND`
+6. _(plan)_ صيفطها للي كيحب الحوت فواتساب.
+   - repère FR : Envoie à qui aime le poisson, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Page officielle du ministère de la Pêche maritime rouverte (deux campagnes hiver et été, deux arrêts printemps et automne, périodes fixées par décisions). Aucune date n'est dite dans la vidéo. À confirmer par un humain : la page décrit un plan de 2004 ; vérifie sur la décision en cours que le régime à deux arrêts s'applique toujours.
+- [vérifié] La pêche au poulpe connaît deux périodes d'arrêt par an — Ministère de la Pêche maritime (mpm.gov.ma), pêcherie poulpière : mesures de gestion de 2004.
+- [vérifié] Les arrêts ont lieu au printemps et à l'automne — Même page.
+- [vérifié] Deux campagnes, hiver et été — Même page.
+- [vérifié] Les périodes d'arrêt sont fixées par des décisions — Même page.
+
+Sources : https://www.mpm.gov.ma/wps/portal/poulpiere
+
+**Commentaire à épingler :** Tu savais que la pêche au poulpe s'arrête deux fois par an ?
+
+**À faire valider par Jaouad :** Lis la décision officielle du ministère de la Pêche maritime avant de publier. La presse (Hespress, L'ODJ) annonce un arrêt d'automne à partir du 10 septembre 2026 et des décisions de reprise d'hiver (PLP-14/26 et PLP-15/26) publiées le 24 décembre 2026. La page du ministère décrit le plan de la pêcherie poulpière (2004) : les dates exactes changent. Du poulpe congelé peut être vendu pendant un arrêt : ne laisse pas entendre le contraire.
+
+---
+
+### #73 · Majhoul du Tafilalet : le logo IGP à chercher
+
+`risque : moyen` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Les dattes sont au centre du Ramadan et le mot « majhoul » s'emploie pour tout ; fierté du terroir et repère d'achat.
+
+**Promesse :** « Dattes Majhoul de Tafilalet » est une indication géographique protégée au Maroc : la mention, le logo officiel et l'organisme de contrôle la distinguent d'un simple « majhoul ».
+
+**Peur ciblée :** Fraude et authenticité · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme une boîte de dattes achetée chez toi où la mention d'origine est visible, marque commerciale cachée ; si elle n'a pas l'IGP, dis-le.
+
+**Titre à l'écran :** MAJHOUL DU TAFILALET : LE LOGO / المجهول ديال تافيلالت
+
+**Script complet**
+
+1. _(plan)_ المجهول غير صنف، ماشي دليل على تافيلالت.
+   - repère FR : Majhoul est une variété, pas une preuve d'origine.
+2. _(plan)_ كاين IGP: مؤشر جغرافي محمي.
+   - repère FR : Il existe une indication géographique protégée.
+   - à l'écran : `IGP OFFICIELLE AU MAROC`
+3. _(plan)_ على العلبة: IGP Dattes Majhoul de Tafilalet.
+   - repère FR : Sur la boîte : la mention IGP complète.
+   - à l'écran : `MENTION IGP COMPLÈTE`
+4. _(plan)_ ومعاها le logo الرسمي.
+   - repère FR : Avec le logo officiel de l'IGP.
+   - à l'écran : `LE LOGO OFFICIEL`
+5. _(plan)_ وسمية l'organisme اللي كيراقب.
+   - repère FR : Et la référence de l'organisme de contrôle.
+   - à l'écran : `L'ORGANISME DE CONTRÔLE`
+6. _(plan)_ بلا هاد المعلومات، ما تقدرش تقول IGP.
+   - repère FR : Sans ces mentions, l'IGP n'est pas attestée.
+   - à l'écran : `IGP NON ATTESTÉE`
+7. _(plan)_ صيفطها للي كيشري التمر فرمضان.
+   - repère FR : Envoie-le à qui achète les dattes du Ramadan.
+   - à l'écran : `ENVOIE AVANT RAMADAN`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Arrêtés marocains publiés par l'ONSSA (n° 1356-10, article 7 remplacé par le n° 3586-18) : mention, logo officiel et référence de l'organisme de contrôle.
+- [partiel] Le nom de variété « Majhoul » ne prouve pas à lui seul l'origine Tafilalet — Déduction de l'arrêté n° 1356-10 : Majhoul est la variété ; l'IGP est réservée à l'aire définie (provinces d'Errachidia et de Tinghir) et à l'étiquetage prévu.
+- [vérifié] « Dattes Majhoul de Tafilalet » est une indication géographique protégée au Maroc — Arrêté n° 1356-10 du 30 avril 2010, article 1.
+- [vérifié] L'étiquette des dattes IGP porte la mention dédiée — Article 7, remplacé par l'arrêté n° 3586-18.
+- [vérifié] L'étiquette porte le logo officiel de l'IGP — Article 7 : la version 2018 maintient « le logo ».
+- [vérifié] La référence de l'organisme de certification et de contrôle figure sur l'étiquette — Arrêté n° 3586-18 (article 7 modifié).
+- [vérifié] Sans mention ni logo, on ne peut pas affirmer que les dattes sont IGP — Arrêté n° 1356-10, articles 2 et 7.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf · https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf
+
+**Commentaire à épingler :** Vos dattes viennent d'où ?
+
+**À faire valider par Jaouad :** Vérifier le logo IGP sur une vraie boîte avant de filmer et que les arrêtés 1356-10 / 3586-18 n'ont pas été modifiés depuis ; ne pas dire qu'une datte sans logo est fausse.
+
+---
+
+### #76 · Chebakia : dorée, pas brune
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Geste central de la cuisine du Ramadan ; une couleur à viser vaut mieux qu'un discours.
+
+**Promesse :** Dans les aliments riches en amidon cuits à haute température, les parties les plus brunies contiennent le plus d'acrylamide : la chebakia se sort dès qu'elle est dorée et l'huile ne doit pas surchauffer.
+
+**Peur ciblée :** Gestes de pro · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme deux chebakias cuites par toi, une dorée et une trop brune, côte à côte sur une assiette, lumière du jour.
+
+**Titre à l'écran :** CHEBAKIA DORÉE, PAS BRUNE / الشباكية دهبية، ماشي قهوية
+
+**Script complet**
+
+1. _(plan)_ الشباكية خليها دهبية، ماشي قهوية غامقة.
+   - repère FR : La chebakia : vise le doré, pas le brun foncé.
+2. _(plan)_ البلايص المحمّرين بزاف فيهم أكثر acrylamide.
+   - repère FR : Les parties très brunies ont plus d'acrylamide.
+   - à l'écran : `TRÈS BRUN, PLUS D'ACRYLAMIDE`
+3. _(plan)_ راقب الزيت، ما تخليهاش تسخن بزاف.
+   - repère FR : Surveille l'huile, ne la laisse pas surchauffer.
+   - à l'écran : `HUILE PAS TROP CHAUDE`
+4. _(plan)_ خرجها غير تولي دهبية.
+   - repère FR : Sors-la dès qu'elle est dorée.
+   - à l'écran : `SORS À LA COULEUR DORÉE`
+5. _(plan)_ من بعد العسل، خليها تبرد.
+   - repère FR : Après le miel, laisse-la refroidir.
+   - à l'écran : `MIEL, PUIS REPOS`
+6. _(plan)_ والطراف اللي تحمّرو بزاف، ما تاكلهمش.
+   - repère FR : Les bouts trop brunis, ne les mange pas.
+   - à l'écran : `ÉCARTE LE TROP BRUN`
+7. _(plan)_ صيفطها للي كتصاوب الشباكية فرمضان.
+   - repère FR : Envoie-le à qui fait la chebakia.
+   - à l'écran : `ENVOIE AU CUISINIER`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avis français (ANSES) et européen (EFSA) sur l'acrylamide ; rien n'a été mesuré sur la chebakia : c'est une application prudente aux pâtes frites.
+- [partiel] Les zones les plus brunies contiennent le plus d'acrylamide — ANSES, « L'acrylamide dans les aliments » : zones les plus brunies « les plus riches en acrylamide » ; la chebakia n'est pas citée.
+- [vérifié] Ne pas laisser l'huile de friture surchauffer — ANSES, même page : « surveiller l'huile de friture ou de cuisson pour ne pas la laisser surchauffer ».
+- [vérifié] Ne pas dorer à l'excès — ANSES : « ne pas faire dorer à l'excès les produits » ; EFSA : « dorez-les légèrement ».
+- [vérifié] Ne pas consommer les zones les plus brunies — ANSES, même page.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Conseil de cuisson ; aucune promesse de santé.
+
+Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https://www.efsa.europa.eu/sites/default/files/assets/acrylamide_fr.pdf
+
+**Commentaire à épingler :** Votre chebakia, plutôt dorée ou brune ?
+
+**À faire valider par Jaouad :** Les avis ANSES et EFSA visent les féculents en général (surtout pommes de terre, biscuits) : ne pas prétendre qu'une mesure existe sur la chebakia ; recette à confirmer par Jaouad.
+
+---
+
+## Le Réflexe du Chef  (52 idées)
 _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai._
 
 ### #03 · Huile d'olive : Vierge ou Extra Vierge
@@ -1909,25 +2601,25 @@ Sources : https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:304:0
 
 ---
 
-### #21 · Argane culinaire : Le sceau ONSSA
+### #21 · Argane culinaire : lire le dos de la bouteille
 
 `risque : moyen` · `période : hiver : soupes, miel, thym, cadeaux de fin d'année` · `score : 16.8` · `durée ≈ 20.0 s`
 
 **Pourquoi ça marche au Maroc :** Fierté du terroir absolu (Souss). L'huile d'argan est un produit de luxe (Amlou, petits déjeuners). L'arnaque à l'argan coupé à l'huile végétale est une phobie nationale.
 
-**Promesse :** Pour l'argan culinaire industriel, la liste des ingrédients doit préciser 'Amandons torréfiés' et la bouteille DOIT avoir le label sanitaire ONSSA ou AOP/IGP pour garantir l'absence de mélange avec des huiles moins chères.
+**Promesse :** Pour l'argan culinaire du commerce, lire le dos de la bouteille : « amandons torréfiés », le numéro d'autorisation ONSSA et, s'il y est, le logo IGP. Le numéro ONSSA indique une autorisation sanitaire, pas la pureté.
 
 **Peur ciblée :** Décoder l'étiquette · **vague :** 1 · À tourner maintenant (saison)
 
-**Plan réel à filmer (1 plan) :** Filme le dos d'une bouteille d'argan : « amandons torréfiés » et le logo ONSSA ou IGP.
+**Plan réel à filmer (1 plan) :** Filme le dos d'une bouteille d'argan : « amandons torréfiés », le numéro ONSSA et le logo IGP s'il y est.
 
 **Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
 - FR : Tu vas acheter de l'huile d'Argan ? Fais ça pour ne pas payer de l'huile de table au prix fort.  
   DAR : غتشري زيت أركان؟ دير هادي باش ما تخلصش زيت المائدة بالثمن الغالي.
 - FR : Ce produit de chez nous, beaucoup se font avoir. Voici comment bien le choisir.  
   DAR : هاد المنتوج ديالنا، بزاف كيتشمتو فيه. ها كيفاش تعزلو مزيان.
-- FR : Ne te fie pas à la couleur de l'Argan, cherche ce petit logo derrière.  
-  DAR : ما تتيقش باللون د أركان، قلب على هاد اللوغو الصغير فاللور.
+- FR : Ne te fie pas à la couleur de l'argan, lis le dos de la bouteille.  
+  DAR : ما تتيقش باللون د أركان، قرا اللور ديال القرعة.
 
 **Titre à l'écran :** ARGAN : LIS LE DOS / أركان: قرا الظهر
 
@@ -1941,26 +2633,30 @@ Sources : https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:304:0
 3. _(plan)_ قرا اللور: خاص يكون مكتوب Amandons torréfiés.
    - repère FR : Lis le dos : il doit y avoir écrit « Amandons torréfiés ».
    - à l'écran : `AMANDONS TORRÉFIÉS`
-4. _(plan)_ قلب على اللوغو ديال ONSSA ولا IGP.
-   - repère FR : Cherche le logo ONSSA ou IGP.
-   - à l'écran : `LOGO ONSSA OU IGP`
-5. _(plan)_ التعاونيات مزيانين، ولكن فالسوبرمارشي اللوغو هو الضمانة القانونية.
-   - repère FR : Les coopératives, c'est très bien, mais au supermarché ce logo est ta garantie légale.
-   - à l'écran : `GARANTIE LÉGALE`
+4. _(plan)_ قلب على رقم ONSSA، ولوغو IGP إيلا كان.
+   - repère FR : Cherche le numéro ONSSA, et le logo IGP s'il y est.
+   - à l'écran : `N° ONSSA + LOGO IGP`
+5. _(plan)_ رقم ONSSA كيبين المراقبة الصحية، ماشي النقاوة.
+   - repère FR : Le numéro ONSSA indique un contrôle sanitaire, pas la pureté.
+   - à l'écran : `N° ONSSA ≠ PURETÉ`
 6. _(plan)_ قبل ما يشريو، صيفطها لعائلتك.
    - repère FR : Avant qu'ils n'achètent, envoie-le à ta famille.
    - à l'écran : `AVANT D'ACHETER, ENVOIE`
 
-**Vérification :** `validé` — Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
 - [vérifié] scène 1 : « Ne paie pas de l'huile de table au prix de l'argan. » — sources citées : ONSSA
 - [vérifié] scène 2 : « La couleur dorée ou le joli flacon, ça ne prouve rien. »
 - [vérifié] scène 3 : « Lis le dos : il doit y avoir écrit « Amandons torréfiés ». »
-- [vérifié] scène 4 : « Cherche le logo ONSSA ou IGP. » — sources citées : ONSSA
-- [vérifié] scène 5 : « Les coopératives, c'est très bien, mais au supermarché ce logo est ta garantie légale. » — sources citées : ONSSA
+- [partiel] Le numéro d'autorisation ONSSA figure sur l'étiquette ; le logo IGP identifie une huile d'argane sous indication géographique. — Numéro : décret 2-12-389, art. 11.14. Logo IGP : absent de certaines bouteilles authentiques.
+- [vérifié] Le numéro ONSSA indique une autorisation sanitaire de l'établissement, pas la pureté de l'huile. — Décret 2-12-389, art. 11.14 (renvoi au décret 2-10-473).
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
 
 **Commentaire à épingler :** Tu lis le dos de la bouteille ?
 
-**À faire valider par Jaouad :** Rappeler que les petits producteurs fiables existent, mais au supermarché, le sceau ONSSA est la seule preuve légale.
+**À faire valider par Jaouad :** Le numéro d'autorisation ONSSA est obligatoire sur l'étiquette (décret 2-12-389, art. 11.14) : autorisation sanitaire, pas preuve de pureté. Toutes les bouteilles authentiques n'ont pas le logo IGP.
 
 ---
 
@@ -2539,7 +3235,1957 @@ Sources : https://www.gov.uk/understanding-food-labelling/best-before-and-use-by
 
 ---
 
-## Recette express + secret de chef  (8 idées)
+### #51 · Congélateur : l'inventaire du dimanche
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Avant le Ramadan, les familles remplissent le congélateur ; on jette souvent ce qu'on a oublié.
+
+**Promesse :** Un inventaire court chaque dimanche : nom et date sur chaque sachet, le plus ancien devant.
+
+**Peur ciblée :** Anti-gaspillage · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme ton congélateur ouvert et la liste papier collée sur la porte, sans marque visible.
+
+**Titre à l'écran :** CONGÉLATEUR : FAIS LA LISTE / الكونجيلاتور: دير اللائحة
+
+**Script complet**
+
+1. _(plan)_ بلا لائحة، كننساو شنو كاين فالكونجيلاتور.
+   - repère FR : Sans liste, on oublie le fond du congélateur.
+2. _(plan)_ نهار الأحد، حل وشوف شنو باقي.
+   - repère FR : Le dimanche, regarde ce qui reste.
+   - à l'écran : `INVENTAIRE DU DIMANCHE`
+3. _(plan)_ كتب السمية والتاريخ على الصاشي قبل ما تجمدو.
+   - repère FR : Écris nom et date avant de congeler le sachet.
+   - à l'écran : `NOM ET DATE`
+4. _(plan)_ القديم خليه قدام، كيتاكل هو اللول.
+   - repère FR : Le plus ancien devant, on le mange d'abord.
+   - à l'écran : `ANCIEN DEVANT`
+5. _(plan)_ فناقص 18 درجة، مع الوقت المذاق كينقص.
+   - repère FR : À −18 °C, avec le temps, le goût baisse.
+   - à l'écran : `−18 °C : LA QUALITÉ BAISSE`
+6. _(plan)_ صيفطها فالواتساب للي كيرتب الكونجيلاتور.
+   - repère FR : Envoie-la sur WhatsApp à qui range le congélateur.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La baisse de qualité avec le temps vient du tableau de conservation joint au document de la FDA (la page de l'USDA citée au départ a refusé la consultation). « Dimanche » et « nom » sont une méthode de rangement, pas une règle.
+- [partiel] Vérifier chaque semaine ce qui reste au congélateur. — Méthode d'organisation, aucune règle officielle ; la FDA conseille de vérifier souvent le frigo.
+- [vérifié] Écrire la date de congélation sur le sachet. — FAO, « How to reduce your food waste » : écrire la date de mise au congélateur.
+- [vérifié] scène 4 : « Le plus ancien devant, on le mange d'abord. » — FAO, même page : FIFO, y compris au congélateur.
+- [vérifié] À −18 °C les durées de congélation concernent la qualité. — sources citées : FDA
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Décongèle au réfrigérateur, à l'eau froide ou au micro-ondes, pas sur le plan de travail.
+
+Sources : https://www.fda.gov/files/food/published/How-to-Cut-Food-Waste-and-Maintain-Food-Safety.pdf · https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-reduction/how-to-reduce-your-food-waste · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html
+
+**Commentaire à épingler :** Qu'est-ce qui dort au fond de ton congélateur ?
+
+**À faire valider par Jaouad :** Jaouad vérifie son congélateur (−18 °C) avec un thermomètre. Les durées de congélation de la FDA parlent de qualité, pas de sécurité ; après une coupure de courant, les règles changent.
+
+---
+
+### #54 · Huile de friture usagée : jamais dans l'évier
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 14.5 s`
+
+**Pourquoi ça marche au Maroc :** Problème de maison que tout le monde connaît (évier bouché) avec un geste gratuit ; bon sujet à partager.
+
+**Promesse :** L'huile de friture refroidie ne va ni dans l'évier ni dans les toilettes : on la garde en bouteille fermée et on cherche une collecte.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme le geste de refroidir l'huile, de la filtrer et de la verser dans une bouteille fermée destinée à la collecte.
+
+**Titre à l'écran :** L'ÉVIER N'EST PAS UNE POUBELLE / لافابو ماشي زبالة
+
+**Script complet**
+
+1. _(plan)_ زيت القلي ما تخويهاش فاللافابو.
+   - repère FR : L'huile de friture ne va pas dans l'évier.
+2. _(plan)_ ملي كتبرد، تقدر تسد القادوس.
+   - repère FR : En refroidissant, elle peut boucher les canalisations.
+   - à l'écran : `ÇA PEUT BOUCHER`
+3. _(plan)_ خليها تبرد مزيان.
+   - repère FR : Laisse-la refroidir complètement.
+   - à l'écran : `LAISSE REFROIDIR`
+4. _(plan)_ وديرها فقرعة وسدها مزيان.
+   - repère FR : Puis garde-la dans une bouteille bien fermée.
+   - à l'écran : `BOUTEILLE FERMÉE`
+5. _(plan)_ وسول واش كاين شي بلاصة كتجمع الزيت قريبة ليك.
+   - repère FR : Demande s'il existe une collecte près de chez toi.
+   - à l'écran : `CHERCHE UNE COLLECTE`
+6. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Consigne ADEME (France) rouverte : ni évier ni toilettes, laisser refroidir, bouteille ou bidon fermé, collecte selon les communes. Au Maroc la filière reste à confirmer : la vidéo dit seulement de la chercher.
+- [vérifié] L'huile de friture ne se jette ni dans l'évier ni dans les toilettes — ADEME, Que faire de mon huile de friture ?
+- [vérifié] En refroidissant elle peut boucher les canalisations — ADEME, même page, questions fréquentes.
+- [vérifié] La laisser refroidir avant de la mettre en bouteille fermée — ADEME : une fois refroidie, dans une bouteille ou un bidon fermé.
+- [partiel] Chercher un point de collecte local — ADEME : certaines collectivités françaises en proposent ; existence au Maroc non vérifiée.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://quefairedemesdechets.ademe.fr/categories/biodechets/huile-de-friture
+
+**Commentaire à épingler :** Tu fais quoi de ton huile de friture ?
+
+**À faire valider par Jaouad :** La page ADEME décrit la France. Confirme qu'une filière de collecte existe au Maroc (commune, entreprise agréée) avant d'en citer une ; ne nomme aucun collecteur et n'invente aucun point de collecte.
+
+---
+
+### #55 · Le frigo : un thermomètre, pas une impression
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 14.5 s`
+
+**Pourquoi ça marche au Maroc :** Objet bon marché et geste immédiat : le spectateur veut vérifier son propre frigo en rentrant.
+
+**Promesse :** Sans thermomètre, on ne connaît pas la température de son frigo : on en pose un, dans la zone froide, et on vise 0 à 4 °C.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme un thermomètre posé dans un verre d'eau au frigo, cadran lisible, après une nuit porte fermée.
+
+**Titre à l'écran :** UN THERMOMÈTRE DANS LE FRIGO / تيرمومتر فالفريجو
+
+**Script complet**
+
+1. _(plan)_ حرارة الفريجو ما كتعرفش بالعين.
+   - repère FR : La température du frigo ne se devine pas.
+2. _(plan)_ حط تيرمومتر فالبلاصة الباردة.
+   - repère FR : Place un thermomètre dans la zone froide.
+   - à l'écran : `UN THERMOMÈTRE DEDANS`
+3. _(plan)_ من الأحسن تكون بين 0 و4 درجات.
+   - repère FR : L'idéal : 0 à 4 °C dans la zone froide.
+   - à l'écran : `IDÉAL : 0 À 4 °C`
+4. _(plan)_ تقدر تحطو فكاس ديال الما.
+   - repère FR : Tu peux le mettre dans un verre d'eau.
+   - à l'écran : `DANS UN VERRE D'EAU`
+5. _(plan)_ هكا القياس كيبقا ثابت كتر.
+   - repère FR : La mesure varie alors moins.
+   - à l'écran : `LECTURE PLUS STABLE`
+6. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). ANSES pour la température, AFSCA pour le verre d'eau (ce n'est pas l'AFSCA qui recommande la zone froide). L'angle (mesurer) complète le script « Rangement frigo ».
+- [vérifié] On ne connaît pas la température sans la mesurer — AFSCA, Conserver les aliments au frigo : le thermomètre est l'instrument de contrôle.
+- [vérifié] Placer un thermomètre dans la zone froide pour la contrôler — ANSES, The refrigerator and food hygiene : surveiller avec un thermomètre, repère au point le plus froid. L'AFSCA conseille l'endroit le moins favorable.
+- [vérifié] Idéalement entre 0 et 4 °C au point le plus froid — ANSES, même page. Repère français, non marocain.
+- [vérifié] Le thermomètre peut être placé dans un verre d'eau — AFSCA : méthode de contrôle proposée.
+- [vérifié] La température de l'eau fluctue moins que celle de l'air — AFSCA : l'eau varie moins que l'air.
+
+Sources : https://www.anses.fr/en/content/refrigerator-and-food-hygiene · https://favv-afsca.be/fr/conserver-les-aliments-au-frigo
+
+**Commentaire à épingler :** Ton frigo affiche combien ce soir ?
+
+**À faire valider par Jaouad :** Relève ta propre température avant de publier. Le repère 0-4 °C au point le plus froid vient de l'ANSES (France) ; l'ANSES précise que les frigos récents peuvent avoir un indicateur de température. L'AFSCA (Belgique), source du verre d'eau, place plutôt le thermomètre à l'endroit le moins favorable (le plus chaud) et admet jusqu'à 7 °C (moyenne 4-5 °C). Vérifie s'il existe un repère ONSSA.
+
+---
+
+### #57 · Restes : une date sur chaque boîte
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 15.5 s`
+
+**Pourquoi ça marche au Maroc :** Anti-gaspillage très concret pour les familles ; un feutre et une boîte suffisent.
+
+**Promesse :** Les restes sans date s'oublient : on écrit le jour de cuisson, on les met au froid dans les deux heures et on les consomme en quelques jours, sinon on congèle.
+
+**Peur ciblée :** Anti-gaspillage · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme le geste d'écrire le jour et le contenu sur un ruban collé sur une boîte, puis de la ranger au frigo.
+
+**Titre à l'écran :** UNE DATE SUR CHAQUE BOÎTE / تاريخ على كل علبة
+
+**Script complet**
+
+1. _(plan)_ الماكلة اللي شاطت بلا تاريخ تقدر تتنسى.
+   - repère FR : Des restes sans date peuvent finir oubliés.
+2. _(plan)_ كتب على العلبة نهار الطياب.
+   - repère FR : Écris le jour de cuisson sur la boîte.
+   - à l'écran : `ÉCRIS LE JOUR`
+3. _(plan)_ دخلها للفريجو قبل ما تفوت ساعتين.
+   - repère FR : Au frigo en moins de 2 heures.
+   - à l'écran : `MOINS DE 2 HEURES`
+4. _(plan)_ وكلها قبل تلت أيام.
+   - repère FR : Mange-les sous trois jours.
+   - à l'écran : `3 JOURS MAXI`
+5. _(plan)_ وإيلا ما غاديش تاكلها فالوقت، جمدها.
+   - repère FR : Si tu ne les manges pas à temps, congèle-les.
+   - à l'écran : `SINON, CONGÈLE`
+6. _(plan)_ صيفطها لعائلتك فواتساب.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
+- [partiel] Dater les boîtes aide à suivre la durée de conservation — Déduction pratique de la durée limitée (USDA FSIS, Leftovers and Food Safety) ; aucun texte lu n'impose la date à la maison.
+- [vérifié] Ne pas dépasser deux heures avant réfrigération — ANSES, En cuisine le meilleur ingrédient c'est l'hygiène ; USDA FSIS (2 heures).
+- [vérifié] Au réfrigérateur, manger les restes sous trois jours. — Dans la fourchette de Santé Canada (2 à 4 jours).
+- [vérifié] On peut congeler les restes — USDA FSIS : congélation des restes, 3 à 4 mois pour la qualité.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene · https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html
+
+**Commentaire à épingler :** Tu écris la date sur tes restes ?
+
+**À faire valider par Jaouad :** Trois jours : repère prudent dans la fourchette de Santé Canada (2 à 4 jours), pas une règle marocaine ; vérifie pour les préparations fragiles (riz, poisson, œufs). Proche de la vidéo sur les restes de tajine : espace les deux.
+
+---
+
+### #58 · Poulet : la sonde dans la cuisse
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Geste de chef très visuel (chiffre lisible sur la sonde) sur le plat du dimanche, avec un repère simple à retenir.
+
+**Promesse :** La couleur ne suffit pas à savoir si un poulet est cuit : une sonde au plus épais de la cuisse et du blanc, sans toucher l'os, donne la réponse.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme la sonde plantée dans la cuisse d'un poulet cuit, cadran lisible en °C, sans toucher l'os.
+
+**Titre à l'écran :** POULET CUIT À 74 °C / الدجاج: 74 درجة
+
+**Script complet**
+
+1. _(plan)_ لون الدجاج ما كيقولش واش طاب.
+   - repère FR : La couleur du poulet ne prouve pas sa cuisson.
+2. _(plan)_ دخل la sonde فالبلاصة الغليضة ديال الفخد.
+   - repère FR : Plante la sonde au plus épais de la cuisse.
+   - à l'écran : `SONDE DANS LA CUISSE`
+3. _(plan)_ بلا ما تقيس العظم.
+   - repère FR : Sans toucher l'os.
+   - à l'écran : `SANS TOUCHER L'OS`
+4. _(plan)_ خاصو يوصل ل 74 درجة من الداخل.
+   - repère FR : Vise au moins 74 °C au cœur.
+   - à l'écran : `74 °C MINIMUM`
+5. _(plan)_ وشوف حتى الصدر.
+   - repère FR : Vérifie aussi le blanc.
+   - à l'écran : `AUSSI LE BLANC`
+6. _(plan)_ ومن بعد، غسل la sonde بالما السخون والصابون.
+   - repère FR : Lave ensuite la sonde à l'eau chaude savonneuse.
+   - à l'écran : `LAVE LA SONDE`
+7. _(plan)_ صيفطها فواتساب للي كيطيب فالدار.
+   - repère FR : Envoie sur WhatsApp à qui cuisine chez toi.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources officielles (USDA, FoodSafety.gov, OMS Méditerranée orientale) rouvertes. Repère retenu : 74 °C (le plus prudent). Ajout : vérifier aussi le blanc.
+- [vérifié] La couleur ne permet pas de savoir si la volaille est assez cuite — USDA FSIS, Doneness Versus Safety : la couleur et l'aspect ne sont pas des indicateurs fiables.
+- [vérifié] La température se mesure au plus épais de la cuisse — USDA FSIS, même page : intérieur de la cuisse, de l'aile et partie la plus épaisse du blanc.
+- [vérifié] La sonde ne doit pas toucher l'os — USDA FSIS et OMS EMRO : ne pas toucher l'os.
+- [vérifié] Au moins 74 °C à cœur pour la volaille — FoodSafety.gov : 165 °F (74 °C) pour toute volaille. L'OMS EMRO cite un minimum de 70 °C. Repères non marocains.
+- [vérifié] Il faut vérifier aussi le blanc — USDA FSIS, Doneness Versus Safety : cuisse, aile et blanc.
+- [vérifié] La sonde se lave à l'eau chaude savonneuse — USDA FSIS : nettoyer le thermomètre à l'eau chaude savonneuse avant et après chaque usage.
+
+Sources : https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures · https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/doneness-versus-safety · https://www.emro.who.int/health-topics/food-safety/questions-and-answers.html
+
+**Commentaire à épingler :** Tu vérifies ton poulet à l'œil ou à la sonde ?
+
+**À faire valider par Jaouad :** 74 °C = repère américain (USDA) ; l'OMS indique au moins 70 °C. Ce ne sont pas des règles marocaines : vérifie s'il existe un repère ONSSA, et que ta sonde est fiable (notice).
+
+---
+
+### #59 · Liste d'ingrédients : l'ordre décroissant
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Une règle simple, inscrite dans la réglementation marocaine, qui change la façon de lire n'importe quel paquet en quelques secondes.
+
+**Promesse :** La liste d'ingrédients se lit dans l'ordre : au Maroc, elle doit aller du plus lourd au plus léger au moment de la fabrication.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme en gros plan ton doigt qui suit la liste d'ingrédients d'un paquet, marque cachée.
+
+**Titre à l'écran :** LE PREMIER PÈSE LE PLUS / اللول هو الكثر
+
+**Script complet**
+
+1. _(plan)_ المكون اللول فاللائحة هو اللي دارو منو كثر.
+   - repère FR : Le premier ingrédient est celui qu'on met le plus.
+2. _(plan)_ قلب على المكونات، ولا ingrédients.
+   - repère FR : Cherche le mot « ingrédients » sur le paquet.
+   - à l'écran : `LE MOT INGRÉDIENTS`
+3. _(plan)_ كيتكتبو من الكثير حتى للقليل.
+   - repère FR : Ils vont du plus lourd au plus léger.
+   - à l'écran : `DU PLUS AU MOINS`
+4. _(plan)_ قرا على الأقل التلاتة اللولين قبل ما تشري.
+   - repère FR : Lis au moins les trois premiers avant d'acheter.
+   - à l'écran : `LES TROIS PREMIERS`
+5. _(plan)_ قارن جوج باكيطات من نفس النوع.
+   - repère FR : Compare deux paquets du même type.
+   - à l'écran : `COMPARE DEUX PAQUETS`
+6. _(plan)_ الترتيب ما كيعطيكش الكمية بالضبط.
+   - repère FR : L'ordre ne donne pas la quantité exacte.
+   - à l'écran : `PAS LA DOSE EXACTE`
+7. _(plan)_ صيفطها فالواتساب للي كيتقدا فالدار.
+   - repère FR : Envoie-la sur WhatsApp à qui fait les courses.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Règle reprise du texte marocain lui-même ; le poids est celui au moment de la fabrication, pas celui du produit fini.
+- [vérifié] Les ingrédients sont classés par ordre décroissant de poids à la mise en œuvre : le premier est celui qu'on a le plus mis. — Décret marocain n° 2-12-389, art. 17 (modifié en 2015).
+- [vérifié] La liste porte un intitulé comprenant le terme « ingrédient ». — Décret n° 2-12-389, art. 17, premier alinéa ; art. 8 : informations en arabe et éventuellement d'autres langues.
+- [vérifié] L'ordre seul ne donne pas la quantité de chaque ingrédient. — Déduction de l'art. 17 (ordre seulement) ; art. 20 : la quantité n'est obligatoire que dans certains cas.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Quel est le premier ingrédient de ton dernier paquet ?
+
+**À faire valider par Jaouad :** Jaouad vérifie que le décret n° 2-12-389 (art. 17) n'a pas été modifié sur ce point. Produits à un seul ingrédient et certains produits sont dispensés de liste (art. 14).
+
+---
+
+### #60 · Prix au kilo : comparer deux emballages
+
+`risque : faible` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Un geste qui parle au budget, avec un droit du consommateur marocain peu connu ; utile avant les courses de Ramadan.
+
+**Promesse :** Le prix du paquet ne dit rien sans la quantité : on compare au kilo ou au litre, une information prévue sur l'étiquette de prix des produits préemballés.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme en magasin une étiquette de rayon avec la quantité, le prix et le prix au kilo, marques cachées.
+
+**Titre à l'écran :** COMPARE AU KILO / قارن بالكيلو
+
+**Script complet**
+
+1. _(plan)_ ثمن الباكيط بوحدو ما كيكفيش.
+   - repère FR : Le prix du paquet seul ne suffit pas.
+2. _(plan)_ شوف ديما الثمن ديال الكيلو ولا اللتر.
+   - repère FR : Regarde le prix au kilo ou au litre.
+   - à l'écran : `PRIX AU KILO`
+3. _(plan)_ فالسلعة المغلفة، خاصو يبان مع الثمن.
+   - repère FR : Sur un produit emballé, il doit accompagner le prix.
+   - à l'écran : `IL DOIT ÊTRE INDIQUÉ`
+4. _(plan)_ قارن نفس النوع بنفس الوحدة.
+   - repère FR : Compare le même produit, avec la même unité.
+   - à l'écran : `MÊME UNITÉ`
+5. _(plan)_ حيت الكبير ماشي ديما هو الأرخص.
+   - repère FR : Le grand format n'est pas toujours moins cher.
+   - à l'écran : `PAS TOUJOURS MOINS CHER`
+6. _(plan)_ وشري غير اللي غادي تستعمل.
+   - repère FR : N'achète que ce que tu vas utiliser.
+   - à l'écran : `SEULEMENT L'UTILE`
+7. _(plan)_ صيفطها فالواتساب للعائلة قبل التقدية.
+   - repère FR : Partage-la sur WhatsApp avant les courses.
+   - à l'écran : `PARTAGE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La règle vient de la fiche du portail officiel du consommateur (loi 31-08) ; « le grand format n'est pas toujours moins cher » est une prudence de méthode, pas une statistique.
+- [vérifié] Les produits vendus au poids ou à la mesure affichent le prix avec l'unité. — Fiche « L'affichage des prix », portail consommateur almostahlik.ma, section II-1 (loi n° 31-08, décret n° 2-12-503).
+- [vérifié] Pour les produits préemballés, l'étiquette de prix précise la quantité, le prix et le prix unitaire. — Même fiche, section II-3.
+- [partiel] Un grand format n'est pas forcément moins cher au kilo. — Prudence de méthode, pas une statistique : seul le prix unitaire affiché permet de le savoir.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf
+
+**Commentaire à épingler :** Tu compares au paquet ou au kilo ?
+
+**À faire valider par Jaouad :** Jaouad vérifie que la règle (loi 31-08 et décret n° 2-12-503, fiche du portail consommateur de 02/2016) est toujours en vigueur et filme une vraie étiquette ; elle peut ne pas être affichée partout. Aucun prix inventé à l'écran.
+
+---
+
+### #61 · Conservation avant et après ouverture : la ligne à lire
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 18.0 s`
+
+**Pourquoi ça marche au Maroc :** Tout le monde regarde la date, presque personne ne lit la petite ligne qui s'applique dès que le paquet est ouvert.
+
+**Promesse :** Une fois le paquet ouvert, la ligne « après ouverture », quand elle existe, dit où le garder et parfois combien de temps : la date imprimée ne suffit pas.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme une brique ou un bocal à toi, marque cachée, avec la ligne « après ouverture » et la date écrite au feutre.
+
+**Titre à l'écran :** APRÈS OUVERTURE : LIS CETTE LIGNE / بعد الفتح: قرا السطر
+
+**Script complet**
+
+1. _(plan)_ سطر صغير فالباكيط، مهم بزاف بعد الفتح.
+   - repère FR : Une petite ligne compte beaucoup après l'ouverture.
+2. _(plan)_ قلب على «بعد الفتح».
+   - repère FR : Cherche la mention : après ouverture.
+   - à l'écran : `APRÈS OUVERTURE`
+3. _(plan)_ تقدر تقول ليك فين تحطو وشحال يبقى.
+   - repère FR : Elle peut dire où le garder et combien de temps.
+   - à l'écran : `OÙ ET COMBIEN DE TEMPS`
+4. _(plan)_ كتب تاريخ الفتح بالفوتر.
+   - repère FR : Note la date d'ouverture au feutre.
+   - à l'écran : `DATE D'OUVERTURE`
+5. _(plan)_ ما تعولش غير على التاريخ المطبوع.
+   - repère FR : Ne te fie pas qu'à la date imprimée.
+   - à l'écran : `PAS SEULEMENT LA DATE`
+6. _(plan)_ إلا ما لقيتيهاش، رد بالك.
+   - repère FR : Sans cette ligne, reste prudent.
+   - à l'écran : `PAS DE LIGNE : PRUDENCE`
+7. _(plan)_ صيفطها للدار فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La mention « après ouverture » (conditions et délai, le cas échéant) est celle du droit de l'UE ; au Maroc le décret impose les conditions particulières de conservation, sans citer l'ouverture.
+- [vérifié] Les conditions de conservation figurent parmi les mentions obligatoires au Maroc. — Décret marocain n° 2-12-389, art. 11, point 6 : conditions particulières de conservation (la mention « après ouverture » n'y est pas citée).
+- [partiel] Après ouverture, les conditions de conservation et le délai de consommation sont indiqués le cas échéant. — Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; « le cas échéant » : la ligne n'est pas toujours présente.
+- [partiel] La date imprimée ne remplace pas la consigne après ouverture. — Règlement UE 1169/2011, art. 25 (pas une loi marocaine) : conditions après ouverture indiquées à part, en plus de la date.
+- [partiel] En l'absence de consigne, rester prudent avec un produit ouvert. — Conseil de prudence, non formulé comme règle.
+
+⚠️ **3 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf · https://publications.europa.eu/resource/celex/32011R1169
+
+**Commentaire à épingler :** Tu notes la date d'ouverture sur tes bocaux ?
+
+**À faire valider par Jaouad :** Jaouad vérifie sur l'étiquette filmée la formule exacte. Au Maroc, le décret n° 2-12-389 impose les conditions particulières de conservation ; la précision « après ouverture » citée vient du règlement UE 1169/2011 (art. 25), qui n'est pas la loi marocaine.
+
+---
+
+### #62 · Rappel de produit : où lire l'avis officiel
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Les messages alarmants circulent vite sur WhatsApp ; un réflexe calme (source, lot, date) évite la panique et les fausses alertes.
+
+**Promesse :** Avant de transférer une alerte, vérifier la source officielle de l'ONSSA, puis comparer le produit, le format et les dates avec le paquet chez soi.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme l'écran de ton téléphone sur la page des communiqués de l'ONSSA, puis le doigt sur la date et le numéro de lot d'un paquet dont la marque est cachée.
+
+**Titre à l'écran :** RAPPEL : LA SOURCE OFFICIELLE / سحب منتوج: المصدر الرسمي
+
+**Script complet**
+
+1. _(plan)_ قبل ما تصيفط خبر سحب، شوف المصدر الرسمي.
+   - repère FR : Avant de partager un rappel, vérifie la source officielle.
+2. _(plan)_ شوف les communiqués ديال ONSSA.
+   - repère FR : Va voir les communiqués de l'ONSSA.
+   - à l'écran : `COMMUNIQUÉS ONSSA`
+3. _(plan)_ قلب على السمية، الوزن والتاريخ.
+   - repère FR : Repère le produit, le format et les dates.
+   - à l'écran : `PRODUIT, FORMAT, DATES`
+4. _(plan)_ قارنهم مع الباكيط اللي عندك فالدار.
+   - repère FR : Compare avec le paquet que tu as chez toi.
+   - à l'écran : `COMPARE TON PAQUET`
+5. _(plan)_ إلا كان هو، ما تاكلوش.
+   - repère FR : Si ça correspond, ne le consomme pas.
+   - à l'écran : `SI ÇA CORRESPOND : STOP`
+6. _(plan)_ ميساج بلا مصدر رسمي ما كيكفيش.
+   - repère FR : Un message sans source officielle ne suffit pas.
+   - à l'écran : `PAS DE SOURCE : PRUDENCE`
+7. _(plan)_ صيفطها لعائلتك فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Le retrait et le rappel sont prévus par la réglementation marocaine et l'ONSSA a publié au moins un communiqué de retrait (2022). À confirmer par un humain : le canal actuel des rappels, la page consultée n'ayant rien après mars 2024. L'accroche ne dit plus que chaque rappel a une annonce officielle.
+- [partiel] Une alerte sur un rappel se vérifie auprès de la source officielle avant d'être partagée. — Conseil de prudence. Décret n° 2-10-473, art. 75 et 76 (application de la loi n° 28-07) : retrait et rappel prévus, mais aucune obligation de communiqué public dans ces articles.
+- [partiel] L'ONSSA publie des communiqués de presse sur son site, dont au moins un sur un retrait de produits. — Page « Communiqués de presse » de l'ONSSA et communiqué n° 04/2022 du 05/04/2022. Aucun communiqué postérieur à mars 2024 visible sur la page consultée.
+- [vérifié] scène 3 : « Repère le produit, le format et les dates. » — Communiqué ONSSA n° 04/2022 (adresse non reproduite : elle nomme une marque) : produits, formats et plages de dates. Le décret n° 2-10-473, art. 76, vise les « produits et/ou lots concernés ».
+- [vérifié] Les produits dont les références sont visées ne doivent pas être consommés. — Communiqué ONSSA n° 04/2022 : l'Office demande de ne pas acheter ni consommer les produits visés.
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : En cas de doute ou de symptômes, contacte l'ONSSA ou un professionnel de santé.
+
+Sources : https://www.onssa.gov.ma/communiques-de-presse · https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-10-473.FR.pdf
+
+**Commentaire à épingler :** Où cherches-tu une info quand on parle d'un produit rappelé ?
+
+**À faire valider par Jaouad :** Au 26/12/2026, la page « Communiqués de presse » de l'ONSSA consultée n'affiche aucun communiqué postérieur à mars 2024 : Jaouad confirme avec l'ONSSA où les rappels sont annoncés aujourd'hui, et que le numéro 080 100 36 37 est toujours actif. Tous les retraits ne font pas forcément l'objet d'un communiqué : ne pas promettre une liste complète.
+
+---
+
+### #63 · Les restes de tajine : combien de temps au frigo
+
+`risque : élevé` · `période : Ramadan` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** Le plat le plus courant des familles marocaines, souvent laissé sur la table jusqu'au soir ; le geste est immédiat.
+
+**Promesse :** Après le repas : au frigo vite, en petits récipients datés, mangés sous trois jours et bien réchauffés à cœur.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme un petit récipient en verre de restes avec la date écrite au feutre, rangé au frigo.
+
+**Titre à l'écran :** RESTES DE TAJINE : AU FROID / بقايا الطاجين: للبرد
+
+**Script complet**
+
+1. _(plan)_ بقايا الطاجين ما خاصهاش تبات فوق الطابلة.
+   - repère FR : Les restes de tajine ne passent pas la nuit dehors.
+2. _(plan)_ دخلها للتلاجة قبل ما دوز ساعتين.
+   - repère FR : Au frigo en moins de deux heures.
+   - à l'écran : `AU FRIGO SOUS 2 H`
+3. _(plan)_ قسمها فبواطات صغار باش تبرد دغيا.
+   - repère FR : En petits récipients, ça refroidit plus vite.
+   - à l'écran : `PETITS RÉCIPIENTS`
+4. _(plan)_ كتب التاريخ، وكولها قبل تلت أيام.
+   - repère FR : Note la date et mange-les sous trois jours.
+   - à l'écran : `DATE : 3 JOURS MAXI`
+5. _(plan)_ إلا ما غاديش تاكلها دغيا، جمدها.
+   - repère FR : Sinon, congèle-les sans attendre.
+   - à l'écran : `SINON : CONGÈLE`
+6. _(plan)_ سخن غير اللي غادي تاكل، وسخنو مزيان.
+   - repère FR : Réchauffe seulement ta part, à cœur.
+   - à l'écran : `CHAUD À CŒUR : 74 °C`
+7. _(plan)_ صيفطها للدار فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Délais et températures de Santé Canada ; aucun texte marocain sur les restes à la maison n'est cité. Les pages de l'USDA citées au départ ont refusé la consultation et ont été retirées. Par temps chaud : 1 heure au lieu de 2.
+- [vérifié] scène 2 : « Au frigo en moins de deux heures. »
+- [vérifié] Les répartir en récipients peu profonds les refroidit plus vite. — Santé Canada, même page.
+- [vérifié] Au frigo, les restes se consomment sous deux à quatre jours ; les étiqueter et les dater. — Santé Canada, même page : « trois jours » reste dans la fourchette.
+- [vérifié] Les restes se gardent plus longtemps au congélateur. — Santé Canada, même page.
+- [vérifié] Ne réchauffer que la portion voulue, à 74 °C à cœur. — Santé Canada, même page.
+
+À ajouter en description : Au moindre doute sur un reste, ne le goûte pas et jette-le.
+
+Sources : https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html
+
+**Commentaire à épingler :** Chez toi, les restes du tajine finissent où ?
+
+**À faire valider par Jaouad :** Jaouad confirme avant publication avec l'ONSSA ou un professionnel : durées et températures de Santé Canada (2 à 4 jours), pas d'un texte marocain. Par temps chaud, Santé Canada réduit le délai avant le frigo à 1 heure. Femmes enceintes, jeunes enfants, personnes âgées : encore plus de prudence.
+
+---
+
+### #64 · Pickles maison : le bocal, la saumure, le vinaigre
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Très répandu avant les grandes tables ; beaucoup coupent le vinaigre à l'eau au goût sans savoir que cela change la sécurité.
+
+**Promesse :** Dans des pickles au vinaigre, l'acidité compte pour la sécurité : vinaigre à 5 %, recette testée, proportions respectées, bocal maison au frigo.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme ton bocal de légumes au vinaigre avec le degré d'acidité lu sur la bouteille, marque cachée.
+
+**Titre à l'écran :** PICKLES : L'ACIDITÉ PROTÈGE / المخلل: الحموضة كتحمي
+
+**Script complet**
+
+1. _(plan)_ فالمخلل بالخل، الحموضة هي اللي كتحمي.
+   - repère FR : Dans les pickles au vinaigre, l'acidité protège.
+2. _(plan)_ خدم بخل فيه خمسة فالمية حموضة.
+   - repère FR : Prends un vinaigre à 5 % d'acidité.
+   - à l'écran : `VINAIGRE À 5 %`
+3. _(plan)_ تبع وصفة مجربة وما تبدلش المقادير.
+   - repère FR : Suis une recette testée, sans changer les proportions.
+   - à l'écran : `RECETTE TESTÉE`
+4. _(plan)_ ما تزيدش الما على خاطرك.
+   - repère FR : N'ajoute pas d'eau à ton goût.
+   - à l'écran : `PAS D'EAU AU HASARD`
+5. _(plan)_ الخضرة تكون فريش وبلا عفن.
+   - repère FR : Des légumes frais, sans moisissure.
+   - à l'écran : `FRAIS ET SANS MOISI`
+6. _(plan)_ البوكال ديال الدار، خليه فالتلاجة.
+   - repère FR : Ton bocal maison, garde-le au frigo.
+   - à l'écran : `BOCAL MAISON : FRIGO`
+7. _(plan)_ صيفطها فالواتساب للي كيدير المخلل.
+   - repère FR : Envoie-la sur WhatsApp à qui fait les pickles.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Conseils d'universités américaines et des CDC ; pas de texte marocain sur les conserves maison cité. À confirmer : le degré d'acidité des vinaigres vendus au Maroc. La mention « sans stérilisation » a été retirée : elle laissait croire qu'un bocal ébouillanté peut rester hors du frigo.
+- [vérifié] Le niveau d'acidité compte pour la sécurité : un niveau minimal empêche la bactérie du botulisme de se développer. — National Center for Home Food Preservation (université de Géorgie), « General Information on Pickling ».
+- [vérifié] Vinaigre blanc ou de cidre à 5 % d'acidité recommandé. — Même page, « Ingredients ».
+- [vérifié] Utiliser des recettes testées et ne pas modifier les proportions de vinaigre, d'eau et d'aliments. — Même page, encadré « Caution ».
+- [vérifié] Choisir des légumes frais et fermes, sans altération. — Même page, « Ingredients ».
+- [vérifié] Les pickles non traités à chaud se gardent au réfrigérateur ; les conserves au vinaigre ouvertes aussi. — Université de Californie (UCANR), « Boiling Water and Steam Canning Basics: Pickling » ; CDC, « Home-Canned Foods ».
+
+À ajouter en description : Ne goûte jamais un bocal bombé, qui fuit ou qui sent mauvais : jette-le.
+
+Sources : https://nchfp.uga.edu/how/pickle/general-information-pickling/general-information-on-pickling · https://ucanr.edu/sites/default/files/2020-06/327747.pdf · https://www.cdc.gov/botulism/prevention/home-canned-foods.html
+
+**Commentaire à épingler :** Tu fais tes légumes au vinaigre à la maison ?
+
+**À faire valider par Jaouad :** Avant publication, Jaouad relève le degré d'acidité indiqué sur les vinaigres vendus au Maroc (la recette doit correspondre à ce degré) et teste une recette issue d'une source fiable. Ne concerne PAS les olives, citrons confits ou légumes lacto-fermentés au sel. Aucune durée de conservation annoncée.
+
+---
+
+### #65 · Tomates en bocal maison : acidité et ouverture
+
+`risque : élevé` · `période : été` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Beaucoup de familles font leurs bocaux ; le geste du bruit à l'ouverture est simple et mémorable.
+
+**Promesse :** La tomate n'est pas toujours assez acide : suivre un barème testé avec jus de citron, et jeter un bocal qui ne fait pas de bruit à l'ouverture.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme un bocal de tomates maison qu'on ouvre près du micro, pour faire entendre l'entrée d'air.
+
+**Titre à l'écran :** TOMATES EN BOCAL : PRUDENCE / ماطيشة فالبوكال: رد بالك
+
+**Script complet**
+
+1. _(plan)_ بوكال ماطيشة فالدار ماشي لعب.
+   - repère FR : Un bocal de tomates, c'est sérieux.
+2. _(plan)_ ماطيشة ماشي ديما حامضة بزاف.
+   - repère FR : La tomate n'est pas toujours assez acide.
+   - à l'écran : `PAS TOUJOURS ASSEZ ACIDE`
+3. _(plan)_ زيد الحامض وتبع وصفة مجربة.
+   - repère FR : Ajoute du citron, suis une recette testée.
+   - à l'écran : `CITRON + RECETTE TESTÉE`
+4. _(plan)_ احترم وقت التعقيم.
+   - repère FR : Respecte le temps de stérilisation.
+   - à l'écran : `TEMPS DE STÉRILISATION`
+5. _(plan)_ فاش تحل البوكال، خاصك تسمع الهوا.
+   - repère FR : À l'ouverture, tu dois entendre l'air entrer.
+   - à l'écran : `ÉCOUTE L'OUVERTURE`
+6. _(plan)_ ما سمعتي والو ولا الغطا منفوخ: لوح بلا ما تدوق.
+   - repère FR : Aucun bruit ou couvercle bombé : jette sans goûter.
+   - à l'écran : `DOUTE : JETTE SANS GOÛTER`
+7. _(plan)_ وخا تسمعو، ماشي ضمانة.
+   - repère FR : Le bruit ne garantit rien.
+   - à l'écran : `PAS UNE GARANTIE`
+8. _(plan)_ صيفطها فواتساب للي كيصاوب الكونسيرف.
+   - repère FR : Envoie-le sur WhatsApp à qui fait des bocaux.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources française et québécoise : ce n'est pas du droit marocain. La page ANSES citée à l'origine bloque les robots : remplacée par le ministère français de l'Agriculture. Ajout d'une scène : le bruit à l'ouverture ne garantit rien (la toxine n'a ni goût ni odeur). À confirmer par un humain : la recette testée à citer (la vidéo ne donne aucun temps ni dose).
+- [vérifié] Le pH de la tomate varie et n'atteint pas toujours 4,6 ou moins — Gouvernement du Québec, « Home canning », partie Boiling water sterilization
+- [vérifié] Un acidifiant comme le jus de citron doit être ajouté aux produits à base de tomate stérilisés à l'eau bouillante — Même page du Québec ; la dose doit venir d'une recette testée
+- [vérifié] Il faut respecter les temps et températures de stérilisation de la recette ; une simple ébullition ne détruit pas les spores de Clostridium botulinum — Québec (suivre le guide de conserve) ; ministère français de l'Agriculture, « Botulisme et conserves »
+- [vérifié] Un bocal qui n'émet pas de bruit à l'ouverture doit être jeté — Ministère français de l'Agriculture, « Botulisme et conserves »
+- [vérifié] Couvercle gonflé ou aucun bruit : jeter, sans goûter
+- [vérifié] Le bruit à l'ouverture ne prouve pas que le bocal est sûr — Ministère français : la toxine n'a ni goût ni odeur, ne gonfle pas toujours l'emballage, et sa présence ne peut pas être détectée
+
+À ajouter en description : Conserves maison : suivre un barème testé et la notice de l'appareil. La toxine n'a ni goût ni odeur : au moindre doute, jeter.
+
+Sources : https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/preparing-cooking-food-safely/home-canning · https://agriculture.gouv.fr/le-botulisme
+
+**Commentaire à épingler :** Tu fais tes tomates en bocal chaque été ?
+
+**À faire valider par Jaouad :** Choisir et citer une recette testée (temps et température de stérilisation, dose de jus de citron, taille du bocal) avant publication ; vérifier les recommandations de l'ONSSA.
+
+---
+
+### #69 · Crème pâtissière : refroidir vite, garder au froid
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 18.5 s`
+
+**Pourquoi ça marche au Maroc :** Les familles préparent beaucoup de crème pour les gâteaux et les laissent souvent refroidir sur le plan de travail ; geste simple.
+
+**Promesse :** Une crème pâtissière ne traîne pas tiède : plat large et peu profond, couvert, au frigo dès qu'elle n'est plus chaude, jamais plus de deux heures dehors.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme ta crème pâtissière étalée dans un plat peu profond, couverte, puis posée au frigo.
+
+**Titre à l'écran :** CRÈME PÂTISSIÈRE : REFROIDIS VITE / لاكريم: بردها بالزربة
+
+**Script complet**
+
+1. _(plan)_ لاكريم باتيسيير ما خاصهاش تبقى دافية.
+   - repère FR : La crème pâtissière ne doit pas traîner tiède.
+2. _(plan)_ فرشها ف صينية واسعة، طبقة رقيقة.
+   - repère FR : Étale-la en couche mince dans un plat large.
+   - à l'écran : `PLAT PEU PROFOND`
+3. _(plan)_ غطيها مزيان.
+   - repère FR : Couvre-la bien.
+   - à l'écran : `COUVRE BIEN`
+4. _(plan)_ وملي ما تبقاش سخونة، للثلاجة.
+   - repère FR : Dès qu'elle n'est plus chaude, au frigo.
+   - à l'écran : `VITE AU FRIGO`
+5. _(plan)_ ما تخليهاش برا كثر من جوج سوايع.
+   - repère FR : Jamais plus de deux heures hors du frigo.
+   - à l'écran : `DEUX HEURES MAXIMUM`
+6. _(plan)_ وفالصهد، فوق 32 درجة: ساعة وحدة.
+   - repère FR : S'il fait plus de 32 degrés : une heure.
+   - à l'écran : `TRÈS CHAUD : UNE HEURE`
+7. _(plan)_ صيفطها فواتساب للي كيصاوب الحلوى.
+   - repère FR : Envoie-le sur WhatsApp à qui fait des gâteaux.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources françaises, américaine et OMS : ce n'est pas du droit marocain. Les pages ANSES et USDA-FSIS citées à l'origine refusaient l'accès : remplacées. Aucune ne cite la crème pâtissière : ce sont les règles générales des plats cuisinés.
+- [vérifié] Une couche mince dans des récipients peu profonds accélère le refroidissement — sante.fr, « Petit guide de la conservation des aliments » (petites quantités peu épaisses) ; CDC, « Food safety prevention » (shallow containers)
+- [vérifié] Couvrir la préparation au réfrigérateur — sante.fr, même guide : protéger par boîtes fermées ou film
+- [vérifié] Mettre au réfrigérateur sans tarder — Ministère français de l'Agriculture (au frais sans tarder) ; CDC (« warm or hot food » en récipients peu profonds puis réfrigérer)
+- [vérifié] Ne pas dépasser deux heures à température ambiante — Ministère français de l'Agriculture ; sante.fr ; OMS, « Cinq clefs pour des aliments plus sûrs »
+- [vérifié] Au-delà d'environ 32 °C, le délai tombe à une heure — CDC : une heure au-dessus de 90 °F (32,2 °C)
+
+À ajouter en description : Préparation à base de lait et d'œufs : au moindre doute (odeur, temps hors froid inconnu), jeter.
+
+Sources : https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene · https://agriculture.gouv.fr/la-maison-les-bons-gestes-dhygiene-font-toute-la-difference · https://www.cdc.gov/food-safety/prevention/index.html · https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-fr.pdf
+
+**Commentaire à épingler :** Tu la laisses refroidir sur la table ?
+
+**À faire valider par Jaouad :** Confirmer qu'aucune consigne ONSSA différente ne s'applique ; durée de conservation au frigo à fixer selon la recette.
+
+---
+
+### #72 · Ftour : pas plus de deux heures hors du frigo
+
+`risque : élevé` · `période : Ramadan` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Au Ramadan la table reste longtemps servie jusqu'au shour ; une seule règle avec trois chiffres.
+
+**Promesse :** L'OMS : pas d'aliment cuit plus de deux heures à température ambiante, le chaud au-dessus de 60 °C, le froid de préférence sous 5 °C.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme un minuteur de cuisine réglé sur deux heures posé à côté de ta table de ftour, puis les restes mis au frigo dans un bac.
+
+**Titre à l'écran :** DEUX HEURES HORS DU FRIGO / ساعتين وصافي برا التلاجة
+
+**Script complet**
+
+1. _(plan)_ الماكلة الطايبة ما تبقاش برا التلاجة كثر من ساعتين.
+   - repère FR : Plat cuit : pas plus de deux heures hors du frigo.
+2. _(plan)_ فحرارة الدار، الميكروبات تقدر تكثر دغيا.
+   - repère FR : À température ambiante, les microbes peuvent se multiplier vite.
+   - à l'écran : `LES MICROBES SE MULTIPLIENT`
+3. _(plan)_ السخون خليه سخون، فوق 60 °C.
+   - repère FR : Le chaud reste chaud : plus de 60 °C.
+   - à l'écran : `PLUS DE 60 °C`
+4. _(plan)_ اللي شاط دخلو دغيا للتلاجة، الأحسن تحت 5 °C.
+   - repère FR : Les restes vont vite au frigo, idéalement sous 5 °C.
+   - à l'écran : `AU FRIGO SOUS 5 °C`
+5. _(plan)_ فرمضان، خرج غير اللي غادي يتكال.
+   - repère FR : Au Ramadan, sers seulement ce qui sera mangé.
+   - à l'écran : `SERS EN PETIT`
+6. _(plan)_ صيفط هاد الفيديو للي كيوجد الفطور.
+   - repère FR : Envoie-le à qui prépare le ftour.
+   - à l'écran : `ENVOIE AU CUISINIER`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Règle de l'OMS (Cinq clefs pour des aliments plus sûrs) ; aucun texte marocain cherché.
+- [vérifié] Ne pas laisser un aliment cuit plus de deux heures à température ambiante — sources citées : OMS
+- [vérifié] Les microbes peuvent se multiplier très vite à température ambiante — sources citées : OMS
+- [vérifié] Maintenir le chaud au-dessus de 60 °C avant de servir — OMS, même brochure : « more than 60°C ».
+- [vérifié] Réfrigérer rapidement, de préférence sous 5 °C — OMS, même brochure : « preferably below 5°C ».
+- [partiel] Sortir seulement ce qui sera mangé — Conseil pratique découlant de la règle, pas une consigne de l'OMS.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Consignes générales de l'OMS ; en cas de doute sur un plat, ne pas le consommer.
+
+Sources : https://www.who.int/docs/default-source/wpro---documents/posters/food-safety/the-five-keys-to-safer-food-brochure.pdf · https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf
+
+**Commentaire à épingler :** Chez vous, les plats restent combien de temps sur la table ?
+
+**À faire valider par Jaouad :** Confirmer qu'aucune consigne ONSSA marocaine plus stricte n'existe ; rappeler qu'en été la chaleur accélère tout sans donner d'autre chiffre.
+
+---
+
+### #74 · Courses du Ramadan : une liste avant le marché
+
+`risque : faible` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Juste avant le Ramadan les achats s'emballent ; une méthode en trois gestes, sans parler argent.
+
+**Promesse :** La FAO conseille de vérifier ce qu'on a déjà, de planifier les repas et de faire une liste pour n'acheter que le nécessaire.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme ta vraie liste de courses écrite à la main posée devant ton placard ouvert, sans noms de marques visibles.
+
+**Titre à l'écran :** UNE LISTE AVANT LE SOUK / ليستة قبل السوق
+
+**Script complet**
+
+1. _(plan)_ ليستة وحدة قبل التقدية ديال رمضان.
+   - repère FR : Une liste avant les courses du Ramadan.
+2. _(plan)_ أولا، شوف شنو كاين فالدار.
+   - repère FR : D'abord, regarde ce qui reste chez toi.
+   - à l'écran : `REGARDE TES PLACARDS`
+3. _(plan)_ من بعد، قرر الوجبات ديال السمانة.
+   - repère FR : Ensuite, choisis les repas de la semaine.
+   - à l'écran : `LES REPAS DE LA SEMAINE`
+4. _(plan)_ كتب غير اللي ناقصك.
+   - repère FR : Écris seulement ce qui manque.
+   - à l'écran : `SEULEMENT CE QUI MANQUE`
+5. _(plan)_ وفالسوق، تبّع الليستة، واخا تكون promo.
+   - repère FR : Au marché, suis ta liste, même face aux promos.
+   - à l'écran : `ATTENTION AUX PROMOS`
+6. _(plan)_ إلا قدرتي، تسوق من بعد الفطور.
+   - repère FR : Si possible, fais les courses après le ftour.
+   - à l'écran : `PAS LE VENTRE VIDE`
+7. _(plan)_ صيفط هاد الفيديو للي كيدير التقدية.
+   - repère FR : Envoie-le à qui fait les courses.
+   - à l'écran : `ENVOIE AU RESPONSABLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Conseils de la FAO contre le gaspillage à la maison.
+- [vérifié] Vérifier ce qu'on a déjà avant d'acheter — FAO, « Réduire le gaspillage alimentaire à la maison », point 1 « Planifier avant d'acheter ».
+- [vérifié] Planifier les repas — FAO, même page, point 1.
+- [vérifié] La liste aide à se limiter à ce dont on a besoin — FAO, même page, point 1.
+- [vérifié] Suivre la liste face aux promotions — FAO : la liste préserve des promotions du type « 1 acheté, 1 offert ».
+- [vérifié] Manger avant d'aller faire les courses — FAO : « manger avant d'aller faire ses courses » ; adapté au Ramadan en « après le ftour ».
+
+Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-reduction/how-to-reduce-your-food-waste/fr
+
+**Commentaire à épingler :** Vous faites une liste avant le Ramadan ?
+
+**À faire valider par Jaouad :** Aucun chiffre de dépense ou de gaspillage à ajouter sans source officielle (HCP).
+
+---
+
+### #75 · Pâtisseries préemballées : quoi lire avant d'acheter
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Les boîtes de gâteaux s'achètent en masse avant et pendant le Ramadan ; la liste est précise, marocaine et vérifiable.
+
+**Promesse :** Au Maroc (décret 2-12-389), des pâtisseries préemballées doivent porter en arabe le nom, les ingrédients, les allergènes, le producteur et le numéro ONSSA ; la boîte remplie à la demande n'est pas concernée.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme l'étiquette d'une boîte de gâteaux préemballée achetée chez toi : ingrédients et numéro ONSSA entourés au doigt, nom du commerce caché.
+
+**Titre à l'écran :** PÂTISSERIE PRÉEMBALLÉE : À LIRE / الحلوى المعلبة: قرا l'étiquette
+
+**Script complet**
+
+1. _(plan)_ الحلوى المعلبة من قبل خاصها étiquette.
+   - repère FR : Des pâtisseries préemballées doivent être étiquetées.
+2. _(plan)_ بالعربية: السمية، المكونات، واللي كيدير الحساسية.
+   - repère FR : En arabe : nom, ingrédients et allergènes.
+   - à l'écran : `NOM, INGRÉDIENTS, ALLERGÈNES`
+3. _(plan)_ والتاريخ، من غير الحلوى اللي كتتاكل فنهارها.
+   - repère FR : La date aussi, sauf pâtisserie mangée sous 24 heures.
+   - à l'écran : `LA DATE, SAUF EXCEPTION`
+4. _(plan)_ وشكون صاوبها، والعنوان ديالو.
+   - repère FR : Et le nom et l'adresse du producteur.
+   - à l'écran : `QUI L'A FABRIQUÉE`
+5. _(plan)_ ورقم الترخيص ديال ONSSA.
+   - repère FR : Et le numéro d'autorisation ONSSA.
+   - à l'écran : `NUMÉRO ONSSA`
+6. _(plan)_ العلبة اللي كيعمرو ليك قدامك ما داخلاش.
+   - repère FR : La boîte remplie à ta demande n'est pas concernée.
+   - à l'écran : `BOÎTE SERVIE : NON CONCERNÉE`
+7. _(plan)_ صيفطها للي غادي يشري الحلوى فرمضان.
+   - repère FR : Envoie-le à qui achète les gâteaux du Ramadan.
+   - à l'écran : `ENVOIE AVANT RAMADAN`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Décret marocain n° 2-12-389 (version consolidée publiée par l'ONSSA). La limite « préemballé » a été ajoutée à la contre-vérification : sans elle, la vidéo visait à tort les boîtes remplies au comptoir.
+- [vérifié] Les produits préemballés doivent porter des mentions obligatoires — Décret n° 2-12-389, article 11.
+- [vérifié] En arabe : dénomination, liste des ingrédients, allergènes — Articles 8 et 11 (points 1, 2 et 3).
+- [vérifié] Date obligatoire, sauf pâtisserie normalement consommée dans les 24 heures — Article 11 point 5 et annexe V point 4.
+- [vérifié] Nom et adresse du producteur — Article 11 point 7.
+- [vérifié] Numéro d'autorisation ou d'agrément sanitaire ONSSA — Article 11 point 14 et article 28 bis.
+- [vérifié] La boîte emballée à la demande du client n'est pas un produit préemballé — Article 2, point 3 : la définition ne couvre pas les produits emballés sur le lieu de vente à la demande du consommateur ou préemballés pour vente immédiate.
+
+À ajouter en description : Certaines exceptions existent ; la version en vigueur du décret fait foi.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Vous regardez la date sur les boîtes de gâteaux ?
+
+**À faire valider par Jaouad :** Vérifier avec l'ONSSA la version en vigueur du décret. Ne concerne pas l'emballage à la demande ni pour vente immédiate (article 2) ; la date n'est pas exigée pour la pâtisserie normalement mangée sous 24 heures (annexe V). Ne viser aucun pâtissier.
+
+---
+
+### #77 · Herbes fraîches : la botte comme un bouquet
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 18.0 s`
+
+**Pourquoi ça marche au Maroc :** Tout le monde jette une botte flétrie ; geste visuel, immédiat, anti-gaspillage.
+
+**Promesse :** Coriandre et persil : tiges dans un peu d'eau, sachet par-dessus, au frigo, eau changée chaque jour ; le basilic, lui, reste hors du froid.
+
+**Peur ciblée :** Anti-gaspillage · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme deux bottes de coriandre après trois jours : une dans l'eau au frigo, une dans son sachet.
+
+**Titre à l'écran :** HERBES : COMME UN BOUQUET / الربيع: بحال الورد
+
+**Script complet**
+
+1. _(plan)_ قبطة القزبر عطشانة.
+   - repère FR : Ta botte de coriandre a soif.
+2. _(plan)_ حط السيقان فكاس فيه شوية ديال الما.
+   - repère FR : Mets les tiges dans un peu d'eau.
+   - à l'écran : `TIGES DANS L'EAU`
+3. _(plan)_ غطيها بميكة وحطها فالثلاجة.
+   - repère FR : Couvre d'un sachet et mets au frigo.
+   - à l'écran : `SACHET + FRIGO`
+4. _(plan)_ وبدل الما كل نهار.
+   - repère FR : Et change l'eau chaque jour.
+   - à l'écran : `EAU CHANGÉE CHAQUE JOUR`
+5. _(plan)_ الحبق لا: كيبغي الحرارة ديال الدار.
+   - repère FR : Le basilic, lui, reste hors du frigo.
+   - à l'écran : `BASILIC : HORS DU FRIGO`
+6. _(plan)_ وشري طري: المدة كتبدل على حساب القبطة.
+   - repère FR : Achète frais : la durée dépend de la botte.
+   - à l'écran : `ACHÈTE FRAIS`
+7. _(plan)_ صيفطها فواتساب للي كيرمي القزبر.
+   - repère FR : Envoie ça sur WhatsApp à qui jette sa coriandre.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source universitaire américaine. La page UC Davis citée à l'origine refusait l'accès : retirée, ainsi que l'affirmation sur la perte d'eau et la mention de l'éthylène (non vérifiées).
+- [vérifié] Tiges dans un verre avec un peu d'eau
+- [vérifié] Couvrir d'un sachet et mettre au réfrigérateur — Même page
+- [vérifié] Changer l'eau chaque jour — Même page
+- [vérifié] Le basilic se garde mal au réfrigérateur : à température ambiante, dans l'eau — Même page
+
+Sources : https://extension.umaine.edu/food-health/2024/08/01/fresh-herbs/
+
+**Commentaire à épingler :** Ta coriandre tient combien de jours ?
+
+**À faire valider par Jaouad :** Résultat du test filmé par Jaouad avant de citer une durée (la source annonce 5 à 7 jours, à ne pas promettre).
+
+---
+
+### #78 · Viande de l'Aïd : le froid selon l'ONSSA
+
+`risque : élevé` · `période : avant l'Aïd al-Adha` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Chaque foyer se pose la question le jour de l'Aïd, souvent en pleine chaleur ; la consigne est marocaine et chiffrée.
+
+**Promesse :** L'ONSSA conseille de garder la carcasse au propre et au frais environ 5 heures, puis de découper et de mettre au froid (3 °C) ou de congeler (-18 °C).
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 3 · Avant l'Aïd al-Adha
+
+**Plan réel à filmer (1 plan) :** Filme un thermomètre dans ton frigo puis des sachets de viande étiquetés rangés sans se serrer.
+
+**Titre à l'écran :** VIANDE DE L'AÏD : LE FROID / لحم العيد خاصو البرد
+
+**Script complet**
+
+1. _(plan)_ لحم العيد خاصو البرد.
+   - repère FR : La viande de l'Aïd a besoin de froid.
+2. _(plan)_ السقيطة خليها فبلاصة نقية وباردة، تقريبا 5 سوايع.
+   - repère FR : Carcasse au propre et au frais, environ 5 heures.
+   - à l'écran : `ENVIRON 5 H AU FRAIS`
+3. _(plan)_ من بعد، قطعها طراف صغار.
+   - repère FR : Ensuite, découpe-la en petits morceaux.
+   - à l'écran : `PETITS MORCEAUX`
+4. _(plan)_ فالتلاجة: 3 °C ولا قل، حتى 5 أيام.
+   - repère FR : Au frigo : 3 °C maximum, jusqu'à 5 jours.
+   - à l'écran : `3 °C, 5 JOURS`
+5. _(plan)_ فالكونجيلاتور: ناقص 18 °C ولا قل.
+   - repère FR : Au congélateur : moins 18 °C ou moins.
+   - à l'écran : `CONGÉLATEUR -18 °C`
+6. _(plan)_ وما تعمرش التلاجة بزاف.
+   - repère FR : Et ne surcharge pas le frigo.
+   - à l'écran : `FRIGO PAS SURCHARGÉ`
+7. _(plan)_ صيفطها للعائلة قبل العيد.
+   - repère FR : Envoie-le à la famille avant l'Aïd.
+   - à l'écran : `ENVOIE À LA FAMILLE`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Fiche ONSSA « Conseils sanitaires pour Aïd Al-Adha 1447 (2026) », section 6. À revoir par un humain : la vidéo sortira avant l'Aïd 2027, comparer avec la fiche de cette année-là.
+- [vérifié] Garder la carcasse dans un endroit propre et frais environ 5 heures après l'abattage — ONSSA, fiche Aïd 1447, point 6.
+- [vérifié] Découper ensuite en petits morceaux — Même fiche, point 6.
+- [vérifié] Réfrigération à une température ne dépassant pas 3 °C pendant 5 jours — Même fiche : « ne dépassant pas (+3°C) pendant 05 jours ».
+- [vérifié] Congélation à -18 °C ou moins — Même fiche.
+- [vérifié] Ne pas surcharger le réfrigérateur ni le congélateur — Même fiche.
+
+À ajouter en description : En cas de doute sur la viande, contactez le service vétérinaire ou le centre d'appel de l'ONSSA.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2026/05/conseils-Aid-Al-Adha-1447-Fr.pdf
+
+**Commentaire à épingler :** Chez vous, la viande de l'Aïd : frigo ou congélateur d'abord ?
+
+**À faire valider par Jaouad :** Avant l'Aïd 2027, comparer avec la fiche ONSSA 1448 dès sa publication (celle citée est 1447 / 2026), en particulier la durée au réfrigérateur (5 jours à 3 °C maximum dans la fiche 2026).
+
+---
+
+### #79 · Carafe filtrante : au frigo et dans les 24 heures
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** La carafe reste souvent sur la table ; le geste correct est simple et peu connu.
+
+**Promesse :** L'ANSES demande de garder la carafe et son eau au réfrigérateur, de boire l'eau vite et de changer la cartouche, pour éviter la multiplication des bactéries.
+
+**Peur ciblée :** Gestes de pro · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme ta propre carafe filtrante (marque cachée) posée dans la porte ou sur une étagère du frigo, puis la date notée sur un ruban adhésif.
+
+**Titre à l'écran :** CARAFE FILTRANTE : AU FRIGO / carafe filtrante فالتلاجة
+
+**Script complet**
+
+1. _(plan)_ carafe filtrante بلاصتها فالتلاجة.
+   - repère FR : La carafe filtrante se garde au réfrigérateur.
+2. _(plan)_ الما المصفي شربو دغيا، الأحسن قبل 24 ساعة.
+   - repère FR : Bois l'eau filtrée vite, idéalement sous 24 heures.
+   - à l'écran : `IDÉALEMENT SOUS 24 H`
+3. _(plan)_ بلا كلور، البكتيريا تقدر ترجع تكثر.
+   - repère FR : Sans chlore, des bactéries peuvent se multiplier.
+   - à l'écran : `DES BACTÉRIES POSSIBLES`
+4. _(plan)_ بدل la cartouche فالوقت اللي كتقول la notice.
+   - repère FR : Change la cartouche selon la notice.
+   - à l'écran : `CARTOUCHE SELON LA NOTICE`
+5. _(plan)_ ونقّي الكاراف كيما كتقول la notice.
+   - repère FR : Nettoie la carafe comme l'indique la notice.
+   - à l'écran : `NETTOIE LA CARAFE`
+6. _(plan)_ رضيع ولا régime خاص: سول الطبيب.
+   - repère FR : Bébé ou régime spécial : demande au médecin.
+   - à l'écran : `BÉBÉ : DEMANDE CONSEIL`
+7. _(plan)_ صيفطها للي عندو carafe فالدار.
+   - repère FR : Envoie-le à qui a une carafe chez lui.
+   - à l'écran : `ENVOIE À LA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Recommandations de l'ANSES (France, mars 2017) ; ce n'est pas une règle marocaine.
+- [vérifié] Conserver la carafe filtrante et son eau au réfrigérateur — ANSES, « Carafes filtrantes : l'Anses rappelle les règles de bon usage » (13 mars 2017).
+- [vérifié] Consommer l'eau filtrée rapidement, idéalement sous 24 heures — Même page : « idéalement dans les 24 heures après filtration ».
+- [vérifié] Le chlore étant neutralisé, les bactéries peuvent se multiplier à nouveau
+- [vérifié] Changer la cartouche selon la notice — ANSES : respecter le mode d'emploi, remplacement régulier de la cartouche.
+- [vérifié] Nettoyer la carafe selon la notice — ANSES, même page : nettoyage de la carafe.
+- [partiel] Précautions pour les nourrissons et les régimes contrôlés — ANSES cite les précautions pour l'alimentation des nourrissons et l'avis médical pour un régime contrôlé ; « demande au médecin » pour le bébé est une prudence ajoutée.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Suivez la notice de votre carafe ; pour un nourrisson ou un régime médical, demandez à un médecin.
+
+Sources : https://www.anses.fr/fr/content/carafes-filtrantes-lanses-rappelle-les-regles-de-bon-usage · https://www.anses.fr/en/content/good-practices-drinking-water-consumption
+
+**Commentaire à épingler :** Votre carafe dort sur la table ou au frigo ?
+
+**À faire valider par Jaouad :** Vérifier la notice de la carafe filmée (durée de la cartouche) ; avis français de l'ANSES, pas de texte marocain trouvé.
+
+---
+
+### #80 · Eau minérale, eau de source, eau de table : trois noms
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 22.0 s`
+
+**Pourquoi ça marche au Maroc :** Beaucoup de foyers achètent sur le prix ou l'habitude ; trois définitions officielles marocaines se retiennent vite.
+
+**Promesse :** La loi marocaine 36-15 sur l'eau donne trois définitions différentes : le nom écrit sur la bouteille dit d'où vient l'eau.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme trois bouteilles achetées chez toi avec seulement la ligne « eau minérale naturelle », « eau de source » ou « eau de table » visible, marques cachées.
+
+**Titre à l'écran :** TROIS NOMS, TROIS EAUX / 3 سميات ديال الما
+
+**Script complet**
+
+1. _(plan)_ القراعي ديال الما ماشي كلهم بحال بحال.
+   - repère FR : Toutes les eaux en bouteille ne sont pas pareilles.
+2. _(plan)_ eau minérale naturelle: من تحت الأرض، تركيبتها ثابتة.
+   - repère FR : Minérale naturelle : souterraine, composition constante.
+   - à l'écran : `MINÉRALE : COMPOSITION CONSTANTE`
+3. _(plan)_ eau de source: من تحت الأرض، بلا traitement كيماوي.
+   - repère FR : De source : souterraine, sans traitement chimique.
+   - à l'écran : `SOURCE : SOUTERRAINE`
+4. _(plan)_ eau de table: من الشبكة، ولا ما رجّعوه صالح للشرب.
+   - repère FR : De table : eau du réseau, ou rendue potable.
+   - à l'écran : `TABLE : RÉSEAU OU TRAITÉE`
+5. _(plan)_ قرا السمية على l'étiquette قبل الثمن.
+   - repère FR : Lis le nom sur l'étiquette avant le prix.
+   - à l'écran : `LE NOM AVANT LE PRIX`
+6. _(plan)_ صيفط هاد الفيديو لعائلتك.
+   - repère FR : Envoie cette vidéo à ta famille.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Définitions de la loi marocaine n° 36-15, article 3 (Bulletin officiel n° 6506, texte ouvert via amdie.gov.ma). La loi dit aussi « sans traitement chimique » pour l'eau minérale naturelle.
+- [vérifié] Eau minérale naturelle : eau souterraine, composition chimique naturellement constante, sans traitement chimique pour la rendre potable — Loi n° 36-15, article 3 (définitions).
+- [vérifié] Eau de source : eau naturelle souterraine sans traitement chimique pour devenir potable — Loi n° 36-15, article 3.
+- [vérifié] Eau de table : eau des réseaux publics ou eau rendue potable — Loi n° 36-15, article 3.
+- [partiel] Le nom de vente figure sur l'étiquette — Loi n° 36-15, article 54 : une eau n'est vendue sous ces noms que si elle respecte les normes ; l'étiquetage est fixé par voie réglementaire.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.amdie.gov.ma/wp-content/uploads/2024/01/Loi-36-15.pdf
+
+**Commentaire à épingler :** Quel nom est écrit sur votre bouteille ?
+
+**À faire valider par Jaouad :** Vérifier auprès de l'ONSSA ou de la santé les textes d'application sur l'étiquetage des eaux ; aucune allégation santé à ajouter.
+
+---
+
+### #81 · Boisson énergisante : la mention sur la caféine
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Les canettes circulent chez les adolescents ; montrer où lire la mention est un geste immédiat.
+
+**Promesse :** Au Maroc (décret 2-12-389, annexe II), une boisson de plus de 150 mg de caféine par litre doit porter « teneur élevée en caféine », déconseillée aux enfants et aux femmes enceintes ou allaitantes.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme la mention sur la caféine d'une canette achetée chez toi, en gros plan, marque et logo cachés par la main ou un papier.
+
+**Titre à l'écran :** TENEUR ÉLEVÉE EN CAFÉINE / بزاف ديال caféine
+
+**Script complet**
+
+1. _(plan)_ بعض مشروبات الطاقة فيهم تحذير على la caféine.
+   - repère FR : Certaines boissons énergisantes portent un avertissement caféine.
+2. _(plan)_ فالمغرب، كثر من 150 mg فالليتر، خاص التحذير.
+   - repère FR : Au Maroc, il est obligatoire au-delà de 150 mg/L.
+   - à l'écran : `PLUS DE 150 MG/L`
+3. _(plan)_ مكتوب فيه: teneur élevée en caféine.
+   - repère FR : Elle annonce une teneur élevée en caféine.
+   - à l'écran : `TENEUR ÉLEVÉE EN CAFÉINE`
+4. _(plan)_ ما منصوحش بيه للدراري، ولا للحاملة، ولا للمرضعة.
+   - repère FR : Déconseillée aux enfants, femmes enceintes ou allaitantes.
+   - à l'écran : `PAS POUR LES ENFANTS`
+5. _(plan)_ قلب على هاد الجملة حدا السمية.
+   - repère FR : Cherche cette mention près du nom du produit.
+   - à l'écran : `PRÈS DU NOM`
+6. _(plan)_ صيفطها لخوك ولا صاحبك.
+   - repère FR : Envoie-le à ton frère ou ton ami.
+   - à l'écran : `ENVOIE À UN AMI`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Règle marocaine : décret n° 2-12-389, annexe II point 4.1 (version consolidée publiée par l'ONSSA).
+- [vérifié] Certaines boissons énergisantes portent un avertissement sur la caféine — Décret n° 2-12-389, article 11 point 13 et annexe II, point 4.1.
+- [vérifié] Obligatoire au Maroc au-delà de 150 mg/L, hors boissons à base de café ou de thé nommées comme telles — Décret n° 2-12-389, annexe II, point 4.1 : « proportion supérieure à 150 mg/l ».
+- [vérifié] La mention annonce une teneur élevée en caféine — Même point : « teneur élevée en caféine », suivie de la teneur en mg/100 ml.
+- [vérifié] Déconseillée aux enfants et aux femmes enceintes ou allaitantes — Texte de la mention, même point.
+- [vérifié] La mention figure dans le même champ visuel que le nom — Même point : « dans le même champ visuel que la dénomination de la boisson ».
+
+À ajouter en description : Ne concerne pas les boissons à base de café ou de thé nommées comme telles.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Vous aviez déjà vu cette mention ?
+
+**À faire valider par Jaouad :** Vérifier auprès de l'ONSSA la version en vigueur du décret 2-12-389 (annexe II, point 4). Les boissons à base de café ou de thé nommées comme telles sont exemptées.
+
+---
+
+### #82 · Légumes flétris : la soupe qui les sauve
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** Le bac à légumes de fin de semaine est une scène connue ; le tri clair rassure et évite à la fois le gaspillage et le risque.
+
+**Promesse :** Un légume flétri peut encore finir en soupe ; gluant ou malodorant, il part à la poubelle ; une tache de moisi ne se découpe que sur un légume ferme.
+
+**Peur ciblée :** Anti-gaspillage · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme tes légumes un peu flétris posés sur la planche, puis la marmite de soupe qui chauffe.
+
+**Titre à l'écran :** LÉGUMES FLÉTRIS : LA SOUPE / الخضرة الدبلانة: للشوربة
+
+**Script complet**
+
+1. _(plan)_ الخضرة اللي دبالت تقدر تمشي للشوربة.
+   - repère FR : Des légumes flétris peuvent finir en soupe.
+2. _(plan)_ غسلها، قطعها، وطيبها مزيان.
+   - repère FR : Lave-les, coupe-les et cuis-les bien.
+   - à l'écran : `LAVER, COUPER, CUIRE`
+3. _(plan)_ إلا كانت كتلصق ولا ريحتها خايبة، رميها.
+   - repère FR : Gluant ou qui sent mauvais : jette.
+   - à l'écran : `GLUANT OU MALODORANT : JETTE`
+4. _(plan)_ إلا كانت قاصحة، حيد جوج ونص سنتيم حول العفن وتحتو.
+   - repère FR : Légume ferme : retire 2,5 cm autour et sous le moisi.
+   - à l'écran : `FERME : RETIRE 2,5 CM`
+5. _(plan)_ اللي طرية ومعفنة، بحال مطيشة، رميها كاملة.
+   - repère FR : Tomate moisie : jette-la entière.
+   - à l'écran : `TOMATE MOISIE : ENTIÈRE`
+6. _(plan)_ إلا شكيتي، ما تغامرش.
+   - repère FR : Au moindre doute, ne prends pas de risque.
+   - à l'écran : `AU DOUTE : POUBELLE`
+7. _(plan)_ صيفطها للدار فالواتساب.
+   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La soupe avec des légumes défraîchis est un conseil de la FAO ; le tri vient de la FDA et de deux universités américaines (les pages de l'USDA citées au départ ont refusé la consultation). La scène 3 ne dit plus de jeter tout légume moisi, pour ne pas contredire la scène 4.
+- [vérifié] Des légumes qui ont perdu leur fraîcheur peuvent servir en soupe. — sources citées : FAO
+- [vérifié] Un aliment anormalement mou, décoloré, moisi ou à forte odeur doit être jeté. — sources citées : FDA
+- [vérifié] Sur un légume ferme, couper au moins 2,5 cm autour et sous la zone moisie. — Université du Connecticut (extension), « Handling Food with Mold » : au moins 1 pouce.
+- [vérifié] Les fruits et légumes mous et moisis, comme la tomate, se jettent en entier. — Université du Connecticut, même page ; NC State Extension, « Moldy Foods: Use or Pitch ».
+
+À ajouter en description : En cas de doute sur un aliment, jette-le.
+
+Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-reduction/how-to-reduce-your-food-waste · https://www.fda.gov/files/food/published/How-to-Cut-Food-Waste-and-Maintain-Food-Safety.pdf · https://extension.uconn.edu/publication/handling-food-with-mold/ · https://brunswick.ces.ncsu.edu/news/moldy-foods-use-or-pitch/
+
+**Commentaire à épingler :** Qu'est-ce qui finit le plus souvent au fond de ton bac à légumes ?
+
+**À faire valider par Jaouad :** Jaouad confirme le tri avec un professionnel de l'hygiène : règle de découpe (2,5 cm autour et sous la tache, sans toucher le moisi avec le couteau) issue d'universités américaines, pas d'un texte marocain. Personnes fragiles : jeter au moindre signe de moisissure.
+
+---
+
+### #83 · Boîte cabossée : quand l'écarter
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Les boîtes cabossées se trouvent souvent en rayon ou en promotion ; un repère simple (le doigt) se retient tout de suite.
+
+**Promesse :** Un petit creux sur une boîte intacte n'est pas la même chose qu'un creux profond, sur la soudure, ou qu'une boîte bombée.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une boîte légèrement cabossée et une boîte très déformée, sans marque visible, le doigt montrant le creux.
+
+**Titre à l'écran :** BOÎTE TRÈS CABOSSÉE : LAISSE / العلبة المضروبة: خليها
+
+**Script complet**
+
+1. _(plan)_ العلبة المضروبة بزاف، خليها فالرف.
+   - repère FR : Une boîte très cabossée reste en rayon.
+2. _(plan)_ إلا كان صبعك كيدخل فالحفرة، بلاش.
+   - repère FR : Si le doigt entre dans le creux, écarte-la.
+   - à l'écran : `CREUX PROFOND : NON`
+3. _(plan)_ خصوصا إلا كانت فالسودورة ولا فالحاشية.
+   - repère FR : Surtout sur la soudure ou le rebord.
+   - à l'écran : `SOUDURE ET REBORD`
+4. _(plan)_ المنفوخة ولا اللي كتسيل، رميها.
+   - repère FR : Bombée ou qui fuit : à jeter.
+   - à l'écran : `BOMBÉE OU QUI FUIT : JETER`
+5. _(plan)_ وما تذوقش باش تتأكد.
+   - repère FR : Ne goûte jamais pour vérifier.
+   - à l'écran : `NE GOÛTE PAS`
+6. _(plan)_ ضربة صغيرة بعيدة على السودورة، غالبا ماشي مشكل.
+   - repère FR : Petit creux loin des soudures, boîte intacte : souvent acceptable.
+   - à l'écran : `PETIT CREUX : POSSIBLE`
+7. _(plan)_ صيفطها فالواتساب للي كيتقدا فالدار.
+   - repère FR : Envoie-la sur WhatsApp à qui fait les courses.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Critères de trois universités américaines et des CDC (la page de l'USDA citée au départ a refusé la consultation) ; le petit creux n'est toléré que loin des soudures et sur une boîte intacte.
+- [vérifié] Un creux profond est celui où l'on peut poser le doigt : boîte à jeter. — Université Texas A&M (Dinner Tonight) et université du Nebraska (food.unl.edu) ; Penn State Extension.
+- [vérifié] Un creux marqué sur la soudure du haut ou du côté peut laisser entrer des bactéries. — Université Texas A&M et université du Nebraska, mêmes pages.
+- [vérifié] Les boîtes bombées ou qui fuient doivent être jetées. — CDC, « Home-Canned Foods » : vaut aussi pour les produits du commerce.
+- [vérifié] Ne pas goûter un aliment d'une boîte suspecte. — CDC, « Botulism Prevention » : une petite bouchée contaminée peut être mortelle.
+- [vérifié] Un petit creux sur une boîte par ailleurs en bon état est en général sans danger. — Université du Nebraska, Texas A&M ; Penn State Extension.
+
+À ajouter en description : Après un repas : vision double ou floue, difficulté à avaler, faiblesse musculaire = urgence médicale.
+
+Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ · https://food.unl.edu/article/food-still-safe-eat-frequently-asked-questions · https://extension.psu.edu/making-use-of-canned-foods · https://www.cdc.gov/botulism/prevention/home-canned-foods.html
+
+**Commentaire à épingler :** Tu prends la boîte cabossée ou tu la laisses ?
+
+**À faire valider par Jaouad :** Jaouad confirme avec l'ONSSA ou un professionnel : critères d'universités américaines et des CDC, pas un texte marocain. Ne jamais ouvrir ni goûter une boîte bombée devant la caméra.
+
+---
+
+### #84 · Plat cuisiné en boîte : la part de viande
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** La photo sur la boîte promet beaucoup ; le chiffre se cherche en quelques secondes et la règle est marocaine.
+
+**Promesse :** Quand la viande est dans le nom ou mise en avant en image, sa quantité doit en principe être indiquée : on la cherche près du nom ou dans les ingrédients et on compare.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une boîte de plat cuisiné à toi, marque cachée, avec la quantité ou le pourcentage de viande en gros plan.
+
+**Titre à l'écran :** VIANDE : CHERCHE LA QUANTITÉ / اللحم: قلب على الكمية
+
+**Script complet**
+
+1. _(plan)_ العلبة فيها صورة اللحم: شوف شحال فيها.
+   - repère FR : Viande sur la boîte : cherche sa quantité.
+2. _(plan)_ إلا اللحم فالسمية، الكمية فالأصل خاصها تبان.
+   - repère FR : Viande dans le nom : en principe, quantité indiquée.
+   - à l'écran : `VIANDE DANS LE NOM`
+3. _(plan)_ وحتى إلا كانت باينة بزاف فالتصويرة.
+   - repère FR : Pareil si elle est mise en avant en image.
+   - à l'écran : `OU SUR L'IMAGE`
+4. _(plan)_ قلب حدا السمية ولا فالمكونات.
+   - repère FR : Regarde près du nom ou dans les ingrédients.
+   - à l'écran : `NOM OU INGRÉDIENTS`
+5. _(plan)_ قارن جوج علب قبل ما تختار.
+   - repère FR : Compare deux boîtes avant de choisir.
+   - à l'écran : `COMPARE DEUX BOÎTES`
+6. _(plan)_ الكمية ما كتقولش ليك الجودة.
+   - repère FR : La quantité ne dit pas la qualité.
+   - à l'écran : `QUANTITÉ ≠ QUALITÉ`
+7. _(plan)_ صيفطها فالواتساب للي كيتقدا فالدار.
+   - repère FR : Envoie-la sur WhatsApp à qui fait les courses.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Obligation reprise du décret marocain ; des arrêtés peuvent prévoir des modalités et des exceptions, d'où « en principe ».
+- [vérifié] La quantité d'un ingrédient cité dans la dénomination doit être indiquée. — Décret n° 2-12-389, art. 20 a) ; exceptions possibles par arrêté (art. 23).
+- [vérifié] La quantité est aussi obligatoire si l'ingrédient est mis en relief par des mots ou des images. — Décret n° 2-12-389, art. 20 b).
+- [partiel] La quantité figure dans ou près de la dénomination, ou dans la liste des ingrédients. — Règlement UE 1169/2011, annexe VIII, point 3 b) (pas une loi marocaine) ; l'art. 20 du décret ne précise pas l'emplacement.
+- [partiel] La quantité ne renseigne pas sur la qualité de la viande. — Prudence : l'article 20 porte seulement sur la quantité.
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf · https://publications.europa.eu/resource/celex/32011R1169
+
+**Commentaire à épingler :** Quel plat en boîte regardes-tu le plus ?
+
+**À faire valider par Jaouad :** Jaouad vérifie qu'aucun arrêté marocain ne dispense le type de produit filmé et sous quelle forme la quantité est donnée (art. 23 du décret n° 2-12-389). Le pourcentage et la position « près du nom ou dans la liste » viennent du règlement UE, pas de la loi marocaine.
+
+---
+
+### #85 · Bananes et pommes : les ranger séparément
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Effet visuel et contre-intuitif avec la corbeille de fruits que tout le monde a ; anti-gaspillage.
+
+**Promesse :** La pomme dégage un gaz qui fait mûrir : séparer pommes et bananes, ou au contraire les réunir pour mûrir un fruit dur.
+
+**Peur ciblée :** Anti-gaspillage · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme deux corbeilles de bananes, l'une avec des pommes, l'autre sans, photographiées chaque jour.
+
+**Titre à l'écran :** BANANES ET POMMES : SÉPARÉES / البنان والتفاح: كل واحد بوحدو
+
+**Script complet**
+
+1. _(plan)_ البنان والتفاح ماشي ديما صحاب.
+   - repère FR : Bananes et pommes ne sont pas toujours amies.
+2. _(plan)_ التفاح كيطلق غاز كيطيب الفواكه.
+   - repère FR : La pomme dégage un gaz qui fait mûrir.
+   - à l'écran : `ÉTHYLÈNE : ÇA MÛRIT`
+3. _(plan)_ حداه، البنان يقدر يطيب بزربة.
+   - repère FR : Tout près, les bananes peuvent mûrir plus vite.
+   - à l'écran : `MÛRIT PLUS VITE`
+4. _(plan)_ فرقهم: كل واحد فطبسيل بوحدو.
+   - repère FR : Sépare-les : chacun son plat.
+   - à l'écran : `CHACUN SON PLAT`
+5. _(plan)_ واللي بغا يطيب لافوكا قاصحة، يحط حداها تفاحة طايبة.
+   - repère FR : Pour mûrir un avocat dur, une pomme mûre.
+   - à l'écran : `POMME MÛRE POUR MÛRIR`
+6. _(plan)_ بعض أنواع التفاح كتطلق غاز قليل.
+   - repère FR : Certaines variétés de pommes en dégagent peu.
+   - à l'écran : `PAS TOUTES PAREILLES`
+7. _(plan)_ صيفطها فواتساب للي كيرمي البنان.
+   - repère FR : Envoie ça sur WhatsApp à qui jette ses bananes.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines.
+- [vérifié] La pomme produit de l'éthylène qui accélère la maturation
+- [vérifié] Les fruits climactériques continuent à mûrir et l'éthylène accélère le mûrissement des voisins
+- [partiel] Garder séparés les fruits qui dégagent de l'éthylène des produits sensibles — Iowa State recommande de les séparer des produits sensibles à l'éthylène ; la séparation pommes/bananes en découle
+- [vérifié] Une pomme mûre placée avec le fruit, dans un sac en papier ou un bol, accélère son mûrissement
+- [vérifié] scène 6 : « Certaines variétés de pommes en dégagent peu. » — UC Davis, même fiche
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf · https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking
+
+**Commentaire à épingler :** Tu ranges tes bananes avec les pommes ?
+
+**À faire valider par Jaouad :** Montrer le résultat réel du test filmé ; certaines variétés de pommes dégagent peu d'éthylène.
+
+---
+
+### #86 · Pommes de terre vertes ou germées : quoi garder
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** Tout le monde a une pomme de terre germée à la maison et hésite ; réponse claire en un geste.
+
+**Promesse :** Le vert et les germes signalent des glycoalcaloïdes : retirer largement les petits points, jeter les tubercules très verts, germés ou fripés.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une pomme de terre verte et une germée à côté d'une saine, dans ta cuisine.
+
+**Titre à l'écran :** POMME DE TERRE VERTE : ATTENTION / البطاطا الخضرا: رد بالك
+
+**Script complet**
+
+1. _(plan)_ الخضورة فالبطاطا راها كتعني شي حاجة.
+   - repère FR : Le vert sur la pomme de terre compte.
+2. _(plan)_ إلا خضارت ولا نبتات، رد بالك: سموم طبيعية.
+   - repère FR : Vert ou germes : signe de toxines naturelles.
+   - à l'écran : `VERT + GERMES`
+3. _(plan)_ خضرا بزاف، نابتة ولا مكمشة: لوحها.
+   - repère FR : Très verte, germée ou fripée : jette-la.
+   - à l'écran : `TRÈS ABÎMÉE : JETTE`
+4. _(plan)_ بقعة صغيرة: حيدها وحيد حتى اللي حداها.
+   - repère FR : Un petit point vert : retire-le largement.
+   - à l'écran : `RETIRE LARGEMENT`
+5. _(plan)_ إلا كانت الماكلة مرّة، ما تاكلهاش.
+   - repère FR : Si le plat est amer, ne le mange pas.
+   - à l'écran : `AMER : NE MANGE PAS`
+6. _(plan)_ خبيها فبلاصة باردة، ناشفة ومظلمة.
+   - repère FR : Range-les au frais, au sec, dans le noir.
+   - à l'écran : `FRAIS, SEC, NOIR`
+7. _(plan)_ صيفطها فواتساب لداركم.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources européennes (BfR, EFSA) : ce n'est pas du droit marocain. Chaque affirmation retrouvée dans l'avis du BfR.
+- [vérifié] Le vert et les germes signalent un risque de glycoalcaloïdes, des toxines naturelles — BfR (Allemagne), avis n° 010/2018 du 23/04/2018 ; EFSA, 11/08/2020 (composés naturels)
+- [vérifié] Les pommes de terre vieilles, desséchées, vertes ou germées ne conviennent pas à la consommation — BfR, même avis
+- [vérifié] Les parties vertes et les yeux doivent être généreusement retirés — BfR, même avis ; l'EFSA indique que l'épluchage réduit les glycoalcaloïdes de 25 à 75 %
+- [vérifié] Ne pas consommer un plat de pommes de terre au goût amer — BfR, même avis
+- [vérifié] Conserver dans un endroit frais, sombre et sec — BfR, même avis
+
+À ajouter en description : Au moindre doute, jeter. Les jeunes enfants ne devraient pas manger la peau.
+
+Sources : https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf · https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed
+
+**Commentaire à épingler :** Tu les jettes ou tu enlèves les germes ?
+
+**À faire valider par Jaouad :** Vérifier s'il existe une recommandation de l'ONSSA ; la source utilisée est l'institut allemand d'évaluation des risques (BfR).
+
+---
+
+### #87 · Œufs M ou L : le poids n'est pas le même
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 22.0 s`
+
+**Pourquoi ça marche au Maroc :** Explique pourquoi une recette rate parfois ; geste simple avec la balance.
+
+**Promesse :** Les calibres des œufs ont des fourchettes de poids différentes (règle européenne) ; en pâtisserie précise, peser les œufs sans coquille.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme six œufs M puis six œufs L pesés sans coquille sur ta balance, les deux poids affichés.
+
+**Titre à l'écran :** ŒUF M OU L : PÈSE / بيضة M ولا L: وزن
+
+**Script complet**
+
+1. _(plan)_ بيضة M ماشي بحال بيضة L.
+   - repère FR : Un œuf M n'est pas un œuf L.
+2. _(plan)_ ف أوروبا، M من 53 حتى 63 غرام بالقشرة.
+   - repère FR : En Europe, M : 53 à 63 grammes, avec coquille.
+   - à l'écran : `M : 53-63 G`
+3. _(plan)_ و L من 63 حتى 73 غرام.
+   - repère FR : Et L : de 63 à 73 grammes.
+   - à l'écran : `L : 63-73 G`
+4. _(plan)_ ف ستة د البيضات، الفرق يقدر يبان.
+   - repère FR : Sur six œufs, l'écart peut compter.
+   - à l'écran : `SIX ŒUFS : ÇA COMPTE`
+5. _(plan)_ فالحلوى، وزن البيض بلا قشرة.
+   - repère FR : En pâtisserie, pèse-les sans coquille.
+   - à l'écran : `PÈSE SANS COQUILLE`
+6. _(plan)_ وفالمغرب، شوف المقاس على العلبة.
+   - repère FR : Au Maroc, vérifie ce qu'indique la boîte.
+   - à l'écran : `VÉRIFIE LA BOÎTE`
+7. _(plan)_ صيفطها فواتساب للي كيصاوب الكيك.
+   - repère FR : Envoie-le sur WhatsApp à qui fait des gâteaux.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Calibres de l'Union européenne (poids de l'œuf entier), pas droit marocain. La page DGCCRF citée à l'origine refusait l'accès : remplacée par le règlement lui-même.
+- [vérifié] Calibre M : de 53 g à moins de 63 g (œufs de catégorie A, UE) — Règlement délégué (UE) 2023/2465, article 5, paragraphe 1
+- [vérifié] Calibre L : de 63 g à moins de 73 g — Même article
+- [partiel] Sur six œufs, l'écart total peut compter — Déduit des calibres : selon les œufs, l'écart par pièce va de presque nul à près de 20 g
+- [partiel] En pâtisserie précise, peser les œufs sans coquille — Conseil de métier (les calibres incluent la coquille), sans source officielle
+- [vérifié] Les calibres cités sont européens ; l'indication sur les boîtes marocaines est à vérifier — Portée du règlement de l'UE ; contrôle marocain à faire
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://publications.europa.eu/resource/celex/32023R2465
+
+**Commentaire à épingler :** Tu pèses tes œufs pour les gâteaux ?
+
+**À faire valider par Jaouad :** Calibres indiqués sur les œufs vendus au Maroc et norme marocaine (ONSSA) ; les fourchettes citées sont européennes.
+
+---
+
+### #88 · Mayonnaise maison : œuf cru, froid et 24 heures
+
+`risque : élevé` · `période : été` · `durée ≈ 19.0 s`
+
+**Pourquoi ça marche au Maroc :** Très faite l'été et aux invités ; la règle des 24 heures est claire et mémorable.
+
+**Promesse :** La mayonnaise maison contient de l'œuf cru : la préparer juste avant, la garder au froid, ne pas dépasser 24 heures, et pas pour les personnes fragiles.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme un bol de mayonnaise maison couvert, posé au frigo, avec l'heure sur ton téléphone hors champ.
+
+**Titre à l'écran :** MAYONNAISE MAISON : AU FROID / المايونيز: فالبرد
+
+**Script complet**
+
+1. _(plan)_ المايونيز ديال الدار فيها بيض ني.
+   - repère FR : La mayonnaise maison contient de l'œuf cru.
+2. _(plan)_ صاوبها قريب من وقت الماكلة.
+   - repère FR : Prépare-la juste avant de manger.
+   - à l'écran : `JUSTE AVANT`
+3. _(plan)_ وخليها فالبرد حتى للطابلة.
+   - repère FR : Garde-la au froid jusqu'à table.
+   - à l'écran : `AU FROID`
+4. _(plan)_ وما تفوتش أربعة وعشرين ساعة.
+   - repère FR : Jamais au-delà de vingt-quatre heures.
+   - à l'écran : `24 HEURES MAXIMUM`
+5. _(plan)_ البرد ما كيقتلش السالمونيلا، غير كيبطأها.
+   - repère FR : Le froid ne tue pas la salmonelle, il la freine.
+   - à l'écran : `LE FROID NE TUE PAS`
+6. _(plan)_ الدراري الصغار، الحوامل والناس الكبار فالعمر: لا.
+   - repère FR : Jeunes enfants, femmes enceintes, personnes âgées : non.
+   - à l'écran : `FRAGILES : NON`
+7. _(plan)_ صيفطها فواتساب قبل العراضة الجاية.
+   - repère FR : Envoie-le sur WhatsApp avant les prochains invités.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources françaises : ce n'est pas du droit marocain. Les six affirmations se retrouvent dans les pages citées.
+- [vérifié] La mayonnaise maison est une préparation à base d'œuf cru — Ministère français de l'Agriculture, « La salmonellose non typhique »
+- [vérifié] La préparer le plus près possible du moment de la consommation — Même page
+- [vérifié] La maintenir au froid — Même page
+- [vérifié] La consommer dans les 24 heures — Même page
+- [vérifié] Le froid ne tue pas la salmonelle ; il freine seulement sa multiplication, la chaleur la tue — Ministère français de l'Agriculture, « Qu'est-ce que les salmonelles ? » (résiste au froid, tuée par la chaleur) ; OMS, « Cinq clefs » (sous 5 °C la croissance des micro-organismes est ralentie ou interrompue)
+- [vérifié] Les jeunes enfants, femmes enceintes et personnes âgées ne doivent pas consommer d'œufs crus ou peu cuits — Santé publique France, « Salmonellose : la maladie »
+
+À ajouter en description : Jeunes enfants, femmes enceintes, personnes âgées ou immunodéprimées : pas d'œuf cru. Préparation laissée hors froid ou de plus de 24 heures : jeter.
+
+Sources : https://agriculture.gouv.fr/la-salmonellose-non-typhique · https://agriculture.gouv.fr/quest-ce-que-les-salmonelles · https://www.santepubliquefrance.fr/salmonellose/la-maladie · https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-fr.pdf
+
+**Commentaire à épingler :** Ta mayonnaise maison reste combien de temps au frigo ?
+
+**À faire valider par Jaouad :** Consigne ONSSA sur les préparations à base d'œuf cru ; la source est française.
+
+---
+
+### #89 · Poisson d'élevage ou de pêche : lis la mention
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 18.0 s`
+
+**Pourquoi ça marche au Maroc :** Question que beaucoup se posent au marché ; apprend à lire trois informations d'un coup d'œil.
+
+**Promesse :** En Europe, l'étiquette ou l'affiche d'un poisson frais ou congelé doit dire s'il est pêché ou élevé, d'où il vient et s'il a été décongelé ; au Maroc, on le demande au poissonnier.
+
+**Peur ciblée :** Fraude et authenticité · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme ta question au poissonnier, avec son accord : élevage ou pêche, et d'où vient le poisson ?
+
+**Titre à l'écran :** ÉLEVAGE OU PÊCHE : DEMANDE / متربي ولا متصيد، سول
+
+**Script complet**
+
+1. _(plan)_ الحوت يقدر يكون متربي ولا متصيد.
+   - repère FR : Un poisson peut être élevé ou pêché.
+2. _(plan)_ فأوروبا، ليتيكيت ولا لافيش كتقول: pêché ولا élevé.
+   - repère FR : En Europe, l'étiquette ou l'affiche dit pêché ou élevé.
+   - à l'écran : `PÊCHÉ OU ÉLEVÉ`
+3. _(plan)_ وكتقول حتى المنطقة فين تصاد ولا تربى.
+   - repère FR : Elle donne aussi la zone d'origine.
+   - à l'écran : `ZONE INDIQUÉE`
+4. _(plan)_ وحتى واش كان مجمد وذاب.
+   - repère FR : Elle signale aussi un produit décongelé.
+   - à l'écran : `DÉCONGELÉ SIGNALÉ`
+5. _(plan)_ فالسوق سول الحوات على هادشي.
+   - repère FR : Au marché, demande-le au poissonnier.
+   - à l'écran : `DEMANDE AU POISSONNIER`
+6. _(plan)_ صيفطها للي كيشري الحوت فواتساب.
+   - repère FR : Envoie à qui achète le poisson, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Règlement UE 1379/2013, article 35 ; la vidéo dit explicitement « En Europe ». Décret marocain 2-12-389 consulté : nom et origine affichés, pas de mention élevage ou pêche trouvée.
+- [vérifié] Un poisson vendu peut être d'élevage ou de pêche — Règlement (UE) 1379/2013, article 35 §1 b (méthode de production : capturé ou élevé).
+- [vérifié] En Europe, l'étiquette ou l'affiche indique pêché ou élevé — Règlement (UE) 1379/2013, article 35 §1 b (non préemballé : affiche admise). Règle non marocaine.
+- [vérifié] La zone de capture ou d'élevage est indiquée — Même article, §1 c.
+- [vérifié] L'information indique si le produit a été décongelé — Même article, §1 d.
+
+Sources : https://eur-lex.europa.eu/eli/reg/2013/1379/oj · https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf
+
+**Commentaire à épingler :** Élevage ou pêche : tu le demandes à ton poissonnier ?
+
+**À faire valider par Jaouad :** La mention « pêché ou élevé » est une règle de l'Union européenne (règlement 1379/2013, article 35 : pas les conserves). Au Maroc, le décret 2-12-389 (article 10) demande pour les produits primaires une affiche avec la dénomination et le pays d'origine ou le lieu de provenance ; je n'y ai pas trouvé de mention élevage ou pêche. Fais confirmer par l'ONSSA avant d'en dire plus et n'accuse aucun poissonnier.
+
+---
+
+### #91 · Poisson trop petit : il y a une taille minimale
+
+`risque : moyen` · `période : toute l'année` · `durée ≈ 19.5 s`
+
+**Pourquoi ça marche au Maroc :** Un mètre-ruban sur un poisson est une image forte ; le spectateur apprend une règle qu'il peut appliquer en achetant.
+
+**Promesse :** La réglementation marocaine fixe une taille minimale par espèce (dorade royale : 15 cm à la fourche) : on peut la vérifier à l'étal.
+
+**Peur ciblée :** Fraude et authenticité · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une dorade royale mesurée au mètre-ruban, du bout du museau à la fourche de la queue, la taille lue en cm.
+
+**Titre à l'écran :** CERTAINS POISSONS, TAILLE MINIMALE / شي حوت عندو أصغر قياس
+
+**Script complet**
+
+1. _(plan)_ فالمغرب، شي أنواع ديال الحوت عندهم أصغر قياس.
+   - repère FR : Au Maroc, certains poissons ont une taille minimale.
+2. _(plan)_ مثلا la dorade royale: على الأقل 15 سنتيم.
+   - repère FR : La dorade royale, par exemple : au moins 15 cm.
+   - à l'écran : `DORADE ROYALE 15 CM`
+3. _(plan)_ كيتقاس من الفم حتى فين كيتفرق الذيل.
+   - repère FR : On mesure du museau à la fourche.
+   - à l'écran : `MUSEAU À LA FOURCHE`
+4. _(plan)_ وإيلا كان أصغر، القانون كيمنع بيعو.
+   - repère FR : En dessous, la réglementation interdit la vente.
+   - à l'écran : `PLUS PETIT, INTERDIT`
+5. _(plan)_ شوف الطول قبل ما تشري.
+   - repère FR : Regarde la taille avant d'acheter.
+   - à l'écran : `REGARDE LA TAILLE`
+6. _(plan)_ صيفطها للي كيشري الحوت فواتساب.
+   - repère FR : Envoie à qui achète le poisson, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Arrêté marocain n° 1154-88 et ses modifications relu dans la compilation officielle : interdiction de pêcher, transporter, acheter et vendre sous la taille (tolérances au débarquement) ; dorade royale 15 cm à la longueur à la fourche.
+- [vérifié] La réglementation marocaine fixe des tailles marchandes minimales par espèce — Arrêté n° 1154-88 et tableau annexé, compilation du ministère (février 2023).
+- [vérifié] scène 2 : « La dorade royale, par exemple : au moins 15 cm. » — Tableau annexé à l'arrêté n° 1154-88.
+- [vérifié] La mesure se fait à la longueur à la fourche, depuis le museau — Même tableau et définition de la longueur à la fourche.
+- [vérifié] Il est interdit de vendre les poissons sous la taille fixée — Arrêté n° 1154-88, article premier (avec tolérances au débarquement).
+
+Sources : https://www.mpm.gov.ma/wps/wcm/connect/f6920fd3-d8a4-4ec5-b423-e563ef5804dd/arr%C3%AAt%C3%A9+fran%C3%A7ais+f%C3%A9vrier+2023.pdf?MOD=AJPERES
+
+**Commentaire à épingler :** Tu savais qu'il existe une taille minimale pour la dorade ?
+
+**À faire valider par Jaouad :** Tailles lues dans la compilation des arrêtés du ministère de la Pêche maritime (février 2023), arrêté 1154-88, dernière modification du tableau citée : arrêté 3935-21 (décembre 2021). Vérifie qu'aucun texte plus récent ne les a changées (un projet de modification a été évoqué en 2026 pour les petits pélagiques). Des tolérances existent au débarquement : n'accuse aucun vendeur.
+
+---
+
+### #92 · Poisson cru à la maison : d'abord le congélateur
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Les sushis et carpaccios maison sont à la mode ; une règle officielle simple qui surprend.
+
+**Promesse :** Avant de manger du poisson cru chez soi, on le congèle au moins 7 jours à -18 °C contre certains parasites (pas contre tout) ; les personnes fragiles l'évitent.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme un filet de poisson dans un sachet daté posé au congélateur, avec le thermomètre du congélateur visible.
+
+**Titre à l'écran :** POISSON CRU : CONGÈLE D'ABORD / الحوت النيّ: جمدو الأول
+
+**Script complet**
+
+1. _(plan)_ بغيتي تاكل الحوت نيّ، جمدو قبل.
+   - repère FR : Pour manger ton poisson cru, congèle-le avant.
+2. _(plan)_ 7 أيام على الأقل، ف 18 درجة تحت الصفر.
+   - repère FR : Au moins 7 jours, à -18 °C.
+   - à l'écran : `7 JOURS À -18 °C`
+3. _(plan)_ هكا كيموتو شي طفيليات بحال anisakis، ماشي كلشي.
+   - repère FR : Cela détruit certains parasites, comme l'anisakis, pas tout.
+   - à l'écran : `CERTAINS PARASITES SEULEMENT`
+4. _(plan)_ الحاملة، الدراري الصغار، الكبار فالسن، وضعاف المناعة: بلا نيّ.
+   - repère FR : Enceintes, jeunes enfants, seniors, immunité fragile : pas de cru.
+   - à l'écran : `PAS POUR TOUS`
+5. _(plan)_ دوبو فالفريجو، وكولو نيشان ملي يدوب.
+   - repère FR : Décongèle-le au frigo, puis mange-le tout de suite.
+   - à l'écran : `DÉGELÉ AU FRIGO, MANGÉ DE SUITE`
+6. _(plan)_ صيفطها للي كيحب السوشي فواتساب.
+   - repère FR : Envoie à qui aime les sushis, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
+- [vérifié] Le poisson destiné à être mangé cru doit être congelé avant — ANSES, 4 étapes pour bien conserver et préparer le poisson.
+- [vérifié] Au moins 7 jours à -18 °C avant une consommation crue — ANSES, même fiche. Repère français.
+- [vérifié] La congélation détruit certains parasites, dont Anisakis, pas les micro-organismes en général — Même fiche : seule la cuisson élimine les micro-organismes.
+- [vérifié] Femmes enceintes, jeunes enfants, personnes âgées et immunodéprimées évitent le poisson cru. — Ameli (France).
+- [vérifié] Poisson congelé : le décongeler au frigo et le consommer aussitôt. — Ameli : décongeler rapidement et consommer aussitôt.
+
+À ajouter en description : Femmes enceintes, jeunes enfants et personnes à l'immunité fragile : pas de poisson cru, fumé ou insuffisamment cuit (ANSES).
+
+Sources : https://www.anses.fr/sites/default/files/2026-05/Anses-Toxi-poisson.pdf · https://www.ameli.fr/assure/sante/themes/alimentation/poisson-fruits-mer-autres-produits-mer/manger-du-poisson-connaitre-les-risques-immediats-et-les-prevenir
+
+**Commentaire à épingler :** Tu congèles ton poisson avant de le manger cru ?
+
+**À faire valider par Jaouad :** Repère ANSES (France), pas une règle marocaine ; vérifie s'il existe un repère ONSSA et que ton congélateur atteint bien -18 °C (3 étoiles). La congélation ne détruit pas les bactéries (seule la cuisson élimine les micro-organismes) et l'ANSES alerte sur le poisson cru gardé plus de 48 h.
+
+---
+
+### #93 · Poisson congelé : la glace n'est pas du poisson
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 18.0 s`
+
+**Pourquoi ça marche au Maroc :** Argent : personne n'aime payer de l'eau au prix du poisson ; la glace en gros plan est très visuelle.
+
+**Promesse :** Certains filets congelés sont enrobés de glace ; au Maroc, le poids net indiqué sur un produit glazuré ne doit pas la compter : on lit le poids net et on compare le prix au kilo.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme en gros plan un filet congelé avec sa glace, puis le poids net sur ton sachet, marque masquée.
+
+**Titre à l'écran :** LA GLACE N'EST PAS DU POISSON / التلج ماشي حوت
+
+**Script complet**
+
+1. _(plan)_ فالحوت المجمد، التلج ماشي حوت.
+   - repère FR : Sur un filet congelé, la glace n'est pas du poisson.
+2. _(plan)_ شي فيليات مغطيين بطبقة ديال التلج.
+   - repère FR : Certains filets sont enrobés d'une couche de glace.
+   - à l'écran : `UNE COUCHE DE GLACE`
+3. _(plan)_ فالمغرب، poids net ما خاصوش يحسب التلج.
+   - repère FR : Au Maroc, le poids net ne doit pas inclure la glace.
+   - à l'écran : `POIDS NET SANS GLACE`
+4. _(plan)_ قرا مزيان poids net اللي على الساشي.
+   - repère FR : Lis bien le poids net sur le sachet.
+   - à l'écran : `LIS LE POIDS NET`
+5. _(plan)_ وقارن الثمن على الكيلو ديال الحوت.
+   - repère FR : Puis compare le prix au kilo de poisson.
+   - à l'écran : `PRIX AU KILO`
+6. _(plan)_ صيفطها للي كيشري المجمد فواتساب.
+   - repère FR : Envoie à qui achète du surgelé, sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). La version d'origine citait seulement la règle européenne : une règle marocaine existe (arrêté n° 3871-15, article 6) et remplace la mention « En Europe ».
+- [vérifié] scène 2 : « Certains filets sont enrobés d'une couche de glace. » — Arrêté marocain n° 3871-15, article 6 ; règlement (UE) 1169/2011, annexe IX.
+- [vérifié] Au Maroc, le poids net étiqueté d'un produit glazuré ne comprend pas la glace — Arrêté n° 3871-15 du 20 novembre 2015 (BO n° 6466 du 19/05/2016), article 6, texte lu sur le site de l'ONSSA. Même règle dans l'UE (règlement 1169/2011, annexe IX, point 5).
+- [vérifié] Le poids net se lit sur l'étiquette du sachet — Décret n° 2-12-389, article 11 (mentions obligatoires des produits préemballés) et arrêté n° 3871-15 pris pour son application.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.3871-15.FR.pdf · https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf · https://eur-lex.europa.eu/eli/reg/2011/1169/oj
+
+**Commentaire à épingler :** Tu lis le poids net sur le sachet de poisson congelé ?
+
+**À faire valider par Jaouad :** Arrêté marocain n° 3871-15 (20 novembre 2015), article 6 : confirme auprès de l'ONSSA qu'il est toujours en vigueur. Le poids perdu à la décongélation contient aussi de l'eau de la chair, pas seulement la glace : une pesée maison ne prouve pas une fraude. N'accuse aucun vendeur et ne montre aucune marque.
+
+---
+
+### #94 · Miel : pas avant 1 an
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.0 s`
+
+**Pourquoi ça marche au Maroc :** Geste qu'on rencontre dans certaines familles (miel sur la tétine ou dans le biberon) ; consigne simple, officielle, utile à partager.
+
+**Promesse :** L'OMS demande aux parents et aux proches de ne pas donner de miel à un nourrisson de moins d'un an (botulisme infantile).
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme un pot de miel fermé posé loin d'un biberon vide sur la table de ta cuisine, sans toucher au biberon.
+
+**Titre à l'écran :** PAS DE MIEL AVANT 1 AN / ما تعطيوش العسل قبل العام
+
+**Script complet**
+
+1. _(plan)_ العسل ماشي للبيبي اللي ما سدّش العام.
+   - repère FR : Le miel, pas pour un bébé de moins d'un an.
+2. _(plan)_ منظمة الصحة العالمية هي اللي كتقول هادشي.
+   - repère FR : C'est l'Organisation mondiale de la santé qui le dit.
+   - à l'écran : `L'ALERTE DE L'OMS`
+3. _(plan)_ العسل يقدر يكون فيه spores ديال واحد البكتيريا.
+   - repère FR : Le miel peut contenir des spores d'une bactérie.
+   - à l'écran : `DES SPORES POSSIBLES`
+4. _(plan)_ لا فالرضاعة، لا على la tétine.
+   - repère FR : Ni dans le biberon, ni sur la tétine.
+   - à l'écran : `NI BIBERON NI TÉTINE`
+5. _(plan)_ إلا عندك شي شك، سول الطبيب ديالو.
+   - repère FR : En cas de doute, demande à son médecin.
+   - à l'écran : `DEMANDE AU MÉDECIN`
+6. _(plan)_ صيفط هاد الفيديو لشي أم ولا أب.
+   - repère FR : Envoie cette vidéo à un parent.
+   - à l'écran : `ENVOIE À UN PARENT`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. La consigne « pas de miel avant 1 an » est dans la fiche OMS sur le botulisme. Aucun texte marocain cherché ni trouvé : la vidéo l'attribue bien à l'OMS.
+- [vérifié] Ne pas donner de miel avant l'âge d'un an — sources citées : OMS
+- [vérifié] La mise en garde vient de l'OMS — Même fiche.
+- [vérifié] Le miel peut contenir des spores de la bactérie — sources citées : OMS
+- [partiel] Ni biberon ni tétine — Application de la consigne « ne pas donner de miel » ; la fiche ne cite ni le biberon ni la tétine.
+- [partiel] En cas de doute, demander au médecin — Conseil de prudence, pas une phrase de la fiche.
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Conseil général : en cas de doute, demandez au médecin de votre enfant.
+
+Sources : https://www.who.int/news-room/fact-sheets/detail/botulism
+
+**Commentaire à épingler :** Vous saviez qu'on évite le miel avant 1 an ?
+
+**À faire valider par Jaouad :** Faire confirmer par un pédiatre ou le ministère de la Santé la formulation pour le Maroc ; ne rien ajouter sur les symptômes dans la vidéo.
+
+---
+
+### #96 · Colorants des décors de gâteau : la mention européenne
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Les décors colorés finissent sur les gâteaux d'anniversaire et de fête ; une liste de codes se vérifie en quelques secondes.
+
+**Promesse :** Six colorants (E102, E104, E110, E122, E124, E129) doivent porter en Europe une mention sur l'activité et l'attention des enfants.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme au dos d'un sachet de décors acheté chez toi la ligne des colorants en gros plan, marque cachée avec le pouce ou du papier.
+
+**Titre à l'écran :** SIX COLORANTS, UNE MENTION / 6 colorants وجملة وحدة
+
+**Script complet**
+
+1. _(plan)_ فالديكور ديال الكيك، قرا les colorants.
+   - repère FR : Sur un décor de gâteau, lis les colorants.
+2. _(plan)_ كيتكتبو بالسمية ولا برقم فيه E.
+   - repère FR : En toutes lettres ou en code E.
+   - à l'écran : `NOM OU CODE E`
+3. _(plan)_ فأوروبا، ستة منهم فيهم تحذير.
+   - repère FR : En Europe, six d'entre eux portent un avertissement.
+   - à l'écran : `6 AVEC AVERTISSEMENT UE`
+4. _(plan)_ E102، E104، E110، E122، E124، E129.
+   - repère FR : E102, E104, E110, E122, E124, E129.
+   - à l'écran : `REPÈRE CES CODES`
+5. _(plan)_ التحذير كيقول: يقدرو يأثرو على النشاط والانتباه ديال الدراري.
+   - repère FR : La mention : effet possible sur l'activité et l'attention des enfants.
+   - à l'écran : `ATTENTION DES ENFANTS`
+6. _(plan)_ هادي قاعدة أوروبية. فالمغرب، قرا المكونات.
+   - repère FR : Règle européenne. Au Maroc, lis les ingrédients.
+   - à l'écran : `LIS LES INGRÉDIENTS`
+7. _(plan)_ صيفطها للي كيصاوب الحلوى للدراري.
+   - repère FR : Envoie-le à qui fait les gâteaux des enfants.
+   - à l'écran : `PARTAGE AUX PARENTS`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; contre-vérifié sur les sources ouvertes le 26 déc. 2026. Avertissement : règlement européen, pas la loi marocaine. L'écriture des colorants par leur nom ou leur numéro est aussi exigée au Maroc (décret 2-12-389, article 18).
+- [vérifié] Les colorants figurent dans les ingrédients par leur nom ou leur numéro — UE : règlement n° 1169/2011, annexe VII partie C. Maroc : décret n° 2-12-389, article 18 (nom de catégorie suivi du nom spécifique ou du numéro d'identification).
+- [vérifié] Six colorants imposent une mention supplémentaire dans l'UE — Règlement (CE) n° 1333/2008, article 24 et annexe V. Exceptions : marquage des viandes, décor des coquilles d'œuf, boissons de plus de 1,2 % d'alcool.
+- [vérifié] Les six codes sont E102, E104, E110, E122, E124, E129 — Annexe V du règlement n° 1333/2008.
+- [vérifié] La mention dit que le colorant peut avoir un effet indésirable sur l'activité et l'attention chez les enfants
+- [partiel] Au Maroc, lire la liste des ingrédients — Conseil de lecture. L'annexe II du décret marocain ouvert ne contient pas cet avertissement ; d'autres textes n'ont pas été vérifiés.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Avertissement imposé par l'Union européenne ; la réglementation marocaine peut différer.
+
+Sources : https://eur-lex.europa.eu/eli/reg/2008/1333/eng · https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng · https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Vous lisez la ligne des colorants sur les décors ?
+
+**À faire valider par Jaouad :** Le décret marocain 2-12-389 (version ONSSA ouverte) impose le nom ou le numéro des additifs, mais son annexe II ne prévoit pas cet avertissement ; vérifier auprès de l'ONSSA qu'aucun autre texte sur les additifs ne l'impose. La vidéo dit bien « règle européenne ».
+
+---
+
+### #97 · Épices au-dessus de la cuisinière : mauvaise place
+
+`risque : faible` · `période : toute l'année` · `durée ≈ 17.5 s`
+
+**Pourquoi ça marche au Maroc :** Geste d'organisation immédiat dans toutes les cuisines ; la vapeur qui entre dans le pot surprend.
+
+**Promesse :** La chaleur, la vapeur et la lumière abîment arôme et couleur : ranger les épices dans un placard fermé loin du feu, avec une cuillère sèche.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme ton étagère d'épices près du feu, puis la nouvelle place dans un placard fermé.
+
+**Titre à l'écran :** ÉPICES : LOIN DU FEU / العطرية: بعيدة على العافية
+
+**Script complet**
+
+1. _(plan)_ العطرية فوق البوطة ماشي ف بلاصتها.
+   - repère FR : Les épices au-dessus du feu : mauvaise place.
+2. _(plan)_ السخونية والبخار كيطيرو الريحة واللون.
+   - repère FR : Chaleur et vapeur abîment arôme et couleur.
+   - à l'écran : `CHALEUR + VAPEUR`
+3. _(plan)_ ما ترشش من البوكال فوق الطنجرة.
+   - repère FR : Ne saupoudre pas le pot sur la marmite.
+   - à l'écran : `PAS SUR LA MARMITE`
+4. _(plan)_ خود بمعلقة ناشفة.
+   - repère FR : Prends avec une cuillère sèche.
+   - à l'écran : `CUILLÈRE SÈCHE`
+5. _(plan)_ خبيها ف البلاكار مسدودة، بعيدة على الضو.
+   - repère FR : Range-les au placard, loin de la lumière.
+   - à l'écran : `PLACARD, DANS LE NOIR`
+6. _(plan)_ شمها: إلا ضعافت الريحة، بدلها.
+   - repère FR : Sens-les : arôme faible, remplace-les.
+   - à l'écran : `SENS L'ARÔME`
+7. _(plan)_ صيفطها فواتساب لداركم.
+   - repère FR : Envoie-le à ta famille sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Sources universitaires américaines. « Ou ta main » retiré (non sourcé).
+- [vérifié] L'air, la lumière, l'humidité et la chaleur accélèrent la perte d'arôme et de couleur
+- [vérifié] Ne pas saupoudrer les épices directement du pot au-dessus d'une marmite fumante — University of Georgia ; University of Maine Extension, bulletin 3109 (la vapeur apporte de l'humidité et favorise les moisissures)
+- [vérifié] Utiliser une cuillère sèche — Mêmes sources
+- [vérifié] Garder dans un récipient fermé, dans un endroit sombre, frais et sec, loin de la cuisinière
+- [vérifié] Sentir l'épice pour juger sa force
+
+Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples · https://extension.umaine.edu/publications/3109e
+
+**Commentaire à épingler :** Tes épices sont rangées où ?
+
+**À faire valider par Jaouad :** Aucune vérification marocaine nécessaire ; conseils d'universités américaines.
+
+---
+
+### #98 · Mention « épices » : ce que ce mot peut regrouper
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Décodage d'étiquette surprenant et utile aux familles avec un proche allergique.
+
+**Promesse :** Dans une liste d'ingrédients européenne, des épices sous 2 % du poids peuvent être regroupées sous « épices » ; les allergènes, eux, doivent être signalés.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme une liste d'ingrédients avec le mot « épices » et un allergène mis en gras, sans montrer la marque.
+
+**Titre à l'écran :** ÉPICES : LE MOT QUI REGROUPE / épices: كلمة كتجمع بزاف
+
+**Script complet**
+
+1. _(plan)_ كلمة épices فالتيكيت تقدر تجمع بزاف ديال الأسماء.
+   - repère FR : Le mot « épices » peut regrouper plusieurs noms.
+2. _(plan)_ فأوروبا، إلا ما فاتوش جوج فالمية، يقدرو يتجمعو.
+   - repère FR : En Europe, jusqu'à deux pour cent, on peut regrouper.
+   - à l'écran : `EUROPE : JUSQU'À 2 %`
+3. _(plan)_ ولكن الزنجلان والموتارد والكرافس خاصهم يبانو.
+   - repère FR : Mais sésame, moutarde, céleri doivent apparaître.
+   - à l'écran : `SÉSAME, MOUTARDE, CÉLERI`
+4. _(plan)_ وكيتكتبو باينين على باقي المكونات.
+   - repère FR : Ils sont mis en évidence dans la liste.
+   - à l'écran : `MIS EN ÉVIDENCE`
+5. _(plan)_ إلا عندك لالرجي، قلب على هاد الأسماء.
+   - repère FR : Allergie : cherche ces noms dans la liste.
+   - à l'écran : `ALLERGIE : VÉRIFIE`
+6. _(plan)_ وفالمغرب القاعدة تقدر تختلف: قرا التيكيت.
+   - repère FR : Au Maroc, la règle peut différer : vérifie.
+   - à l'écran : `AU MAROC : VÉRIFIE`
+7. _(plan)_ صيفطها فواتساب للي عندو لالرجي.
+   - repère FR : Envoie-le sur WhatsApp à un proche allergique.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Contre-vérification du 26/12/2026 : sources rouvertes. Source : règlement de l'Union européenne (version d'origine de 2011, ouverte sur le site de l'Office des publications car EUR-Lex bloque les robots), pas droit marocain. À confirmer par un humain : la règle marocaine (décret n° 2-12-389).
+- [vérifié] Dans l'UE, les épices n'excédant pas 2 % du poids de la denrée peuvent être désignées « épices » ou « mélange d'épices » — Règlement (UE) n° 1169/2011, annexe VII, partie B, point 7
+- [vérifié] Sésame, moutarde et céleri sont des allergènes à déclaration obligatoire — Même règlement, annexe II (céleri, moutarde, graines de sésame) et article 9
+- [vérifié] L'allergène est mis en évidence par une impression qui le distingue du reste de la liste — Même règlement, article 21, paragraphe 1, point b
+- [partiel] Cette règle est européenne ; la règle marocaine n'a pas été vérifiée — Champ du règlement de l'UE ; texte marocain d'étiquetage non consulté
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : Personne allergique : lire l'étiquette à chaque achat et demander au vendeur en cas de vrac.
+
+Sources : https://publications.europa.eu/resource/celex/32011R1169
+
+**Commentaire à épingler :** Quelqu'un chez toi est allergique au sésame ou à la moutarde ?
+
+**À faire valider par Jaouad :** Règle marocaine sur la mention « épices » et les allergènes (décret n° 2-12-389 sur l'étiquetage, ONSSA) : la source est le règlement européen.
+
+---
+
+### #99 · Allergènes : où les trouver sur une étiquette
+
+`risque : élevé` · `période : toute l'année` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Utile à toutes les familles qui reçoivent des invités ou des enfants ; la règle est marocaine et se voit sur le paquet.
+
+**Promesse :** Au Maroc, les allergènes doivent ressortir dans la liste d'ingrédients, par exemple par le caractère, le style ou la couleur du fond : on cherche ce qui est écrit autrement.
+
+**Peur ciblée :** Décoder l'étiquette · **vague :** 4 · En réserve (toute l'année)
+
+**Plan réel à filmer (1 plan) :** Filme en gros plan une liste d'ingrédients à toi avec un allergène imprimé différemment, marque cachée.
+
+**Titre à l'écran :** L'ALLERGÈNE DOIT RESSORTIR / اللي كيدير الحساسية خاصو يبان
+
+**Script complet**
+
+1. _(plan)_ المكون اللي كيدير الحساسية خاصو يبان.
+   - repère FR : L'ingrédient allergène doit ressortir dans la liste.
+2. _(plan)_ قلب على شي كلمة مكتوبة بطريقة خرى.
+   - repère FR : Cherche le mot imprimé différemment.
+   - à l'écran : `GRAS, COULEUR, STYLE`
+3. _(plan)_ بحال الحليب، البيض، الكاوكاو، الجلجلان.
+   - repère FR : Par exemple : lait, œuf, arachide, sésame.
+   - à l'écran : `LAIT, ŒUF, ARACHIDE, SÉSAME`
+4. _(plan)_ وحتى القمح، الحوت، واللوز.
+   - repère FR : Et aussi le blé, le poisson, les amandes.
+   - à l'écran : `BLÉ, POISSON, FRUITS À COQUE`
+5. _(plan)_ إلا ما كانتش اللائحة، قلب على contient.
+   - repère FR : Sans liste, cherche le mot « contient ».
+   - à l'écran : `LE MOT CONTIENT`
+6. _(plan)_ إلا عندك حساسية، عاود قراها كل مرة.
+   - repère FR : Allergique : relis l'étiquette à chaque achat.
+   - à l'écran : `RELIS À CHAQUE ACHAT`
+7. _(plan)_ صيفطها فالواتساب للوالدين فعائلتك.
+   - repère FR : Envoie-la sur WhatsApp aux parents de ta famille.
+   - à l'écran : `ENVOIE AUX PARENTS`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Liste et mise en évidence reprises du décret marocain ; la vidéo ne cite que quelques familles sur les 14.
+- [vérifié] Les allergènes doivent être mis en évidence dans l'étiquetage. — Décret n° 2-12-389, art. 19 : impression qui les distingue clairement (caractère, style ou couleur du fond).
+- [vérifié] Lait, œufs, arachides et sésame sont dans la liste officielle. — Décret n° 2-12-389, annexe I, points 3, 5, 7 et 11.
+- [vérifié] scène 4 : « Et aussi le blé, le poisson, les amandes. » — Décret n° 2-12-389, annexe I, points 1, 4 et 8.
+- [vérifié] Sans liste d'ingrédients, l'allergène est annoncé avec le terme « contient ». — Décret n° 2-12-389, art. 19, deuxième alinéa.
+- [partiel] Relire l'étiquette à chaque achat quand on est allergique. — Conseil de prudence : une recette peut changer ; non formulé dans le décret.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+À ajouter en description : En cas d'allergie, suis l'avis de ton médecin ; en cas de réaction, appelle les secours.
+
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c2.pdf
+
+**Commentaire à épingler :** Dans ta famille, quel aliment faut-il surveiller ?
+
+**À faire valider par Jaouad :** Jaouad vérifie que l'annexe I et l'article 19 du décret n° 2-12-389 sont à jour (liste de 14 familles). Produits non préemballés (vrac, traiteur) : demander au vendeur, la mise en évidence ne s'y voit pas.
+
+---
+
+## Recette express + secret de chef  (9 idées)
 _Une recette de tous les jours avec UN geste de pro qui change tout._
 
 ### #08 · Œufs durs de l'Iftar
@@ -2950,7 +5596,7 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 
 ### #44 · Poulet rôti croustillant sans friture
 
-`risque : faible` · `période : toute l'année` · `score : 14.6` · `durée ≈ 22.0 s`
+`risque : faible` · `période : toute l'année` · `score : 14.6` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** La volaille est la viande la plus consommée. L'obsession nationale pour les fêtes et les repas de famille est d'avoir la peau du poulet mhamer bien croustillante. L'astuce du séchage au froid utilise le frigo comme outil de chef.
 
@@ -2977,9 +5623,9 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
 2. _(plan)_ ما تغسلش الدجاجة. نشفها بـ papier absorbant.
    - repère FR : Ne lave pas le poulet. Sèche-le avec du papier absorbant.
    - à l'écran : `NE LAVE PAS, SÈCHE`
-3. _(plan)_ ملحها قبل بساعات، بلا تغطية فالفريجو.
-   - repère FR : Sale-le quelques heures avant, découvert au frigo.
-   - à l'écran : `SEL + FRIGO DÉCOUVERT`
+3. _(plan)_ ملحها قبل بساعات، فعلبة مسدودة، فالتحت فالفريجو.
+   - repère FR : Sale-le quelques heures avant, boîte fermée, en bas du frigo.
+   - à l'écran : `SEL + BOÎTE EN BAS`
 4. _(plan)_ التاني: الفران. بدا بسخانة قوية، وعاد خفض.
    - repère FR : Deuxième secret : le four. Commence très chaud, puis baisse.
    - à l'écran : `CHAUD PUIS ON BAISSE`
@@ -2993,19 +5639,74 @@ Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.fsai.ie/ge
    - repère FR : Envoie-le à quelqu'un qui cuisine chez toi.
    - à l'écran : `ENVOIE À CELUI QUI CUISINE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web) ; ce script n'est pas passé par le vérificateur automatique (crédit Gemini épuisé). Reformaté le 6 déc. 2026 (format sans avatar) : mêmes affirmations, texte raccourci.
-- [vérifié] scène 2 : « Ne lave pas le poulet. Sèche-le avec du papier absorbant. » — Technique de chef largement documentée
+**Vérification :** `à revoir (corrigé)` — Rédigé et vérifié par Claude (recherche web). Corrigé après une relecture croisée des 100 scripts.
+- [vérifié] La volaille crue se garde en bas du frigo, dans un récipient fermé ou bien emballée. — CDC (États-Unis).
+- [partiel] Sécher la peau et saler à l'avance aide à obtenir une peau croustillante. — Technique de cuisine.
 - [vérifié] Ne pas laver le poulet cru : cela disperse les bactéries par éclaboussures — CDC/USDA (voir la vidéo « Laver le poulet »)
 - [vérifié] Cuisson du poulet à 74 °C à cœur — USDA/FSIS
 - [partiel] Four très chaud au début puis température réduite — Technique de chef ; les températures exactes dépendent du four
 
-⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
-Sources : https://www.food.gov.uk/print/pdf/node/16746
+Sources : https://www.food.gov.uk/print/pdf/node/16746 · https://www.cdc.gov/food-safety/foods/chicken.html
 
 **Commentaire à épingler :** Croustillant ou tendre ?
 
-**À faire valider par Jaouad :** Préciser que le poulet cru au frigo doit être sur l'étagère du bas pour ne pas goutter sur d'autres aliments (règle HACCP basique).
+**À faire valider par Jaouad :** Poulet cru : en bas du frigo, récipient fermé (CDC, États-Unis). Cuisson à 74 °C à cœur.
+
+---
+
+### #70 · Légumes secs : jeter l'eau de trempage et bien faire bouillir
+
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 21.5 s`
+
+**Pourquoi ça marche au Maroc :** Geste de la veille, très courant au Ramadan (harira, pois chiches, haricots) ; des durées nettes à retenir.
+
+**Promesse :** L'EFSA : tremper les légumes secs 6 à 12 heures, changer l'eau et bouillir au moins une demi-heure réduit la plupart des lectines.
+
+**Peur ciblée :** Gestes de pro · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme des haricots secs trempés la veille, leur eau jetée dans l'évier, puis la casserole qui bout à gros bouillons avec un minuteur.
+
+**Titre à l'écran :** L'EAU DU TREMPAGE : JETTE-LA / الما ديال التنقاع: كبّو
+
+**Script complet**
+
+1. _(plan)_ الما اللي نقّعتي فيه القطاني، كبّو.
+   - repère FR : L'eau de trempage des légumes secs, jette-la.
+2. _(plan)_ نقّعهم من 6 حتى 12 ساعة.
+   - repère FR : Trempe-les 6 à 12 heures.
+   - à l'écran : `TREMPAGE 6 À 12 H`
+3. _(plan)_ بدّل الما، وطيّبهم فما جديد.
+   - repère FR : Change d'eau et cuis dans de l'eau neuve.
+   - à l'écran : `DE L'EAU NEUVE`
+4. _(plan)_ خليهم يغليو مزيان على الأقل نص ساعة.
+   - repère FR : Fais bouillir au moins une demi-heure.
+   - à l'écran : `BOUILLIR 30 MINUTES`
+5. _(plan)_ القطاني النية ولا اللي ما طابتش تقدر تمرّض.
+   - repère FR : Crus ou mal cuits, ils peuvent rendre malade.
+   - à l'écran : `MAL CUITS : RISQUE`
+6. _(plan)_ البخار بوحدو ما كيخدمش بحال الغليان.
+   - repère FR : La vapeur seule est moins efficace.
+   - à l'écran : `VAPEUR : MOINS EFFICACE`
+7. _(plan)_ صيفطها للي كيوجد الحمص فرمضان.
+   - repère FR : Envoie-le à qui prépare les pois chiches.
+   - à l'écran : `ENVOIE AU CUISINIER`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web), 26 déc. 2026. Conseils de l'EFSA (2026) sur les lectines ; applicables surtout aux haricots.
+- [vérifié] Changer l'eau après le trempage — sources citées : EFSA
+- [vérifié] Tremper 6 à 12 heures — sources citées : EFSA
+- [vérifié] Faire bouillir au moins une demi-heure à 100 °C — EFSA, même page.
+- [vérifié] Des légumes secs crus ou pas assez cuits peuvent donner nausées, vomissements et douleurs — EFSA, même page (surtout les haricots, lectine PHA).
+- [vérifié] La cuisson à la vapeur est moins efficace — sources citées : EFSA
+
+À ajouter en description : Suivez aussi les indications de l'emballage ; les durées varient selon le légume.
+
+Sources : https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa
+
+**Commentaire à épingler :** Vous jetez l'eau de trempage ou vous la gardez ?
+
+**À faire valider par Jaouad :** Avis européen (EFSA, janv. 2026), pas marocain ; les durées varient selon le légume, à confirmer par Jaouad. Sujet proche de la vidéo de la banque « Cuisson express Loubia » : harmoniser le conseil de trempage.
 
 ---
 

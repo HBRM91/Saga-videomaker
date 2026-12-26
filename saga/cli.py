@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, products, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
+from . import __version__, bank, captions, config, db, ideas, learn, llm, pipeline, plan as planner, products, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -374,6 +374,14 @@ def cmd_studio(a) -> None:
     print(studio.export(Path(a.out)))
 
 
+def cmd_db(a) -> None:
+    if a.query:
+        for sid, title in db.search(" ".join(a.query)):
+            print(f"{sid:<8} {title}")
+    else:
+        print(db.build())
+
+
 def cmd_load_bank(a) -> None:
     print(f"{bank.load_bank(Path(a.bundle), a.lang, a.rank)} scripts loaded as projects (pending approval)")
 
@@ -459,6 +467,8 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("bundle"); sp.add_argument("--lang", choices=["fr"], default=None); sp.add_argument("--rank", type=int, nargs="*", default=None)
     sp = add("studio", cmd_studio, "validate docs/studio/studio.json and write the web studio data (docs/bank/site/studio.json)")
     sp.add_argument("--out", default="docs/bank/site")
+    sp = add("db", cmd_db, "rebuild the database of every script in the website (`saga db <words>` searches it)")
+    sp.add_argument("query", nargs="*")
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)

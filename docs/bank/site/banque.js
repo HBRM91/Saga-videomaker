@@ -94,7 +94,7 @@ function rcard(r){
   const c=el('div','card'); const h=el('button','head'); h.type='button';
   const t=el('div','t'); t.append(el('span','n',r.id.toUpperCase()), document.createTextNode(r.titre));
   const tags=el('div','tags'); const stTag=el('span','tag s-'+stateOf(r),ST[stateOf(r)]); r._stTag=stTag;
-  tags.append(stTag, el('span','tag cat',catOf(r)), el('span','tag',(D.series&&D.series[r.serie])||r.serie), el('span','tag peur',r.peur), el('span','tag vague',VAGUE[r.vague]), el('span','tag risk-medium','à scripter et sourcer'));
+  tags.append(stTag, el('span','tag cat',catOf(r)), el('span','tag',(D.series&&D.series[r.serie])||r.serie), el('span','tag peur',r.peur), el('span','tag vague',VAGUE[r.vague]), r.banque?el('span','tag statut','script écrit : n° '+r.banque):el('span','tag risk-medium','à scripter et sourcer'));
   h.append(t,tags); h.onclick=()=>c.classList.toggle('open');
   const b=el('div','body');
   b.append(suiviBox(r.id,'idee',()=>{const v=stateOf(r); stTag.textContent=ST[v]; stTag.className='tag s-'+v; dash();}));
@@ -147,6 +147,8 @@ MOUNT.banque=async function(){
   try{
     [DATA,D]=await Promise.all([BANQUE,STUDIO]); RES=[...(D.idees_reserve||[]),...(()=>{try{return JSON.parse(localStorage.getItem('studio.reserve_ajout')||'[]');}catch(_){return [];}})()];
     D.series=Object.fromEntries(DATA.map(e=>[e.idea.series,e.idea.series_fr]));
+    document.querySelector('.subtabs button[data-v="bank"]').textContent='Banque · '+DATA.length+' scripts';
+    document.querySelector('.subtabs button[data-v="reserve"]').textContent='Réserve · '+RES.length+' idées';
     const series=[...new Map(DATA.map(e=>[e.idea.series,e.idea.series_fr||e.idea.series]))];
     series.forEach(([k,v])=>{const o=el('option','',v); o.value=k; $('#fs').append(o);});
     [...new Set(DATA.map(e=>e.idea.publish_window||''))].filter(Boolean).forEach(w=>{const o=el('option','',w); o.value=w; $('#fw').append(o);});
@@ -155,7 +157,9 @@ MOUNT.banque=async function(){
     SUIVI.STATES.forEach(([v,l])=>$('#fst').append(new Option(l,v)));
     DATA.forEach(e=>e._card=card(e)); RES.forEach(r=>r._rcard=rcard(r));
     ['q','fs','fr','fw','fv','fp','fc','fst','so'].forEach(id=>$('#'+id).addEventListener('input',()=>{window._fst=$('#fst').value; render(); dash();}));
-    document.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{view=b.dataset.v; document.querySelectorAll('.subtabs button').forEach(x=>x.classList.toggle('on',x===b)); $('#fst').value=''; window._fst=''; render(); dash();});
+    document.querySelectorAll('.subtabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.subtabs button').forEach(x=>x.classList.toggle('on',x===b));
+      const base=b.dataset.v==='base'; $('#banque').classList.toggle('show-base',base); if(base){BASEVIEW.mount($('#base-view')); return;}
+      view=b.dataset.v; $('#fst').value=''; window._fst=''; render(); dash();});
     render(); dash(); document.addEventListener('suivi:sync',()=>{render(); dash();});
   }catch(err){$('#list').textContent='Impossible de charger les données.';}
 };

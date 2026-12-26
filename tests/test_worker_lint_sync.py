@@ -48,6 +48,6 @@ def test_worker_lint_matches_python_check_text():
     names = {"sante": "promesse", "unite": "unité", "marque": "marque"}
     for text, got in zip(texts, js):
         assert {(names[c], t.lower()) for c, t in got} == {(k, t.lower()) for k, t in _py(text, rules)}, text
-    # les 50 scripts de la banque passent sans problème bloquant
+    # tous les scripts de la banque passent sans problème bloquant
     bank_js = js[len(CORPUS):]
     assert all(not g for g in bank_js)

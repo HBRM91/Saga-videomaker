@@ -1,4 +1,4 @@
-import functools, http.server, pathlib, threading
+import functools, http.server, json, pathlib, threading
 import pytest
 
 pw = pytest.importorskip("playwright.sync_api")
@@ -418,6 +418,27 @@ def test_reserve_categories_filter_and_keyword_chips(browser, base_url):
     page.click('.subtabs button[data-v="bank"]')
     page.select_option("#fc", "Huiles et matières grasses")
     assert 1 <= int(page.inner_text("#count").split()[0]) <= 50
+    assert not errors
+    ctx.close()
+
+
+def test_every_script_is_listed_and_searchable(browser, base_url):
+    ctx, page, errors = open_page(browser, base_url, 1280, 900)
+    page.click('.subtabs button[data-v="base"]')
+    page.wait_for_selector("#base-list .card")
+    total = len(json.loads((SITE / "base.json").read_text(encoding="utf-8")))
+    assert page.inner_text("#base-count").endswith(f"sur {total}")
+    assert not page.is_visible("#list") and not page.is_visible("#dash")
+    page.select_option("#base-kind", "podcast")
+    assert int(page.inner_text("#base-count").split()[0]) == 12
+    page.select_option("#base-kind", "")
+    page.fill("#base-q", "cumin")
+    page.click("#base-list .card .head")
+    assert page.locator("#base-list .card.open .scene").count() >= 3
+    labels = " ".join(page.locator("#base-list .card.open .scene .lab").all_inner_texts()).lower()
+    assert "accroche" in labels and "hook" not in labels and "step" not in labels      # French only for Jaouad
+    page.click('.subtabs button[data-v="bank"]')
+    assert page.is_visible("#list") and not page.is_visible("#base-view")
     assert not errors
     ctx.close()
 

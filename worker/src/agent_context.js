@@ -64,7 +64,7 @@ export function readSubject({ files, rank, reserve, input }) {
 // Plan de la semaine : titres de la banque + suivi nettoyé. valide / publie ne sont jamais proposés (et l'IA ne les écrit jamais).
 export function readPlan({ files, suivi, jours }) {
   const st = sanitizeSuivi(suivi);
-  const cands = banqueOf(files).filter(e => e.idea && !['valide', 'publie'].includes(st[e.rank]?.s)).slice(0, 60);
+  const cands = banqueOf(files).filter(e => e.idea && !['valide', 'publie'].includes(st[e.rank]?.s)).slice(0, 150);
   const titres = cands.map(e => `${e.rank}. ${e.idea.working_title} [${st[e.rank]?.s || 'idee'}]`).join('\n');
   return {
     sujet: { type: 'libre', titre: jours === 1 ? '1 jour de tournage' : jours + ' jours de tournage' }, sources: [],

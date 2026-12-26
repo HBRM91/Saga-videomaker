@@ -95,3 +95,16 @@ Quatre fonctions du site (`docs/bank/site/`), toutes sans nouvelle clé :
 - **Fichiers** : `premium.css` (surcouche, aucun hex), `tokens.css` (jetons), `img/laiton-*.webp` (Unsplash, Adhitya Sibikumar, crédité), page de connexion dans `worker/src/handler.js`.
 - Service worker en `studio-v8`.
 - **Vocabulaire « maison de cuisine »** (revue du chef, 19 déc. 2026) : groupes du menu Le service / La cuisine / La salle / La maison; Commentaires = « Retours de salle », Veille = « Marché du jour », Fabrique = « Mise en place », Copilote = « Sous-chef ». Les identifiants techniques (`commentaires`, `veille`, `fabrique`, `/api/chat`) ne changent pas; le manuel (`docs/studio/studio.json` → `aide`) utilise les nouveaux noms.
+
+## Base de tous les scripts
+
+`saga db` réunit dans une seule base les scripts vidéo, les reels vie réelle, les épisodes de podcast, les posts et carrousels LinkedIn, et la réserve d’idées.
+
+| Fichier | Rôle |
+|---|---|
+| `docs/bank/site/base.json`, `base.csv` | sous-onglet « Tous les scripts » de la Banque (recherche, filtres, export tableur) |
+| `docs/bank/base/scripts.sql` | schéma et données : `sqlite3 scripts.db < scripts.sql` |
+| `output/scripts.db` | la base SQLite (`saga db miel` pour chercher) |
+
+Tables : `scripts`, `lines`, `claims`, `sources`, `ideas`, `keywords`, `search` (plein texte, sans accents). Identifiants : `V001` vidéo, `R001` reel, `P001` podcast, `L001` post, `C001` carrousel, `rs-…` idée de la réserve.
+Le suivi de production (tourné, monté, publié) n’est pas dans cette base. Les fichiers JSON restent la source : après toute modification, relancer `saga db`. Le chargement dans Cloudflare D1 efface puis recrée ces seules tables ; il n’est pas fait sans « go » explicite.

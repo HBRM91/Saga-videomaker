@@ -96,9 +96,9 @@ def _bank():
     return json.loads((pathlib.Path(__file__).resolve().parent.parent / "docs" / "bank" / "banque.json").read_text(encoding="utf-8"))
 
 
-def test_the_50_bank_scripts_match_the_avatar_free_format():
+def test_the_bank_scripts_match_the_avatar_free_format():
     bank = _bank()
-    assert len(bank) == 50
+    assert len(bank) == 100
     # the test config keeps legacy talking-head series; the shipped one is avatar-free everywhere, so lint against that
     series = config.series()["series"]
     saved = {k: v.get("avatar") for k, v in series.items()}
