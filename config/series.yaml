@@ -63,6 +63,7 @@ series:
   reflexe:
     name_fr: "Le Réflexe du Chef"
     name_ary: "ريفلاكس الشيف"
+    tag: "#LeRéflexeDuChef"     # hashtag de la série : obligatoire dans les légendes Instagram et TikTok (saga/package.py)
     weight: 5
     claim_risk: medium          # "ce que l'industrie fait" = affirmations vérifiables -> fact-check obligatoire, wording prudent ("souvent", "certains")
     avatar: none                # FORMAT SANS AVATAR : voix off + b-roll + mots-clés à l'écran, aucun lip-sync (voir docs/FORMAT_REFLEXE.md)

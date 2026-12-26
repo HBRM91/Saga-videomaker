@@ -1,11 +1,11 @@
 # Compliance checklist (not legal advice)
 
-## 1. Label the AI avatar and voice (mandatory)
-The avatar is AI-generated and the voice is synthetic, and both look/sound realistic. Each post pack lists the exact setting:
+## 1. Label AI images, video and voice (mandatory)
+Any realistic AI-generated image, video or voice needs the platform label, not only an avatar. The post pack asks for it unless every scene is filmed (`shot.mode: real`); if the voice is synthetic, label it even then. Each post pack lists the exact setting:
 - **TikTok:** turn on the **AI-generated content** label when posting.
-- **Instagram Reels:** add the **AI info** label (advanced options).
-- **YouTube Shorts:** answer **Yes** to "altered or synthetic content" (realistic person/voice made with AI).
-Why: all three require it for realistic synthetic people, unlabelled posts can be removed or limited, and honesty is part of the brand. Keep the real chef's credentials in the bio.
+- **Instagram Reels:** switch on **Add AI label** before sharing.
+- **YouTube Shorts:** answer **Yes** to "altered or synthetic content".
+Why: all three require it for realistic synthetic media, unlabelled posts can be removed or limited, and honesty is part of the brand. Keep the real chef's credentials in the bio. After posting, record the answer with `saga published`; `saga status` flags a missing label.
 
 ## 2. Consent for likeness and voice
 The avatar is based on Jaouad's own photo. Keep his written consent to (a) the use of his likeness, (b) any cloned voice. If a cloned voice is created from his recordings, keep the source files and the consent with the voice ID.

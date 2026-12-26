@@ -501,6 +501,10 @@ Soit l’idée n’a pas de source officielle enregistrée, soit le texte enfrei
 
 Par Aujourd’hui, et rien d’autre. Ton menu ne montre que sept pages. Le reste est là quand tu veux aller plus loin.
 
+**Mes vidéos font peu de vues. Que vérifier d’abord ?**
+
+Ouvre le « Statut du compte » dans Instagram et garde une capture. Active l’étiquette IA sur chaque vidéo qui contient des images ou une voix générées. Ensuite seulement, compare les premières secondes : un seul objet du quotidien, le problème visible tout de suite, le titre lisible dès la première image. Avec peu de vidéos, rien n’est prouvé : on teste.
+
 ## Les règles de l'assistant
 
 1. L’assistant écrit des brouillons. Rien n’est final tant que tu ne l’as pas relu.

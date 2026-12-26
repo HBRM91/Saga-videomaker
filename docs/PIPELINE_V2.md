@@ -85,6 +85,9 @@ contact sheet are the real check.
 file or spec voids it. It is a rule, not a lock: Claude never runs it without that yes. Real footage (`mode: real`)
 goes through the same checklist and approval.
 
+The still of scene 1 has one more question, in French: sound off and without captions, one large subject shows the problem
+itself, with a cross or "NON" planned if the gesture shown is wrong or unsafe. This is a hypothesis under test, not a proven rule.
+
 ## Engines and costs (checked 26 Dec 2026)
 | Model | Use | Credits | Status |
 |---|---|---|---|

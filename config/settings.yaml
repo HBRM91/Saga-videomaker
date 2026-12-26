@@ -64,7 +64,9 @@ captions:
   mode: word_pop                  # 2-3 words at a time, current word highlighted
   font_ary: "Noto Sans Arabic"
   font_latin: "Noto Sans"
-  size: 92
+  size: 92                        # French / Latin captions, titles and stamps
+  size_ary: 142                   # Arabic captions (digits ~48 px = 2.5 % of 1920)
+  latin_in_ary: 0.643             # inside an Arabic line, Latin font size = Arabic size x this (same digit height)
   color: "#FFFFFF"
   highlight: "#FFD23F"
   outline: 9

@@ -4,7 +4,9 @@ from __future__ import annotations
 import random
 import hashlib
 import json
+import re
 import shutil
+import subprocess
 from pathlib import Path
 
 from . import captions, config, media, store, visuals
@@ -168,13 +170,23 @@ def verify(path: Path) -> list[str]:
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
     d, problems = float(info["format"]["duration"]), []
     if not v or (int(v["width"]), int(v["height"])) != (1080, 1920):
-        problems.append("not 1080x1920")
+        problems.append("pas en 1080x1920")
     if not a:
-        problems.append("no audio track")
+        problems.append("pas de piste audio")
     if d > 180:
-        problems.append(f"{d:.0f}s is over 3 minutes (Shorts/Reels limit)")
+        problems.append(f"{d:.0f} s : plus de 3 minutes (limite Shorts/Reels)")
     if d < 8:
-        problems.append(f"only {d:.0f}s: too short to build retention")
+        problems.append(f"seulement {d:.0f} s : trop court pour retenir")
     if path.stat().st_size > 280 * 1024 * 1024:
-        problems.append("file over 280 MB")
+        problems.append("fichier de plus de 280 Mo")
     return problems
+
+
+def first_cut(path: Path) -> float | None:
+    """Time of the first change of shot (ffmpeg scene detection), None when there is none."""
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-an", "-vf", "select='gt(scene,0.3)',showinfo",
+                        "-frames:v", "1", "-f", "null", "-"], capture_output=True, text=True)
+    if p.returncode != 0:
+        raise media.MediaError(f"détection des plans impossible : {p.stderr[-300:]}")
+    m = re.search(r"pts_time:([\d.]+)", p.stderr)
+    return float(m.group(1)) if m else None

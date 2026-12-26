@@ -143,8 +143,10 @@
    "Unités marocaines : °C, g/kg, ml/L, dirhams. Aucun °F, oz, lb.",
    "Aucune marque, aucun logo, aucun texte lisible sur un emballage montré.",
    "Les images IA ne servent jamais de preuve : une vraie étiquette ou une source officielle apparaît.",
-   "Étiquette « contenu généré par IA » activée sur la plateforme si des images ou une voix sont générées.",
+   "Étiquette IA activée avant de partager (Instagram : « Add AI label ») dès qu’une image, une vidéo ou une voix réaliste est générée. Sans elle, le reel n’est pas recommandé aux non-abonnés.",
    "Fin de vidéo : action de partage (WhatsApp) ; commentaire épinglé prêt.",
+   "Le titre est entier et lisible dès la toute première image, et la couverture est celle du dossier.",
+   "Au maximum 5 hashtags, dont #LeRéflexeDuChef ; légende courte, une seule demande à la fin.",
    "Vrai/faux : validation humaine explicite avant publication."
   ],
   "gestion_de_crise": [
@@ -154,7 +156,7 @@
   ],
   "persona": {
    "name": "Chef Jaouad",
-   "handle": "@jaouads.recipes",
+   "handle": "@jaouadsrecipes",
    "one_liner": "Le chef qui lit l'étiquette à ta place : 30 ans de normes agro-alimentaires, expliqués en 30 secondes.",
    "expertise": [
     "Chef de cuisine professionnel",
@@ -199,7 +201,7 @@
    ],
    "visuels": [
     "Photo : Jaouad en veste de cuisine, regard caméra, lumière naturelle, fond cuisine ou marché.",
-    "Bannière bordeaux et crème : « Le chef qui lit l'étiquette à ta place » + @jaouads.recipes.",
+    "Bannière bordeaux et crème : « Le chef qui lit l'étiquette à ta place » + @jaouadsrecipes.",
     "Pas d'image IA pour la photo de profil : la confiance passe par le vrai visage."
    ],
    "checklist": [
@@ -9829,6 +9831,10 @@
    {
     "q": "Je trouve qu’il y a trop de choses. Par où commencer ?",
     "r": "Par Aujourd’hui, et rien d’autre. Ton menu ne montre que sept pages. Le reste est là quand tu veux aller plus loin."
+   },
+   {
+    "q": "Mes vidéos font peu de vues. Que vérifier d’abord ?",
+    "r": "Ouvre le « Statut du compte » dans Instagram et garde une capture. Active l’étiquette IA sur chaque vidéo qui contient des images ou une voix générées. Ensuite seulement, compare les premières secondes : un seul objet du quotidien, le problème visible tout de suite, le titre lisible dès la première image. Avec peu de vidéos, rien n’est prouvé : on teste."
    }
   ],
   "regles_ia": [

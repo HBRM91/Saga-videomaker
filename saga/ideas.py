@@ -67,6 +67,8 @@ def propose(n: int = 12, theme: str | None = None, series_key: str | None = None
                    for k, v in ser.items() if not series_key or k == series_key}
     inbox = INBOX_FILE().read_text(encoding="utf-8").strip() if INBOX_FILE().exists() else ""
     learn = json.loads(LEARN_FILE().read_text(encoding="utf-8")) if LEARN_FILE().exists() else None
+    if learn:
+        learn.pop("reels", None)          # the per-reel figures stay in the file; the prompt needs the summaries only
     system = llm.prompt("ideas", brand=llm.brand_context(), series=series_view, market=(config.CONFIG_DIR / "market_morocco.md").read_text(encoding="utf-8"),
                         hooks=(config.PROMPT_DIR / "hooks.md").read_text(encoding="utf-8"))
     user = json.dumps({

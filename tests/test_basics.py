@@ -76,6 +76,6 @@ def test_fusha_check_matches_whole_words_only():
     import copy
     s = copy.deepcopy(SCRIPT)
     s["scenes"][2]["text"] = "الأنزيمات والأنواع بزاف"                     # contains the letters of 'لأن' but is Darija
-    assert not any("fusha" in w for w in scr.lint(s)[1])
+    assert not any("fusha" in m for m in sum(scr.lint(s), []))
     s["scenes"][2]["text"] = "حيت لأن الما ساخن"
-    assert any("fusha" in w for w in scr.lint(s)[1])
+    assert any("fusha" in e for e in scr.lint(s)[0])                       # an error, not only a warning

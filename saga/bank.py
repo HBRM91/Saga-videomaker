@@ -130,6 +130,9 @@ _EN = {"the", "and", "of", "is", "that", "for", "with", "as", "are", "this", "wh
 LINT_FR = [(r"HEALTH-CLAIM wording detected.*", "formulation de type allégation santé détectée : à réécrire ou à faire valider"),
            (r"home test without an explicit limit.*", "test maison sans limite explicite (« indice, pas une analyse de laboratoire »)"),
            (r"fusha words detected.*", "mots d'arabe littéraire détectés dans un texte en darija"),
+           (r"fusha words in a Darija script \((.*)\):.*", r"mots d'arabe littéraire dans un texte en darija (\1) : à dire en darija"),
+           (r"hook_title\.(\w+): no caption font can draw '(.*)' \(.*", r"titre (\1) : le signe « \2 » manque dans les polices des sous-titres (risque de case vide à l'écran)"),
+           (r"scene (\d+) on_screen: no caption font can draw '(.*)' \(.*", r"mot à l'écran de la scène \1 : le signe « \2 » manque dans les polices des sous-titres (risque de case vide à l'écran)"),
            (r"hook is long.*", "l'accroche est longue (idéalement moins de 14 mots)"),
            (r"scene (\d+): (\d+) words.*", r"scène \1 : \2 mots (long pour une scène)"),
            (r"scene (\d+): broll_prompt is long.*", r"scène \1 : description du plan trop longue")]

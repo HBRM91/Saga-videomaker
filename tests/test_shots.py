@@ -255,6 +255,24 @@ def first_pixel(video: Path, tmp_path: Path) -> tuple:
         return im.convert("RGB").getpixel((100, 100))
 
 
+FIRST_IMAGE = "Son coupé et sans sous-titres"
+
+
+def test_only_the_first_still_is_asked_whether_it_shows_the_problem_without_sound(tmp_path):
+    proj = make_project()
+    jobs = stills.still_jobs(proj)
+    asked = {j["id"]: [q["question"] for q in j["checklist"] if q["question"].startswith(FIRST_IMAGE)] for j in jobs}
+    assert len(asked["s01"]) == 1 and not any(v for k, v in asked.items() if k != "s01"), asked
+    assert "« NON »" in asked["s01"][0] and "croix" in asked["s01"][0]
+    for j in jobs:
+        stills.attach(proj, j["id"], fake_image(tmp_path / f"{j['id']}.png"))
+    todo = {x["id"]: x["checklist"] for x in stills.qa(proj)}
+    assert todo["s01"] == jobs[0]["checklist"] and not any(q["question"].startswith(FIRST_IMAGE) for q in todo["s02"])
+    answers = answer_all(proj)
+    answers["s01"]["answers"][todo["s01"][-1]["id"]] = False
+    assert FIRST_IMAGE in stills.import_qa(proj, answers)["s01"]
+
+
 def test_a_replaced_still_reaches_the_final_video(tmp_path):
     proj = make_project(changes={"1": still(PROMPT)})
     stills_done(proj, tmp_path, "red")

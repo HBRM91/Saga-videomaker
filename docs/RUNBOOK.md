@@ -27,12 +27,16 @@
 | 9. Look at each `final.mp4` once: you are the last quality gate | | 10 min |
 | 10. Schedule from `post.md` (TikTok/Reels: `final.mp4`; YouTube: `final_clean.mp4` + SRT files) | | 15 min |
 
+**Before posting** any MP4, also one edited outside the pipeline: `saga precheck final.mp4 --caption legende.txt` (errors exit 1; answer the six questions on the contact sheet).
+**After posting:** `saga published <video> --url <link> --ai-label oui|non --caption-file legende.txt --music "<title>"`; `saga status` flags a missing AI label or a caption that differs from the pack.
+**Caption rules** (`saga import-package` refuses a breach): at most 5 hashtags, the series tag, at most 300 characters before the hashtags (aim for 220), no "comment this word" or "tag friends" bait. Aim for one call to action (warning only).
+
 ## Every day (10 minutes per post)
 - Reply to the first 10 comments with a question back. Pin one comment.
 - Paste follower questions/doubts into `data/inbox.txt`, one per line. The idea engine prioritises them.
 
 ## Every 2 weeks
-- Export analytics (TikTok Studio -> Analytics -> Download data) and run `saga learn export.csv`; read `double_down`, `stop_or_fix` and run the proposed experiments.
+- Export analytics (TikTok Studio -> Analytics -> Download data, or Instagram Insights) and run `saga learn export.csv`. It prints sends/reach, likes/reach and watch time/duration per reel against the account median (8 posts minimum) and the posts without AI label. In session mode, ask Claude for the written analysis.
 - When the Darija wording has needed no corrections for ~10 videos, set `workflow.review: risky` in `config/settings.yaml` to auto-approve low-risk series (never `vrai_faux`).
 
 ## If something fails

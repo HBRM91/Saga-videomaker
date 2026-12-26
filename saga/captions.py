@@ -8,12 +8,21 @@ from __future__ import annotations
 import copy
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
+
+from PIL import ImageFont
 
 from . import align, api, config, media, script as scr, store, stt
 
 _AR = re.compile(r"[؀-ۿ]")
 _END = re.compile(r"[.!?؟…،,;:]$")
+_UNIT = re.compile(r"(?:%|°C|g|kg|ml|mL|L|DH|درهم|دراهم)[.,;:!?؟،؛…)]*")
+_NUMBER = re.compile(r"\S*\d\S*(?: (?:°C|g|kg|ml|mL|L|DH)\b)?")   # its Latin letters (°C, DH) say nothing about the line's direction
+_LATIN = re.compile(r"[0-9]|[^\s!,\-.:«»\u0600-\u06ff\u200b-\u2011]")   # figures, and all Noto Sans Arabic lacks (%, °, a-z, =)
+_AR_RUN = re.compile(r"([\u0600-\u06ff]+|[.,:!]+$)")                # inside such a token, what stays in the Arabic font
+_AR_LETTER = re.compile(r"[\u0621-\u064a\u0671-\u06d3]")
+_MIRROR = str.maketrans("()[]<>«»", ")(][><»«")
 
 
 def ass_color(hex_rgb: str, alpha: int = 0) -> str:
@@ -42,6 +51,21 @@ def is_rtl(text: str) -> bool:
         if c.isalpha():
             return bool(_AR.match(c))
     return False
+
+
+def line_rtl(words: list[str]) -> bool:
+    """Direction of a line in a Darija video: right-to-left as soon as it holds an Arabic word, even when it starts with a
+    Latin one ('ONSSA كيقول'), and also when it is only figures. Figures and their units ('135 °C') say nothing."""
+    text = _NUMBER.sub(" ", " ".join(words))
+    return bool(_AR_LETTER.search(text)) or not any(c.isalpha() for c in text)
+
+
+def rtl_mark(text: str) -> str:
+    """libass reads each run left-to-right, which throws the punctuation at the edge of an Arabic run to the wrong side
+    ('لا!', 'رخيصة.'): a right-to-left mark on both ends keeps it where an Arabic reader expects it."""
+    if text and _AR_LETTER.search(text) and not (text[0].isalpha() and text[-1].isalpha()):
+        return f"\u200f{text}\u200f"
+    return text
 
 
 def esc(t: str) -> str:
@@ -80,9 +104,20 @@ def build_words(proj: store.Project, ledger: api.Ledger | None = None) -> list[l
 
 
 # ------------------------------------------------------------------ ASS generation
+def join_units(words: list[dict]) -> list[dict]:
+    """A number and its unit ('0,8' '%', '135' '°C') are one token: never split by a chunk or a line break."""
+    out: list[dict] = []
+    for w in words:
+        if out and out[-1]["text"][-1:].isdigit() and _UNIT.fullmatch(w["text"]):
+            out[-1] = {**out[-1], "text": f"{out[-1]['text']} {w['text']}", "end": w["end"]}
+        else:
+            out.append(w)
+    return out
+
+
 def chunk(words: list[dict], max_words: int = 3, max_chars: int = 22) -> list[list[dict]]:
     chunks, cur, chars = [], [], 0
-    for w in words:
+    for w in join_units(words):
         if cur and (len(cur) >= max_words or chars + len(w["text"]) > max_chars):
             chunks.append(cur)
             cur, chars = [], 0
@@ -96,28 +131,39 @@ def chunk(words: list[dict], max_words: int = 3, max_chars: int = 22) -> list[li
     return chunks
 
 
-def _two_lines(tokens: list[str]) -> str:
-    """Join tokens with spaces; break into two balanced lines when long."""
-    total = sum(len(t) for t in tokens) + len(tokens) - 1
-    if total <= 14 or len(tokens) < 2:
-        return " ".join(tokens)
-    best, best_gap = 1, 10 ** 9
-    for k in range(1, len(tokens)):
-        gap = abs(sum(len(t) for t in tokens[:k]) - sum(len(t) for t in tokens[k:]))
-        if gap < best_gap:
-            best, best_gap = k, gap
-    return " ".join(tokens[:best]) + r"\N" + " ".join(tokens[best:])
+@lru_cache(maxsize=None)
+def _font(name: str) -> ImageFont.FreeTypeFont:
+    return ImageFont.truetype(str(config.ROOT / "assets" / "fonts" / name), 1000)
 
 
-def build_ass(script: dict, timeline: dict, words: list[list[dict]], out: Path, hook_langs: list[str] | None = None) -> Path:
-    st, cap, rn = config.settings(), config.settings()["captions"], config.settings()["render"]
+def _width(text: str, arabic: bool) -> float:
+    """Rendered width of `text` per unit of ASS font size (libass: Fontsize = the font's ascent + descent)."""
+    def w(part: str, name: str) -> float:
+        f = _font(name)
+        return f.getlength(part) / sum(f.getmetrics())
+    if not arabic:
+        return w(text, "NotoSans-Bold.ttf")
+    k = config.settings()["captions"]["latin_in_ary"]
+    return sum(k * w(x, "NotoSans-Bold.ttf") if _LATIN.search(x) else w(x, "NotoSansArabic-Bold.ttf") for x in _AR_RUN.split(text) if x)
+
+
+def _safe_width() -> int:
+    z, cap = config.platforms()["safe_zone"], config.settings()["captions"]
+    return config.settings()["render"]["width"] - z["left"] - z["right"] - 2 * (cap["outline"] + 7)   # outline + shadow
+
+
+def _ar_fonts(fs: int) -> tuple[str, str]:
+    """Override tags (Arabic run, Latin run) for an Arabic line of size `fs`; Latin digits come out as tall as the Arabic font's."""
+    cap = config.settings()["captions"]
+    return (rf"\fn{cap['font_ary']}\fs{fs}", rf"\fn{cap['font_latin']}\fs{round(fs * cap['latin_in_ary'])}")
+
+
+def _header() -> str:
+    cap, rn = config.settings()["captions"], config.settings()["render"]
     W, H = rn["width"], rn["height"]
     base, hi = ass_color(cap["color"]), ass_color(cap["highlight"])
-    y = int(H * cap["y_ratio"])
     size = cap["size"]
-    cx = W // 2 - 45   # nudge left: the right-hand UI column (like/share) is ~150 px wide
-
-    head = f"""[Script Info]
+    return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
 PlayResY: {H}
@@ -126,7 +172,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: CapAr,{cap['font_ary']},{size},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,150,0,1
+Style: CapAr,{cap['font_ary']},{cap['size_ary']},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,150,0,1
 Style: CapLat,{cap['font_latin']},{int(size*0.95)},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,150,0,1
 Style: HookLat,{cap['font_latin']},{int(size*1.25)},{hi},{hi},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
 Style: HookAr,{cap['font_ary']},{int(size*1.25)},{base},{base},&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,{cap['outline']+3},4,5,70,150,0,1
@@ -137,31 +183,77 @@ Style: StampLat,{cap['font_latin']},{int(size*0.72)},&H00151515,&H00151515,{hi},
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ev: list[str] = []
 
-    # 1) hook title in the first seconds (languages configured in brand.yaml).
-    #    On an avatar shot the title starts BELOW THE COLLAR (face_safe_top = 47% of the height; the chin of the reference
-    #    stills is at ~43%), one compact line per language, never over the face.
+
+def _hook_events(script: dict, hook_langs: list[str] | None = None, cover: bool = False) -> list[str]:
+    """Hook title in the first seconds (languages configured in brand.yaml), complete from frame 0 so it is also the cover.
+    On an avatar shot the title starts BELOW THE COLLAR (face_safe_top = 47% of the height; the chin of the reference
+    stills is at ~43%), never over the face. It always ends above the captions; a cover has none, so it only has to stay
+    above the platform UI."""
+    cap, rn = config.settings()["captions"], config.settings()["render"]
+    W, H = rn["width"], rn["height"]
+    base = ass_color(cap["color"])
+    cx = W // 2 - 45
     hook_s = float(rn.get("hook_seconds", 2.4))
     ht = script.get("hook_title") or {}
     langs = hook_langs or config.brand()["language"].get("on_screen_hook", ["fr", "ary"])
-    first_is_avatar = script["scenes"][0].get("visual") == "avatar"
+    first_is_avatar = bool(script.get("scenes")) and script["scenes"][0].get("visual") == "avatar"
     top = int(H * (cap.get("face_safe_top", 0.47) if first_is_avatar else 0.19))
-    pop = r"{\fad(100,160)\fscx82\fscy82\t(0,180,\fscx100\fscy100)}"
+
+    blocks: list[tuple[str, list[list[str]], int]] = []   # (language, lines of words, font size)
     for lang in [x for x in ("fr", "en", "es", "ary", "ar") if x in langs]:
-        style, per_char = _hook_style(lang), (0.46 if lang in ("ary", "ar") else 0.56)
-        txt = esc(ht.get(lang, "")).strip()
-        if not txt:
+        toks = [w["text"] for w in join_units([{"text": t, "end": 0} for t in esc(ht.get(lang, "")).split()])]
+        if not toks:
             continue
-        base_fs = int(size * 1.05)
-        fs = int(min(base_fs, 880 / (max(len(txt), 1) * per_char)))
-        lines = 1
-        if fs < 62:                      # too long for one line: two lines at a readable size
-            txt, lines = _two_lines(txt.split()), 2
-            fs = int(min(base_fs, 880 / (max(len(txt) / 2 + 1, 1) * per_char)))
+        arabic = lang in ("ary", "ar")
+        full = int((cap["size_ary"] if arabic else cap["size"]) * 1.05)
+
+        def fit(lines):
+            return int(min(full, _safe_width() / max(_width(" ".join(x), arabic) for x in lines)))
+
+        lines, fs = [toks], fit([toks])
+        two = [[toks[i] for i in g] for g in _split_lines(toks)]
+        if fs < full and fit(two) > fs:          # not full size on one line: two lines, bigger
+            lines, fs = two, fit(two)
+        blocks.append((lang, lines, fs))
+
+    cap_size = cap["size_ary"] if script.get("language") in ("ary", "ar") else int(cap["size"] * 0.95)
+    room = int(H * cap["y_ratio"]) - cap_size - cap["outline"] - top          # down to the top of a two-line caption
+    if cover:
+        room = H - config.platforms()["safe_zone"]["bottom"] - top
+    height = sum(len(ls) * int(fs * 1.3) for _, ls, fs in blocks) + 10 * (len(blocks) - 1)
+    shrink = min(1.0, room / height) if blocks else 1.0
+
+    ev: list[str] = []
+    for lang, lines, fs in blocks:
+        fs = int(fs * shrink)
+        arabic = lang in ("ary", "ar")
+        if arabic and any(_LATIN.search(t) for x in lines for t in x):   # digits, %, Latin words: own font
+            rtl = line_rtl([t for x in lines for t in x])
+            txt = r"\N".join(_line_markup(x, -1, rtl, base, base, _ar_fonts(fs)) for x in lines)
+        else:
+            txt = r"\N".join(rtl_mark(" ".join(x)) if arabic else " ".join(x) for x in lines)
         lh = int(fs * 1.3)
-        ev.append(f"Dialogue: 2,{ass_time(0.05)},{ass_time(hook_s)},{style},,0,0,0,,{{\\an5\\pos({cx},{top + lines * lh // 2})\\fs{fs}}}{pop}{txt}")
-        top += lines * lh + 10
+        ev.append(f"Dialogue: 2,{ass_time(0)},{ass_time(hook_s)},{_hook_style(lang)},,0,0,0,,{{\\an5\\pos({cx},{top + len(lines) * lh // 2})\\fs{fs}\\fad(0,160)}}{txt}")
+        top += len(lines) * lh + 10
+    return ev
+
+
+def hook_ass(script: dict, out: Path) -> Path:
+    """ASS file with only the hook title, at time 0 (1080x1920): burned on the cover image."""
+    out.write_text(_header() + "\n".join(_hook_events(script, cover=True)) + "\n", encoding="utf-8")
+    return out
+
+
+def build_ass(script: dict, timeline: dict, words: list[list[dict]], out: Path, hook_langs: list[str] | None = None) -> Path:
+    cap, rn = config.settings()["captions"], config.settings()["render"]
+    W, H = rn["width"], rn["height"]
+    base, hi = ass_color(cap["color"]), ass_color(cap["highlight"])
+    y = int(H * cap["y_ratio"])
+    cx = W // 2 - 45   # nudge left: the right-hand UI column (like/share) is ~150 px wide
+
+    # 1) hook title
+    ev = _hook_events(script, hook_langs)
 
     # 2) per-scene keyword stamps (below the chin on avatar scenes, upper third on b-roll)
     free = str(config.series()["series"].get(script.get("series"), {}).get("avatar", "")).lower() == "none"
@@ -170,8 +262,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if kw and tsc["n"] > 1:
             t0 = tsc["start"] + 0.1
             t1 = tsc["end"] if free else min(tsc["end"], t0 + 2.4)   # avatar-free format: the keyword stays for the whole shot
-            style = "StampAr" if is_arabic(kw) else "StampLat"
+            style = "StampAr" if _AR_LETTER.search(kw) else "StampLat"   # one Arabic word makes it a right-to-left stamp
             ys = int(H * (cap.get("face_safe_top", 0.47) + 0.035 if sc.get("visual") == "avatar" else 0.30))
+            if style == "StampAr":
+                toks = [w["text"] for w in join_units([{"text": t, "end": 0} for t in kw.split()])]
+                if any(_LATIN.search(t) for t in toks):     # digits, %, Latin words: own font, as in the captions
+                    kw = _line_markup(toks, -1, line_rtl(toks), "&H00151515", "&H00151515", _ar_fonts(int(cap["size"] * 0.72)))
+                else:
+                    kw = rtl_mark(kw)
             ev.append(f"Dialogue: 2,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{ys})\\fad(100,120)}}{kw}")
 
     banner = rn.get("guide_banner")
@@ -180,9 +278,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
     # 3) word-pop captions. Chunks never overlap: the last word of a chunk is clamped to the next chunk's start.
     all_chunks = [ch for sc_words in words for ch in chunk(sc_words)]
+    arabic = any(_AR.search(w["text"]) for ch in all_chunks for w in ch)   # Darija video: every chunk gets the Arabic size
     for ci, ch in enumerate(all_chunks):
         tokens = [esc(w["text"]) for w in ch]
-        style = "CapAr" if is_arabic(" ".join(tokens)) else "CapLat"
+        style, fonts = "CapLat", None
+        if arabic:
+            widest = max(_width(" ".join(tokens[i] for i in g), True) for g in _split_lines(tokens))
+            style, fonts = "CapAr", _ar_fonts(int(min(cap["size_ary"], _safe_width() / widest)))
         nxt = all_chunks[ci + 1][0]["start"] if ci + 1 < len(all_chunks) else float("inf")
         for i, w in enumerate(ch):
             t0 = w["start"]
@@ -190,8 +292,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             if t1 - t0 < 0.03:
                 continue
             anim = r"{\fscx92\fscy92\t(0,110,\fscx100\fscy100)}" if i == 0 else ""
-            ev.append(f"Dialogue: 1,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{y})}}{anim}{chunk_markup(tokens, i, base, hi)}")
-    out.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+            ev.append(f"Dialogue: 1,{ass_time(t0)},{ass_time(t1)},{style},,0,0,0,,{{\\an5\\pos({cx},{y})}}{anim}{chunk_markup(tokens, i, base, hi, fonts)}")
+    out.write_text(_header() + "\n".join(ev) + "\n", encoding="utf-8")
     return out
 
 
@@ -208,31 +310,56 @@ def _split_lines(plain: list[str]) -> list[list[int]]:
     return [list(range(best)), list(range(best, len(plain)))]
 
 
-def _line_markup(tokens: list[str], hi: int, rtl: bool, base: str, hl: str) -> str:
+def _font_runs(text: str, color: str, rtl: bool, fonts: tuple[str, str]) -> str:
+    """One block of an Arabic-video line with each run in the font that has its glyphs. A block that mixes runs
+    ('20 درهم', 'وcassia', '4°C،') is emitted in reverse order too, for the same libass reason as below."""
+    parts = [text]
+    if _LATIN.search(text):   # spaces are items of their own, so they stay between the same two runs when reversed
+        parts = [x for p in _AR_RUN.split(text) for x in re.split(r"^(\s+)|(\s+)$", p) if x]
+    def run(p: str) -> str:
+        if p.isspace():
+            return p
+        latin = _LATIN.search(p)
+        if rtl and not any(c.isalnum() for c in p):
+            p = p.translate(_MIRROR)          # a bracket alone in its run is not mirrored by libass
+        elif rtl:
+            p = rtl_mark(p)
+        return f"{{\\c{color}{fonts[1] if latin else fonts[0]}}}{p}"
+
+    return "".join(run(p) for p in (reversed(parts) if rtl else parts))
+
+
+def _line_markup(tokens: list[str], hi: int, rtl: bool, base: str, hl: str, fonts: tuple[str, str] | None = None) -> str:
     """One caption line with word `hi` highlighted.
 
     libass (without whole-text layout, the ffmpeg default) lays colour-override blocks out left-to-right even in an
     RTL paragraph. So for RTL lines we emit the blocks in REVERSE logical order, one block per word (consecutive
     Latin words stay together so 'papier absorbant' keeps its natural order). Verified pixel-wise in tests/.
     """
+    foreign = [not _AR.search(t) for t in tokens]
+    # a lone sign ('=') next to an Arabic word is not part of the Latin phrase on its other side
+    latin = [f and (any(c.isalnum() for c in t) or (0 < i < len(tokens) - 1 and foreign[i - 1] and foreign[i + 1]))
+             for i, (t, f) in enumerate(zip(tokens, foreign))]
     units: list[list[int]] = []
-    for i, t in enumerate(tokens):
-        latin = not _AR.search(t)
-        if rtl and units and latin and not _AR.search(tokens[units[-1][-1]]):
+    for i in range(len(tokens)):
+        if rtl and units and latin[i] and latin[i - 1]:
             units[-1].append(i)
         else:
             units.append([i])
     if rtl:
         units.reverse()
-    return " ".join(f"{{\\c{hl if hi in u else base}}}" + " ".join(tokens[i] for i in u) for u in units)
+    blocks = [(hl if hi in u else base, " ".join(tokens[i] for i in u)) for u in units]
+    if fonts:   # libass merges neighbours of identical style into one run (and reverses their words again): vary the shadow alpha by 1
+        return " ".join(_font_runs(t, rf"{c}\4a&H9{6 + n % 2}&", rtl, fonts) for n, (c, t) in enumerate(blocks))
+    return " ".join(f"{{\\c{c}}}{t}" for c, t in blocks)
 
 
-def chunk_markup(tokens: list[str], hi: int, base: str, hl: str) -> str:
-    rtl = is_rtl(" ".join(tokens))
+def chunk_markup(tokens: list[str], hi: int, base: str, hl: str, fonts: tuple[str, str] | None = None) -> str:
+    rtl = line_rtl(tokens) if fonts else is_rtl(" ".join(tokens))
     lines = _split_lines(tokens)
     out = []
     for idxs in lines:
-        out.append(_line_markup([tokens[i] for i in idxs], hi - idxs[0] if hi in idxs else -1, rtl, base, hl))
+        out.append(_line_markup([tokens[i] for i in idxs], hi - idxs[0] if hi in idxs else -1, rtl, base, hl, fonts))
     return r"\N".join(out)
 
 
@@ -284,7 +411,7 @@ def cues(words: list[list[dict]], max_chars: int = 38, max_lines: int = 2) -> li
     out = []
     for sc in words:
         cur: list[dict] = []
-        for w in sc:
+        for w in join_units(sc):
             width = sum(len(x["text"]) + 1 for x in cur) + len(w["text"])
             if cur and (width > max_chars * max_lines or (_END.search(cur[-1]["text"]) and width > max_chars * 0.5)):
                 out.append(cur); cur = []
@@ -294,9 +421,9 @@ def cues(words: list[list[dict]], max_chars: int = 38, max_lines: int = 2) -> li
     res = []
     for i, c in enumerate(out):
         nxt = out[i + 1][0]["start"] if i + 1 < len(out) else float("inf")
-        text = " ".join(w["text"] for w in c)
-        if len(text) > max_chars and " " in text:   # two balanced lines
-            toks = text.split()
+        toks = [w["text"] for w in c]
+        text = " ".join(toks)
+        if len(text) > max_chars and len(toks) > 1:   # two balanced lines
             k = min(range(1, len(toks)), key=lambda j: abs(len(" ".join(toks[:j])) - len(" ".join(toks[j:]))))
             text = " ".join(toks[:k]) + "\n" + " ".join(toks[k:])
         res.append({"start": c[0]["start"], "end": min(c[-1]["end"] + 0.25, nxt - 0.02), "text": text})

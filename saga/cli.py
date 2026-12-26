@@ -134,12 +134,43 @@ def cmd_import_ideas(a) -> None:
 def cmd_import_package(a) -> None:
     from . import package
     p = _p(a.project)
-    store.write_json(p.path("post_copy.json"), _load_json(a.file))
+    copy = _load_json(a.file)
+    errors, warnings = package.lint_copy(copy, p.script["series"])
+    if errors:
+        raise SystemExit("Texte de publication refusé :\n  - " + "\n  - ".join(errors))
+    store.write_json(p.path("post_copy.json"), copy)
     if p.path("final.mp4").exists():
-        package.build(p)
+        package.build(p)                                  # prints the warnings
         print(f"post pack written: {p.path('post.md')}")
     else:
+        for w in warnings:
+            print("  attention :", w)
         print("copy saved; the pack is built when the video is rendered (saga make)")
+
+
+def cmd_published(a) -> None:
+    from . import package
+    p = _p(a.project)
+    e = package.publish(p, a.url, a.ai_label == "oui", Path(a.caption_file).read_text(encoding="utf-8-sig"), a.music)
+    print(f"publication notée : {p.path('publish.json')}")
+    if e["ai_label_required"] and not e["ai_label"]:
+        print("  ! étiquette IA manquante : l'activer maintenant sur la publication")
+    if e["caption_differs"]:
+        print("  ! la légende publiée diffère du pack")
+
+
+def cmd_precheck(a) -> None:
+    from . import package
+    res = package.precheck(Path(a.video), Path(a.caption) if a.caption else None)
+    for e in res["errors"]:
+        print("ERREUR    ", e)
+    for w in res["warnings"]:
+        print("attention ", w)
+    print(f"Planche contact : {res['sheet']}\nÀ vérifier par une personne (oui / non) :")
+    for q in package.QUESTIONS:
+        print("  -", q)
+    if res["errors"]:
+        sys.exit(1)
 
 
 def cmd_import_subtitles(a) -> None:
@@ -337,6 +368,15 @@ def cmd_localize(a) -> None:
 
 def cmd_learn(a) -> None:
     res = learn.ingest(Path(a.csv))
+    print(res["note"])
+    for r in res["reels"]:
+        figures = [f"{name} {r[k] * 100:.3g} %" + (f" ({r['vs_median'][k]})" if k in r["vs_median"] else "")
+                   for k, name in (("sends_per_reach", "envois/portée"), ("likes_per_reach", "j'aime/portée"),
+                                   ("watch_ratio", "visionnage/durée")) if r[k] is not None]
+        if figures:
+            print(f"  - {r['title'][:50]} : " + ", ".join(figures))
+    if res["no_ai_label"]:
+        print("Sans étiquette IA : " + " ; ".join(t[:60] for t in res["no_ai_label"]))
     print(json.dumps(res["analysis"], ensure_ascii=False, indent=2))
 
 
@@ -387,10 +427,13 @@ def cmd_load_bank(a) -> None:
 
 
 def cmd_status(a) -> None:
+    from . import package
     for p in store.Project.all():
         s, st = p.script, p.state
         stages = ",".join(k for k, v in st["stages"].items() if v.get("status") == "done")
         print(f"{p.id:<52} {s['series']:<16} {s['language']:<4} {s.get('approval'):<9} ${st['cost_usd']:<6} [{stages}]")
+        for flag in package.publish_flags(p):
+            print(f"    ! {flag}")
 
 
 # ----------------------------------------------------------------------------------------------- parser
@@ -469,6 +512,11 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("--out", default="docs/bank/site")
     sp = add("db", cmd_db, "rebuild the database of every script in the website (`saga db <words>` searches it)")
     sp.add_argument("query", nargs="*")
+    sp = add("published", cmd_published, "record what was really published (publish.json)"); sp.add_argument("project")
+    sp.add_argument("--url", required=True); sp.add_argument("--ai-label", required=True, choices=["oui", "non"])
+    sp.add_argument("--caption-file", required=True, help="text file with the caption as published"); sp.add_argument("--music")
+    sp = add("precheck", cmd_precheck, "check any final MP4 (+ caption) and write a contact sheet"); sp.add_argument("video")
+    sp.add_argument("--caption", help="text file with the caption to publish")
     add("status", cmd_status, "list all videos and their state")
 
     a = ap.parse_args(argv)

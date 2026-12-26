@@ -2,17 +2,17 @@ tiktok:
   max_duration_s: 600
   caption_max: 2200
   hashtags: [3, 5]
-  ai_label: "Réglages -> 'Contenu généré par IA' = ON"
+  ai_label: "Avant de publier : Plus d'options -> 'Contenu généré par IA' = activé (images, vidéo ou voix générées par IA)"
 instagram_reels:
   max_duration_s: 180
   caption_max: 2200
   hashtags: [3, 5]
-  ai_label: "Ajouter l'étiquette 'Infos IA' (AI info) dans les options avancées"
+  ai_label: "Activer 'Add AI label' (étiquette IA) avant de partager : obligatoire pour toute image, vidéo ou voix réaliste générée par IA. Sans elle, le reel n'est pas recommandé aux non-abonnés ; l'étiquette elle-même n'est pas pénalisée."
 youtube_shorts:
   max_duration_s: 180
   title_max: 100
   description_max: 5000
   hashtags: [2, 3]
-  ai_label: "Contenu modifié ou synthétique -> OUI (personne/voix réaliste générée par IA)"
+  ai_label: "Contenu modifié ou synthétique -> OUI (images, vidéo ou voix réalistes générées par IA)"
 # Pixels that TikTok/Reels/Shorts cover with their own UI (1080x1920 canvas). Captions stay out of these.
 safe_zone: {top: 220, bottom: 480, left: 60, right: 150}

@@ -78,7 +78,7 @@ function draw(){
   if(S.banner){c.font='700 '+(26*u)+'px Inter,sans-serif'; const tx='BROUILLON · voix et son provisoires, ne pas publier'; const w=c.measureText(tx).width+30*u; c.fillStyle='#fff'; c.beginPath(); c.roundRect((W-w)/2,H*.035,w,42*u,8*u); c.fill(); c.fillStyle='#b42318'; c.textAlign='center'; c.fillText(tx,W/2,H*.035+21*u);}
   c.font='600 '+(26*u)+'px Inter,sans-serif'; c.textAlign='left'; c.fillStyle='rgba(255,255,255,.9)'; c.shadowColor='rgba(0,0,0,.6)'; c.shadowBlur=6;
   if(S.ai) c.fillText('Contenu généré par IA',60*u,H-(H>W?500:60)*u);
-  if(S.handle) c.fillText('@jaouads.recipes',60*u,H-(H>W?460:20)*u-(H>W?0:28*u));
+  if(S.handle) c.fillText(`@jaouadsrecipes`,60*u,H-(H>W?460:20)*u-(H>W?0:28*u));   // backticks: a quoted @name means an icon here
   c.restore();
 }
 
@@ -175,7 +175,7 @@ function drawProps(){
   const g=mk('div','panel'); g.append(mk('h4','','Projet'));
   g.append(row('Format',sel(Object.keys(FORMATS).map(k=>[k,k]),S.fmt,v=>{snap(); S.fmt=v; draw();})));
   const mkChk=(label,key)=>{const l=mk('label','row'); const c=document.createElement('input'); c.type='checkbox'; c.checked=S[key]; c.onchange=()=>{S[key]=c.checked; draw();}; l.append(c,mk('span','',label)); return l;};
-  g.append(mkChk('Bandeau « BROUILLON » (à retirer pour publier)','banner'),mkChk('Mention « Contenu généré par IA »','ai'),mkChk('Identifiant @jaouads.recipes','handle'));
+  g.append(mkChk('Bandeau « BROUILLON » (à retirer pour publier)','banner'),mkChk('Mention « Contenu généré par IA »','ai'),mkChk('Identifiant @jaouadsrecipes','handle'));
   if(S.subs.length){g.append(row('Sous-titres',inp('range',S.subSize,v=>{S.subSize=v; draw();},{min:32,max:90,step:2}))); g.append(row('Position',sel([['haut','Haut'],['centre','Centre'],['bas','Bas']],S.subPos,v=>{S.subPos=v; draw();})));}
   P.append(g);
   const a=mk('div','panel'); a.append(mk('h4','','Audio'));

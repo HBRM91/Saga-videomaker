@@ -1,20 +1,121 @@
 """Post-ready package: cover image, per-platform copy, hashtags, AI-disclosure checklist, schedule suggestion."""
 from __future__ import annotations
 
+import datetime as dt
 import json
 import re
+import tempfile
+import unicodedata
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from . import captions, config, llm, store
+from . import captions, config, llm, media, render, store
 
 FONT_LAT = config.ROOT / "assets" / "fonts" / "NotoSans-Bold.ttf"
-FONT_AR = config.ROOT / "assets" / "fonts" / "NotoSansArabic-Bold.ttf"
+PLATFORM_NAMES = {"tiktok": "TikTok", "instagram_reels": "Instagram Reels", "youtube_shorts": "YouTube Shorts"}
+
+# caption lint (the published reels carried 6-10 hashtags and 450-824 characters)
+MAX_HASHTAGS, CAPTION_WARN, CAPTION_MAX, FIRST_LINE_MAX = 5, 220, 300, 125
+_HASHTAG = re.compile(r"#\w+")
+# "comment this word / emoji": a quoted word, "le mot", an emoji, or a word in capitals right after the verb
+_EMOJI = "[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2B55]"
+_OBJ = (r"""(?:[«"“'‘]\s*[^»"”'’\n]{1,25}[»"”'’]|(?i:(?:le|ce) mot|the word|this (?:word|emoji)|(?:l['’]|un |an )?[ée]moji)\b|"""
+        + _EMOJI + r"""|\b[A-ZÀ-ÖØ-Þ]{2,}\b)""")
+_FILL = r"(?:-(?i:moi|nous))?[\s:]*(?:(?i:juste|simplement|just)\s+)?(?:(?i:un|une|avec|with)\s+)?"
+_BAIT_DIRECT = re.compile(r"\b(?:(?i:commente[zr]?)" + _FILL + r"(?:\d\b|" + _OBJ + r")"
+                          # English "comment X below / and ...": alone, "comment" is the French "how"
+                          r"|(?i:comment)\s+" + _OBJ + r"(?=[^.!?\n]*\b(?i:below|and|to get|for|if)\b)(?![^?]*\?))")
+# these verbs are ordinary cooking/reading verbs: bait only when the same sentence is about the comment section
+_IN_COMMENTS = re.compile(r"(?i)\bcommentaires?\b|\bin (?:the )?comments?\b|\bcomments? below\b|كومونتير|كومنتير")
+_BAIT_IN_COMMENT = re.compile(r"\b(?i:écris|écrivez|tape[zr]?|mets|mettez|laisse[zr]?|balance[zr]?|type|drop|write)\b" + _FILL
+                              + r"(?:\d\b|" + _OBJ + ")")
+_BAIT_ANY = re.compile(
+    r"(?i)\b(?:tag|tague[zr]?|identifie[zr]?|mentionne[zr]?)(?:-(?:moi|nous))?\s+(?:quelqu['’]un|(?:\d+|un|une|deux|trois|quatre|cinq|a|two|three|your|tes|ton|ta)\s+"
+    r"(?:de\s+tes\s+|of\s+your\s+)?(?:ami|amie|pote|personne|proche|copain|copine|friend|people|budd))"
+    r"|(?:طاڭي|طاگي|طاكي|تاڭي|تاگي|منشن)\S*\s.{0,20}?(?:صحاب|صاحب|حباب)"
+    r"|(?:كتب|كتبو|حط|حطو)\s+(?:ليا\s+|لينا\s+)?(?:كلمة|إيموجي|ايموجي|«|\")")
+_CTAS = [re.compile(rx, re.I) for rx in (
+    r"\b(?:envoie|envoyez|partage|partagez|share)\b|صيفط|شارك|بارطاجي",
+    r"\b(?:abonne|abonnez|suis-moi|suivez|follow|subscribe)\b|تبعني|تابعني",
+    r"\b(?:enregistre|enregistrez|sauvegarde|sauvegardez|save)\b",
+    r"\b(?:commente|commentez|en commentaires?|dis-(?:le-)?moi|dites-(?:le-)?moi)\b|كومونتير|كومنتير",
+    r"\blike[zr]?\b",
+    r"\blien en bio\b")]
 
 
-def _font(path: Path, size: int) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(path), size, layout_engine=ImageFont.Layout.RAQM)
+def _bait(text: str) -> str | None:
+    for sentence in re.split(r"(?<=[.!?؟\n])", text):
+        m = _BAIT_DIRECT.search(sentence) or _BAIT_ANY.search(sentence)
+        if not m and _IN_COMMENTS.search(sentence):
+            m = _BAIT_IN_COMMENT.search(sentence)
+        if m:
+            return m.group(0).strip()
+    return None
+
+
+def _text_errors(text: str, where: str) -> list[str]:
+    """Rules for any published text: our own handle only, no engagement bait."""
+    err = []
+    handles = config.brand().get("persona", {}).get("handles") or {}
+    ours = {str(h).lstrip("@").casefold() for h in handles.values() if h}
+    if ours:
+        for h in re.findall(r"(?<!\w)@(jaouad[\w.]*)", text, re.I):
+            if h.rstrip(".").casefold() not in ours:
+                mine = ", ".join(sorted("@" + x for x in ours))
+                err.append(f"{where} : compte « @{h.rstrip('.')} » inconnu, nos comptes sont : {mine}")
+    bait = _bait(text)
+    if bait:
+        err.append(f"{where} : appât à commentaires ou à identifications (« {bait} »), pénalisé par les plateformes")
+    return err
+
+
+def _tags(block: dict) -> list[str]:
+    items = block.get("hashtags") or []
+    return ["#" + t.lstrip("#") for item in ([items] if isinstance(items, str) else items) for t in str(item).split()]
+
+
+def lint_caption(caption: str, hashtags: list[str], series: str | None, where: str) -> tuple[list[str], list[str]]:
+    err, warn = [], []
+    caption = unicodedata.normalize("NFC", caption or "")
+    tags = _HASHTAG.findall(caption) + [unicodedata.normalize("NFC", t) for t in hashtags]
+    if not _HASHTAG.sub("", caption).strip():
+        err.append(f"{where} : légende vide")
+    if len(tags) > MAX_HASHTAGS:
+        err.append(f"{where} : {len(tags)} hashtags, maximum {MAX_HASHTAGS}")
+    tag = (config.series()["series"].get(series) or {}).get("tag")
+    if tag and tag.casefold() not in (t.casefold() for t in tags):
+        err.append(f"{where} : le hashtag de la série manque ({tag})")
+    body = re.sub(r"(?:\s*#\w+)+\s*$", "", caption).strip()        # what is read before the hashtags
+    if len(body) > CAPTION_MAX:
+        err.append(f"{where} : {len(body)} caractères avant les hashtags, maximum {CAPTION_MAX}")
+    elif len(body) > CAPTION_WARN:
+        warn.append(f"{where} : {len(body)} caractères avant les hashtags, viser {CAPTION_WARN} au plus")
+    first = body.split("\n")[0]
+    if len(first) > FIRST_LINE_MAX:
+        warn.append(f"{where} : première ligne de {len(first)} caractères, coupée après {FIRST_LINE_MAX}")
+    if sum(bool(c.search(body)) for c in _CTAS) > 1:
+        warn.append(f"{where} : plus d'un appel à l'action, en garder un seul")
+    return err + _text_errors(caption, where), warn
+
+
+def lint_copy(copy: dict, series: str) -> tuple[list[str], list[str]]:
+    """(errors, warnings) for the platform copy. Run by `saga import-package` and by build()."""
+    err, warn = [], []
+    for key, where in (("instagram", "Instagram"), ("tiktok", "TikTok")):
+        block = copy.get(key) or {}
+        e, w = lint_caption(block.get("caption", ""), _tags(block), series, where)
+        err, warn = err + e, warn + w
+    for key, block in copy.items():
+        for field, value in (block.items() if isinstance(block, dict) else []):
+            if isinstance(value, str) and field != "caption" and key != "cover_text":
+                err += _text_errors(value, f"{key}.{field}")
+    return err, warn
+
+
+def needs_ai_label(script: dict) -> bool:
+    """True unless every scene is a real filmed shot: AI b-roll and images count, not only the avatar."""
+    return any((sc.get("shot") or {}).get("mode") != "real" for sc in script["scenes"])
 
 
 def make_cover(proj: store.Project) -> Path:
@@ -26,34 +127,14 @@ def make_cover(proj: store.Project) -> Path:
     shade = Image.new("RGB", im.size, (0, 0, 0))
     mask = Image.linear_gradient("L").rotate(180).resize((1080, 760)).point(lambda v: int(v * 0.55))
     im.paste(shade.crop((0, 0, 1080, 760)), (0, 0), mask)
-    d = ImageDraw.Draw(im)
-    ht = proj.script.get("hook_title", {})
-    cfg = config.settings()["captions"]
-    # wrap each title language into lines, then centre the whole block on the chest line (never over the face)
-    blocks: list[tuple[str, ImageFont.FreeTypeFont, str, str, int]] = []
-    for lang, path, fill, size in (("fr", FONT_LAT, cfg["highlight"], 120), ("ary", FONT_AR, "#FFFFFF", 128)):
-        text = (ht.get(lang) or "").strip()
-        if not text:
-            continue
-        f = _font(path, size)
-        lines, cur = [], ""
-        for w in text.split():  # wrap at ~900px
-            t = (cur + " " + w).strip()
-            if d.textlength(t, font=f) > 900 and cur:
-                lines.append(cur); cur = w
-            else:
-                cur = t
-        lines.append(cur)
-        for ln in lines:
-            blocks.append((ln, f, fill, lang, int(size * 1.25)))
-    avatar_first = proj.script["scenes"][0].get("visual") == "avatar"
-    y = int(1920 * (cfg.get("face_safe_top", 0.47) if avatar_first else 0.19))   # starts below the collar
-    for ln, f, fill, lang, lh in blocks:
-        kw = {"direction": "rtl", "language": "ar"} if lang == "ary" else {}
-        d.text((540, y + lh // 2), ln, font=f, fill=fill, anchor="mm", stroke_width=10, stroke_fill="black", **kw)
-        y += lh
     out = proj.path("cover.jpg")
-    im.save(out, quality=92)
+    ass = captions.hook_ass(proj.script, proj.path("cover.ass"))     # libass: font fallback for '%' and French in Darija titles
+    plain = proj.path("cover_plain.png")
+    im.save(plain)
+    media.run(["ffmpeg", "-y", "-v", "error", "-i", plain.name, "-vf",
+               f"ass={ass.relative_to(proj.dir).as_posix()}:fontsdir={render._fonts_arg()}",
+               "-frames:v", "1", "-update", "1", "-q:v", "2", out.name], cwd=proj.dir)
+    plain.unlink()
     return out
 
 
@@ -75,11 +156,17 @@ def build(proj: store.Project, copy: dict | None = None) -> dict:
         user = json.dumps({"script": {"title": s["title"], "series": s["series"], "language": s["language"],
                                   "scenes": [c["text"] for c in s["scenes"]], "hook_title": s.get("hook_title"),
                                   "search_keywords": s.get("search_keywords", []),
+                                  "series_tag": config.series()["series"].get(s["series"], {}).get("tag", ""),
                                   "disclaimer": (s.get("factcheck") or {}).get("required_disclaimer", "")}},
                       ensure_ascii=False, indent=1)
         copy, _ = llm.ask_json("package", system, user, max_tokens=3000)
+    errors, warnings = lint_copy(copy, s["series"])
+    if errors:
+        raise SystemExit("Texte de publication à corriger (puis `saga import-package`) :\n  - " + "\n  - ".join(errors))
+    for w in warnings:
+        print("  attention :", w)
     plat = config.platforms()
-    ai_flag = config.brand()["guardrails"]["disclosure"]["ai_avatar"]
+    ai_flag = needs_ai_label(s)
     post = {"project": proj.id, "title": s["title"], "video": "final.mp4", "cover": "cover.jpg",
             "schedule": _schedule(proj), "copy": copy,
             "subtitles": sorted(x.stem for x in proj.path("subtitles").glob("*.srt")) if proj.path("subtitles").exists() else [], "ai_disclosure_required": ai_flag,
@@ -91,22 +178,149 @@ def build(proj: store.Project, copy: dict | None = None) -> dict:
     return post
 
 
+def _caption_block(block: dict) -> str:
+    """Exactly what gets pasted: the caption, then the hashtags."""
+    return "\n\n".join(x for x in (str(block.get("caption", "")).strip(), " ".join(_tags(block))) if x)
+
+
+def _fence(text: str) -> list[str]:
+    return ["```text", text, "```"]
+
+
 def _post_md(p: dict) -> str:
     c = p["copy"]
     tt, ig, yt = c.get("tiktok", {}), c.get("instagram", {}), c.get("youtube", {})
-    L = [f"# POST PACK: {p['title']}", "", f"- Video: `{p['video']}`   Cover: `{p['cover']}`   Suggested time: **{p.get('schedule') or 'next free slot'}**", ""]
+    L = [f"# KIT DE PUBLICATION : {p['title']}", "",
+         f"- Vidéo : `{p['video']}`   Couverture : `{p['cover']}`   Heure conseillée : **{p.get('schedule') or 'prochain créneau libre'}**", ""]
     if p["ai_disclosure_required"]:
-        L += ["## 0. BEFORE POSTING: label the AI avatar (required by the platforms)"] + [f"- **{k}**: {v}" for k, v in p["ai_disclosure_steps"].items()] + [""]
+        L += ["## 0. AVANT DE PUBLIER : activer l'étiquette IA (images, vidéo ou son générés par IA)"]
+        L += [f"- **{PLATFORM_NAMES[k]}** : {v}" for k, v in p["ai_disclosure_steps"].items()] + [""]
+    else:
+        L += ["## 0. Étiquette IA", "Pas nécessaire pour les images (tous les plans sont filmés). L'activer quand même si la voix est générée par IA.", ""]
     subs = p.get("subtitles") or []
-    L += ["## Which file where",
-          "- **TikTok / Instagram Reels**: `final.mp4` (captions burned in, primary language). Other languages: `final_<lang>.mp4` if present, ideally on a language-specific account.",
-          "- **YouTube Shorts**: `final_clean.mp4` (NO burned captions) + upload the subtitle files in YouTube Studio -> Subtitles -> Add language -> Upload file: "
-          + (", ".join(f"`subtitles/{x}.srt`" for x in subs) or "(run `saga subtitles`)")
-          + ". Viewers then pick their language; you can also translate the title/description there.", ""]
-    L += ["## TikTok", tt.get("caption", ""), " ".join(tt.get("hashtags", [])), f"Pinned comment: {tt.get('pinned_comment', '')}", "",
-          "## Instagram Reels", ig.get("caption", ""), " ".join(ig.get("hashtags", [])), f"Alt text: {ig.get('alt_text', '')}", "",
-          "## YouTube Shorts", f"Title: {yt.get('title', '')}", "", yt.get("description", ""), "", "Tags: " + ", ".join(yt.get("tags", [])), "",
-          "## After posting (10 minutes that double the reach)",
-          "- Reply to the first 10 comments within the hour (a question back works best).",
-          "- Pin the comment above. Put any follower question into data/inbox.txt: it feeds the next ideas."]
+    L += ["## Musique", "Musique choisie : ______________________ (à noter après publication avec `--music`)", "",
+          "## Quel fichier pour quelle plateforme",
+          "- **TikTok / Instagram Reels** : `final.mp4` (sous-titres incrustés, langue principale). Autres langues : `final_<langue>.mp4` s'il existe, idéalement sur un compte dans cette langue.",
+          "- **YouTube Shorts** : `final_clean.mp4` (SANS sous-titres incrustés) + les fichiers de sous-titres dans YouTube Studio -> Sous-titres -> Ajouter une langue -> Importer un fichier : "
+          + (", ".join(f"`subtitles/{x}.srt`" for x in subs) or "(lancer `saga subtitles`)") + ".", ""]
+    L += ["## TikTok", *_fence(_caption_block(tt)), f"Commentaire épinglé : {tt.get('pinned_comment', '')}", "",
+          "## Instagram Reels", *_fence(_caption_block(ig)), f"Texte alternatif : {ig.get('alt_text', '')}", "",
+          "## YouTube Shorts", "Titre :", *_fence(yt.get("title", "")), "Description :", *_fence(yt.get("description", "")),
+          "Mots-clés : " + ", ".join(yt.get("tags", [])), "",
+          "## Après publication",
+          f"- Noter la publication : `saga published {p['project']} --url <lien> --ai-label oui|non --caption-file <légende.txt> --music \"<titre>\"`",
+          "- Répondre aux 10 premiers commentaires dans l'heure (une question en retour marche le mieux).",
+          "- Épingler le commentaire ci-dessus. Noter chaque question d'abonné dans `data/inbox.txt` : elle nourrit les prochaines idées."]
     return "\n".join(L) + "\n"
+
+
+# ------------------------------------------------------------------ what was really published
+def publish(proj: store.Project, url: str, ai_label: bool, caption: str, music: str | None = None) -> dict:
+    """publish.json: one record per platform, compared with the post pack at the time of publication."""
+    platform = next((v for k, v in (("instagram.com", "instagram"), ("tiktok.com", "tiktok"), ("youtu", "youtube")) if k in url), "autre")
+    pack = (store.read_json(proj.path("post.json"), {}) or {}).get("copy")
+    differs = None
+    if pack:
+        texts = {k: _caption_block(pack.get(k) or {}) for k in ("instagram", "tiktok")}
+        texts["youtube"] = (pack.get("youtube") or {}).get("description", "")
+
+        def norm(t: str) -> str:
+            return " ".join(unicodedata.normalize("NFC", t).split())
+        differs = norm(caption) not in [norm(texts[k]) for k in ([platform] if platform in texts else texts)]
+    entry = {"url": url, "published_at": dt.datetime.now().isoformat(timespec="seconds"), "ai_label": ai_label,
+             "ai_label_required": needs_ai_label(proj.script), "caption": caption.strip(), "caption_differs": differs, "music": music}
+    data = store.read_json(proj.path("publish.json"), {})
+    data[platform] = entry
+    store.write_json(proj.path("publish.json"), data)
+    return entry
+
+
+def publish_flags(proj: store.Project) -> list[str]:
+    out = []
+    for platform, e in store.read_json(proj.path("publish.json"), {}).items():
+        if e.get("ai_label_required") and not e.get("ai_label"):
+            out.append(f"publié sans étiquette IA ({platform}) : {e.get('url')}")
+        if e.get("caption_differs"):
+            out.append(f"légende publiée différente du pack ({platform}) : {e.get('url')}")
+    return out
+
+
+# ------------------------------------------------------------------ last check of any final MP4
+QUESTIONS = ["Le titre est-il complet dès l'image 0 ?",
+             "Les chiffres sont-ils lisibles sur un téléphone ?",
+             "Aucun mot coupé à l'écran ?",
+             "Aucun cadre vide, logo ou fausse écriture ?",
+             "Le liquide sort-il seulement d'une ouverture ouverte ?",
+             "L'étiquette IA est-elle activée ?"]
+
+
+def _numbered_captions(ass: Path) -> list[float]:
+    """Middle of each on-screen caption holding a number or % (the word-by-word events of one caption are merged)."""
+    def secs(t: str) -> float:
+        h, m, s = t.split(":")
+        return int(h) * 3600 + int(m) * 60 + float(s)
+
+    spans: list[list] = []
+    for line in ass.read_text(encoding="utf-8").splitlines():
+        f = line.split(",", 9)
+        if not line.startswith("Dialogue:") or len(f) < 10 or f[3] == "Guide":
+            continue
+        text = re.sub(r"\{[^}]*\}", "", f[9]).replace(r"\N", " ")
+        if not re.search(r"[\d%٪]", text):
+            continue
+        words, t0, t1 = sorted(text.split()), secs(f[1]), secs(f[2])
+        if spans and spans[-1][0] == words and t0 - spans[-1][2] < 0.1:
+            spans[-1][2] = t1
+        else:
+            spans.append([words, t0, t1])
+    return [round((t0 + t1) / 2, 2) for _w, t0, t1 in spans]
+
+
+def _sheet(video: Path, times: list[float], length: float, out: Path) -> None:
+    w, h, bar, cols = 360, 640, 40, 4
+    rows = (len(times) + cols - 1) // cols
+    sheet = Image.new("RGB", (w * cols, (h + bar) * rows + 40 * len(QUESTIONS) + 20), "black")
+    draw, font = ImageDraw.Draw(sheet), ImageFont.truetype(str(FONT_LAT), 24)
+    with tempfile.TemporaryDirectory() as tmp:
+        for k, t in enumerate(times):
+            x, y = (k % cols) * w, (k // cols) * (h + bar)
+            draw.text((x + 10, y + 6), f"{t:.1f} s", fill="white", font=font)
+            frame = Path(tmp) / f"{k}.png"
+            media.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{max(min(t, length - 0.25), 0):.3f}", "-i", str(video),
+                       "-frames:v", "1", "-update", "1", str(frame)])
+            if not frame.exists():
+                continue
+            with Image.open(frame) as im:
+                im = im.convert("RGB")
+                im.thumbnail((w, h))
+                sheet.paste(im, (x + (w - im.width) // 2, y + bar + (h - im.height) // 2))
+    for k, q in enumerate(QUESTIONS):
+        draw.text((10, rows * (h + bar) + 10 + 40 * k), f"{q}   oui / non", fill="white", font=font)
+    sheet.save(out, quality=90)
+
+
+def precheck(video: Path, caption_file: Path | None = None) -> dict:
+    """Checks a final MP4, even one edited outside the pipeline, and draws the contact sheet a person answers."""
+    video = Path(video)
+    for f in (video, caption_file):
+        if f and not Path(f).is_file():
+            raise SystemExit(f"Fichier introuvable : {f}")
+    media.need_ffmpeg()
+    errors, warnings = render.verify(video), []
+    length = media.duration(video)
+    if length > 30:
+        warnings.append(f"la vidéo dure {length:.1f} s : plus de 30 s")
+    cut = render.first_cut(video)
+    if cut is None:
+        warnings.append("aucun premier changement de plan détecté (attendu avant 3 s)")
+    elif cut > 3.0:
+        warnings.append(f"premier changement de plan à {cut:.1f} s : après 3 s")
+    if caption_file:
+        series = (store.read_json(video.parent / "script.json", {}) or {}).get("series")
+        e, w = lint_caption(Path(caption_file).read_text(encoding="utf-8-sig"), [], series, "Légende")
+        errors, warnings = errors + e, warnings + w
+    ass = video.parent / "captions.ass"
+    times = [0.0, 1.0, 3.0] + (_numbered_captions(ass) if ass.exists() else [])
+    sheet = video.with_name(f"{video.stem}_precheck.jpg")
+    _sheet(video, times, length, sheet)
+    return {"errors": errors, "warnings": warnings, "frames": times, "sheet": sheet}

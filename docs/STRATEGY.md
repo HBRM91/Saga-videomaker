@@ -154,3 +154,14 @@ Il met en scène « ce que fait l'industrie » : chaque affirmation doit être *
 5. **Calendrier** : huile d'olive et miel maintenant → fév. ; Ramadan (vers le 8 fév. 2027, à confirmer) ; pastèque et conservation en été.
 6. **Garde-fous** : aucune promesse de santé, aucun régime viral, aucune marque nommée sans fait prouvé, démentis uniquement sourcés, prudence pour l'Algérie.
 7. **Tests** (une variable à la fois, ≥ 2 vidéos par variante, écart < 5 pts = bruit) : accroche affirmation vs question, voix FR vs darija, ≤ 48 vs ≤ 25 mots, étiquette réelle vs tout IA, plan réel de Jaouad vs bandeau, mots-clés géants vs sans.
+
+## 13. Diagnostic Instagram du 26 déc. 2026 : pourquoi les reels portent peu
+
+Données publiques : 59 abonnés, 12 reels en un mois, 59 à 1 415 vues (médiane 188). C'est trop peu pour prouver une cause ; seul le point 1 repose sur une règle officielle.
+
+1. **Étiquette IA (à vérifier en premier).** Aucune déclaration d'IA dans les données pour 8 reels sur 12, dont 6 publiés depuis le 2 décembre. Depuis cette date, Instagram ne recommande plus aux non-abonnés le contenu IA réaliste non signalé qu’il détecte ([annonce du 2 déc. 2026](https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content)) ; l'étiquette elle-même n'est pas pénalisée. Aucun avis d'Instagram n'a été vu, et un reel sans étiquette a fait 396 vues. À faire : « Statut du compte », puis « Add AI label ».
+2. **Premières images (hypothèse).** Titre français visible dès la première image sur 4 reels sur 12. Les deux plus faibles récents ouvrent sur deux objets identiques ; le meilleur sur un sachet de viande hachée.
+3. **Lecture sans le son (défauts observés).** Arabe classique au lieu de la darija, mots coupés, chiffres deux fois plus grands que le texte, erreurs d'image (lait qui sort d'un bouchon fermé).
+4. **Peu de raisons de suivre (hypothèse).** La bio promet des recettes, les reels alertent sur des étiquettes. J'aime : 3 à 13.
+
+**Test de deux semaines** : après l'étiquetage, 4 paires de reels sur des sujets comparables, une seule différence (première image « problème visible » contre plan neutre du produit), mêmes heure, gabarit et durée. Mesurer à 7 jours le taux de zapping, les partages pour 1 000 vues et les abonnés pour 1 000 vues. 4 paires sur 4 avec au moins 10 points d'écart : on garde ; 3 sur 4 : on continue ; sinon on abandonne. Même 4 sur 4 peut arriver par hasard (environ 1 fois sur 16).

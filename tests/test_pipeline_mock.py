@@ -26,7 +26,7 @@ def test_full_pipeline_produces_a_valid_post_ready_video(fake_llm):
     scr.approve(proj)
     assert pipeline.make(proj) == "done"
     final = proj.path("final.mp4")
-    assert render.verify(final) == [] or all("too short" in p for p in render.verify(final))
+    assert render.verify(final) == [] or all("trop court" in p for p in render.verify(final))
     info = media.probe(final)
     v = next(s for s in info["streams"] if s["codec_type"] == "video")
     assert (v["width"], v["height"]) == (1080, 1920)

@@ -134,7 +134,7 @@ def still_jobs(proj: store.Project, over_cap: bool = False) -> list[dict]:
     for n, shot in shot_scenes(proj.script):
         if shot["mode"] != "real" and not current(proj, n, shot):
             out.append({"id": sid(n), "scene": n, "prompt": shots.still_prompt(shot), "engine_args": credits.image_args(),
-                        "out": f"stills/{sid(n)}.png", "checklist": shots.checklist(shot, "still")})
+                        "out": f"stills/{sid(n)}.png", "checklist": shots.checklist(shot, "still", first=n == 1)})
     return out
 
 
@@ -201,7 +201,8 @@ def qa(proj: store.Project) -> list[dict]:
     for n, shot in shot_scenes(proj.script):
         e = current(proj, n, shot)
         if e and e["verdict"] != "pass":
-            items.append({"id": sid(n), "stage": "still", "file": str(proj.path("stills", f"{sid(n)}.png")), "checklist": shots.checklist(shot, "still")})
+            items.append({"id": sid(n), "stage": "still", "file": str(proj.path("stills", f"{sid(n)}.png")),
+                          "checklist": shots.checklist(shot, "still", first=n == 1)})
         if shot["mode"] in ("i2v", "real"):
             clip = proj.path(jobs[n]["out"])
             side = registered(clip, jobs[n]["key"])

@@ -1,11 +1,15 @@
 """Script writing: generate -> lint -> repair -> fact-check -> revise -> human review file."""
 from __future__ import annotations
 
+import functools
 import json
 import math
 import re
 import shutil
+import unicodedata
 from typing import Any
+
+from PIL import ImageFont
 
 from . import config, llm, shots, store
 
@@ -17,6 +21,10 @@ HEALTH_RE = re.compile(
     r"يعالج|كيعالج|كيشفي|يشفي|كيداوي|سرطان|السكري|الكولسترول|ديتوكس|كيقوي المناعة)", re.I)
 UNITS_RE = re.compile(r"(°\s?F\b|fahrenheit|فهرنهايت|فارنهايت|\b\d+\s?(?:oz|lbs?|pounds?|ounces?|cups?)\b)", re.I)
 LIMIT_RE = re.compile(r"(indice|limite|pas une analyse|laboratoire|ماشي تحليل|مؤشر|إشارة|مختبر|ماشي ضمانة|ماشي دليل|ماشي 100)", re.I)
+# Modern Standard Arabic never belongs in a Darija script. Whole words only, matched without the vowel marks.
+MSA_RE = re.compile(r"\b(?:هذه|ليس|ليست|سوف|لأن|الذي|التي|الذين|حيث\s+أن|يجب\s+أن|لن|أنه|لماذا|ماذا|هل)\b")
+HARAKAT_RE = re.compile(r"[\u064B-\u0652\u0670]")
+CAPTION_FONTS = ("NotoSans-Bold.ttf", "NotoSansArabic-Bold.ttf")      # the two faces captions are burned with
 
 
 def strip_tags(text: str) -> str:
@@ -39,6 +47,22 @@ def max_avatar(n_scenes: int = 8) -> int:
 def avatar_free(series_key: str | None) -> bool:
     """Series declared `avatar: none` (voice-over + b-roll + on-screen keywords, no talking head, no lip-sync)."""
     return str(config.series()["series"].get(series_key, {}).get("avatar", "")).lower() == "none"
+
+
+@functools.lru_cache(maxsize=None)
+def _drawable(char: str) -> bool:
+    """True when a bundled caption font has this character (BASIC layout: no shaping trick can stand in for it)."""
+    for name in CAPTION_FONTS:
+        font = ImageFont.truetype(str(config.ROOT / "assets" / "fonts" / name), 32, layout_engine=ImageFont.Layout.BASIC)
+        got, missing = font.getmask(char), font.getmask("\U0010FFFF")
+        if got.size != missing.size or bytes(got) != bytes(missing):
+            return True
+    return False
+
+
+def undrawable(text: str) -> str:
+    """Characters that would show as empty boxes (spaces and invisible direction marks are not looked at)."""
+    return "".join(dict.fromkeys(c for c in text if unicodedata.category(c)[0] not in "CZ" and not _drawable(c)))
 
 
 def lint(script: dict) -> tuple[list[str], list[str]]:
@@ -120,8 +144,17 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
         script["needs_expert_review"] = True
     if script.get("series") == "test_du_chef" and not LIMIT_RE.search(spoken):
         warn.append("home test without an explicit limit ('indice, pas une analyse')")
-    if script.get("language") == "ary" and re.search(r"(?<![\u0600-\u06FF])(لأن|سوف|الذي|الذين|حيث أن|هل)(?![\u0600-\u06FF])", spoken):
-        warn.append("fusha words detected in a Darija script")
+    if script.get("language") == "ary":
+        said = HARAKAT_RE.sub("", " | ".join([spoken, (script.get("hook_title") or {}).get("ary") or ""]))
+        found = list(dict.fromkeys(MSA_RE.findall(said)))
+        if found:
+            err.append(f"fusha words in a Darija script ({', '.join(found)}): say it in Darija")
+    shown = [(f"hook_title.{lang}", t) for lang, t in (script.get("hook_title") or {}).items()]
+    shown += [(f"scene {i} on_screen", s.get("on_screen")) for i, s in enumerate(sc, 1)]
+    for where, text in shown:
+        bad = undrawable(str(text or ""))
+        if bad:
+            warn.append(f"{where}: no caption font can draw '{bad}' (empty box on screen)")
     return err, warn
 
 

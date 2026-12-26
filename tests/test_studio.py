@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from saga import studio
+from saga import config, studio
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -87,7 +87,8 @@ def test_export_merges_brand_and_titles(tmp_path):
     res = studio.export(tmp_path, ROOT / studio.SOURCE, ROOT / studio.BANK)
     out = json.loads((tmp_path / "studio.json").read_text(encoding="utf-8"))
     assert res["posts"] == len(out["linkedin"]["posts"])
-    assert out["marque"]["persona"]["handle"] == "@jaouads.recipes"
+    assert out["marque"]["persona"]["handle"] == "@jaouadsrecipes"
+    assert config.brand()["persona"]["handles"]["instagram"] == "@jaouadsrecipes"
     assert out["marque"]["garde_fous"]["jamais"] and out["banque_titres"]["45"]
 
 
@@ -97,6 +98,14 @@ def test_site_data_is_in_sync_with_source():
     assert site["linkedin"]["posts"] == src["linkedin"]["posts"], "run `saga studio` to refresh the site"
     assert site["reels_vie"] == src["reels_vie"]
     assert site["idees_reserve"] == src["idees_reserve"] and site["references_officielles"] == src["references_officielles"]
+
+
+def test_no_shipped_studio_text_has_the_wrong_instagram_handle():
+    for f in ("config/brand.yaml", "docs/studio/studio.json", "docs/bank/site/studio.json", "docs/bank/site/editor.js"):
+        text = (ROOT / f).read_text(encoding="utf-8")
+        assert "@jaouadsrecipes" in text, f
+    for f in ("docs/studio/studio.json", "docs/bank/site/editor.js"):
+        assert "@jaouads.recipes" not in (ROOT / f).read_text(encoding="utf-8"), f
 
 
 def test_site_files_exist():

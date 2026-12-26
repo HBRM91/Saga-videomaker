@@ -73,7 +73,7 @@
       const g = f => (map[f] == null ? null : r[map[f]]);
       const views = num(g('views')); if (!views || views <= 0) continue;
       let completion = num(g('completion')); if (completion != null && completion > 1) completion /= 100;
-      posts.push({ title: String(g('title') || '').trim(), date: String(g('date') || '').trim(), views,
+      posts.push({ title: String(g('title') || '').trim(), date: String(g('date') || '').trim(), views, reach: num(g('reach')),
         likes: num(g('likes')) || 0, comments: num(g('comments')) || 0, shares: num(g('shares')) || 0, saves: num(g('saves')) || 0,
         watch_avg: seconds(g('watch_avg')), duration: seconds(g('duration')), completion });
     }
