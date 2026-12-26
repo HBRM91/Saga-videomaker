@@ -12,28 +12,16 @@
       "format": "cannelle-batons/ceylan-12cm"
     },
     "2": {
-      "mode": "still",
-      "still_prompt": "Two cinnamon sticks side by side on a plain white plate, the left one a thin light brown roll of many layers, the right one twice as thick, dark and rough",
-      "fiche": "cannelle-en-batons",
-      "camera": "pan_right",
-      "format": [
-        "cannelle-batons/ceylan-12cm",
-        "cannelle-batons/casse-chine-diametre"
-      ]
+      "mode": "real",
+      "film_note_fr": "Filme les deux bâtons réels côte à côte sur une assiette blanche (Ceylan et casse), sans emballage de marque."
     },
     "3": {
-      "mode": "still",
-      "still_prompt": "Macro photograph of the end of a thin light brown cinnamon quill, about as thick as a pencil, showing many very thin concentric layers packed tightly, soft side light",
-      "fiche": "cannelle-en-batons",
-      "camera": "push_in",
-      "format": "cannelle-batons/ceylan-diametre"
+      "mode": "real",
+      "film_note_fr": "Filme de très près le bout du bâton de Ceylan : on voit ses fines couches réelles."
     },
     "4": {
-      "mode": "still",
-      "still_prompt": "Macro photograph of the end of a dark reddish brown cinnamon stick about two centimetres across, showing one thick bark curled inward around a hollow centre",
-      "fiche": "cannelle-en-batons",
-      "camera": "push_in",
-      "format": "cannelle-batons/casse-chine-diametre"
+      "mode": "real",
+      "film_note_fr": "Filme de très près le bout du bâton de casse : on voit son écorce épaisse réelle."
     },
     "5": {
       "mode": "still",

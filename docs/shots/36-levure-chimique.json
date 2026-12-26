@@ -40,19 +40,12 @@
       "format": "reperes/cuillere-cafe-13cm"
     },
     "4": {
-      "mode": "i2v",
-      "still_prompt": "Close-up of a small clear glass of water topped with fine white foam and many small bubbles, an empty metal teaspoon lying beside the glass",
-      "product": false,
-      "action": "bubbles",
-      "subject": "glass of water",
-      "format": "reperes/beldi-15cl"
+      "mode": "real",
+      "film_note_fr": "Filme le test en entier : la demi-cuillère de levure tombe dans le verre d'eau chaude, la mousse qui se forme (ou pas). Plan serré, sans marque visible."
     },
     "5": {
-      "mode": "still",
-      "still_prompt": "Two identical small clear glasses side by side at eye level, the left one full of white foam and bubbles, the right one flat cloudy water with no foam",
-      "product": false,
-      "camera": "pan_right",
-      "format": "reperes/beldi-15cl"
+      "mode": "real",
+      "film_note_fr": "Filme deux verres côte à côte après le test : un qui a moussé et un sans mousse, seulement si tu as réellement les deux résultats ; sinon filme ton seul résultat."
     },
     "6": {
       "mode": "still",
