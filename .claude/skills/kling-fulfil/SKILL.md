@@ -8,6 +8,29 @@ description: Generate the pending video clips of a Saga video project with the u
 The pipeline (`saga make`) stops with "clip(s) waiting for an external engine" when `visuals.*.provider: external`.
 Your job: turn each pending job into an mp4 using the Kling MCP tools, then resume the pipeline.
 
+## Shot-spec projects (pipeline v2, `docs/PIPELINE_V2.md`): use this when the script has `scene.shot`
+The script must be approved first. Never call a model without `model` and, for video, `duration`, `resolution` and
+`enable_audio`: the MCP default video is 30 s.
+1. `saga cost <project>` -> `kling_credits`. Query the balance, tell the user both numbers, wait for an explicit OK.
+2. `saga stills <project>` -> for each job call `text_to_image` with **exactly** `engine_args` (model + arguments) and `prompt`.
+   Download the image and `saga attach <project> <job> <file.png>`. Attach every generation, also the bad ones: that is how credits are counted.
+3. `saga qa <project>`: open every file, answer every question honestly (`false` when unsure), write
+   `{"s01": {"stage": "still", "answers": {"q1": true, ...}}}` and `saga import-qa <project> verdicts.json`.
+   A failed still: change ONE thing in the shot spec, tell the user, regenerate (about 1 credit).
+4. `saga qa` again -> **send the user the `contact_sheet` picture** and wait. Only after their explicit yes:
+   `saga approve-stills <project> --sheet <sheet_code> --by <their name>`.
+5. Voice must exist first: Jaouad's recording (in the draft profile, the draft voice; a clip timed on a draft may
+   have to be bought again after the real recording, so say so). Paid motion stays blocked without it.
+6. `saga jobs <project>`: only jobs that show `engine_args` are to be bought (`mode: i2v`). Upload the approved still,
+   call `image_to_video` with it as `first_image`, `prompt` = job.prompt, and **exactly** `engine_args`. Then
+   `saga attach <project> <job> <clip.mp4>`, `saga qa`, `saga import-qa` (stage `clip`). A job with a `why` and no
+   `engine_args` is not to be generated. One re-roll at most, with the user's OK; otherwise turn the shot into a still:
+   set `mode: still`, drop `action`/`subject`/`move`, `saga shots`, re-attach the existing `stills/sNN.png` (free),
+   check it and get the contact sheet approved again.
+7. `saga make <project>`. Still shots are animated by ffmpeg for free. `mode: real` = Jaouad's footage: attach, check,
+   then the same human approval as step 4.
+
+## Legacy projects (no `scene.shot`)
 ## Procedure
 1. `saga jobs <project>` -> JSON with `dir` and `pending[]` (id, kind, mode, need = seconds required, prompt, reference, out).
 2. Read `docs/PROMPTS.md` first (shot sheet, prompt formula, frame check). Call `who_am_i` once (model list). Call `query_membership_and_credits` and tell the user the credits before spending.

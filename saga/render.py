@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import random
+import hashlib
+import json
 import shutil
 from pathlib import Path
 
@@ -112,6 +114,30 @@ def burn(proj: store.Project, ass: Path | None, out: Path) -> Path:
     return out
 
 
+def _inputs(proj: store.Project, jobs: list[dict]) -> list[Path]:
+    files = [proj.path(j["out"]) for j in jobs] + [proj.path("voice", "master.wav"), proj.path("voice", "timeline.json")]
+    return [f for f in files if f.exists()]
+
+
+def fingerprint(proj: store.Project, jobs: list[dict]) -> str:
+    """Changes when a clip, the voice or an on-screen text changes: the video must then be rendered again.
+    A spoken line edited without a new voice does not count: new captions over old audio would look finished."""
+    h = hashlib.sha1()
+    for f in _inputs(proj, jobs):
+        h.update(f.name.encode())
+        h.update(f.read_bytes())
+    s = proj.script
+    texts = [s.get("hook_title"), s.get("language"), [sc.get("on_screen") for sc in s["scenes"]]]
+    h.update(json.dumps(texts, sort_keys=True, ensure_ascii=False).encode())
+    return h.hexdigest()[:16]
+
+
+def newer_inputs(proj: store.Project, jobs: list[dict]) -> bool:
+    """For videos rendered before fingerprints existed."""
+    final = proj.path("final.mp4").stat().st_mtime
+    return any(f.stat().st_mtime > final for f in _inputs(proj, jobs))
+
+
 def render(proj: store.Project) -> Path:
     """final.mp4 = primary-language captions burned in (TikTok / Reels).  final_clean.mp4 = no captions (YouTube + SRT files)."""
     base(proj)
@@ -121,7 +147,7 @@ def render(proj: store.Project) -> Path:
     final = burn(proj, ass, proj.path("final.mp4"))
     burn(proj, None, proj.path("final_clean.mp4"))
     problems = verify(final)
-    proj.mark("render", seconds=round(media.duration(final), 1), problems=problems)
+    proj.mark("render", seconds=round(media.duration(final), 1), problems=problems, inputs=fingerprint(proj, visuals.plan_jobs(proj)))
     if problems:
         print("  ! render check:", "; ".join(problems))
     return final

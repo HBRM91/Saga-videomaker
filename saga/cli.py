@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, store, studio, visuals, voice
+from . import __version__, bank, captions, config, ideas, learn, llm, pipeline, plan as planner, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -101,12 +101,12 @@ def cmd_review(a) -> None:
 def cmd_approve(a) -> None:
     targets = _queue() if a.all else [_p(a.project)]
     for p in targets:
-        scr.approve(p, force=a.force)
+        scr.approve(p, force=a.force, legacy_broll=a.legacy_broll)
         print(f"approved {p.id}")
 
 
 def cmd_make(a) -> None:
-    pipeline.make(_p(a.project), force=a.force, redo=a.redo)
+    pipeline.make(_p(a.project), force=a.force, redo=a.redo, over_cap=a.over_cap)
 
 
 def _load_json(path: str):
@@ -210,14 +210,66 @@ def cmd_clips(a) -> None:
 def cmd_jobs(a) -> None:
     p = _p(a.project)
     jobs = visuals.plan_jobs(p)
+    if stills.shot_scenes(p.script):
+        stills.gate(p)
+        stills.check_cap(p, jobs, a.over_cap)
     _done, pend = visuals.status(p, jobs)
-    print(json.dumps({"project": p.id, "dir": str(p.dir), "pending": pend}, ensure_ascii=False, indent=2))
+    print(json.dumps({"project": p.id, "dir": str(p.dir), "pending": visuals.public(pend)}, ensure_ascii=False, indent=2))
 
 
 def cmd_cost(a) -> None:
     p = _p(a.project)
-    est = visuals.estimate(p, visuals.plan_jobs(p))
+    jobs = visuals.plan_jobs(p)
+    est = visuals.estimate(p, jobs)
+    if stills.shot_scenes(p.script):
+        est["kling_credits"] = stills.credit_plan(p, jobs)
     print(json.dumps(est, indent=2))
+
+
+def cmd_fiche(a) -> None:
+    bad = 0
+    for f in a.files:
+        err = sh.validate_fiche(_load_json(f))
+        bad += bool(err)
+        print(f"{f}: " + ("OK" if not err else "\n  - " + "\n  - ".join(err)))
+    if bad:
+        sys.exit(1)
+
+
+def cmd_shots(a) -> None:
+    p = _p(a.project)
+    for w in scr.apply_shots(p, _load_json(a.file)["scenes"]):
+        print("  warning:", w)
+    plan = stills.credit_plan(p, visuals.plan_jobs(p))
+    print(f"shot specs attached to {p.id}: {plan['total']} Kling credits (cap {plan['cap']})")
+
+
+def cmd_stills(a) -> None:
+    p = _p(a.project)
+    print(json.dumps({"project": p.id, "dir": str(p.dir), "pending": stills.still_jobs(p, a.over_cap)}, ensure_ascii=False, indent=2))
+
+
+def cmd_attach(a) -> None:
+    print(stills.attach(_p(a.project), a.job, Path(a.file)))
+
+
+def cmd_qa(a) -> None:
+    p = _p(a.project)
+    todo = stills.qa(p)
+    out = {"project": p.id, "to_check": todo}
+    if stills.shot_scenes(p.script) and (p.path("stills.json").exists() or p.path("clips").is_dir()):
+        sheet, code = stills.contact_sheet(p)
+        out.update(contact_sheet=str(sheet), sheet_code=code)
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+
+
+def cmd_import_qa(a) -> None:
+    for job, verdict in stills.import_qa(_p(a.project), _load_json(a.file)).items():
+        print(f"{job}: {verdict}")
+
+
+def cmd_approve_stills(a) -> None:
+    print(f"{stills.approve(_p(a.project), a.sheet, a.by)} approved by {a.by}")
 
 
 def cmd_batch(a) -> None:
@@ -247,7 +299,7 @@ def cmd_batch(a) -> None:
             continue
         print(f"  [{e['date']}] making {proj.id}")
         res = pipeline.make(proj)
-        e["status"] = {"done": "done", "waiting-voice": "waiting-voice"}.get(res, "waiting-clips")
+        e["status"] = {"done": "done", "waiting": "waiting-clips"}.get(res, res)
         planner.save(plan)
 
 
@@ -329,8 +381,10 @@ def main(argv: list[str] | None = None) -> None:
     add("review", cmd_review, "show scripts waiting for approval")
     sp = add("approve", cmd_approve, "approve a script (or --all)")
     sp.add_argument("project", nargs="?"); sp.add_argument("--all", action="store_true"); sp.add_argument("--force", action="store_true")
+    sp.add_argument("--legacy-broll", action="store_true", help="allow paid b-roll without shot specs for this video (human decision)")
     sp = add("make", cmd_make, "voice -> clips -> captions -> render -> post pack")
     sp.add_argument("project"); sp.add_argument("--force", action="store_true"); sp.add_argument("--redo", action="store_true")
+    sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")
     sp = add("import-script", cmd_import_script, "session mode: import a script JSON written by Claude (lint + review file)")
     sp.add_argument("file"); sp.add_argument("--idea", help="idea id this script fulfils")
     sp = add("import-ideas", cmd_import_ideas, "session mode: import ideas written by Claude (dedupe + score)"); sp.add_argument("file")
@@ -347,7 +401,19 @@ def main(argv: list[str] | None = None) -> None:
     sp = add("render", cmd_render, "re-render final.mp4 / final_clean.mp4"); sp.add_argument("project")
     sp = add("clips", cmd_clips, "generate pending clips only"); sp.add_argument("project")
     sp = add("jobs", cmd_jobs, "list pending clip jobs (for the Kling fulfil skill)"); sp.add_argument("project")
+    sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")
     sp = add("cost", cmd_cost, "estimate the generation cost"); sp.add_argument("project")
+    sp = add("fiche", cmd_fiche, "validate product fiche(s)"); sp.add_argument("files", nargs="+")
+    sp = add("shots", cmd_shots, "attach shot specs to a project and lint them"); sp.add_argument("project"); sp.add_argument("file")
+    sp = add("stills", cmd_stills, "stills to generate: prompt, pinned engine args, checklist"); sp.add_argument("project")
+    sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")
+    sp = add("attach", cmd_attach, "attach a generated still (png/jpg) or clip (mp4) to a job")
+    sp.add_argument("project"); sp.add_argument("job"); sp.add_argument("file")
+    sp = add("qa", cmd_qa, "checklist for attached stills and clips"); sp.add_argument("project")
+    sp = add("import-qa", cmd_import_qa, "record checklist answers"); sp.add_argument("project"); sp.add_argument("file")
+    sp = add("approve-stills", cmd_approve_stills, "HUMAN step: approve the checked stills and real footage"); sp.add_argument("project")
+    sp.add_argument("--sheet", required=True, help="code printed on the contact sheet the person looked at")
+    sp.add_argument("--by", required=True, help="who approved")
     sp = add("batch", cmd_batch, "run the whole weekly plan")
     sp.add_argument("--auto-approve", choices=["always", "risky", "all"], help="approval policy for this run")
     sp = add("localize", cmd_localize, "adapt a script to another language")

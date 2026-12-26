@@ -9,6 +9,8 @@ description: Run the Saga pipeline inside the Claude Code session, on the user's
 *You* (Claude in this session) write them, then hand them to the CLI with the `saga import-*` commands.
 If a `saga` command prints `SESSION MODE: text step ...` (exit 3) it needs text from you, not credit.
 
+New videos use the stills-first flow (`docs/PIPELINE_V2.md`): after the script, search the real product (web, never a brand in a prompt), write `docs/fiches/<slug>.json` (`saga fiche`), write one shot spec per scene and attach it with `saga shots`.
+
 Spending that still needs the user's explicit OK: Kling credits (`saga cost <project>` first), HeyGen lip-sync (OpenRouter). ElevenLabs is voice only: never its video, image, lip-sync, music or sound tools.
 Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; units are Moroccan (°C, g/kg, ml/L, DH).
 

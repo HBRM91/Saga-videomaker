@@ -38,7 +38,7 @@ def test_full_pipeline_produces_a_valid_post_ready_video(fake_llm):
 
 def test_rerun_uses_cache_and_external_engine_waits(fake_llm):
     proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
-    scr.approve(proj)
+    scr.approve(proj, legacy_broll=True)                  # buying b-roll without shot specs is now an explicit choice
     config.settings()["visuals"]["broll"]["provider"] = "external"
     try:
         assert pipeline.make(proj) == "waiting"           # b-roll needs Kling via Claude Code

@@ -1,0 +1,54 @@
+{
+  "slug": "levure-chimique",
+  "category_fr": "de la levure chimique en sachet",
+  "searched_on": "2026-12-26",
+  "format": "petit sachet individuel de 7 à 11 g, vendu par lot de 6 à 10",
+  "material": "sachet thermoscellé, ne se referme pas une fois déchiré",
+  "content_look": "poudre blanche très fine, qui mousse dans l'eau chaude",
+  "dims_cm": {
+    "lot_de_6_sachets": {
+      "value": [
+        2,
+        6.6,
+        9.5
+      ],
+      "basis": "verified",
+      "source": "https://files.meilleurduchef.com/mdc/pdf/produit/lap/levure-chimique-la-pateliere/Fiche_technique.pdf"
+    },
+    "sachet_seul": {
+      "value": [
+        6.6,
+        9.5
+      ],
+      "basis": "derived",
+      "source": "borne haute tirée du lot"
+    }
+  },
+  "prompt_block": "Baking powder for home use in Morocco comes in very small flat heat-sealed sachets of plain off-white paper, about the size of a child's palm",
+  "forbidden": [
+    "a pink or brightly coloured sachet",
+    "a box, jar or tin instead of a small flat sachet"
+  ],
+  "qa": [
+    "Where the sachet appears, is it small and flat (not a box, jar or tin)?"
+  ],
+  "sources": [
+    {
+      "url": "https://world.openfoodfacts.org/product/6111005054081",
+      "says": "Maroc : carton de 10 sachets, 70 g"
+    },
+    {
+      "url": "https://liya.ma/p/levure-chimique-scht-ideal-10x8g/",
+      "says": "Maroc : 10 sachets de 8 g"
+    },
+    {
+      "url": "https://world.openfoodfacts.org/product/6111005310125",
+      "says": "Maroc : sachet de 11 g"
+    }
+  ],
+  "brands_seen": [
+    "Idéal",
+    "Alsa",
+    "La Pâtelière"
+  ]
+}

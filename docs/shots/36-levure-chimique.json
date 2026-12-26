@@ -1,0 +1,69 @@
+{
+  "scenes": {
+    "1": {
+      "mode": "still",
+      "still_prompt": "Close-up at eye level of a small torn white sachet lying flat beside a metal teaspoon heaped with fine dry white powder, a clear tea glass of hot water just behind them",
+      "fiche": "levure-chimique",
+      "camera": "push_in",
+      "objects": [
+        {
+          "id": "sachet",
+          "state": "open",
+          "opaque": true
+        }
+      ],
+      "hands": 0
+    },
+    "2": {
+      "mode": "still",
+      "still_prompt": "Eye-level close-up of one small clear glass half filled with hot water, a thin wisp of steam rising, nothing else around it on the counter",
+      "product": false,
+      "camera": "push_in"
+    },
+    "3": {
+      "mode": "still",
+      "still_prompt": "Close-up of one hand holding a metal teaspoon only half filled with fine white powder, the other half of the spoon bowl clearly empty, above a small glass of water",
+      "product": false,
+      "camera": "static",
+      "hands": 1,
+      "objects": [
+        {
+          "id": "glass",
+          "state": "open"
+        }
+      ]
+    },
+    "4": {
+      "mode": "i2v",
+      "still_prompt": "Close-up of a small clear glass of water topped with fine white foam and many small bubbles, an empty metal teaspoon lying beside the glass",
+      "product": false,
+      "action": "bubbles",
+      "subject": "glass of water"
+    },
+    "5": {
+      "mode": "still",
+      "still_prompt": "Two identical small clear glasses side by side at eye level, the left one full of white foam and bubbles, the right one flat cloudy water with no foam",
+      "product": false,
+      "camera": "pan_right"
+    },
+    "6": {
+      "mode": "still",
+      "still_prompt": "Close-up of a small torn white sachet with damp clumped white powder spilling from it, lying next to a steel kettle giving off steam",
+      "fiche": "levure-chimique",
+      "camera": "push_in",
+      "objects": [
+        {
+          "id": "sachet",
+          "state": "open",
+          "opaque": true
+        }
+      ]
+    },
+    "7": {
+      "mode": "still",
+      "still_prompt": "Overhead view of a home baking table with a ceramic bowl of pale batter, a wooden spoon, a metal teaspoon and one small flat sealed off-white paper sachet",
+      "fiche": "levure-chimique",
+      "camera": "pull_out"
+    }
+  }
+}

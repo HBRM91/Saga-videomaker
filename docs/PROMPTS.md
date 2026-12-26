@@ -1,5 +1,7 @@
 # Playbook: b-roll shots that work first time
 
+> **New videos follow `docs/PIPELINE_V2.md`** (fiche produit, shot spec, still first). This playbook still applies to writing the still and motion prompts.
+
 Goal: a good short with the fewest paid retries. A Kling v3.0 clip costs 8 credits per second (a 6 s clip = 48), so a wasted
 clip costs more than the whole prompt-writing effort. Spend thinking, and cheap stills, before spending clips.
 

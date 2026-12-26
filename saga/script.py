@@ -4,9 +4,10 @@ from __future__ import annotations
 import json
 import math
 import re
+import shutil
 from typing import Any
 
-from . import config, llm, store
+from . import config, llm, shots, store
 
 WPS = 2.0  # spoken words per second (measured: Darija with ElevenLabs v3 ≈ 1.9-2.1)
 TAG_RE = re.compile(r"\[(?:excited|curious|serious|softly|whispers|laughs|sighs)\]\s*", re.I)
@@ -94,8 +95,17 @@ def lint(script: dict) -> tuple[list[str], list[str]]:
                 warn.append(f"scene {i}: broll_prompt is vague ({len(bp.split())} words): name the exact vessel/object, one slow action, camera, light (docs/PROMPTS.md)")
             if re.search(r"\b(then|cut to|transitions? to|and then)\b", bp, re.I):
                 warn.append(f"scene {i}: broll_prompt describes more than one shot/action; keep ONE action per shot")
+        if shots.brands_in(s.get("broll_prompt", "")):
+            err.append(f"scene {i}: brand named in broll_prompt ({', '.join(shots.brands_in(s['broll_prompt']))}): never prompt a brand")
+        if shots.brands_in(s.get("on_screen", "")):
+            warn.append(f"scene {i}: on_screen names a brand: only with a checked fact")
         if len(words(s.get("text", ""))) > 22:
             warn.append(f"scene {i}: {len(words(s['text']))} words (long for 1 scene)")
+    err += shots.lint_script(script)
+    if any(s.get("shot") for s in sc):
+        bare = [i for i, s in enumerate(sc, 1) if s.get("visual") == "broll" and not s.get("shot")]
+        if bare:
+            err.append(f"scenes {bare} have no shot spec: in a shot-spec script every b-roll scene needs one")
     if len(words(sc[0].get("text", ""))) > 16:
         warn.append("hook is long; keep it under ~14 words")
     lo, hi = ser.get("length_s", [25, 45])
@@ -241,7 +251,13 @@ def review_file(proj: store.Project) -> None:
         L.append(f"{i}. **[{sc['visual']}/{sc.get('role')}]** {sc['text']}")
         if sc.get("on_screen"):
             L.append(f"   - on screen: `{sc['on_screen']}`")
-        if sc.get("broll_prompt"):
+        if sc.get("shot"):
+            sh = sc["shot"]
+            what = sh.get("film_note_fr") or sh.get("still_prompt")
+            L.append(f"   - shot `{sh['mode']}`" + (f" (fiche {sh['fiche']})" if sh.get("fiche") else "") + f": _{what}_")
+            if sh.get("motion_prompt"):
+                L.append(f"   - motion: _{sh['motion_prompt']}_")
+        elif sc.get("broll_prompt"):
             L.append(f"   - b-roll: _{sc['broll_prompt']}_")
     L += ["", "## Claims checked"]
     for c in fc.get("claims") or [{"status": "?", "claim": x.get("claim"), "note": "not fact-checked"} for x in s.get("claims", [])]:
@@ -260,8 +276,10 @@ def review_file(proj: store.Project) -> None:
     proj.path("review.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
-def approve(proj: store.Project, force: bool = False) -> None:
+def approve(proj: store.Project, force: bool = False, legacy_broll: bool = False) -> None:
     s = proj.script
+    if legacy_broll:
+        s["legacy_broll"] = True        # this video buys b-roll without shot specs: a human asked for it
     if s.get("approval") == "blocked" and not force:
         raise SystemExit("Fact-check BLOCKED this script. Fix script.json (or rewrite) before approving, or use --force.")
     s["approval"] = "approved"
@@ -290,9 +308,20 @@ def localize(proj: store.Project, language: str) -> store.Project:
         raise SystemExit("localisation changed the scene count; retry")
     for a, b in zip(src["scenes"], new["scenes"]):
         b["visual"], b["role"], b["broll_prompt"] = a["visual"], a["role"], a.get("broll_prompt", "")
+        if a.get("shot"):
+            b["shot"] = a["shot"]
+    if src.get("legacy_broll"):
+        new["legacy_broll"] = True
     out = store.Project.create(f"{new.get('title', src['title'])}-{language}")
     new["lint"] = dict(zip(("errors", "warnings"), lint(new)))
     out.save_script(new)
+    # same shot specs, same pictures: carry the stills, the footage and what was already paid and approved
+    for name in ("stills", "clips"):
+        if any(sc.get("shot") for sc in new["scenes"]) and proj.path(name).is_dir():
+            shutil.copytree(proj.path(name), out.path(name), dirs_exist_ok=True)
+    for name in ("stills.json", "credits.json"):
+        if proj.path(name).exists():
+            shutil.copy(proj.path(name), out.path(name))
     out.mark("script")
     review_file(out)
     return out
@@ -319,6 +348,37 @@ def add_french_reference(proj: store.Project) -> list[str]:
 
 
 REQUIRED = ("title", "series", "language", "hook_title", "scenes")
+
+
+def apply_shots(proj: store.Project, specs: dict) -> list[str]:
+    """specs = {"1": {shot}, ...}. Attaches shot specs to a script and lints; nothing is saved on error.
+    Only problems the shot specs bring are refused: an older bank script that is already too long stays usable."""
+    s = proj.script
+    already = set(lint(proj.script)[0])
+    for key, shot in specs.items():
+        n = int(key)
+        if not 1 <= n <= len(s["scenes"]):
+            raise SystemExit(f"no scene {n}")
+        s["scenes"][n - 1]["shot"] = shot
+    err, warn = lint(s)
+    new = [e for e in err if e not in already]
+    if new:
+        raise SystemExit("shot specs rejected:\n  - " + "\n  - ".join(new))
+    warn = warn + [f"already in the script: {e}" for e in err]
+    from . import stills, visuals
+    before = proj.script
+    planned = stills.credit_plan(proj, visuals.plan_jobs(proj))["total"] if stills.shot_scenes(before) else 0
+    s["lint"] = {"errors": err, "warnings": warn}
+    proj.save_script(s)
+    try:
+        jobs = visuals.plan_jobs(proj)
+        if stills.credit_plan(proj, jobs)["total"] > planned:       # a change that only saves credits is always accepted
+            stills.check_cap(proj, jobs)
+    except SystemExit:
+        proj.save_script(before)
+        raise
+    review_file(proj)
+    return warn
 
 
 def import_script(data: dict, idea: dict | None = None) -> store.Project:

@@ -1,16 +1,19 @@
 """One-shot orchestration: approved script -> voice -> clips -> captions -> render -> post pack."""
 from __future__ import annotations
 
-from . import api, captions, config, llm, package, render, store, visuals, voice
+from . import api, captions, config, llm, package, render, shots, stills, store, visuals, voice
 
 
-def make(proj: store.Project, force: bool = False, redo: bool = False, log=print) -> str:
-    """Returns 'done', 'waiting-voice' (Jaouad's recording not imported yet), 'waiting' (clips pending on an external engine) or 'waiting-text' (session mode: Claude still has to write subtitles/post copy)."""
+def make(proj: store.Project, force: bool = False, redo: bool = False, log=print, over_cap: bool = False) -> str:
+    """Returns 'done', 'waiting-voice' (Jaouad's recording not imported yet), 'waiting' (clips pending on an external engine), 'waiting-shots' (paid b-roll without a shot spec), 'waiting-stills' (stills to make, check or approve), 'waiting-qa' (clips to check) or 'waiting-text' (session mode: Claude still has to write subtitles/post copy)."""
     s = proj.script
     if s.get("approval") != "approved":
         raise SystemExit(f"{proj.id} is '{s.get('approval')}'. Read review.md then `saga approve {proj.id}`.")
     ledger = api.Ledger()
     st = config.settings()
+    bad = shots.lint_script(s)
+    if bad:
+        raise SystemExit("shot linter:\n  - " + "\n  - ".join(bad))
 
     tlp = proj.path("voice", "timeline.json")
     if st["voice"]["provider"] == "human":
@@ -30,15 +33,31 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
     if est["total_usd"] > budget and not force:
         raise SystemExit(f"Estimated ${est['total_usd']} exceeds budget ${budget}. Shorten the script or use --force.")
 
+    if stills.shot_scenes(s):
+        plan = stills.check_cap(proj, jobs, over_cap)
+        log(f"    Kling credits for this video: {plan['total']} (cap {plan['cap']}, already spent {plan['spent']})")
+
     log("2/6 clips")
     pending = visuals.fulfil(proj, jobs, ledger, log=log)
     if pending:
-        log(f"    {len(pending)} clip(s) waiting for an external engine: {', '.join(j['id'] for j in pending)}")
+        for j in visuals.public(pending):
+            log(f"    {j['id']}: {j.get('why', 'waiting')}")
+        if any(j.get("needs_shot_spec") for j in pending):
+            log(f"    -> write one shot spec per b-roll scene, then: saga shots {proj.id} file.json")
+            return "waiting-shots"
+        if any(j.get("blocked") == "still not approved" or j.get("why", "").startswith("awaiting human") for j in pending):
+            log(f"    -> saga stills {proj.id} ; saga attach ; saga qa ; saga import-qa ; then a HUMAN approves (saga approve-stills)")
+            return "waiting-stills"
+        if any(j.get("why", "").startswith(("awaiting check", "check failed")) for j in pending):
+            log(f"    -> saga qa {proj.id}")
+            return "waiting-qa"
         log("    -> in Claude Code run the 'kling-fulfil' skill for this project, then `saga make` again.")
         return "waiting"
 
     log("3/6 captions"); captions.build(proj, ledger)
-    if redo or not proj.path("final.mp4").exists():
+    stamp = render.fingerprint(proj, jobs)
+    old = proj.state["stages"].get("render", {}).get("inputs")
+    if redo or not proj.path("final.mp4").exists() or (old != stamp if old else render.newer_inputs(proj, jobs)):
         log("4/6 render"); render.render(proj)
     else:
         log("4/6 render (already done)")

@@ -1,0 +1,79 @@
+{
+  "scenes": {
+    "1": {
+      "mode": "i2v",
+      "still_prompt": "Eye-level close-up of two identical small white cups with blank closed foil lids side by side on the counter, one hand resting against the left cup",
+      "fiche": "yaourt-et-dessert-lacte",
+      "shows_fr": "deux petits pots de yaourt ou de dessert",
+      "hands": 1,
+      "action": "slow_hand",
+      "move": "slide",
+      "subject": "left cup",
+      "objects": [
+        {
+          "id": "cups",
+          "state": "closed",
+          "opaque": true
+        }
+      ]
+    },
+    "2": {
+      "mode": "still",
+      "still_prompt": "Close-up of one hand holding a single small white cup with a plain closed foil lid upright, its front side turned squarely toward the camera",
+      "fiche": "yaourt-et-dessert-lacte",
+      "shows_fr": "un petit pot de yaourt vu de face",
+      "camera": "push_in",
+      "hands": 1,
+      "objects": [
+        {
+          "id": "cup",
+          "state": "closed",
+          "opaque": true
+        }
+      ]
+    },
+    "3": {
+      "mode": "still",
+      "still_prompt": "Macro close-up of one hand holding a metal spoon with a scoop of firm white yogurt just above one small open white cup, a small glass jug of milk behind",
+      "fiche": "yaourt-et-dessert-lacte",
+      "camera": "push_in",
+      "shows_fr": "du yaourt nature dans son petit pot",
+      "hands": 1
+    },
+    "4": {
+      "mode": "still",
+      "still_prompt": "Overhead view of a small saucer with a neat pile of white sugar between one open cup of white yogurt and one open cup of brown chocolate cream",
+      "fiche": "yaourt-et-dessert-lacte",
+      "camera": "pan_right",
+      "shows_fr": "un yaourt nature, un dessert au chocolat et du sucre"
+    },
+    "5": {
+      "mode": "still",
+      "still_prompt": "Eye-level view of one single small white cup standing next to a joined pack of four identical small white cups, all with plain closed foil lids",
+      "fiche": "yaourt-et-dessert-lacte",
+      "shows_fr": "un pot seul et un lot de quatre pots",
+      "camera": "pan_right",
+      "objects": [
+        {
+          "id": "cups",
+          "state": "closed",
+          "opaque": true
+        }
+      ]
+    },
+    "6": {
+      "mode": "still",
+      "still_prompt": "A woven shopping basket on the counter holding several small white closed cups, one hand lifting a single cup to eye level above the basket",
+      "fiche": "yaourt-et-dessert-lacte",
+      "camera": "push_in",
+      "hands": 1,
+      "shows_fr": "des petits pots de yaourt dans un panier de courses"
+    },
+    "7": {
+      "mode": "still",
+      "still_prompt": "Moroccan family breakfast table seen from above with a glass of mint tea, round flat bread, and two small ceramic bowls of white yogurt with spoons",
+      "product": false,
+      "camera": "pull_out"
+    }
+  }
+}

@@ -39,6 +39,13 @@ visuals:
     resolution: 720p
     generate_audio: false
     style: "photorealistic, soft natural daylight, shallow depth of field, static or slow camera, clean uncluttered kitchen, no text, no logos, no brand names, no faces"
+  kling:                          # stills-first pipeline (docs/PIPELINE_V2.md). Prices live in saga/credits.py
+    image_model: kling-image-v3_0
+    image_resolution: 1k
+    video_model: kling-video-v3_0
+    video_resolution: 1080p
+    max_credits_per_video: 90
+    style: "photorealistic food photography, soft natural daylight from a window on the left, light wood counter, cream tiles, uncluttered Moroccan home kitchen"
   poll_every_s: 15
   timeout_s: 900
   parallel: 4

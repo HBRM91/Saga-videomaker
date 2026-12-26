@@ -90,7 +90,7 @@ def voice_only_guard(s: dict) -> None:
     for kind, cfg in (s.get("visuals") or {}).items():
         if not isinstance(cfg, dict):
             continue
-        for key in ("provider", "model"):
+        for key in [k for k in cfg if k.endswith("provider") or k.endswith("model")]:
             if "eleven" in str(cfg.get(key, "")).lower():
                 raise SystemExit(f"visuals.{kind}.{key} = '{cfg[key]}': ElevenLabs is for voice only (see CLAUDE.md).")
 

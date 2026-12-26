@@ -1,0 +1,43 @@
+{
+  "slug": "yaourt-et-dessert-lacte",
+  "category_fr": "du yaourt nature et un dessert lacté en petits pots",
+  "searched_on": "2026-12-26",
+  "format": "petit pot individuel d'environ 100 à 125 g, couvercle operculé",
+  "material": "plastique thermoformé blanc, opercule fin à tirer",
+  "content_look": "yaourt nature : blanc, ferme et lisse ; dessert lacté au chocolat : brun, épais, brillant. La forme du pot ne les distingue pas, le contenu oui",
+  "dims_cm": {
+    "hauteur": {
+      "value": [
+        6.0
+      ],
+      "basis": "unverified",
+      "source": "https://mecagent.com/fr/how-its-made/yogurt-cup"
+    },
+    "dessert_hauteur": {
+      "value": [
+        5.3
+      ],
+      "basis": "verified",
+      "source": "https://www.cadi.re/uploads/products-file/FT-435000.pdf"
+    }
+  },
+  "prompt_block": "The dairy pots are small individual cups of plain white plastic with a round slightly tapered body, small enough to fit in one hand",
+  "forbidden": [
+    "a coloured or decorated pot",
+    "a large family tub or a glass jar"
+  ],
+  "qa": [
+    "Are the pots small individual cups that fit in one hand?"
+  ],
+  "sources": [
+    {
+      "url": "https://world.openfoodfacts.org/product/6111242100206",
+      "says": "Maroc : pot individuel de 110 g en plastique"
+    },
+    {
+      "url": "https://www.cadi.re/uploads/products-file/FT-435000.pdf",
+      "says": "dessert lacté 100 g, pot polystyrène, hauteur 5,3 cm (La Réunion)"
+    }
+  ],
+  "brands_seen": []
+}
