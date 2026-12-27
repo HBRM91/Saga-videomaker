@@ -92,7 +92,7 @@ Plans d'illustration générés par IA. #Shorts
 ```
 Mots-clés : majmar, monoxyde de carbone, brasero maison, المجمر, الفاخر, Maroc hiver
 
-Sources : https://www.capm-sante.ma/uploads/documents/6.pdf , https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=190 , https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20 , https://www.capm-sante.ma/alerte/details/7 , https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-Charcoal-Grills-Indoors , https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html , https://sehati.gov.ma/numeros_utiles , https://protectioncivile.ma/
+Sources : https://www.capm-sante.ma/uploads/documents/6.pdf , https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=190 , https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20 , https://www.capm-sante.ma/alerte/details/7 , https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-Charcoal-Grills-Indoors , https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html , https://protectioncivile.ma/ , https://www.sante.gov.ma/sites/Ar/Pages/communiqu%C3%A9s.aspx?communiqueID=229
 
 ## 2. CE VERT, NE LE MANGE PAS
 Script n° 86 : Pommes de terre vertes ou germées : quoi garder
@@ -161,7 +161,7 @@ Les jeunes enfants ne devraient pas manger la peau. Au doute, jette. Plans gén�
 ```
 Mots-clés : pomme de terre verte, pomme de terre germée, solanine, البطاطا الخضرا, البطاطا النابتة, Maroc
 
-Sources : https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf , https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed
+Sources : https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf , https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed , https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food
 
 ## 3. SI LE DOIGT ENTRE, LAISSE-LA
 Script n° 83 : Boîte cabossée : quand l'écarter
@@ -197,9 +197,9 @@ Bombée ou qui fuit : jette-la. · à l'écran : BOMBÉE OU QUI FUIT : JETTE
 ```
 Et ne goûte jamais pour vérifier. · à l'écran : NE GOÛTE JAMAIS
 ```
-6. ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.
+6. فالدار، ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.
 ```
-Petit creux sans pli, loin des soudures : souvent sans problème. · à l'écran : PETIT CREUX : SOUVENT OK
+Chez toi, un petit creux sans pli, loin des soudures : souvent sans problème. · à l'écran : DÉJÀ CHEZ TOI : SOUVENT OK
 ```
 7. صيفطها للي كيتقضا فالدار.
 ```
@@ -230,7 +230,7 @@ Vision double, difficulté à avaler ou faiblesse après un repas : urgence méd
 ```
 Mots-clés : boîte cabossée, conserve bombée, conserve danger, علبة مضروبة, الحكة, Maroc
 
-Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ , https://extension.psu.edu/making-use-of-canned-foods , https://www.larimer.gov/sites/default/files/uploads/2017/lcdhe-dented-cans.pdf , https://www.cdc.gov/botulism/prevention/home-canned-foods.html , https://www.cdc.gov/botulism/prevention/index.html , https://www.cdc.gov/botulism/signs-symptoms/index.html
+Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ , https://extension.psu.edu/making-use-of-canned-foods , https://www.larimer.gov/sites/default/files/uploads/2017/lcdhe-dented-cans.pdf , https://www.cdc.gov/botulism/prevention/home-canned-foods.html , https://www.cdc.gov/botulism/prevention/index.html , https://www.cdc.gov/botulism/signs-symptoms/index.html , https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food
 
 ## 4. MAUVAISE PLACE POUR TES ÉPICES
 Script n° 97 : Épices au-dessus de la cuisinière : mauvaise place
@@ -300,7 +300,7 @@ Placard fermé, à l'abri de la lumière, cuillère sèche.
 ```
 Mots-clés : conserver les épices, épices, العطرية, rangement cuisine, cuisine marocaine
 
-Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples , https://extension.umaine.edu/publications/3109e
+Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples , https://extension.umaine.edu/publications/3109e , https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food
 
 ## 5. NON, PAS DANS L'ÉVIER
 Script n° 54 : Huile de friture usagée : jamais dans l'évier
@@ -439,7 +439,7 @@ Plans d'illustration générés par IA. #Shorts
 ```
 Mots-clés : DLC, DDM, date de péremption, gaspillage alimentaire, تاريخ الصلاحية, Maroc
 
-Sources : http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES , https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo , https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates , https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/
+Sources : http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES , https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo , https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates , https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/ , https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf , https://www.onssa.gov.ma/wp-content/uploads/2024/01/ARR.1289-22.FR_.c1.pdf
 
 ## 7. TA POMME PEUT MÛRIR TES BANANES
 Script n° 85 : Bananes et pommes : les ranger séparément
@@ -509,7 +509,7 @@ Les séparer ralentit, sans arrêter le mûrissement.
 ```
 Mots-clés : bananes, pommes, éthylène, anti-gaspillage, البنان
 
-Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf , https://stopfoodwaste.org/tips/store/bananas , https://news.vt.edu/articles/2024/11/ext-bounty-of-virginia-apples.html , https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking
+Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf , https://stopfoodwaste.org/tips/store/bananas , https://news.vt.edu/articles/2024/11/ext-bounty-of-virginia-apples.html , https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking , https://www.fao.org/4/i0782e/i0782e01.pdf
 
 ## 8. MAJHOUL, OUI. TAFILALET, PAS SÛR
 Script n° 73 : Majhoul du Tafilalet : le logo IGP à chercher
@@ -579,7 +579,7 @@ Pour l'IGP Dattes Majhoul de Tafilalet : mention, logo officiel et référence d
 ```
 Mots-clés : dattes Majhoul, Tafilalet, IGP, تمر المجهول, Ramadan
 
-Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf , https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf , https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf , https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf , https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques , https://www.wipo.int/wipolex/fr/legislation/details/20609 , https://www.wipo.int/wipolex/fr/legislation/details/20610
 
 ## 9. OUVERT, LA DATE NE SUFFIT PLUS
 Script n° 61 : Conservation avant et après ouverture : la ligne à lire
@@ -644,7 +644,7 @@ Une fois ouvert, suis les consignes de l'emballage. Plans d'illustration génér
 ```
 Mots-clés : après ouverture, conservation frigo, étiquette alimentaire, بعد الفتح, الثلاجة, Maroc
 
-Sources : https://publications.europa.eu/resource/celex/32011R1169 , https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene , https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates , http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES
+Sources : https://publications.europa.eu/resource/celex/32011R1169 , https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene , https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates , http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES , https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf , https://codex.fao.org/docs/codexlibraries/standardsdocument/cxs_001e-pdf-31.pdf
 
 ## 10. AVANT LE SEL, BOCAL BOUILLI
 Script n° 66 : Citrons confits : bocal bouilli, sel, puis frigo
@@ -682,7 +682,7 @@ Deux semaines à l'ombre et au frais, secoué chaque jour. · à l'écran : DEUX
 ```
 6. من بعد للثلاجة. عفن ولا ريحة خايبة: لوحو.
 ```
-Ensuite au frigo. Moisissure ou odeur : jette. · à l'écran : AU FRIGO, SURVEILLE
+Ensuite au frigo. Moisissure ou odeur : jette. · à l'écran : AU FRIGO : 6 MOIS MAXI
 ```
 7. صيفطها فواتساب للي كيصير الحامض.
 ```
@@ -708,18 +708,18 @@ Texte alternatif : Un citron coupé en quartiers et rempli de gros sel devant un
 ```
 Citrons confits : bocal bouilli, sel, puis frigo
 
-الحامض المصير : bocal bouilli au moins 10 minutes, sel, jus de citron, 2 semaines à l'ombre, puis frigo.
+الحامض المصير : bocal bouilli au moins 10 minutes, sel, jus de citron, 2 semaines à l'ombre, puis frigo (6 mois maximum).
 Moisissure ou odeur anormale : jeter.
 #Shorts
 ```
 Mots-clés : citrons confits, citron confit marocain, الحامض المصير, recette maison, conservation
 
-Sources : https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf , https://ask.extension.org/kb/faq.php?id=635673
+Sources : https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf , https://ask.extension.org/kb/faq.php?id=635673 , https://nchfp.uga.edu/how/can/general-information/sterilization-of-empty-jars
 
 ## À confirmer avant de publier
 - Majmar : sujet de sécurité, relis chaque phrase. Vérifie le 15 et le 0801 000 180 le jour de la publication.
 - Huile usagée : aucune collecte pour les ménages n'est confirmée au Maroc.
 - « Après ouverture » : la mention vient de la règle européenne, pas du décret marocain.
-- Dattes : la source ONSSA n'a pas pu être rouverte aujourd'hui, à revérifier.
-- Les autres sujets reposent sur des sources étrangères (Europe, États-Unis), pas sur une règle marocaine.
+- Dattes : vérifie le logo IGP sur une vraie boîte avant de filmer.
+- Pommes de terre, boîtes, épices, bananes et citrons : sources internationales, aucun texte marocain trouvé.
 - Lis la darija à voix haute avant d'enregistrer.

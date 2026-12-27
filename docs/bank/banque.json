@@ -6011,25 +6011,25 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
             "claim": "Un brasero au charbon allumé à l'intérieur peut tuer.",
             "status": "supported",
-            "note": "CPSC (Etats-Unis) ; affiche du ministère de la Santé / CAPM."
+            "note": "CPSC (Etats-Unis) ; communiqué du ministère de la Santé (arabe, 12/01/2017)."
           },
           {
             "scene": 2,
             "claim": "Le charbon dégage du monoxyde de carbone, un gaz invisible et sans odeur.",
             "status": "supported",
-            "note": "Affiche CAPM ; page CO du ministère de la Santé (sante.gov.ma)."
+            "note": "Bulletin Toxicologie Maroc n° 3 du Centre Anti Poison ; page CO du ministère de la Santé."
           },
           {
             "scene": 3,
             "claim": "Ne pas faire brûler de charbon à l'intérieur, même avec une aération.",
             "status": "supported",
-            "note": "CPSC (Etats-Unis), rouvert le 26 déc. 2026 ; règle plus stricte que l'affiche marocaine, qui dit « pas sans aération »."
+            "note": "CPSC (Etats-Unis) ; règle plus stricte que le communiqué marocain, qui dit « pas sans aération »."
           },
           {
             "scene": 4,
@@ -6041,19 +6041,19 @@
             "scene": 5,
             "claim": "Ne pas dormir en laissant le brasero allumé.",
             "status": "supported",
-            "note": "Affiche CAPM."
+            "note": "Communiqué du ministère de la Santé (arabe, 12/01/2017)."
           },
           {
             "scene": 6,
             "claim": "Maux de tête et vertiges sont des signes d'alerte : aérer et faire sortir tout le monde.",
             "status": "supported",
-            "note": "Affiche CAPM ; communiqué du ministère de la Santé du 13/01/2017."
+            "note": "Toxicologie Maroc n° 3 (céphalées et vertiges fréquents) ; communiqué du ministère de la Santé (aérer, sortir)."
           },
           {
             "scene": 7,
             "claim": "Appeler la Protection civile au 15 ou le Centre Anti Poison au 0801 000 180.",
             "status": "supported",
-            "note": "protectioncivile.ma (15) et sehati.gov.ma (« Allo Intoxication » 0801 000 180), rouverts le 26 déc. 2026."
+            "note": "protectioncivile.ma (15) ; Centre Anti Poison et ministère de la Santé (0801 000 180, tarif économique)."
           }
         ],
         "issues": [],
@@ -6065,8 +6065,8 @@
           "https://www.capm-sante.ma/alerte/details/7",
           "https://www.cpsc.gov/Newsroom/News-Releases/1999/CPSC-Warns-Never-Use-Charcoal-Grills-Indoors",
           "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
-          "https://sehati.gov.ma/numeros_utiles",
-          "https://protectioncivile.ma/"
+          "https://protectioncivile.ma/",
+          "https://www.sante.gov.ma/sites/Ar/Pages/communiqu%C3%A9s.aspx?communiqueID=229"
         ]
       },
       "approval": "pending"
@@ -8618,7 +8618,7 @@
         "Avatar avec un geste rassurant de la main"
       ],
       "claim_risk": "medium",
-      "verify": "Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne.",
+      "verify": "Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne. « Regarde et sens » vaut pour un produit déjà chez soi : un commerçant ne peut pas vendre après la date (décret n° 2-12-389, art. 4).",
       "publish_window": "evergreen",
       "season_fit": 1,
       "virality": 7,
@@ -8722,7 +8722,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -8734,7 +8734,7 @@
             "scene": 2,
             "claim": "Il existe deux dates : la DLC (santé) et la DDM (propriétés de l'aliment).",
             "status": "supported",
-            "note": "Décret marocain n° 2-12-389, art. 2, points 14 et 15."
+            "note": "Décret marocain n° 2-12-389, art. 2, points 14 et 15. Définitions : décret n° 2-12-389, art. 2 et 24 (ONSSA)."
           },
           {
             "scene": 3,
@@ -8758,7 +8758,7 @@
             "scene": 6,
             "claim": "La viande se congèle avant la DLC.",
             "status": "supported",
-            "note": "NHS ; gov.uk."
+            "note": "NHS ; gov.uk. Liste officielle des DLC : arrêté n° 1289-22."
           }
         ],
         "issues": [],
@@ -8767,7 +8767,9 @@
           "http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES",
           "https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo",
           "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
-          "https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/"
+          "https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/",
+          "https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf",
+          "https://www.onssa.gov.ma/wp-content/uploads/2024/01/ARR.1289-22.FR_.c1.pdf"
         ]
       },
       "approval": "pending"
@@ -9179,7 +9181,7 @@
       "why_it_works": "Problème de maison que tout le monde connaît (évier bouché) avec un geste gratuit ; bon sujet à partager.",
       "hooks": [],
       "claim_risk": "low",
-      "verify": "La page ADEME décrit la France. Confirme qu'une filière de collecte existe au Maroc (commune, entreprise agréée) avant d'en citer une ; ne nomme aucun collecteur et n'invente aucun point de collecte.",
+      "verify": "La page ADEME décrit la France. Confirme qu'une filière de collecte existe au Maroc (commune, entreprise agréée) avant d'en citer une ; ne nomme aucun collecteur et n'invente aucun point de collecte. Aucune collecte ménagère confirmée au Maroc (recherche du 27/12/2026).",
       "publish_window": "toute l'année",
       "id": "i-rs-251",
       "status": "scripted",
@@ -9265,7 +9267,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -10187,19 +10189,19 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
             "claim": "Après ouverture, la date imprimée ne suffit pas : des conditions et un délai propres peuvent s'appliquer.",
             "status": "supported",
-            "note": "Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr."
+            "note": "Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr. Codex CXS 1-1985 : la durabilité vaut pour le produit non ouvert."
           },
           {
             "scene": 2,
             "claim": "Chercher la mention « après ouverture » (présente le cas échéant).",
             "status": "partly",
-            "note": "Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture."
+            "note": "Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture. Aucune obligation générale marocaine trouvée pour « après ouverture »."
           },
           {
             "scene": 3,
@@ -10226,7 +10228,9 @@
           "https://publications.europa.eu/resource/celex/32011R1169",
           "https://www.sante.fr/petit-guide-de-la-conservation-des-aliments-et-regles-dhygiene",
           "https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates",
-          "http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES"
+          "http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES",
+          "https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf",
+          "https://codex.fao.org/docs/codexlibraries/standardsdocument/cxs_001e-pdf-31.pdf"
         ]
       }
     }
@@ -10854,7 +10858,7 @@
           "role": "limit",
           "visual": "broll",
           "text": "من بعد للثلاجة. عفن ولا ريحة خايبة: لوحو.",
-          "on_screen": "AU FRIGO, SURVEILLE",
+          "on_screen": "AU FRIGO : 6 MOIS MAXI",
           "broll_prompt": "Static shot inside an open refrigerator of a sealed plain glass jar of preserved lemons on a shelf, cool white light, no text, no logos, no brand names."
         },
         {
@@ -10882,7 +10886,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -10894,7 +10898,7 @@
             "scene": 2,
             "claim": "Faire bouillir le bocal au moins dix minutes (plus longtemps en altitude).",
             "status": "supported",
-            "note": "UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m."
+            "note": "UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m. NCHFP (Université de Géorgie)."
           },
           {
             "scene": 3,
@@ -10919,13 +10923,20 @@
             "claim": "Puis au réfrigérateur ; au moindre signe de moisissure ou d'odeur anormale, jeter.",
             "status": "supported",
             "note": "UCCE ; Ask Extension n° 635673."
+          },
+          {
+            "scene": 6,
+            "claim": "Au réfrigérateur, se garde jusqu'à six mois.",
+            "status": "supported",
+            "note": "Fiche UCCE « Preserving Citrus », qui cite le Ball Complete Book of Home Preserving."
           }
         ],
         "issues": [],
         "required_disclaimer": "Au moindre doute (moisissure, odeur anormale, citrons visqueux), jeter.",
         "sources": [
           "https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf",
-          "https://ask.extension.org/kb/faq.php?id=635673"
+          "https://ask.extension.org/kb/faq.php?id=635673",
+          "https://nchfp.uga.edu/how/can/general-information/sterilization-of-empty-jars"
         ]
       }
     }
@@ -11749,7 +11760,7 @@
       "why_it_works": "Les dattes sont au centre du Ramadan et le mot « majhoul » s'emploie pour tout ; fierté du terroir et repère d'achat.",
       "hooks": [],
       "claim_risk": "medium",
-      "verify": "Vérifier le logo IGP sur une vraie boîte avant de filmer et que les arrêtés 1356-10 / 3586-18 n'ont pas été modifiés depuis ; ne pas dire qu'une datte sans logo est fausse.",
+      "verify": "Vérifier le logo IGP sur une vraie boîte avant de filmer ; ne pas dire qu'une datte sans logo est fausse. Arrêtés 1356-10 et 3586-18 relus le 27/12/2026, aucune modification trouvée.",
       "publish_window": "avant Ramadan",
       "id": "i-rs-104",
       "status": "scripted",
@@ -11835,7 +11846,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -11847,25 +11858,25 @@
             "scene": 2,
             "claim": "Dattes Majhoul de Tafilalet est une indication géographique protégée au Maroc.",
             "status": "supported",
-            "note": "Arrêté n° 1356-10, liste ONSSA des indications géographiques."
+            "note": "Arrêté n° 1356-10, liste ONSSA des indications géographiques. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée."
           },
           {
             "scene": 3,
             "claim": "L'étiquette des dattes IGP porte la mention complète.",
             "status": "supported",
-            "note": "Arrêté n° 1356-10, article 7, modifié par le n° 3586-18."
+            "note": "Arrêté n° 1356-10, article 7, modifié par le n° 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée."
           },
           {
             "scene": 4,
             "claim": "L'étiquette porte le logo officiel IGP.",
             "status": "supported",
-            "note": "Arrêtés n° 1356-10 et 3586-18."
+            "note": "Arrêtés n° 1356-10 et 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée."
           },
           {
             "scene": 5,
             "claim": "L'étiquette porte la référence de l'organisme de certification et de contrôle.",
             "status": "supported",
-            "note": "Arrêté n° 3586-18."
+            "note": "Arrêté n° 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée."
           },
           {
             "scene": 6,
@@ -11879,7 +11890,9 @@
         "sources": [
           "https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf",
           "https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf",
-          "https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques"
+          "https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques",
+          "https://www.wipo.int/wipolex/fr/legislation/details/20609",
+          "https://www.wipo.int/wipolex/fr/legislation/details/20610"
         ]
       }
     }
@@ -13095,7 +13108,7 @@
       "why_it_works": "Les boîtes cabossées se trouvent souvent en rayon ou en promotion ; un repère simple (le doigt) se retient tout de suite.",
       "hooks": [],
       "claim_risk": "high",
-      "verify": "Jaouad confirme avec l'ONSSA ou un professionnel : critères d'universités américaines et des CDC, pas un texte marocain. Ne jamais ouvrir ni goûter une boîte bombée devant la caméra.",
+      "verify": "Jaouad confirme avec l'ONSSA ou un professionnel : critères d'universités américaines et des CDC, pas un texte marocain. Ne jamais ouvrir ni goûter une boîte bombée devant la caméra. L'ONSSA (entretien au journal Le Matin, 2023) déconseille d'acheter une boîte abîmée : au magasin, on en prend une intacte.",
       "publish_window": "avant Ramadan",
       "id": "i-rs-362",
       "status": "scripted",
@@ -13152,8 +13165,8 @@
         {
           "role": "limit",
           "visual": "broll",
-          "text": "ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.",
-          "on_screen": "PETIT CREUX : SOUVENT OK",
+          "text": "فالدار، ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.",
+          "on_screen": "DÉJÀ CHEZ TOI : SOUVENT OK",
           "broll_prompt": "Static close-up of a bare silver tin can with one very shallow small dent in the middle of its side, otherwise smooth, on a light wooden counter, soft window light. No text, no logos, no brand names."
         },
         {
@@ -13170,7 +13183,7 @@
         "Et celle avec un pli pointu, non plus.",
         "Bombée ou qui fuit : jette-la.",
         "Et ne goûte jamais pour vérifier.",
-        "Petit creux sans pli, loin des soudures : souvent sans problème.",
+        "Chez toi, un petit creux sans pli, loin des soudures : souvent sans problème.",
         "Envoie-la à la personne qui fait les courses."
       ],
       "search_keywords": [
@@ -13181,13 +13194,13 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
             "claim": "Un creux profond, où le doigt entre, fait écarter la boîte.",
             "status": "supported",
-            "note": "Texas A&M (Dinner Tonight) ; Penn State Extension."
+            "note": "Texas A&M (Dinner Tonight) ; Penn State Extension. USDA FSIS."
           },
           {
             "scene": 2,
@@ -13217,7 +13230,7 @@
             "scene": 6,
             "claim": "Un petit creux sans pli, loin des soudures, sur une boîte intacte, est en général sans danger.",
             "status": "supported",
-            "note": "Texas A&M ; comté de Larimer."
+            "note": "Texas A&M ; comté de Larimer. USDA FSIS : petit creux, sans danger si la boîte est par ailleurs en bon état."
           },
           {
             "scene": 5,
@@ -13234,7 +13247,8 @@
           "https://www.larimer.gov/sites/default/files/uploads/2017/lcdhe-dented-cans.pdf",
           "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
           "https://www.cdc.gov/botulism/prevention/index.html",
-          "https://www.cdc.gov/botulism/signs-symptoms/index.html"
+          "https://www.cdc.gov/botulism/signs-symptoms/index.html",
+          "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food"
         ]
       }
     }
@@ -13465,7 +13479,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -13477,13 +13491,13 @@
             "scene": 2,
             "claim": "La pomme produit de l'éthylène qui accélère le mûrissement.",
             "status": "supported",
-            "note": "UC Davis Postharvest."
+            "note": "UC Davis Postharvest. FAO, publication RAP 2009/06."
           },
           {
             "scene": 3,
             "claim": "La banane dégage aussi de l'éthylène.",
             "status": "supported",
-            "note": "Iowa State Extension ; StopFoodWaste."
+            "note": "Iowa State Extension ; StopFoodWaste. FAO, publication RAP 2009/06."
           },
           {
             "scene": 4,
@@ -13510,7 +13524,8 @@
           "https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline-files/230110.pdf",
           "https://stopfoodwaste.org/tips/store/bananas",
           "https://news.vt.edu/articles/2024/11/ext-bounty-of-virginia-apples.html",
-          "https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking"
+          "https://blogs.extension.iastate.edu/answerline/2026/04/28/which-fruit-will-ripen-after-picking",
+          "https://www.fao.org/4/i0782e/i0782e01.pdf"
         ]
       }
     }
@@ -13610,7 +13625,7 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
@@ -13622,7 +13637,7 @@
             "scene": 2,
             "claim": "Les pommes de terre vertes ou germées peuvent contenir des toxines naturelles (glycoalcaloïdes).",
             "status": "supported",
-            "note": "BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA."
+            "note": "BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA. OMS, toxines naturelles."
           },
           {
             "scene": 3,
@@ -13646,7 +13661,7 @@
             "scene": 6,
             "claim": "Conserver au frais, au sec et à l'abri de la lumière.",
             "status": "supported",
-            "note": "BfR, avis n° 010/2018."
+            "note": "BfR, avis n° 010/2018. OMS : au sombre, au frais, au sec."
           },
           {
             "scene": 7,
@@ -13659,7 +13674,8 @@
         "required_disclaimer": "Au moindre doute, jeter. Les jeunes enfants ne devraient pas manger la peau.",
         "sources": [
           "https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf",
-          "https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed"
+          "https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed",
+          "https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food"
         ]
       }
     }
@@ -14451,7 +14467,7 @@
       "why_it_works": "Argent : personne n'aime payer de l'eau au prix du poisson ; la glace en gros plan est très visuelle.",
       "hooks": [],
       "claim_risk": "low",
-      "verify": "Arrêté marocain n° 3871-15 (20 novembre 2015), article 6 : confirme auprès de l'ONSSA qu'il est toujours en vigueur. Le poids perdu à la décongélation contient aussi de l'eau de la chair, pas seulement la glace : une pesée maison ne prouve pas une fraude. N'accuse aucun vendeur et ne montre aucune marque.",
+      "verify": "Arrêté marocain n° 3871-15 (20 novembre 2015), article 6 : aucune modification ni abrogation trouvée le 27/12/2026 (ce n'est pas une confirmation officielle de l'ONSSA). Le poids perdu à la décongélation contient aussi de l'eau de la chair, pas seulement la glace : une pesée maison ne prouve pas une fraude. N'accuse aucun vendeur et ne montre aucune marque.",
       "publish_window": "toute l'année",
       "id": "i-rs-55",
       "status": "scripted",
@@ -14555,7 +14571,8 @@
         "sources": [
           "https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.3871-15.FR.pdf",
           "https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf",
-          "https://eur-lex.europa.eu/eli/reg/2011/1169/oj"
+          "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+          "https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.3871-15.FR.pdf"
         ]
       }
     }
@@ -15044,13 +15061,13 @@
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
             "claim": "Près de la cuisinière, les épices sont mal rangées.",
             "status": "supported",
-            "note": "University of Georgia, CAES Field Report."
+            "note": "University of Georgia, CAES Field Report. USDA FSIS : ne pas ranger à côté de la cuisinière."
           },
           {
             "scene": 2,
@@ -15087,7 +15104,8 @@
         "required_disclaimer": "",
         "sources": [
           "https://fieldreport.caes.uga.edu/news/check-your-cooking-staples",
-          "https://extension.umaine.edu/publications/3109e"
+          "https://extension.umaine.edu/publications/3109e",
+          "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food"
         ]
       }
     }

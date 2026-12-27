@@ -1,6 +1,6 @@
 # Banque de 100 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 26/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -2117,22 +2117,23 @@ Sources : https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileNa
    - à l'écran : `DEUX SEMAINES AU FRAIS, À L'OMBRE`
 6. _(plan)_ من بعد للثلاجة. عفن ولا ريحة خايبة: لوحو.
    - repère FR : Ensuite au frigo. Moisissure ou odeur : jette.
-   - à l'écran : `AU FRIGO, SURVEILLE`
+   - à l'écran : `AU FRIGO : 6 MOIS MAXI`
 7. _(plan)_ صيفطها فواتساب للي كيصير الحامض.
    - repère FR : Envoie-le sur WhatsApp à qui confit des citrons.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [vérifié] La préparation commence par un bocal stérilisé.
-- [vérifié] scène 2 : « Fais bouillir le bocal au moins dix minutes avant. » — UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m.
+- [vérifié] scène 2 : « Fais bouillir le bocal au moins dix minutes avant. » — UCCE, Preserving Citrus : 10 minutes, plus 1 minute par tranche de 300 m au-delà d'environ 300 m. NCHFP (Université de Géorgie).
 - [vérifié] Mettre du sel au cœur de chaque citron incisé. — UCCE, Preserving Citrus.
 - [vérifié] Couvrir avec du jus de citron. — UCCE, Preserving Citrus.
 - [vérifié] Deux semaines dans un placard sombre et frais, en secouant chaque jour. — UCCE, Preserving Citrus.
 - [vérifié] Puis au réfrigérateur ; au moindre signe de moisissure ou d'odeur anormale, jeter. — UCCE ; Ask Extension n° 635673.
+- [vérifié] Au réfrigérateur, se garde jusqu'à six mois. — Fiche UCCE « Preserving Citrus », qui cite le Ball Complete Book of Home Preserving.
 
 À ajouter en description : Au moindre doute (moisissure, odeur anormale, citrons visqueux), jeter.
 
-Sources : https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf · https://ask.extension.org/kb/faq.php?id=635673
+Sources : https://ucanr.edu/sites/default/files/2025-10/10112025%20Preserving%20Citrus_FINAL_v1.pdf · https://ask.extension.org/kb/faq.php?id=635673 · https://nchfp.uga.edu/how/can/general-information/sterilization-of-empty-jars
 
 **Commentaire à épingler :** Chez toi, le bocal reste dehors ou au frigo ?
 
@@ -2225,21 +2226,21 @@ Sources : https://www.mpm.gov.ma/wps/portal/poulpiere
    - repère FR : Envoie-le à qui achète les dattes du Ramadan.
    - à l'écran : `ENVOIE AVANT RAMADAN`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [partiel] Le nom de variété Majhoul ne prouve pas à lui seul l'origine Tafilalet. — Déduction de l'arrêté n° 1356-10 (IGP réservée à une aire définie).
-- [vérifié] Dattes Majhoul de Tafilalet est une indication géographique protégée au Maroc. — Arrêté n° 1356-10, liste ONSSA des indications géographiques.
-- [vérifié] L'étiquette des dattes IGP porte la mention complète. — Arrêté n° 1356-10, article 7, modifié par le n° 3586-18.
-- [vérifié] L'étiquette porte le logo officiel IGP. — Arrêtés n° 1356-10 et 3586-18.
-- [vérifié] L'étiquette porte la référence de l'organisme de certification et de contrôle. — Arrêté n° 3586-18.
+- [vérifié] Dattes Majhoul de Tafilalet est une indication géographique protégée au Maroc. — Arrêté n° 1356-10, liste ONSSA des indications géographiques. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée.
+- [vérifié] L'étiquette des dattes IGP porte la mention complète. — Arrêté n° 1356-10, article 7, modifié par le n° 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée.
+- [vérifié] L'étiquette porte le logo officiel IGP. — Arrêtés n° 1356-10 et 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée.
+- [vérifié] L'étiquette porte la référence de l'organisme de certification et de contrôle. — Arrêté n° 3586-18. Relu le 27/12/2026 sur les copies du Bulletin officiel (WIPO), aucune modification trouvée.
 - [vérifié] Sans ces mentions, l'IGP n'est pas attestée. — Arrêté n° 1356-10.
 
 ⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
 
-Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf · https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf · https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.1356-10.FR_.pdf · https://www.onssa.gov.ma/wp-content/uploads/2022/11/ARR.3586-18.FR_.pdf · https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/indications-geographiques · https://www.wipo.int/wipolex/fr/legislation/details/20609
 
 **Commentaire à épingler :** Vos dattes viennent d'où ?
 
-**À faire valider par Jaouad :** Vérifier le logo IGP sur une vraie boîte avant de filmer et que les arrêtés 1356-10 / 3586-18 n'ont pas été modifiés depuis ; ne pas dire qu'une datte sans logo est fausse.
+**À faire valider par Jaouad :** Vérifier le logo IGP sur une vraie boîte avant de filmer ; ne pas dire qu'une datte sans logo est fausse. Arrêtés 1356-10 et 3586-18 relus le 27/12/2026, aucune modification trouvée.
 
 ---
 
@@ -2813,14 +2814,14 @@ Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/ca
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
-- [vérifié] Un brasero au charbon allumé à l'intérieur peut tuer. — CPSC (Etats-Unis) ; affiche du ministère de la Santé / CAPM.
-- [vérifié] Le charbon dégage du monoxyde de carbone, un gaz invisible et sans odeur. — Affiche CAPM ; page CO du ministère de la Santé (sante.gov.ma).
-- [vérifié] Ne pas faire brûler de charbon à l'intérieur, même avec une aération. — CPSC (Etats-Unis), rouvert le 26 déc. 2026 ; règle plus stricte que l'affiche marocaine, qui dit « pas sans aération ».
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Un brasero au charbon allumé à l'intérieur peut tuer. — CPSC (Etats-Unis) ; communiqué du ministère de la Santé (arabe, 12/01/2017).
+- [vérifié] Le charbon dégage du monoxyde de carbone, un gaz invisible et sans odeur. — Bulletin Toxicologie Maroc n° 3 du Centre Anti Poison ; page CO du ministère de la Santé.
+- [vérifié] Ne pas faire brûler de charbon à l'intérieur, même avec une aération. — CPSC (Etats-Unis) ; règle plus stricte que le communiqué marocain, qui dit « pas sans aération ».
 - [vérifié] Ne pas rentrer le brasero tant que le charbon n'est pas complètement éteint, même s'il en a l'air. — CPSC (CO produit jusqu'à l'extinction complète).
-- [vérifié] Ne pas dormir en laissant le brasero allumé. — Affiche CAPM.
-- [vérifié] Maux de tête et vertiges sont des signes d'alerte : aérer et faire sortir tout le monde. — Affiche CAPM ; communiqué du ministère de la Santé du 13/01/2017.
-- [vérifié] Appeler la Protection civile au 15 ou le Centre Anti Poison au 0801 000 180. — protectioncivile.ma (15) et sehati.gov.ma (« Allo Intoxication » 0801 000 180), rouverts le 26 déc. 2026.
+- [vérifié] Ne pas dormir en laissant le brasero allumé. — Communiqué du ministère de la Santé (arabe, 12/01/2017).
+- [vérifié] Maux de tête et vertiges sont des signes d'alerte : aérer et faire sortir tout le monde. — Toxicologie Maroc n° 3 (céphalées et vertiges fréquents) ; communiqué du ministère de la Santé (aérer, sortir).
+- [vérifié] Appeler la Protection civile au 15 ou le Centre Anti Poison au 0801 000 180. — protectioncivile.ma (15) ; Centre Anti Poison et ministère de la Santé (0801 000 180, tarif économique).
 
 Sources : https://www.capm-sante.ma/uploads/documents/6.pdf · https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=190 · https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20 · https://www.capm-sante.ma/alerte/details/7
 
@@ -3222,19 +3223,19 @@ Sources : https://www.fao.org/input/download/standards/400/CXS_243f.pdf
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [vérifié] Une date passée ne signifie pas toujours qu'il faut jeter. — Ministère français de l'Agriculture (après la DDM, pas dangereux) ; gov.uk.
-- [vérifié] scène 2 : « Il y a deux dates : une pour la sécurité, une pour la qualité. » — Décret marocain n° 2-12-389, art. 2, points 14 et 15.
+- [vérifié] scène 2 : « Il y a deux dates : une pour la sécurité, une pour la qualité. » — Décret marocain n° 2-12-389, art. 2, points 14 et 15. Définitions : décret n° 2-12-389, art. 2 et 24 (ONSSA).
 - [vérifié] DLC, « à consommer jusqu'au » : au-delà, ne pas consommer. — Décret n° 2-12-389, art. 2 et 24 ; agriculture.gouv.fr ; gov.uk.
 - [vérifié] « À consommer de préférence avant » est la DDM, une date de qualité. — Décret n° 2-12-389, art. 2 et 24 ; gov.uk.
 - [vérifié] Après la DDM seulement, un produit fermé et bien conservé peut encore convenir : regarder et sentir. — gov.uk (date de qualité, souvent encore consommable) ; décret n° 2-12-389 (conditions de conservation appropriées).
-- [vérifié] La viande se congèle avant la DLC. — NHS ; gov.uk.
+- [vérifié] La viande se congèle avant la DLC. — NHS ; gov.uk. Liste officielle des DLC : arrêté n° 1289-22.
 
 Sources : http://www.mpm.gov.ma/wps/wcm/connect/7912bf21-340c-4368-98a4-e71c47b660fd/60_n%C2%B02-12-389.pdf?MOD=AJPERES · https://agriculture.gouv.fr/des-conseils-pour-bien-ranger-votre-frigo · https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates · https://www.nhs.uk/live-well/eat-well/food-types/meat-nutrition/
 
 **Commentaire à épingler :** Tu connais la différence ?
 
-**À faire valider par Jaouad :** Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne.
+**À faire valider par Jaouad :** Toujours préciser que la conserve ne doit pas être bombée ou rouillée, même si la date est bonne. « Regarde et sens » vaut pour un produit déjà chez soi : un commerçant ne peut pas vendre après la date (décret n° 2-12-389, art. 4).
 
 ---
 
@@ -3327,7 +3328,7 @@ Sources : https://www.fda.gov/files/food/published/How-to-Cut-Food-Waste-and-Mai
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [vérifié] L'huile de friture ne se jette pas dans l'évier. — ADEME, fiche huile de friture, relue le 26 déc. 2026.
 - [vérifié] En refroidissant, elle peut provoquer des bouchons dans les canalisations. — ADEME, même fiche.
 - [vérifié] Elle ne se jette pas non plus dans les toilettes. — ADEME, même fiche.
@@ -3341,7 +3342,7 @@ Sources : https://quefairedemesdechets.ademe.fr/categories/biodechets/huile-de-f
 
 **Commentaire à épingler :** Tu fais quoi de ton huile de friture ?
 
-**À faire valider par Jaouad :** La page ADEME décrit la France. Confirme qu'une filière de collecte existe au Maroc (commune, entreprise agréée) avant d'en citer une ; ne nomme aucun collecteur et n'invente aucun point de collecte.
+**À faire valider par Jaouad :** La page ADEME décrit la France. Confirme qu'une filière de collecte existe au Maroc (commune, entreprise agréée) avant d'en citer une ; ne nomme aucun collecteur et n'invente aucun point de collecte. Aucune collecte ménagère confirmée au Maroc (recherche du 27/12/2026).
 
 ---
 
@@ -3633,9 +3634,9 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
-- [vérifié] Après ouverture, la date imprimée ne suffit pas : des conditions et un délai propres peuvent s'appliquer. — Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr.
-- [partiel] scène 2 : « Regarde s'il y a une ligne « après ouverture ». » — Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Après ouverture, la date imprimée ne suffit pas : des conditions et un délai propres peuvent s'appliquer. — Règlement UE 1169/2011, art. 25, paragraphe 2 (pas une loi marocaine) ; sante.fr. Codex CXS 1-1985 : la durabilité vaut pour le produit non ouvert.
+- [partiel] scène 2 : « Regarde s'il y a une ligne « après ouverture ». » — Règlement UE 1169/2011, art. 25 ; le décret marocain n° 2-12-389 n'impose que les conditions particulières de conservation, sans citer l'ouverture. Aucune obligation générale marocaine trouvée pour « après ouverture ».
 - [vérifié] La mention peut indiquer où garder le produit et combien de temps. — Règlement UE 1169/2011, art. 25, paragraphe 2.
 - [vérifié] Noter sur l'emballage la date d'ouverture. — sante.fr, petit guide de la conservation des aliments.
 - [vérifié] Suivre les consignes écrites sur l'emballage. — gov.uk ; sante.fr.
@@ -4403,7 +4404,7 @@ Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-red
 
 ### #83 · Boîte cabossée : quand l'écarter
 
-`risque : élevé` · `période : avant Ramadan` · `durée ≈ 22.0 s`
+`risque : élevé` · `période : avant Ramadan` · `durée ≈ 22.5 s`
 
 **Pourquoi ça marche au Maroc :** Les boîtes cabossées se trouvent souvent en rayon ou en promotion ; un repère simple (le doigt) se retient tout de suite.
 
@@ -4431,20 +4432,20 @@ Sources : https://www.fao.org/platform-food-loss-waste/food-waste/food-waste-red
 5. _(plan)_ وعمرك ما تذوق باش تتأكد.
    - repère FR : Et ne goûte jamais pour vérifier.
    - à l'écran : `NE GOÛTE JAMAIS`
-6. _(plan)_ ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.
-   - repère FR : Petit creux sans pli, loin des soudures : souvent sans problème.
-   - à l'écran : `PETIT CREUX : SOUVENT OK`
+6. _(plan)_ فالدار، ضربة صغيرة بلا طوية، بعيدة على السودورة، غالبا عادي.
+   - repère FR : Chez toi, un petit creux sans pli, loin des soudures : souvent sans problème.
+   - à l'écran : `DÉJÀ CHEZ TOI : SOUVENT OK`
 7. _(plan)_ صيفطها للي كيتقضا فالدار.
    - repère FR : Envoie-la à la personne qui fait les courses.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
-- [vérifié] Un creux profond, où le doigt entre, fait écarter la boîte.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Un creux profond, où le doigt entre, fait écarter la boîte. — sources citées : USDA, FSIS
 - [vérifié] Un creux sur la soudure du côté, du haut ou du bas rend la boîte non sûre. — Service de santé du comté de Larimer ; Texas A&M ; Penn State Extension.
 - [vérifié] Un creux au pli pointu rend la boîte non sûre, même loin des soudures. — Service de santé du comté de Larimer.
 - [vérifié] Une boîte bombée ou qui fuit se jette. — CDC (Home-Canned Foods, vaut aussi pour le commerce) ; comté de Larimer.
 - [vérifié] Ne jamais goûter pour vérifier. — CDC.
-- [vérifié] Un petit creux sans pli, loin des soudures, sur une boîte intacte, est en général sans danger. — Texas A&M ; comté de Larimer.
+- [vérifié] Un petit creux sans pli, loin des soudures, sur une boîte intacte, est en général sans danger. — Texas A&M ; comté de Larimer. USDA FSIS : petit creux, sans danger si la boîte est par ailleurs en bon état.
 - [vérifié] scène 5 : « Et ne goûte jamais pour vérifier. » — CDC, signes et symptômes du botulisme.
 
 À ajouter en description : Après un repas : vision double ou floue, difficulté à avaler, faiblesse musculaire = urgence médicale.
@@ -4453,7 +4454,7 @@ Sources : https://dinnertonight.tamu.edu/cans-safe/canned-foods-is-it-safe/ · h
 
 **Commentaire à épingler :** Tu prends la boîte cabossée ou tu la laisses ?
 
-**À faire valider par Jaouad :** Jaouad confirme avec l'ONSSA ou un professionnel : critères d'universités américaines et des CDC, pas un texte marocain. Ne jamais ouvrir ni goûter une boîte bombée devant la caméra.
+**À faire valider par Jaouad :** Jaouad confirme avec l'ONSSA ou un professionnel : critères d'universités américaines et des CDC, pas un texte marocain. Ne jamais ouvrir ni goûter une boîte bombée devant la caméra. L'ONSSA (entretien au journal Le Matin, 2023) déconseille d'acheter une boîte abîmée : au magasin, on en prend une intacte.
 
 ---
 
@@ -4547,10 +4548,10 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
    - repère FR : Envoie ça sur WhatsApp à qui jette ses bananes.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [vérifié] Près des pommes, les bananes peuvent mûrir plus vite.
-- [vérifié] La pomme produit de l'éthylène qui accélère le mûrissement. — UC Davis Postharvest.
-- [vérifié] La banane dégage aussi de l'éthylène. — Iowa State Extension ; StopFoodWaste.
+- [vérifié] La pomme produit de l'éthylène qui accélère le mûrissement. — sources citées : FAO
+- [vérifié] La banane dégage aussi de l'éthylène. — sources citées : FAO
 - [vérifié] scène 4 : « Sépare-les : chacun son plat. » — StopFoodWaste ; Virginia Tech.
 - [vérifié] Une pomme mûre près d'un fruit à mûrir, dans un bol ou un sac en papier, accélère son mûrissement. — UC Davis Postharvest.
 - [vérifié] scène 6 : « Certaines variétés de pommes en dégagent peu. » — UC Davis Postharvest.
@@ -4600,18 +4601,18 @@ Sources : https://postharvest.ucdavis.edu/sites/g/files/dgvnsk12711/files/inline
    - repère FR : Envoie-la à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
 - [vérifié] Les parties vertes de la pomme de terre ne se mangent pas. — BfR (Allemagne), avis n° 010/2018, relu le 26 déc. 2026.
-- [vérifié] scène 2 : « La pomme de terre verte ou germée peut contenir des toxines naturelles. » — BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA.
+- [vérifié] scène 2 : « La pomme de terre verte ou germée peut contenir des toxines naturelles. » — BfR, avis n° 010/2018 (relu le 26 déc. 2026) ; EFSA. OMS, toxines naturelles.
 - [vérifié] Verte à plusieurs endroits, germée ou fripée : elle ne convient pas à la consommation. — BfR, avis n° 010/2018.
 - [vérifié] Une petite partie verte se retire généreusement. — BfR, avis n° 010/2018.
 - [vérifié] Ne pas manger un plat de pommes de terre au goût amer. — BfR, avis n° 010/2018.
-- [vérifié] Conserver au frais, au sec et à l'abri de la lumière. — BfR, avis n° 010/2018.
+- [vérifié] Conserver au frais, au sec et à l'abri de la lumière. — BfR, avis n° 010/2018. OMS : au sombre, au frais, au sec.
 - [vérifié] scène 7 : « Envoie-la à ta famille sur WhatsApp. » — BfR, avis n° 010/2018.
 
 À ajouter en description : Au moindre doute, jeter. Les jeunes enfants ne devraient pas manger la peau.
 
-Sources : https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf · https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed
+Sources : https://www.bfr.bund.de/cm/349/table-potatoes-should-contain-low-levels-of-glycoalkaloids-solanine.pdf · https://www.efsa.europa.eu/en/news/glycoalkaloids-potatoes-public-health-risks-assessed · https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food
 
 **Commentaire à épingler :** Tu les jettes ou tu enlèves les germes ?
 
@@ -4914,11 +4915,11 @@ Sources : https://www.anses.fr/sites/default/files/2026-05/Anses-Toxi-poisson.pd
 - [vérifié] Au Maroc, le poids net étiqueté d'un produit glazuré ne comprend pas la glace — Arrêté n° 3871-15 du 20 novembre 2015 (BO n° 6466 du 19/05/2016), article 6, texte lu sur le site de l'ONSSA. Même règle dans l'UE (règlement 1169/2011, annexe IX, point 5).
 - [vérifié] Le poids net se lit sur l'étiquette du sachet — Décret n° 2-12-389, article 11 (mentions obligatoires des produits préemballés) et arrêté n° 3871-15 pris pour son application.
 
-Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.3871-15.FR.pdf · https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf · https://eur-lex.europa.eu/eli/reg/2011/1169/oj
+Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/06/Reglementation/A.Reglementation-Transversale/4.%20Conformite-des-Produits/4.1.%20Etiquetage/ARR.3871-15.FR.pdf · https://www.onssa.gov.ma/wp-content/uploads/2021/11/DEC.2-12-389.FR.c2.pdf · https://eur-lex.europa.eu/eli/reg/2011/1169/oj · https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.3871-15.FR.pdf
 
 **Commentaire à épingler :** Tu lis le poids net sur le sachet de poisson congelé ?
 
-**À faire valider par Jaouad :** Arrêté marocain n° 3871-15 (20 novembre 2015), article 6 : confirme auprès de l'ONSSA qu'il est toujours en vigueur. Le poids perdu à la décongélation contient aussi de l'eau de la chair, pas seulement la glace : une pesée maison ne prouve pas une fraude. N'accuse aucun vendeur et ne montre aucune marque.
+**À faire valider par Jaouad :** Arrêté marocain n° 3871-15 (20 novembre 2015), article 6 : aucune modification ni abrogation trouvée le 27/12/2026 (ce n'est pas une confirmation officielle de l'ONSSA). Le poids perdu à la décongélation contient aussi de l'eau de la chair, pas seulement la glace : une pesée maison ne prouve pas une fraude. N'accuse aucun vendeur et ne montre aucune marque.
 
 ---
 
@@ -5068,15 +5069,15 @@ Sources : https://eur-lex.europa.eu/eli/reg/2008/1333/eng · https://eur-lex.eur
    - repère FR : Envoie-le à ta famille sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes le 26/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
-- [vérifié] Près de la cuisinière, les épices sont mal rangées.
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
+- [vérifié] Près de la cuisinière, les épices sont mal rangées. — University of Georgia, CAES Field Report. USDA FSIS : ne pas ranger à côté de la cuisinière.
 - [vérifié] scène 2 : « Chaleur et vapeur abîment arôme et couleur. »
 - [vérifié] Ne pas saupoudrer du pot au-dessus d'une marmite : la vapeur apporte de l'humidité dans le pot.
 - [vérifié] Utiliser une cuillère sèche.
 - [vérifié] Ranger bien fermé, dans un endroit sombre, frais et sec.
 - [vérifié] scène 6 : « Sens-les : arôme faible, remplace-les. »
 
-Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples · https://extension.umaine.edu/publications/3109e
+Sources : https://fieldreport.caes.uga.edu/news/check-your-cooking-staples · https://extension.umaine.edu/publications/3109e · https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food
 
 **Commentaire à épingler :** Tes épices sont rangées où ?
 
