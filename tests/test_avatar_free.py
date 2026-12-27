@@ -98,7 +98,7 @@ def _bank():
 
 def test_the_bank_scripts_match_the_avatar_free_format():
     bank = _bank()
-    assert len(bank) == 100
+    assert len(bank) == 105
     # the test config keeps legacy talking-head series; the shipped one is avatar-free everywhere, so lint against that
     series = config.series()["series"]
     saved = {k: v.get("avatar") for k, v in series.items()}

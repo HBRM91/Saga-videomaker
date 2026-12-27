@@ -9208,7 +9208,12 @@
   "97": "Épices et aromates",
   "98": "Épices et aromates",
   "99": "Étiquettes et réglementation",
-  "100": "Étiquettes et réglementation"
+  "100": "Étiquettes et réglementation",
+  "101": "Hygiène, froid et matériel",
+  "102": "Hygiène, froid et matériel",
+  "103": "Poissons et fruits de mer",
+  "104": "Budget et anti-gaspillage",
+  "105": "Ramadan et fêtes"
  },
  "aide": {
   "bienvenue": {
@@ -9948,6 +9953,11 @@
   "97": "Épices au-dessus de la cuisinière : mauvaise place",
   "98": "Mention « épices » : ce que ce mot peut regrouper",
   "99": "Allergènes : où les trouver sur une étiquette",
-  "100": "Code-barres : le préfixe n'indique pas où le produit est fabriqué"
+  "100": "Code-barres : le préfixe n'indique pas où le produit est fabriqué",
+  "101": "Qatran : l'État demande l'arrêt dans la poterie alimentaire",
+  "102": "La bouteille presque vide : ne la chauffe pas, ne la couche pas",
+  "103": "Sardines : l'œil et le nez ne suffisent pas",
+  "104": "Prix en rayon et prix en caisse : lequel s'applique",
+  "105": "Sellou : griller ne sauve pas une amande moisie"
  }
 }

@@ -1,4 +1,4 @@
-# Banque de 100 idées virales + scripts complets
+# Banque de 105 idées virales + scripts complets
 
 Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
@@ -12,7 +12,7 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 - Il peut **reformuler avec ses propres mots** : c'est son avis d'expert qui prime.
 - **Étude de marché (6 déc. 2026)** : les accroches sont des **affirmations ou des phrases entre guillemets** (jamais une question) ; chaque idée cible **une peur** (artificiel, santé, fraude, gaspillage…) et propose **un plan réel à filmer** (étiquette, produit, geste) : les images IA ne servent jamais de preuve.
 - **Fin de vidéo = partage WhatsApp** ; la question qui engageait la discussion est devenue le **commentaire à épingler**.
-- **Origine des vérifications** : 20 scripts ont passé le vérificateur automatique ; 80 ont été rédigés et vérifiés par Claude avec recherche web. Les sources sont listées dans chaque fiche.
+- **Origine des vérifications** : 20 scripts ont passé le vérificateur automatique ; 85 ont été rédigés et vérifiés par Claude avec recherche web. Les sources sont listées dans chaque fiche.
 - **⚠️ Points à vérifier en priorité** : affirmations marquées `partiel` / `non étayé` / `pratique risquée` (une « croyance fausse » dans une vidéo *Vrai ou Faux* est celle que la vidéo démonte).
 
 ## Calendrier de publication
@@ -28,6 +28,11 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 | avant Ramadan | #51, #60, #64, #70, #73, #74, #75, #76, #83 |
 | Ramadan 2027 | #07, #08, #28 |
 | Ramadan | #63, #72 |
+| Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février). | #101 |
+| Maintenant et tout l'hiver 2026-2027, de préférence avant le Ramadan (vers le 8 février). | #102 |
+| Janvier 2027, avant le Ramadan (vers le 8 février) ; à republier aux premières chaleurs. | #103 |
+| Janvier 2027, avant les courses du Ramadan (vers le 8 février). Pas la même semaine que la banque n°60 (même décret). | #104 |
+| Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février). | #105 |
 | avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20 |
 | avant l'Aïd al-Adha | #78 |
 | été | #65, #88 |
@@ -61,6 +66,10 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 - **#60** Prix au kilo : comparer deux emballages  _(Le Réflexe du Chef · Bon choix et budget)_
 - **#61** Conservation avant et après ouverture : la ligne à lire  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#62** Rappel de produit : où lire l'avis officiel  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#101** Qatran : l'État demande l'arrêt dans la poterie alimentaire  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#102** La bouteille presque vide : ne la chauffe pas, ne la couche pas  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#103** Sardines : l'œil et le nez ne suffisent pas  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#105** Sellou : griller ne sauve pas une amande moisie  _(Le Réflexe du Chef · Sécurité et conservation)_
 
 **2 · Avant le Ramadan**
 
@@ -93,6 +102,7 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 - **#75** Pâtisseries préemballées : quoi lire avant d'acheter  _(Le Réflexe du Chef · Décoder l'étiquette)_
 - **#76** Chebakia : dorée, pas brune  _(Terroir du Maroc · Gestes de pro)_
 - **#77** Herbes fraîches : la botte comme un bouquet  _(Le Réflexe du Chef · Anti-gaspillage)_
+- **#104** Prix en rayon et prix en caisse : lequel s'applique  _(Le Réflexe du Chef · Bon choix et budget)_
 
 **3 · Avant l'Aïd al-Adha**
 
@@ -2299,7 +2309,7 @@ Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https
 
 ---
 
-## Le Réflexe du Chef  (53 idées)
+## Le Réflexe du Chef  (58 idées)
 _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai._
 
 ### #03 · Huile d'olive : Vierge ou Extra Vierge
@@ -5193,6 +5203,284 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 **Commentaire à épingler :** Dans ta famille, quel aliment faut-il surveiller ?
 
 **À faire valider par Jaouad :** Jaouad vérifie que l'annexe I et l'article 19 du décret n° 2-12-389 sont à jour (liste de 14 familles). Produits non préemballés (vrac, traiteur) : demander au vendeur, la mise en évidence ne s'y voit pas.
+
+---
+
+### #101 · Qatran : l'État demande l'arrêt dans la poterie alimentaire
+
+`risque : moyen` · `période : Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février).` · `durée ≈ 23.0 s`
+
+**Pourquoi ça marche au Maroc :** Un objet connu, le gobelet à eau au qatran, et une nouvelle claire. La suite répond à la question du spectateur : que faire de celui de la maison.
+
+**Promesse :** En juin 2026, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire, après des analyses d'échantillons. Le problème est le qatran, pas toute la poterie. Un seul geste : vérifier la poterie de la maison.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, près d'une fenêtre : ta main écarte un gobelet enduit de qatran et pose à sa place un gobelet en terre cuite nu ; ne bois pas dedans, aucun potier ni boutique reconnaissable (à monter sur le plan « NI BOIRE NI MANGER DEDANS »).
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Ce gobelet au qatran, on ne devrait plus le fabriquer.  
+  DAR : هاد الغراف المقطرن، ما بقاش خاصو يتصاوب.
+
+**Titre à l'écran :** QATRAN : L'ÉTAT DIT STOP / فخار الماكلة: بلا قطران
+
+**Script complet**
+
+1. _(plan)_ هاد الغراف المقطرن، ما بقاش خاصو يتصاوب.
+   - repère FR : Ce gobelet au qatran, on ne devrait plus le fabriquer.
+2. _(plan)_ فيونيو، كتابة الدولة للصناعة التقليدية طلبات يتحبس القطران ففخار الماكلة.
+   - repère FR : En juin, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire.
+   - à l'écran : `DEMANDE OFFICIELLE : JUIN 2026`
+3. _(plan)_ حللو عينات مزوقة بيه، ولقاو فيها الزرنيخ بنسبة عالية.
+   - repère FR : On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic.
+   - à l'écran : `ARSENIC DANS LES ÉCHANTILLONS`
+4. _(plan)_ المشكل فالقطران، ماشي فالفخار كامل.
+   - repère FR : Le problème, c'est le qatran, pas toute la poterie.
+   - à l'écran : `LE PROBLÈME : LE QATRAN`
+5. _(plan)_ قلّب فخار داركم: المقطرن ما تاكل ما تشرب فيه.
+   - repère FR : Vérifie la poterie de la maison : au qatran, on n'y mange pas et on n'y boit pas.
+   - à l'écran : `NI BOIRE NI MANGER DEDANS`
+6. _(plan)_ صيفطها فالواتساب للي كيبغي الما بالقطران.
+   - repère FR : Envoie-la sur WhatsApp à celui qui aime l'eau au goût de qatran.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
+- [vérifié] Ce type de gobelet au qatran ne devrait plus être fabriqué. — La décision vise la production de poterie pour usage alimentaire (SNRTnews). Elle ne dit pas qu'en posséder un est illégal.
+- [vérifié] En juin 2026, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire. — Courrier du 22 juin 2026 aux chambres d'artisanat, relayé par SNRTnews, Le Matin et d'autres. La presse parle d'interdiction ; aucun texte publié au Bulletin officiel trouvé.
+- [vérifié] Des échantillons décorés au qatran ont été analysés et contenaient un taux élevé d'arsenic. — SNRTnews et Le Matin. Aucun taux chiffré ni nom de laboratoire publié.
+- [vérifié] Le problème est le qatran, pas toute la poterie. — Toxicologues du Centre Anti Poison cités par Le Matin (presse).
+- [partiel] Vérifier la poterie de la maison et ne plus manger ni boire dans une pièce au qatran. — Conseil de précaution cohérent avec la décision et l'avis des toxicologues. Le courrier vise les producteurs, pas les consommateurs.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+⚠️ **1 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://snrtnews.com/article/154306 · https://lematin.ma/societe/le-centre-antipoison-soutient-linterdiction-du-qatrane/357138 · https://www.moroccoworldnews.com/2026/06/325559/morocco-bans-use-of-tar-in-food-grade-pottery-over-health-risks · https://ar.le360.ma/societe/G25ZPVHRDREBHMZEJMGME6EA7A
+
+**Commentaire à épingler :** Source : courrier de juin 2026 relayé par SNRTnews.
+
+**À faire valider par Jaouad :** Vérifier qu'aucun texte plus récent n'existe. Ne pas dire « interdit par la loi » : c'est une circulaire aux professionnels. Jaouad valide « الغراف المقطرن » et « طلبات يتحبس ». Sur l'image, le qatran doit se lire comme un enduit. Ne pas accuser les potiers, ne nommer aucune maladie. Activer l'étiquette IA.
+
+---
+
+### #102 · La bouteille presque vide : ne la chauffe pas, ne la couche pas
+
+`risque : moyen` · `période : Maintenant et tout l'hiver 2026-2027, de préférence avant le Ramadan (vers le 8 février).` · `durée ≈ 23.5 s`
+
+**Pourquoi ça marche au Maroc :** L'objet est dans presque toutes les cuisines et le sujet tombe en plein hiver. La bouilloire fumante à côté de la bouteille montre la tentation sans le son. La vidéo dit pourquoi (accidents graves) et s'envoie à la personne qui change la bouteille.
+
+**Promesse :** Une seule idée : ne force pas la bouteille de butane pour le dernier gaz (ni eau chaude, ni feu, ni penchée, ni couchée). Elle reste debout ; quand elle est finie, on la ferme, on éteint toute flamme autour et on la change.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes ta propre bouteille de gaz debout à sa place : le pied bien à plat au sol, sans la toucher, sans marque visible et sans flamme à côté.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Même si la bouteille est presque vide, ne la chauffe pas.  
+  DAR : واخا البوطة قربات تسالي، ما تسخنهاش.
+
+**Titre à l'écran :** NE CHAUFFE JAMAIS LA BOUTEILLE / عمرك ما تسخن البوطة
+
+**Script complet**
+
+1. _(plan)_ واخا البوطة قربات تسالي، ما تسخنهاش.
+   - repère FR : Même si la bouteille est presque vide, ne la chauffe pas.
+2. _(plan)_ لا فالما السخون، لا حدا العافية.
+   - repère FR : Ni dans l'eau chaude, ni près du feu.
+   - à l'écran : `NI EAU CHAUDE, NI FEU`
+3. _(plan)_ وما تميلهاش، وما تنعسهاش على جنبها.
+   - repère FR : Et ne la penche pas, ne la couche pas sur le côté.
+   - à l'écran : `NI PENCHÉE, NI COUCHÉE`
+4. _(plan)_ هاد الحركات كيجيبو حوادث خطيرة.
+   - repère FR : Ces gestes provoquent des accidents graves.
+   - à l'écran : `ACCIDENTS GRAVES`
+5. _(plan)_ وزارة الداخلية ووزارة الطاقة حذرو، خليها ديما واقفة.
+   - repère FR : Les ministères de l'Intérieur et de l'Énergie ont mis en garde : garde-la toujours debout.
+   - à l'écran : `DEBOUT : AVIS DE 2017`
+6. _(plan)_ ملي تسالي، سد البوطة. طفي أي عافية حداك، عاد بدلها.
+   - repère FR : Quand elle est finie, ferme la bouteille. Éteins toute flamme autour, puis change-la.
+   - à l'écran : `FERME, AUCUNE FLAMME AUTOUR`
+7. _(plan)_ صيفطها فالواتساب للي كيبدل البوطة فداركم.
+   - repère FR : Envoie-la sur WhatsApp à celui qui change la bouteille chez vous.
+   - à l'écran : `ENVOIE À TA FAMILLE`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
+- [vérifié] Ne pas chauffer la bouteille, même pour le dernier gaz. — Communiqué conjoint de 2017 relayé par Le Matin.
+- [vérifié] Ni eau chaude, ni source de chaleur. — Communiqué de 2017 ; arrêté 1993, annexe V (source de chaleur).
+- [vérifié] Ne pas pencher ni coucher la bouteille. — Communiqué de 2017.
+- [vérifié] Ces gestes provoquent des accidents graves. — Le communiqué lie la multiplication des accidents (blessures graves, certains décès) à la mauvaise utilisation des bouteilles et cite ces pratiques. Il ne donne pas de chiffre par geste.
+- [vérifié] Les ministères de l'Intérieur et de l'Énergie ont mis en garde ; la bouteille reste debout. — Mise en garde de 2017 (année affichée à l'écran) ; règle « debout » dans l'arrêté de 1993.
+- [vérifié] Fermer la bouteille et n'avoir aucune flamme allumée à proximité avant de la changer. — Arrêté 1993, annexe V.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://mem.gov.ma/Lists/Lst_Textes_Reglementaires/Attachments/79/Arr%C3%AAt%C3%A9%201993%20approuvant%20le%20r%C3%A8glement%20g%C3%A9n%C3%A9ral%20relatif%20aux%20normes%20de%20s%C3%A9curit%C3%A9%20CE-D%C3%A9p%C3%B4ts%20GPL.pdf · https://lematin.ma/express/2017/mise-en-garde-des-ministeres-de-linterieur-et-de-l-rsquo-energie/267045.html · https://www.hespress.com/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%AA%D9%86%D8%A8%D9%87%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-340660.html
+
+**Commentaire à épingler :** La bouteille reste debout, loin de toute source de chaleur.
+
+**À faire valider par Jaouad :** Relecture humaine obligatoire (sécurité). Jaouad valide « تنعسهاش », « سد البوطة » et « الروبيني ». Ne pas dire que la mise en garde date de cet hiver, ne donner aucun chiffre de victimes, ne pas promettre qu'une bouteille debout est sans risque. Vérifier sur les images : bouteille debout, sans marque ni couleur reconnaissable, détendeur et collerette plausibles. Étiquette IA.
+
+---
+
+### #103 · Sardines : l'œil et le nez ne suffisent pas
+
+`risque : moyen` · `période : Janvier 2027, avant le Ramadan (vers le 8 février) ; à republier aux premières chaleurs.` · `durée ≈ 22.0 s`
+
+**Pourquoi ça marche au Maroc :** L'achat est courant et l'accroche contredit le réflexe « elle a l'air fraîche ». La conséquence arrive avant l'action. Le geste (demander de la glace) ne coûte rien à essayer et n'accuse pas le poissonnier.
+
+**Promesse :** Une sardine qui a bonne mine peut contenir de l'histamine si elle a manqué de froid, et ni la cuisson ni le congélateur ne l'enlèvent. Une seule action : la prendre sur la glace et demander de la glace pour le trajet.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, de près, ta main qui pose un sac de sardines et de glace au fond d'un couffin.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Une sardine qui a l'air fraîche peut te faire du mal.  
+  DAR : سردين كيبان طري يقدر يضرك.
+
+**Titre à l'écran :** SARDINE : L'ODEUR NE SUFFIT PAS / السردين: الريحة ما كتكفيش
+
+**Script complet**
+
+1. _(plan)_ سردين كيبان طري يقدر يضرك.
+   - repère FR : Une sardine qui a l'air fraîche peut te faire du mal.
+2. _(plan)_ إلا ما بقاش بارد، يقدر يتكون فيه الهيستامين.
+   - repère FR : S'il ne reste pas froid, de l'histamine peut se former.
+   - à l'écran : `SANS FROID : HISTAMINE`
+3. _(plan)_ وملي كيتكون، الطياب والكونجيلاتور ما كيحيدوهش.
+   - repère FR : Une fois formée, ni la cuisson ni le congélateur ne l'enlèvent.
+   - à l'écran : `NI CUISSON NI CONGÉLATEUR`
+4. _(plan)_ من بعد الماكلة يقدر يحمار الوجه. إلا ضاق النفس، للمستعجلات.
+   - repère FR : Après le repas, le visage peut rougir. Si tu respires mal, les urgences.
+   - à l'écran : `MAL À RESPIRER : URGENCES`
+5. _(plan)_ فالسوق، خود السردين اللي فوق التلج، وطلب التلج معاك للدار.
+   - repère FR : Au marché, prends les sardines posées sur la glace, et demande de la glace pour la maison.
+   - à l'écran : `DEMANDE DE LA GLACE`
+6. _(plan)_ صيفطها فالواتساب للي كيشري الحوت.
+   - repère FR : Envoie-la sur WhatsApp à celui qui achète le poisson.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
+- [vérifié] Une sardine d'apparence fraîche peut rendre malade. — FDA.
+- [vérifié] Sans froid, de l'histamine peut se former. — FDA, ACIA (Canada).
+- [vérifié] Ni la cuisson ni le congélateur ne l'enlèvent. — ACIA (cuisson), FAO/OMS et CDC (cuisson et congélation).
+- [vérifié] Le visage peut rougir après le repas ; en cas de gêne respiratoire, les urgences. — CDC : rougeur fréquente, atteinte respiratoire rare avec hospitalisation ; Centre Anti Poison : érythème du visage.
+- [vérifié] Prendre les sardines sur la glace et les transporter avec de la glace. — FDA et ACIA. Conseils étrangers, pas une règle marocaine. La glace à l'étal ne prouve pas que le froid a été tenu avant.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.fda.gov/media/100351/download · http://inspection.canada.ca/en/food-safety-consumers/fact-sheets/food-poisoning/scombroid · https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely · https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html
+
+**Commentaire à épingler :** Difficulté à respirer après le repas : les urgences.
+
+**À faire valider par Jaouad :** Relecture humaine (santé et symptômes). Jaouad relit les scènes 4 et 5. Ne pas présenter les conseils FDA, ACIA ou CDC comme une loi marocaine. Ne pas dire que la glace rend sûr un poisson déjà mal conservé. Étiquette IA.
+
+---
+
+### #104 · Prix en rayon et prix en caisse : lequel s'applique
+
+`risque : faible` · `période : Janvier 2027, avant les courses du Ramadan (vers le 8 février). Pas la même semaine que la banque n°60 (même décret).` · `durée ≈ 20.0 s`
+
+**Pourquoi ça marche au Maroc :** Le droit est annoncé dès la première phrase, puis le numéro d'article sert de preuve. Le geste prend quelques secondes et touche le budget des courses de Ramadan. Ton calme, sans accuser les commerçants. La vidéo ne vaut que filmée en vrai : une étiquette réelle et la ligne du ticket.
+
+**Promesse :** Sujet de remplacement de « un litre n'est pas un kilo », non démontré. Quand le prix en caisse dépasse celui du rayon, le décret n° 2-12-503 (article 20) applique le plus favorable au consommateur. Un seul réflexe, sur les promos : photographier le prix en rayon, comparer au ticket, montrer la photo.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes en un seul plan : ton téléphone montre la photo d'une étiquette de rayon à côté de la même ligne sur ton ticket de caisse ; enseigne, marques et visages hors cadre.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Si la caisse compte plus que le rayon, tu as droit au prix le plus bas.  
+  DAR : إلا لاكيس حسبات كثر من الرف، من حقك الأرخص.
+
+**Titre à l'écran :** RAYON OU CAISSE, LE PLUS BAS / بين الرف ولاكيس، كيتحسب الأرخص
+
+**Script complet**
+
+1. _(plan)_ إلا لاكيس حسبات كثر من الرف، من حقك الأرخص.
+   - repère FR : Si la caisse compte plus que le rayon, tu as droit au prix le plus bas.
+2. _(plan)_ ماشي مزية، هادا القانون فالمغرب.
+   - repère FR : Ce n'est pas une faveur, c'est la règle au Maroc.
+   - à l'écran : `DÉCRET 2-12-503, ARTICLE 20`
+3. _(plan)_ صوّر ثمن البرومو فالرف قبل لاكيس.
+   - repère FR : Photographie le prix de la promo en rayon avant de passer à la caisse.
+   - à l'écran : `PHOTOGRAPHIE LE PRIX PROMO`
+4. _(plan)_ وقارنو مع التيكي قبل ما تخرج.
+   - repère FR : Compare-le avec le ticket avant de sortir.
+   - à l'écran : `COMPARE AVEC LE TICKET`
+5. _(plan)_ إلا كانت لاكيس غالية، وري التصويرة وقول ليهم يصاوبوه.
+   - repère FR : Si la caisse est plus chère, montre la photo et demande la correction.
+   - à l'écran : `MONTRE LA PHOTO`
+6. _(plan)_ صيفطها فالواتساب للي كيقضي لرمضان.
+   - repère FR : Envoie-la sur WhatsApp à celui qui fait les courses de Ramadan.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
+- [vérifié] Si la caisse demande plus que le rayon, le consommateur a droit au prix le plus favorable. — Article 20 du décret n° 2-12-503 ; fiche officielle almostahlik.ma.
+- [vérifié] C'est une règle de droit au Maroc. — Décret pris pour la loi 31-08, dit « القانون » à l'oral.
+- [partiel] Photographier le prix de la promo avant la caisse. — Conseil pratique, pas une obligation ; la fiche officielle conseille de vérifier la correspondance entre prix affiché et prix payé.
+- [vérifié] Comparer avec le ticket. — Fiche officielle : vérifier le prix payé ; le fournisseur doit remettre un justificatif.
+- [partiel] Montrer la photo et demander la correction. — La règle est dans le texte ; la démarche est un conseil, aucune procédure n'est décrite.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+⚠️ **2 point(s) à vérifier en priorité** (voir les statuts ci-dessus).
+
+Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf · https://madda.ma/ar/decret-2-12-503/20 · https://www.sgg.gov.ma/BO/bo_fr/2013/BO_6192_Fr.pdf · https://www.wipo.int/wipolex/fr/legislation/details/19773
+
+**Commentaire à épingler :** Source : décret n° 2-12-503, article 20.
+
+**À faire valider par Jaouad :** Ne pas publier sans les plans réels (première image et comparaison). Jaouad confirme que l'article 20 est toujours en vigueur (une refonte de la loi 31-08 est annoncée) et relit « حسبات كثر من الرف » et « قول ليهم يصاوبوه ». N'ajouter ni remboursement, ni sanction, ni démarche absente du texte.
+
+---
+
+### #105 · Sellou : griller ne sauve pas une amande moisie
+
+`risque : moyen` · `période : Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février).` · `durée ≈ 20.5 s`
+
+**Pourquoi ça marche au Maroc :** L'accroche dit tout de suite ce qu'on ignore : griller ne répare rien. Le geste se fait le jour même, sans dépense. Une seule consigne de tri au lieu de quatre, puis une limite utile (ne pas essuyer). La fin revient sur le sellou.
+
+**Promesse :** Avant de préparer le sellou du Ramadan, trier les amandes et les cacahuètes et jeter ce qui est moisi, ratatiné ou décoloré, parce que la chaleur seule ne détruit pas les toxines des moisissures.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, vu de dessus : ta main trie des amandes et des cacahuètes sur un grand plateau et écarte du doigt une graine tachée ou ratatinée.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Cette amande moisie, la griller ne la répare pas.  
+  DAR : هاد اللوزة المعفنة، التحمار ما كيصلحهاش.
+
+**Titre à l'écran :** SELLOU : GRILLER NE SUFFIT PAS / سلو: التحمار وحدو ما كيكفيش
+
+**Script complet**
+
+1. _(plan)_ هاد اللوزة المعفنة، التحمار ما كيصلحهاش.
+   - repère FR : Cette amande moisie, la griller ne la répare pas.
+2. _(plan)_ حيت السخانة وحدها ما كتقضيش على سموم العفن.
+   - repère FR : Parce que la chaleur seule ne détruit pas les toxines des moisissures.
+   - à l'écran : `CHAUFFER NE DÉTRUIT PAS TOUT`
+3. _(plan)_ قبل ما تحمر، قلّب اللوز والكاوكاو حبة حبة.
+   - repère FR : Avant de griller, trie les amandes et les cacahuètes une par une.
+   - à l'écran : `TRIE AMANDES ET CACAHUÈTES`
+4. _(plan)_ المعفنة، المكمشة واللي تبدل لونها: رميها.
+   - repère FR : Moisie, ratatinée ou décolorée : jette-la.
+   - à l'écran : `DOUTEUSE : JETTE`
+5. _(plan)_ وما تمسحش العفن، يقدر يكون دخل لداخل.
+   - repère FR : Et n'essuie pas le moisi : il peut être entré à l'intérieur.
+   - à l'écran : `N'ESSUIE PAS LE MOISI`
+6. _(plan)_ صيفطها فالواتساب للي كيصاوب السلو فداركم.
+   - repère FR : Envoie-la sur WhatsApp à celui qui prépare le sellou chez vous.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
+- [vérifié] Griller ne répare pas une amande moisie. — OMS : jeter les graines moisies ; CFS : le grillage ne suffit pas à retirer la plupart des toxines.
+- [vérifié] La chaleur seule ne détruit pas les toxines des moisissures. — CFS : elles ne peuvent pas être complètement détruites par la cuisson. La chaleur peut en réduire une partie : ne pas dire qu'elle ne fait rien.
+- [vérifié] Trier amandes et cacahuètes avant de griller. — OMS : inspecter. Le moment est un choix pratique.
+- [vérifié] Jeter ce qui est moisi, ratatiné ou décoloré. — OMS.
+- [vérifié] Ne pas essuyer le moisi, il peut avoir pénétré. — OMS : les moisissures peuvent pénétrer profondément dans les aliments (formulation générale).
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.who.int/news-room/fact-sheets/detail/mycotoxins · https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_222_01.html · https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins · https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.1643-16.FR.c1.pdf
+
+**Commentaire à épingler :** Trier réduit le risque, sans le supprimer.
+
+**À faire valider par Jaouad :** Jaouad relit à voix haute les scènes 1, 2 et 4. Ne pas dire que le tri élimine tout le risque, ne pas parler de cancer, ne citer aucun chiffre, ne pas accuser le souk. Vérifier sur les images que la moisissure ressemble à de la moisissure. Étiquette IA.
 
 ---
 
