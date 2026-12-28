@@ -65,3 +65,4 @@ Free dry run of everything: `SAGA_MOCK=1 saga ...`. Tests: `pytest -q`.
 
 ## Kling subscription
 `visuals.*.provider: external` + the `kling-fulfil` skill (`.claude/skills/kling-fulfil/SKILL.md`).
+The subscription grants 3000 credits a month; unused ones are lost on the 26th (user, 28 Dec 2026), so 25 is the last safe day. The scheduled task "Kling credits alert" reports the balance on days 2, 9, 16, 20, 23 and 25. It never spends: any generation still needs the user's OK.
