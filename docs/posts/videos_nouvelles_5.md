@@ -12,7 +12,7 @@ Pour Chef Jaouad. **Brouillons : relis à voix haute, corrige avec tes mots, pui
 2. **NE CHAUFFE JAMAIS LA BOUTEILLE** (script n° 102)
 3. **SARDINE : L'ODEUR NE SUFFIT PAS** (script n° 103)
 4. **RAYON OU CAISSE, LE PLUS BAS** (script n° 104)
-5. **SELLOU : GRILLER NE SUFFIT PAS** (script n° 105)
+5. **NE CONGÈLE PAS CES POIS CRUS** (script n° 105)
 
 ## 1. QATRAN : L'ÉTAT DIT STOP
 Script n° 101 : Qatran : l'État demande l'arrêt dans la poterie alimentaire. Quand publier : Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février).
@@ -291,73 +291,78 @@ Mots-clés : prix en caisse, prix en rayon, loi 31-08, protection du consommateu
 
 Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf , https://madda.ma/ar/decret-2-12-503/20 , https://www.sgg.gov.ma/BO/bo_fr/2013/BO_6192_Fr.pdf , https://www.wipo.int/wipolex/fr/legislation/details/19773 , https://almostahlik.ma/pdf/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1.pdf
 
-## 5. SELLOU : GRILLER NE SUFFIT PAS
-Script n° 105 : Sellou : griller ne sauve pas une amande moisie. Quand publier : Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février).
+## 5. NE CONGÈLE PAS CES POIS CRUS
+Script n° 105 : Préparer le Ramadan : blanchir les légumes avant de les congeler. Quand publier : 18 au 30 janvier 2027, avant le Ramadan (vers le 8 février).
 
 **Titre à l'écran dès la première image**
 ```
-SELLOU : GRILLER NE SUFFIT PAS
-سلو: التحمار وحدو ما كيكفيش
+NE CONGÈLE PAS CES POIS CRUS
+ما تجمدش الجلبانة نية
 ```
-**Première image :** Très gros plan sur une assiette d'amandes : au centre, une amande couverte d'une moisissure gris-vert, avec le titre SELLOU : GRILLER NE SUFFIT PAS dès la première image (illustration IA).
+**Première image :** Image fixe, très gros plan : un sachet transparent neutre rempli de petits pois crus, posé au bord d'un tiroir de congélateur ouvert, titre NE CONGÈLE PAS CES POIS CRUS entier dès la première image. Aucun texte sur le sachet. Illustration IA.
 
-**À filmer par toi :** Filme 3 secondes, vu de dessus : ta main trie des amandes et des cacahuètes sur un grand plateau et écarte du doigt une graine tachée ou ratatinée.
+**À filmer par toi :** Filme 3 secondes, vu de dessus, ta main qui secoue une passoire de petits pois refroidis pour bien les égoutter.
 
-**À vérifier :** Jaouad relit à voix haute les scènes 1, 2 et 4. Ne pas dire que le tri élimine tout le risque, ne pas parler de cancer, ne citer aucun chiffre, ne pas accuser le souk. Vérifier sur les images que la moisissure ressemble à de la moisissure. Étiquette IA.
+**À vérifier :** Jaouad relit la darija (scènes 2 à 4 : « القوام », « شوية فالمرة ») et confirme qu'il trouve petits pois et haricots verts au marché à ces dates. Ne pas présenter la référence universitaire américaine comme une règle marocaine. Aucun temps pour les fèves ni les artichauts, aucune durée de conservation, aucune promesse sur les vitamines. Étiquette IA.
 
 ### La voix (et le mot à l'écran)
 ```
-1. هاد اللوزة المعفنة، التحمار ما كيصلحهاش.
+1. هاد الجلبانة، ما تجمدهاش وهي نية.
 ```
-Cette amande moisie, la griller ne la répare pas.
+Ces petits pois, ne les congèle pas crus.
 ```
-2. حيت السخانة وحدها ما كتقضيش على سموم العفن.
+2. إنزيمات الخضرة كيقدرو يخسرو البنة واللون والقوام.
 ```
-Parce que la chaleur seule ne détruit pas les toxines des moisissures. · à l'écran : CHAUFFER NE DÉTRUIT PAS TOUT
+Des enzymes peuvent abîmer le goût, la couleur et la texture. · à l'écran : GOÛT, COULEUR, TEXTURE
 ```
-3. قبل ما تحمر، قلّب اللوز والكاوكاو حبة حبة.
+3. الما اللي كيغلي كيوقفهم.
 ```
-Avant de griller, trie les amandes et les cacahuètes une par une. · à l'écran : TRIE AMANDES ET CACAHUÈTES
+L'eau bouillante les arrête. · à l'écran : PRESQUE TOUS LES LÉGUMES
 ```
-4. المعفنة، المكمشة واللي تبدل لونها: رميها.
+4. شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
 ```
-Moisie, ratatinée ou décolorée : jette-la. · à l'écran : DOUTEUSE : JETTE
+Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie. · à l'écran : PETITS POIS 1 MIN 30
 ```
-5. وما تمسحش العفن، يقدر يكون دخل لداخل.
+5. اللوبيا الخضرا، تلاتة د الدقايق.
 ```
-Et n'essuie pas le moisi : il peut être entré à l'intérieur. · à l'écran : N'ESSUIE PAS LE MOISI
+Les haricots verts, trois minutes. · à l'écran : HARICOTS VERTS 3 MIN
 ```
-6. صيفطها فالواتساب للي كيصاوب السلو فداركم.
+6. للما البارد نفس المدة، صفيها وجمدها.
 ```
-Envoie-la sur WhatsApp à celui qui prépare le sellou chez vous. · à l'écran : ENVOIE SUR WHATSAPP
+Dans l'eau froide la même durée, égoutte et congèle. · à l'écran : EAU FROIDE, MÊME DURÉE
+```
+7. صيفطها للي كيوجد لرمضان.
+```
+Envoie-la à celui qui prépare le Ramadan. · à l'écran : ENVOIE SUR WHATSAPP
 ### TikTok
 ```
-التحمار وحدو ما كيقضيش على سموم العفن.
-Sellou: قبل ما تحمر، قلّب اللوز والكاوكاو. صيفطها فالواتساب للعائلة.
-#LeRéflexeDuChef #Sellou #سلو #Ramadan2027 #CuisineMarocaine
+سلق الخضرة قبل ما تجمدها.
+الما خاصو يرجع يغلي فأقل من دقيقة، إلا ما رجعش راه درتي بزاف فالمرة.
+صيفطها للي كيوجد لرمضان.
+#LeRéflexeDuChef #رمضان #Ramadan2027 #Congélation #CuisineMarocaine
 ```
 Commentaire épinglé :
 ```
-التقليب كينقص الخطر، ولكن ما كيضمنش كلشي. خزن اللوز والكاوكاو فبلاصة ناشفة وماشي سخونة.
+تقريبا 4 ليترو ديال الما لنص كيلو خضرة. الما البارد: 15 °C ولا قل. ما تنقصش من وقت السلق: السلق الناقص خايب كتر من ما تسلقش گاع. المرجع جامعي أمريكي، ماشي قانون مغربي.
 ```
 ### Instagram
 ```
-التحمار وحدو ما كيقضيش على سموم العفن.
-Sellou: الحبة المعفنة، المكمشة ولا اللي تبدل لونها، رميها.
-صيفطها فالواتساب للعائلة.
-#LeRéflexeDuChef #Sellou #سلو #Ramadan2027 #CuisineMarocaine
+قبل الكونجيلاتور: الجلبانة دقيقة ونص، اللوبيا الخضرا 3 دقايق.
+الوقت كيتحسب ملي يرجع الما يغلي، وخاصو يرجع فأقل من دقيقة.
+المرجع: جامعة أمريكية (Géorgie).
+صيفطها فالواتساب للي كيوجد لرمضان.
+#LeRéflexeDuChef #رمضان #Ramadan2027 #Congélation #CuisineMarocaine
 ```
-Texte alternatif : Gros plan d'une amande moisie parmi des amandes saines, puis tri d'amandes et de cacahuètes sur un plateau avant de préparer le sellou. Images d'illustration générées par IA.
+Texte alternatif : Sachet de petits pois crus au bord d'un congélateur, écumoire au-dessus d'une marmite fumante, saladier d'eau glacée, sachets au congélateur. Mots à l'écran : petits pois 1 min 30, haricots verts 3 min. Images d'illustration générées par IA.
 ### YouTube Shorts
 ```
-Sellou : griller une amande moisie ne suffit pas | سلو
+ما تجمدش الجلبانة نية (blanchir les légumes)
 
-سلو: التحمار وحدو ما كيقضيش على سموم العفن. قلّب اللوز والكاوكاو قبل، ورمي الحبة المعفنة، المكمشة ولا اللي تبدل لونها. صيفطها فالواتساب للعائلة.
-
-Sources : OMS, aide-mémoire Mycotoxines ; Centre for Food Safety (Hong Kong), Food Safety Focus n° 222. Images d'illustration générées par IA.
-
-#LeRéflexeDuChef #Sellou #سلو
+Préparer le Ramadan: سلق الخضرة قبل الكونجيلاتور. الجلبانة دقيقة ونص، اللوبيا الخضرا 3 دقايق، من بعد الما البارد نفس المدة. الما خاصو يرجع يغلي فأقل من دقيقة.
+Source : National Center for Home Food Preservation (université de Géorgie), référence américaine, pas une règle marocaine. Images d'illustration générées par IA.
+صيفطها للي كيوجد لرمضان.
+#LeRéflexeDuChef #رمضان #Congélation
 ```
-Mots-clés : sellou, sellou Ramadan, amandes moisies, cacahuètes, سلو, اللوز, cuisine marocaine
+Mots-clés : blanchir les légumes, congélation légumes, petits pois congelés maison, Ramadan 2027, الجلبانة, رمضان, cuisine marocaine
 
-Sources : https://www.who.int/news-room/fact-sheets/detail/mycotoxins , https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_222_01.html , https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins , https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.1643-16.FR.c1.pdf
+Sources : https://nchfp.uga.edu/how/freeze/general-freezing-information/blanching-vegetables

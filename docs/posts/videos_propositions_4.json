@@ -1,0 +1,602 @@
+[
+ {
+  "key": "balance-afficheur",
+  "working_title": "Balance du marché : tu dois pouvoir lire la pesée",
+  "angle": "Au Maroc, une balance destinée à la vente directe au public doit être installée de façon que le client lise facilement le poids et les indications de prix. Une seule action : regarder l'afficheur avant de payer et, s'il est tourné de l'autre côté, demander calmement qu'on le tourne.",
+  "why_it_works": "Geste de tous les jours au souk et chez l'épicier. L'objet vu de dos pose le problème dès la première image, la règle donne une raison, le geste ne coûte rien et n'accuse aucun commerçant.",
+  "hook_title": {
+   "fr": "LA BALANCE DOIT TE FAIRE FACE",
+   "ary": "الميزان ما يعطيكش بالظهر"
+  },
+  "scenes": [
+   {
+    "role": "hook",
+    "text": "الميزان ديال البيع ما خاصوش يعطيك بالظهر.",
+    "on_screen": "",
+    "fr_reference": "La balance de vente ne doit pas te tourner le dos.",
+    "broll_prompt": "Customer side view of a large counter weighing scale, its steel tray heaped with brown dates, the plain solid back of its upright indicator box facing the camera, soft daylight in a simple grocery, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "فالتمر ولا اللحم، الميزان هو اللي كيحدد شحال غتخلص.",
+    "on_screen": "TU PAIES AU POIDS",
+    "fr_reference": "Pour les dattes ou la viande, c'est la balance qui décide de ce que tu paies.",
+    "broll_prompt": "Close-up of a round steel weighing tray holding a heap of glossy brown dates on a wooden shop counter, warm side light, shallow depth of field, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "قرار فالمغرب: ميزان البيع خاصو يتحط باش تقرا مزيان الوزن والثمن.",
+    "on_screen": "POIDS ET PRIX LISIBLES",
+    "fr_reference": "Un arrêté au Maroc : la balance de vente doit être installée pour que tu lises bien le poids et le prix.",
+    "broll_prompt": "Side view of a plain counter weighing scale standing level on a wooden shop counter between woven baskets of dried figs and dried apricots, soft morning light, slow pan. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "قبل ما تخلص، شوف الشاشة.",
+    "on_screen": "REGARDE AVANT DE PAYER",
+    "fr_reference": "Avant de payer, regarde l'afficheur.",
+    "broll_prompt": "Close-up of a shopper's hand holding a closed plain brown leather wallet beside the steel tray of a counter weighing scale filled with dates, soft daylight, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "إلا ما بانتش ليك، قول بالأدب: دورها ليا عافاك.",
+    "on_screen": "FAIS TOURNER L'AFFICHEUR",
+    "fr_reference": "Si tu ne le vois pas, dis poliment : tourne-le vers moi, s'il te plaît.",
+    "broll_prompt": "Side profile of a seller's hand gently swivelling the plain solid indicator box on the post of a counter weighing scale toward the customer side, only its side and back visible, warm daylight, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "cta",
+    "text": "صيفطها فالواتساب للي كيتقدى لداركم.",
+    "on_screen": "ENVOIE SUR WHATSAPP",
+    "fr_reference": "Envoie-la sur WhatsApp à celui qui fait les courses chez toi.",
+    "broll_prompt": "Close-up of a shallow clay bowl of brown dates resting on a home kitchen table beside an empty woven Moroccan shopping basket, warm evening light, slow push-in. No text, no logos, no brand names."
+   }
+  ],
+  "sources": [
+   "https://mcinet.gov.ma/sites/default/files/RECUEIL%20JURIDIQUE%20%20FR%20-%20V3_0.pdf",
+   "https://www.mcinet.gov.ma/sites/default/files/inline-files/RECUEIL%20JURIDIQUE%20%20FR%20-%20V5%20.pdf"
+  ],
+  "claims": [
+   {
+    "scene": 1,
+    "claim": "La balance de vente doit être lisible côté client (elle ne doit pas lui tourner le dos sans autre affichage).",
+    "status": "supported",
+    "note": "Arrêté n° 2167-10 du 19 juillet 2010, article 15 (BO n° 5880 du 7 octobre 2010) : instruments destinés à la vente directe au public."
+   },
+   {
+    "scene": 2,
+    "claim": "Pour un produit vendu au poids, le montant suit le poids.",
+    "status": "supported",
+    "note": "Définition de la vente au poids ; l'article 17 e cite le prix déterminé selon la masse en vente directe au public. Vaut seulement pour les produits pesés."
+   },
+   {
+    "scene": 3,
+    "claim": "La balance de vente doit être installée de façon que le client lise facilement le poids et les indications de prix.",
+    "status": "supported",
+    "note": "Article 15, texte lu dans les deux recueils du ministère (V3.0 et V5)."
+   },
+   {
+    "scene": 4,
+    "claim": "Regarder l'afficheur avant de payer.",
+    "status": "supported",
+    "note": "Geste proposé, découlant de l'article 15. Le texte n'impose rien au client."
+   },
+   {
+    "scene": 5,
+    "claim": "Demander poliment qu'on tourne l'afficheur.",
+    "status": "supported",
+    "note": "Geste proposé. L'obligation de l'article 15 porte sur l'installation ; la vidéo n'annonce ni droit de repesée ni sanction."
+   },
+   {
+    "scene": 6,
+    "claim": "Demande de partage sur WhatsApp.",
+    "status": "supported",
+    "note": "Appel à l'action."
+   }
+  ],
+  "first_shot_fr": "Grande balance de comptoir chargée de dattes, vue côté client : on voit le dos plein de l'afficheur, tourné vers le vendeur. Aucun visage, aucune enseigne, aucune marque, aucun chiffre. Titre LA BALANCE DOIT TE FAIRE FACE entier dès la première image.",
+  "preuve_reelle": "Filme 3 secondes, côté client, ta main qui tourne l'afficheur de ta propre balance vers la caméra, marque cachée. Ce plan montre le geste, il ne prouve rien sur la justesse d'une balance.",
+  "publish_window": "Du 20 janvier au 3 février 2027, avant les achats du Ramadan (vers le 8 février). Pas la même semaine que la banque n°104 (prix en rayon et prix en caisse).",
+  "verify": "Relecture humaine (droit). Vérifier qu'aucun texte postérieur à mai 2024 n'a modifié l'arrêté n° 2167-10 (lu dans les deux recueils du ministère, pas dans le BO n° 5880 lui-même). Ne pas dire que les vendeurs trichent, qu'une balance mal tournée est fausse, un montant d'amende, ou un droit d'exiger une repesée. Ton respectueux envers les commerçants. Étiquette IA si images IA.",
+  "claim_risk": "medium",
+  "search_keywords": [
+   "balance commerce Maroc",
+   "الميزان",
+   "poids et prix au marché",
+   "droits du consommateur Maroc"
+  ],
+  "pack": {
+   "tiktok": {
+    "caption": "ميزان البيع خاصو يتحط باش تقرا الوزن والثمن. Arrêté n° 2167-10, art. 15. صيفطها فالواتساب للي كيتقدى لداركم.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#الميزان",
+     "#Balance",
+     "#المستهلك",
+     "#المغرب"
+    ],
+    "pinned_comment": "وكاينة مراقبة دورية: ميزان البيع المباشر اللي كيهز حتى 30 kg خاصو يتراقب كل عامين (arrêté n° 2167-10, article 11)."
+   },
+   "instagram": {
+    "caption": "الميزان ديال البيع خاصك تقدر تقراه.\nخاصو يتحط باش يبان ليك بسهولة الوزن والثمن.\nMaroc, arrêté n° 2167-10, article 15.\nحتى 30 kg: خاصو يتراقب كل عامين (article 11).\nصيفطها فالواتساب للي كيتقدى لداركم.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#الميزان",
+     "#Balance",
+     "#المستهلك",
+     "#المغرب"
+    ],
+    "alt_text": "Balance de comptoir chargée de dattes, vue côté client, puis une main qui tourne l'afficheur. Mots à l'écran : poids et prix lisibles, regarde avant de payer. Images d'illustration."
+   },
+   "youtube": {
+    "title": "الميزان ما يعطيكش بالظهر (balance au Maroc)",
+    "description": "Balance au marché : فالمغرب، ميزان البيع المباشر خاصو يتحط باش الزبون يقرا بسهولة الوزن والثمن. قبل ما تخلص، شوف الشاشة، وإلا ما بانتش، طلب بأدب تدور لجهتك.\nميزان البيع المباشر حتى 30 kg خاصو يتراقب كل عامين.\nSource : arrêté n° 2167-10 du 19 juillet 2010, articles 11 et 15, recueil de métrologie du ministère de l'Industrie et du Commerce.\nصيفطها فالواتساب للي كيتقدى لداركم.\n#LeRéflexeDuChef",
+    "tags": [
+     "balance",
+     "pesée",
+     "droits du consommateur Maroc",
+     "الميزان",
+     "الوزن والثمن",
+     "السوق",
+     "Le Réflexe du Chef"
+    ]
+   },
+   "film_fr": "Filme 3 secondes, côté client, ta main qui tourne l'afficheur de ta balance vers la caméra, sans enseigne ni marque visible."
+  },
+  "doubts": "Source : recueils de métrologie du ministère (V3.0 et V5), articles 11 et 15, relus le 28/12/2026 ; pas le Bulletin officiel n° 5880 lui-même. Textes modificatifs après mai 2024 non vérifiés de façon exhaustive. La scène 2 vaut pour les produits vendus au poids."
+ },
+ {
+  "key": "eau-de-rose-kelaat",
+  "working_title": "Eau de rose de Kelâat M'gouna-Dadès : ce que l'appellation garantit",
+  "angle": "Avant le Ramadan, dire ce que garantit l'appellation d'origine protégée « Eau de rose de Kelâat M'gouna-Dadès » (incolore, sans éthanol, rose de Damas fraîche de l'aire, distillée sur place), sans rien dire des autres eaux de rose. Une seule action : chercher sur la bouteille le logo officiel avec la mention AOP et le nom complet.",
+  "why_it_works": "L'accroche est un détail visible dès la première image (une eau totalement transparente). Le sujet touche la fierté d'un terroir marocain et les gâteaux du Ramadan. Le geste se fait en quelques secondes devant le rayon et n'accuse personne.",
+  "hook_title": {
+   "fr": "TRANSPARENTE, ET C'EST DE LA ROSE",
+   "ary": "بحال الما، وهو ماء الورد"
+  },
+  "scenes": [
+   {
+    "role": "hook",
+    "text": "بحال الما، ولكن هادا ماء الورد ديال قلعة مكونة.",
+    "on_screen": "",
+    "fr_reference": "On dirait de l'eau, mais c'est de l'eau de rose de Kelâat M'gouna.",
+    "broll_prompt": "Full-frame close-up of a large plain clear glass bottle, closed with a glass stopper, filled with perfectly transparent water, one fresh pink Damask rose resting against the glass, soft window light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "فالـ AOP، كيتقطر غير من الورد الدمشقي الطري ديال المنطقة.",
+    "on_screen": "UNE SEULE ROSE, FRAÎCHE",
+    "fr_reference": "En AOP, elle est distillée uniquement à partir de la rose de Damas fraîche de la région.",
+    "broll_prompt": "Close-up of many fresh pink Damask roses with soft dewy petals heaped in a round woven basket on a stone ledge, early morning golden light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "ما فيه حتى لون وحتى إيثانول.",
+    "on_screen": "NI COULEUR NI ÉTHANOL",
+    "fr_reference": "Elle n'a ni couleur ni éthanol.",
+    "broll_prompt": "Static macro of a small plain clear drinking glass of perfectly transparent water on a pale stone table, one pink rose petal lying beside it, soft daylight. No text, no logos, no brand names."
+   },
+   {
+    "role": "limit",
+    "text": "هادشي على هاد التسمية بوحدها.",
+    "on_screen": "POUR CETTE APPELLATION",
+    "fr_reference": "Cela vaut pour cette appellation seulement.",
+    "broll_prompt": "Two plain stoppered glass bottles of different shapes, both filled with transparent water, standing side by side on a wooden table, soft side light, slow lateral pan. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "اللون ما كيكفيش: قلب على اللوگو الرسمي، AOP والسمية كاملة.",
+    "on_screen": "LOGO, AOP, NOM COMPLET",
+    "fr_reference": "La couleur ne suffit pas : cherche le logo officiel, « AOP » et le nom complet.",
+    "broll_prompt": "Close-up of a plain stoppered clear glass bottle of transparent water standing beside a clay tray of crescent-shaped Moroccan almond pastries on a kitchen table, warm evening light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "cta",
+    "text": "صيفطها للي كيصاوب الحلوى.",
+    "on_screen": "ENVOIE SUR WHATSAPP",
+    "fr_reference": "Envoie-la à celui ou celle qui prépare les gâteaux.",
+    "broll_prompt": "Static close shot of a tray of crescent-shaped Moroccan almond pastries with one fresh pink rose lying beside it on a low round wooden table, warm lantern light. No text, no logos, no brand names."
+   }
+  ],
+  "sources": [
+   "https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7480_fr.pdf",
+   "https://www.onssa.gov.ma/wp-content/uploads/2023/02/ARR.1800-18.FR_-1.pdf",
+   "https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/appellations-dorigine"
+  ],
+  "claims": [
+   {
+    "scene": 1,
+    "claim": "L'eau de rose d'appellation « Kelâat M'gouna-Dadès » a l'apparence de l'eau : elle est incolore.",
+    "status": "supported",
+    "note": "BO n° 7480 du 5 février 2026, p. 196-197, arrêté n° 2760-25, nouvel article 4 : « couleur : incolore »."
+   },
+   {
+    "scene": 2,
+    "claim": "En appellation, elle est obtenue par distillation de la rose fraîche, uniquement de la variété Rosa damascena produite dans l'aire.",
+    "status": "supported",
+    "note": "Même arrêté, article 4 ; l'article 5 impose aussi la production dans l'aire de l'appellation."
+   },
+   {
+    "scene": 3,
+    "claim": "Elle est incolore et sans éthanol.",
+    "status": "supported",
+    "note": "Même arrêté, article 4 : « absence de l'éthanol »."
+   },
+   {
+    "scene": 4,
+    "claim": "Ces caractéristiques valent pour cette appellation, pas pour toutes les eaux de rose.",
+    "status": "supported",
+    "note": "L'arrêté ne définit que le produit d'appellation."
+   },
+   {
+    "scene": 5,
+    "claim": "La couleur seule n'identifie pas le produit ; la bouteille sous appellation doit porter le logo officiel de l'AOP et la mention « Appellation d'Origine Protégée » ou « AOP » suivie du nom complet.",
+    "status": "supported",
+    "note": "Arrêté n° 1800-18, article 7 (BO n° 6722 du 1er novembre 2018), non modifié par l'arrêté n° 2760-25 qui remplace seulement les articles 4 et 5. L'article 7 exige aussi la référence de l'organisme de certification. Loi 25-06, article 28, pour le logo."
+   },
+   {
+    "scene": 6,
+    "claim": "Demande de partage sur WhatsApp.",
+    "status": "supported",
+    "note": "Appel à l'action."
+   }
+  ],
+  "first_shot_fr": "Gros plan plein écran sur une grande bouteille en verre sans étiquette, bouchée, remplie d'une eau parfaitement transparente, une rose de Damas fraîche contre le verre ; titre TRANSPARENTE, ET C'EST DE LA ROSE entier dès la première image. Illustration, pas le produit certifié.",
+  "preuve_reelle": "Filme 3 secondes l'étiquette d'une vraie bouteille sous appellation : le logo officiel et la mention AOP en gros plan, sans la marque ni le nom du producteur dans le cadre. Si tu n'en trouves pas, ne la remplace pas par une autre bouteille.",
+  "publish_window": "25 janvier au 5 février 2027, juste avant le Ramadan (vers le 8 février).",
+  "verify": "Jaouad confirme qu'une bouteille sous cette appellation se trouve en magasin et que son étiquette porte bien le logo, la mention AOP avec le nom complet et la référence de l'organisme de certification. Ne pas dire « vraie » ou « fausse » eau de rose, ni qu'une eau colorée est une fraude, ni que les autres contiennent de l'alcool. Aucun bienfait pour la peau ou la santé, aucun prix. Étiquette IA : les bouteilles à l'écran sont des illustrations.",
+  "claim_risk": "low",
+  "search_keywords": [
+   "eau de rose Kelâat M'gouna",
+   "ماء الورد قلعة مكونة",
+   "eau de rose AOP Maroc",
+   "ماء الورد رمضان"
+  ],
+  "pack": {
+   "tiktok": {
+    "caption": "ماء الورد AOP ديال قلعة مكونة: بلا لون وبلا إيثانول. فالقرعة: اللوگو، AOP والسمية كاملة. صيفطها للي كيصاوب حلوى رمضان.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#ماء_الورد",
+     "#EauDeRose",
+     "#قلعة_مكونة",
+     "#رمضان"
+    ],
+    "pinned_comment": "المصدر: الجريدة الرسمية 7480 (2026) والقرار 1800-18 (2018). هاد المواصفات كتهم غير هاد التسمية."
+   },
+   "instagram": {
+    "caption": "ماء الورد AOP ديال قلعة مكونة-دادس: ما عندو حتى لون.\nمن الورد الدمشقي الطري ديال المنطقة، وبلا إيثانول.\nاللون بوحدو ما كيكفيش. فالقرعة: اللوگو الرسمي، AOP والسمية كاملة.\nصيفطها للي كيصاوب حلوى رمضان.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#ماء_الورد",
+     "#EauDeRose",
+     "#قلعة_مكونة",
+     "#رمضان"
+    ],
+    "alt_text": "Bouteille en verre sans étiquette remplie d'une eau transparente avec une rose de Damas, panier de roses, gâteaux aux amandes. Mots à l'écran : ni couleur ni éthanol, pour cette appellation, logo, AOP, nom complet. Images d'illustration."
+   },
+   "youtube": {
+    "title": "بحال الما، وهو ماء الورد (قلعة مكونة AOP)",
+    "description": "Eau de rose de Kelâat M'gouna-Dadès (AOP) : ما عندو لون وما فيه إيثانول، ومن الورد الدمشقي الطري ديال المنطقة. هادشي كيهم غير هاد التسمية.\nSources : Bulletin officiel du Maroc n° 7480 (2026), arrêté n° 1800-18 (2018), ONSSA.\nصيفطها للي كيصاوب حلوى رمضان.\n#LeRéflexeDuChef",
+    "tags": [
+     "eau de rose",
+     "Kelâat M'gouna",
+     "Dadès",
+     "AOP Maroc",
+     "ماء الورد",
+     "قلعة مكونة",
+     "Le Réflexe du Chef"
+    ]
+   },
+   "film_fr": "Filme 3 secondes, de très près, le logo officiel et la mention AOP sur une vraie bouteille sous appellation, sans montrer la marque."
+  },
+  "doubts": "Arrêté n° 2760-25 (BO n° 7480) et arrêté n° 1800-18 article 7 relus le 28/12/2026. Aucune source ouverte ne dit si la bouteille AOP se trouve en magasin. L'article 7 exige aussi la référence de l'organisme de certification, non dite à l'oral. Aucune modification de cet article 7 trouvée, sans revue de tous les Bulletins officiels depuis 2018."
+ },
+ {
+  "key": "produit-menager-bouteille",
+  "working_title": "Javel et esprit de sel : jamais dans une bouteille de boisson",
+  "angle": "Un produit ménager transvasé dans une bouteille d'eau sans étiquette peut être bu par un petit enfant. Une seule action : chaque produit reste dans son emballage d'origine, hors de portée des enfants. En cas d'ingestion : ne pas faire vomir, ne rien faire avaler, appeler et aller aux urgences.",
+  "why_it_works": "La bouteille ressemble à de l'eau : la première image suffit à créer le doute. Le geste se vérifie le jour même sous l'évier, avant le grand ménage d'avant Ramadan. Les consignes d'urgence contredisent des réflexes courants et se transfèrent à la famille. Aucun vendeur ni marque n'est visé.",
+  "hook_title": {
+   "fr": "JAVEL : JAMAIS EN BOUTEILLE D'EAU",
+   "ary": "جافيل ماشي فقرعة ديال الما"
+  },
+  "scenes": [
+   {
+    "role": "hook",
+    "text": "هاد القرعة ما فيهاش الما، فيها جافيل.",
+    "on_screen": "",
+    "fr_reference": "Cette bouteille ne contient pas d'eau : c'est de la javel.",
+    "broll_prompt": "Close-up of a smooth clear plastic water bottle, capped and filled with clear liquid, standing under a kitchen sink on a tiled floor beside yellow cleaning gloves and a sponge, soft daylight, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "الدري الصغير يقدر يسحاب ليه ما، ويشرب منها.",
+    "on_screen": "UN ENFANT PEUT BOIRE",
+    "fr_reference": "Un petit enfant peut croire que c'est de l'eau et boire.",
+    "broll_prompt": "Low view from a small child's height of a smooth capped clear plastic bottle of clear liquid on a kitchen floor, a small wooden toy car beside it, no people, soft morning light, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "خلي جافيل والما القاطع فالقراعي ديالهم، بعاد على الدراري.",
+    "on_screen": "SA BOUTEILLE D'ORIGINE, HORS DE PORTÉE",
+    "fr_reference": "Laisse la javel et l'esprit de sel dans leurs bouteilles d'origine, loin des enfants.",
+    "broll_prompt": "Static shot of two closed opaque household cleaning bottles with smooth blank sides, different shapes, standing on a high wall shelf in a tidy tiled laundry corner, soft window light. No text, no logos, no brand names."
+   },
+   {
+    "role": "limit",
+    "text": "وإلا شرب منها، ما تحاولش تقيّيه.",
+    "on_screen": "NE FAIS PAS VOMIR",
+    "fr_reference": "Et s'il en a bu, n'essaie pas de le faire vomir.",
+    "broll_prompt": "Close-up of a smooth capped clear plastic bottle lying on its side on a tiled floor next to one small child's slipper, no people, cool window light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "limit",
+    "text": "وما تعطيه والو يشربو، لا حليب لا زيت.",
+    "on_screen": "NI LAIT NI HUILE",
+    "fr_reference": "Et ne lui donne rien à boire : ni lait ni huile.",
+    "broll_prompt": "Static close shot of a full glass of milk and a small clear glass cruet of golden olive oil standing untouched on a wooden kitchen table, soft window light. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "عيط لمركز التسمم وديه دغيا للمستعجلات.",
+    "on_screen": "CENTRE ANTIPOISON 0801 000 180",
+    "fr_reference": "Appelle le Centre Anti Poison et emmène-le vite aux urgences.",
+    "broll_prompt": "Side close-up of an adult holding a plain smartphone against the ear in a bright Moroccan home hallway, face out of frame, front door ajar, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "cta",
+    "text": "صيفطها فالواتساب للي فالدار.",
+    "on_screen": "ENVOIE SUR WHATSAPP",
+    "fr_reference": "Envoie-la sur WhatsApp à ceux de la maison.",
+    "broll_prompt": "Static shot of an open cabinet under a kitchen sink holding only a folded cloth, a sponge and yellow cleaning gloves on a clean shelf, warm soft light. No text, no logos, no brand names."
+   }
+  ],
+  "sources": [
+   "https://www.capm-sante.ma/uploads/documents/46.pdf",
+   "https://www.sante.gov.ma/Pages/SanteNews.aspx?IDSnews=20",
+   "https://www.nhs.uk/conditions/poisoning/prevention/"
+  ],
+  "claims": [
+   {
+    "scene": 1,
+    "claim": "Mise en situation : de la javel transvasée dans une bouteille d'eau.",
+    "status": "supported",
+    "note": "CAPM, Toxicologie Maroc n° 18 (2013) : intoxications favorisées par le transvasement dans une bouteille alimentaire non étiquetée. L'image est une illustration, pas un cas réel."
+   },
+   {
+    "scene": 2,
+    "claim": "Un petit enfant peut confondre avec de l'eau et boire.",
+    "status": "supported",
+    "note": "Même page du CAPM : déconditionnement ; tranche d'âge la plus concernée chez l'enfant : 1 à 4 ans. La confusion avec l'eau est la conséquence pratique du transvasement, pas une phrase citée."
+   },
+   {
+    "scene": 3,
+    "claim": "Laisser la javel et l'esprit de sel dans leur bouteille d'origine, hors de portée des enfants.",
+    "status": "supported",
+    "note": "CAPM : le transvasement dans une bouteille alimentaire non étiquetée favorise ces intoxications. NHS (Royaume-Uni) : garder les produits liquides dans leur emballage d'origine et hors de portée des enfants."
+   },
+   {
+    "scene": 4,
+    "claim": "En cas d'ingestion, ne pas faire vomir.",
+    "status": "supported",
+    "note": "CAPM p. 7 (les vomissements aggravent les lésions) et p. 9 (vomissements provoqués à proscrire)."
+   },
+   {
+    "scene": 5,
+    "claim": "Ne rien faire avaler, ni lait ni huile.",
+    "status": "supported",
+    "note": "CAPM p. 9 : proscrire toute substance par voie orale (lait, yaourt, huile d'olive) ; p. 7 : aucune ingestion solide ou liquide."
+   },
+   {
+    "scene": 6,
+    "claim": "Appeler le Centre Anti Poison (0801 000 180) et aller aux urgences.",
+    "status": "supported",
+    "note": "Numéro dans le PDF du CAPM et sur la page du ministère de la Santé (24 h/24, page sur le monoxyde de carbone). CAPM p. 7 : l'ingestion de caustiques est une urgence médico-chirurgicale."
+   },
+   {
+    "scene": 7,
+    "claim": "Demande de partage sur WhatsApp.",
+    "status": "supported",
+    "note": "Appel à l'action."
+   }
+  ],
+  "first_shot_fr": "Une bouteille d'eau en plastique sans étiquette, remplie d'un liquide clair, sous un évier à côté de gants de ménage et d'une éponge. Titre JAVEL : JAMAIS EN BOUTEILLE D'EAU entier dès la première image. Aucun enfant à l'image.",
+  "preuve_reelle": "Filme 3 secondes ta main qui range, hors de portée des enfants, un produit ménager resté dans son emballage d'origine, face sans marque vers la caméra. Ce plan montre le geste, il ne prouve rien ; la preuve écrite est la publication du Centre Anti Poison.",
+  "publish_window": "15 au 25 janvier 2027, avant le grand ménage d'avant Ramadan (vers le 8 février).",
+  "verify": "Relecture humaine obligatoire (santé, urgence, enfants). Jaouad relit les scènes 3 à 6 (« الما القاطع » ; « ما تحاولش تقيّيه ») et rappelle le 0801 000 180 avant publication. Source marocaine de 2013 (données 1980-2011), conduite à tenir écrite pour les soignants : aucun chiffre à l'écran ni dans les légendes sauf le numéro. Ne pas dire que toute javel brûle : le CAPM classe la javel à 12° parmi les irritants. Étiquette IA.",
+  "claim_risk": "medium",
+  "search_keywords": [
+   "javel bouteille d'eau",
+   "esprit de sel enfant",
+   "جافيل والدراري",
+   "Centre Anti Poison Maroc"
+  ],
+  "pack": {
+   "tiktok": {
+    "caption": "جافيل فقرعة ديال الما: الدري الصغير يقدر يشربها.\nخلي جافيل فالقرعة ديالو. إلا شرب منها: ما تحاولش تقيّيه، وعيط 0801 000 180. صيفطها للي فالدار.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#جافيل",
+     "#Javel",
+     "#سلامة_الدراري",
+     "#المغرب"
+    ],
+    "pinned_comment": "مركز محاربة التسمم: 0801 000 180. إلا شي حد شرب منتوج ديال التنقية: ما تحاولش تقيّيه، ما تعطيه لا ماكلة لا شراب، وسير للمستعجلات."
+   },
+   "instagram": {
+    "caption": "قرعة ديال الما فيها جافيل: خطر على الدراري.\nجافيل والما القاطع كيبقاو فالقراعي ديالهم.\nإلا شرب منها: ما تحاولش تقيّيه، ما تعطيه والو، عيط 0801 000 180 وسير للمستعجلات.\nصيفطها للي فالدار.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#جافيل",
+     "#Javel",
+     "#سلامة_الدراري",
+     "#المغرب"
+    ],
+    "alt_text": "Bouteille d'eau sans étiquette remplie d'un liquide clair sous un évier. Mots à l'écran : bouteille d'origine hors de portée, ne fais pas vomir, ni lait ni huile, Centre Antipoison 0801 000 180. Images d'illustration."
+   },
+   "youtube": {
+    "title": "جافيل فقرعة ديال الما: خطر على الدراري",
+    "description": "Javel et esprit de sel : jamais dans une bouteille de boisson. خلي كل منتوج فالقرعة ديالو، بعيد على الدراري. إلا شرب منو: ما تحاولش تقيّيه، ما تعطيه والو، عيط لمركز التسمم 0801 000 180 وسير للمستعجلات.\nSources : Centre Anti Poison du Maroc (Toxicologie Maroc n° 18, 2013), ministère de la Santé, NHS (Royaume-Uni).\nصيفطها للي فالدار.\n#LeRéflexeDuChef",
+    "tags": [
+     "javel",
+     "esprit de sel",
+     "sécurité enfants",
+     "Centre Anti Poison Maroc",
+     "جافيل",
+     "الما القاطع",
+     "Le Réflexe du Chef"
+    ]
+   },
+   "film_fr": "Filme 3 secondes, de près, ta main qui range hors de portée des enfants un produit ménager dans son emballage d'origine, sans marque lisible."
+  },
+  "doubts": "Le 28/12/2026 le site du Centre Anti Poison a répondu par une page de vérification anti-robot ; elle n'a pas été contournée. Le PDF n° 18 (2013) a été relu dans la copie téléchargée le même jour (pages 5, 7 et 9). Numéro relu sur la page du ministère de la Santé. Le conseil « hors de portée » vient aussi du NHS (britannique). À confirmer par Jaouad : « الما القاطع » désigne bien l'esprit de sel pour son public. Aux images, les bouteilles d'origine sont sans étiquette (règle sans texte)."
+ },
+ {
+  "key": "yennayer-noyau-datte",
+  "working_title": "Yennayer : le noyau porte-chance, sans risque pour les petits",
+  "angle": "Dans certaines familles, un noyau de datte caché dans la tagoula porte chance à celui qui le trouve. On garde le jeu : l'assiette des enfants de 5 ans et moins est servie avant de cacher le noyau, et les grands sont prévenus.",
+  "why_it_works": "Un noyau au milieu d'un plat de fête ressemble à une erreur : on veut savoir pourquoi il est là. La vidéo célèbre la tradition puis donne un geste simple, fait avant le repas.",
+  "hook_title": {
+   "fr": "CE NOYAU N'EST PAS UNE ERREUR",
+   "ary": "هاد العظمة ماشي غلط"
+  },
+  "scenes": [
+   {
+    "role": "hook",
+    "text": "هاد العظمة ديال التمر وسط تاكلا ماشي غلط.",
+    "on_screen": "",
+    "fr_reference": "Ce noyau de datte au milieu de la tagoula n'est pas une erreur.",
+    "broll_prompt": "Extreme close-up of a wide round clay dish of thick barley porridge with a central well of melted butter, one single date stone resting half sunk in the porridge, clearly visible, warm festive evening light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "result",
+    "text": "فبعض العائلات كيخبيوها فليلة يناير، واللي لقاها كيقولو محظوظ.",
+    "on_screen": "QUI LE TROUVE : CHANCEUX",
+    "fr_reference": "Dans certaines familles, on le cache pour Yennayer, et celui qui le trouve est dit chanceux.",
+    "broll_prompt": "Top view of one large round clay dish of barley porridge with a golden butter well, several plain wooden spoons resting around it on a low table with a woven red cloth, warm lamp light, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "limit",
+    "text": "ولكن الدراري ديال خمس سنين ولا قل، ياكلو بلا عظم.",
+    "on_screen": "JUSQU'À 5 ANS : SANS NOYAU",
+    "fr_reference": "Mais les enfants de cinq ans et moins mangent sans noyau.",
+    "broll_prompt": "Static close shot of a very small plain clay bowl of smooth barley porridge with a small wooden spoon, standing beside the rim of a much larger shared clay dish, soft warm light. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "عمر طبسيل الصغير قبل ما تخبي العظمة.",
+    "on_screen": "SERS L'ENFANT AVANT",
+    "fr_reference": "Sers l'assiette du petit avant de cacher le noyau.",
+    "broll_prompt": "Top view of a small plain clay plate of smooth barley porridge already served and set apart on a woven cloth, one dry date stone still lying on a tiny saucer beside a large untouched dish of porridge, bright soft light, static camera. No text, no logos, no brand names."
+   },
+   {
+    "role": "step",
+    "text": "وقول للكبار: كاينة عظمة، ردو البال لسنانكم.",
+    "on_screen": "ATTENTION AUX DENTS",
+    "fr_reference": "Et dis aux grands : il y a un noyau, attention à vos dents.",
+    "broll_prompt": "Macro of one single dry date stone resting on a wooden spoon, a large dish of barley porridge softly blurred behind it, warm evening light, slow push-in. No text, no logos, no brand names."
+   },
+   {
+    "role": "cta",
+    "text": "صيفطها فالواتساب للعائلة.",
+    "on_screen": "ENVOIE SUR WHATSAPP",
+    "fr_reference": "Envoie-la à la famille sur WhatsApp.",
+    "broll_prompt": "Slow pull-back from a round clay dish of barley porridge with a melted butter well on a low wooden table, a small bowl of whole dates beside it, warm festive lamp light. No text, no logos, no brand names."
+   }
+  ],
+  "sources": [
+   "https://www.bbc.com/travel/article/20240112-yennayer-north-africas-3000-year-old-new-years-celebration",
+   "https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/food-safety",
+   "https://www.maroc.ma/fr/actualites/id-yennayer-une-celebration-collective-qui-ravive-la-memoire-et-preserve-lidentite-nationale"
+  ],
+  "claims": [
+   {
+    "scene": 1,
+    "claim": "Un noyau de datte est placé exprès dans la tagoula pour Yennayer.",
+    "status": "supported",
+    "note": "BBC Travel (2024), familles du Haut Atlas : noyau appelé amnaz caché dans la tagoula."
+   },
+   {
+    "scene": 2,
+    "claim": "Dans certaines familles, celui qui trouve le noyau est réputé chanceux.",
+    "status": "supported",
+    "note": "BBC Travel : « Whoever finds it is considered blessed ». Les usages varient."
+   },
+   {
+    "scene": 3,
+    "claim": "Les enfants de 5 ans et moins mangent sans noyau.",
+    "status": "supported",
+    "note": "Department for Education (Angleterre), « children age 5 and under » : retirer les noyaux et pépins des fruits avant de servir. Conseil étranger appliqué à ce plat, pas une règle marocaine."
+   },
+   {
+    "scene": 4,
+    "claim": "Servir l'enfant avant de cacher le noyau.",
+    "status": "supported",
+    "note": "Geste proposé pour appliquer la consigne ci-dessus."
+   },
+   {
+    "scene": 5,
+    "claim": "Prévenir les grands qu'il y a un noyau, pour les dents.",
+    "status": "supported",
+    "note": "BBC Travel rapporte des histoires de dents cassées dans des familles. Geste de prudence proposé."
+   },
+   {
+    "scene": 6,
+    "claim": "Demande de partage sur WhatsApp.",
+    "status": "supported",
+    "note": "Appel à l'action."
+   }
+  ],
+  "first_shot_fr": "Très gros plan sur un grand plat de tagoula avec un puits de beurre fondu et un seul noyau de datte à moitié enfoncé, bien visible, titre CE NOYAU N'EST PAS UNE ERREUR entier dès la première image. Aucun texte dans l'image, aucune personne. Illustration IA.",
+  "preuve_reelle": "Filme 3 secondes ta vraie tagoula avec le noyau bien visible au milieu. Ce plan montre la tradition chez toi, il ne prouve rien sur le risque pour les enfants.",
+  "publish_window": "Du 7 au 12 janvier 2027. Date ferme : après Yennayer (14 janvier), la vidéo ne sert plus.",
+  "verify": "Jaouad confirme la coutume et le mot (« عظمة », « علفة », « أغورمي »). Sources ouvertes : BBC (presse, pas officielle) pour la coutume, Department for Education britannique pour les 5 ans et moins : ne pas le présenter comme une règle marocaine. Relecture humaine (sécurité des enfants). Étiquette IA. Publier avant le 12 janvier.",
+  "claim_risk": "medium",
+  "search_keywords": [
+   "Yennayer",
+   "tagoula",
+   "ناير",
+   "تاكلا"
+  ],
+  "pack": {
+   "tiktok": {
+    "caption": "عظمة التمر وسط تاكلا ماشي غلط: اللي يلقاها كيقولو محظوظ. الدراري ديال 5 سنين ولا قل: طبسيل بلا عظم. صيفطها للعائلة.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#Yennayer",
+     "#تاكلا",
+     "#يناير",
+     "#المغرب"
+    ],
+    "pinned_comment": "العادة كتختلف من دار لدار. نصيحة نحيدو العظم للدراري ديال 5 سنين ولا قل جاية من إرشادات حكومية بريطانية (Department for Education)، ماشي قانون مغربي."
+   },
+   "instagram": {
+    "caption": "Yennayer: عظمة التمر وسط تاكلا ماشي غلط.\nفبعض العائلات، اللي يلقاها كيقولو محظوظ.\nعمر طبسيل الصغير قبل ما تخبيها، وقول للكبار يردو البال لسنانهم.\nصيفطها للعائلة فالواتساب.",
+    "hashtags": [
+     "#LeRéflexeDuChef",
+     "#Yennayer",
+     "#Tagoula",
+     "#تاكلا",
+     "#المغرب"
+    ],
+    "alt_text": "Grand plat de tagoula avec un puits de beurre et un noyau de datte, puis une petite assiette servie à part. Mots à l'écran : qui le trouve est chanceux, 5 ans et moins sans noyau. Images d'illustration."
+   },
+   "youtube": {
+    "title": "يناير: هاد العظمة وسط تاكلا ماشي غلط",
+    "description": "Yennayer et tagoula: فبعض العائلات، اللي يلقى عظمة التمر وسط تاكلا كيقولو محظوظ. الدراري ديال 5 سنين ولا قل: طبسيل بلا عظم، عمرو قبل ما تخبيها (conseil britannique, pas une règle marocaine).\nSources : BBC Travel, Department for Education (Royaume-Uni), Maroc.ma.\nصيفطها للعائلة فالواتساب.\n#LeRéflexeDuChef",
+    "tags": [
+     "Yennayer",
+     "tagoula",
+     "تاكلا",
+     "يناير",
+     "رأس السنة الأمازيغية",
+     "noyau de datte",
+     "Le Réflexe du Chef"
+    ]
+   },
+   "film_fr": "Filme 3 secondes, de près, le grand plat de tagoula avec le noyau de datte bien visible au milieu du puits de beurre."
+  },
+  "doubts": "La coutume repose sur BBC Travel (Haut Atlas), pas sur une page officielle marocaine. Un article de SNRT News (MAP) sur le Souss existe, mais le site refuse l'accès automatisé : il n'a pas été rouvert à la relecture et a été retiré des sources. Le tableau britannique FSA cité au départ renvoyait une erreur 404, remplacé par la page du Department for Education (noyaux des fruits, 5 ans et moins). Aucune consigne marocaine cherchée. Aucune source ne dit la date précise (soir du 13 ou du 14 janvier)."
+ }
+]

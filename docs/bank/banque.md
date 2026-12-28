@@ -1,6 +1,6 @@
 # Banque de 105 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -32,7 +32,7 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 | Maintenant et tout l'hiver 2026-2027, de préférence avant le Ramadan (vers le 8 février). | #102 |
 | Janvier 2027, avant le Ramadan (vers le 8 février) ; à republier aux premières chaleurs. | #103 |
 | Janvier 2027, avant les courses du Ramadan (vers le 8 février). Pas la même semaine que la banque n°60 (même décret). | #104 |
-| Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février). | #105 |
+| 18 au 30 janvier 2027, avant le Ramadan (vers le 8 février). | #105 |
 | avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20 |
 | avant l'Aïd al-Adha | #78 |
 | été | #65, #88 |
@@ -69,7 +69,7 @@ Chef Jaouad · public marocain · généré le 27/12/2026. **Brouillons à valid
 - **#101** Qatran : l'État demande l'arrêt dans la poterie alimentaire  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#102** La bouteille presque vide : ne la chauffe pas, ne la couche pas  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#103** Sardines : l'œil et le nez ne suffisent pas  _(Le Réflexe du Chef · Sécurité et conservation)_
-- **#105** Sellou : griller ne sauve pas une amande moisie  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#105** Préparer le Ramadan : blanchir les légumes avant de les congeler  _(Le Réflexe du Chef · Geste de chef)_
 
 **2 · Avant le Ramadan**
 
@@ -5430,57 +5430,61 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf · 
 
 ---
 
-### #105 · Sellou : griller ne sauve pas une amande moisie
+### #105 · Préparer le Ramadan : blanchir les légumes avant de les congeler
 
-`risque : moyen` · `période : Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février).` · `durée ≈ 20.5 s`
+`risque : faible` · `période : 18 au 30 janvier 2027, avant le Ramadan (vers le 8 février).` · `durée ≈ 20.0 s`
 
-**Pourquoi ça marche au Maroc :** L'accroche dit tout de suite ce qu'on ignore : griller ne répare rien. Le geste se fait le jour même, sans dépense. Une seule consigne de tri au lieu de quatre, puis une limite utile (ne pas essuyer). La fin revient sur le sellou.
+**Pourquoi ça marche au Maroc :** Les familles préparent le congélateur avant le Ramadan. Le geste est positif, fait gagner du temps au ftour, évite de jeter, et les deux temps (petits pois, haricots verts) sont faciles à retenir.
 
-**Promesse :** Avant de préparer le sellou du Ramadan, trier les amandes et les cacahuètes et jeter ce qui est moisi, ratatiné ou décoloré, parce que la chaleur seule ne détruit pas les toxines des moisissures.
+**Promesse :** Avant de remplir le congélateur pour le Ramadan, ne pas congeler les légumes crus : un passage à l'eau bouillante puis à l'eau froide arrête des enzymes qui font perdre goût, couleur et texture. Une seule action : blanchir avant de congeler.
 
-**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+**Peur ciblée :** Geste de chef · **vague :** 1 · À tourner maintenant (saison)
 
-**Plan réel à filmer (1 plan) :** Filme 3 secondes, vu de dessus : ta main trie des amandes et des cacahuètes sur un grand plateau et écarte du doigt une graine tachée ou ratatinée.
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, vu de dessus, ta main qui secoue une passoire de petits pois refroidis pour bien les égoutter.
 
 **Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
-- FR : Cette amande moisie, la griller ne la répare pas.  
-  DAR : هاد اللوزة المعفنة، التحمار ما كيصلحهاش.
+- FR : Ces petits pois, ne les congèle pas crus.  
+  DAR : هاد الجلبانة، ما تجمدهاش وهي نية.
 
-**Titre à l'écran :** SELLOU : GRILLER NE SUFFIT PAS / سلو: التحمار وحدو ما كيكفيش
+**Titre à l'écran :** NE CONGÈLE PAS CES POIS CRUS / ما تجمدش الجلبانة نية
 
 **Script complet**
 
-1. _(plan)_ هاد اللوزة المعفنة، التحمار ما كيصلحهاش.
-   - repère FR : Cette amande moisie, la griller ne la répare pas.
-2. _(plan)_ حيت السخانة وحدها ما كتقضيش على سموم العفن.
-   - repère FR : Parce que la chaleur seule ne détruit pas les toxines des moisissures.
-   - à l'écran : `CHAUFFER NE DÉTRUIT PAS TOUT`
-3. _(plan)_ قبل ما تحمر، قلّب اللوز والكاوكاو حبة حبة.
-   - repère FR : Avant de griller, trie les amandes et les cacahuètes une par une.
-   - à l'écran : `TRIE AMANDES ET CACAHUÈTES`
-4. _(plan)_ المعفنة، المكمشة واللي تبدل لونها: رميها.
-   - repère FR : Moisie, ratatinée ou décolorée : jette-la.
-   - à l'écran : `DOUTEUSE : JETTE`
-5. _(plan)_ وما تمسحش العفن، يقدر يكون دخل لداخل.
-   - repère FR : Et n'essuie pas le moisi : il peut être entré à l'intérieur.
-   - à l'écran : `N'ESSUIE PAS LE MOISI`
-6. _(plan)_ صيفطها فالواتساب للي كيصاوب السلو فداركم.
-   - repère FR : Envoie-la sur WhatsApp à celui qui prépare le sellou chez vous.
+1. _(plan)_ هاد الجلبانة، ما تجمدهاش وهي نية.
+   - repère FR : Ces petits pois, ne les congèle pas crus.
+2. _(plan)_ إنزيمات الخضرة كيقدرو يخسرو البنة واللون والقوام.
+   - repère FR : Des enzymes peuvent abîmer le goût, la couleur et la texture.
+   - à l'écran : `GOÛT, COULEUR, TEXTURE`
+3. _(plan)_ الما اللي كيغلي كيوقفهم.
+   - repère FR : L'eau bouillante les arrête.
+   - à l'écran : `PRESQUE TOUS LES LÉGUMES`
+4. _(plan)_ شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
+   - repère FR : Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie.
+   - à l'écran : `PETITS POIS 1 MIN 30`
+5. _(plan)_ اللوبيا الخضرا، تلاتة د الدقايق.
+   - repère FR : Les haricots verts, trois minutes.
+   - à l'écran : `HARICOTS VERTS 3 MIN`
+6. _(plan)_ للما البارد نفس المدة، صفيها وجمدها.
+   - repère FR : Dans l'eau froide la même durée, égoutte et congèle.
+   - à l'écran : `EAU FROIDE, MÊME DURÉE`
+7. _(plan)_ صيفطها للي كيوجد لرمضان.
+   - repère FR : Envoie-la à celui qui prépare le Ramadan.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
-**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
-- [vérifié] Griller ne répare pas une amande moisie. — OMS : jeter les graines moisies ; CFS : le grillage ne suffit pas à retirer la plupart des toxines.
-- [vérifié] La chaleur seule ne détruit pas les toxines des moisissures. — CFS : elles ne peuvent pas être complètement détruites par la cuisson. La chaleur peut en réduire une partie : ne pas dire qu'elle ne fait rien.
-- [vérifié] Trier amandes et cacahuètes avant de griller. — OMS : inspecter. Le moment est un choix pratique.
-- [vérifié] Jeter ce qui est moisi, ratatiné ou décoloré. — OMS.
-- [vérifié] Ne pas essuyer le moisi, il peut avoir pénétré. — OMS : les moisissures peuvent pénétrer profondément dans les aliments (formulation générale).
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 28/12/2026). À relire par Jaouad.
+- [vérifié] Ne pas congeler les petits pois crus : les blanchir d'abord. — NCHFP (université de Géorgie) : blanchiment requis pour presque tous les légumes à congeler ; petits pois dans le tableau. Page rouverte le 28/12/2026.
+- [vérifié] Des enzymes des légumes peuvent faire perdre goût, couleur et texture.
+- [vérifié] L'eau bouillante arrête ces enzymes ; presque tous les légumes en ont besoin avant congélation.
+- [vérifié] Par petites quantités ; temps compté dès le retour de l'ébullition ; petits pois 1 min 30. — NCHFP : retour à l'ébullition en moins d'1 minute, sinon trop de légumes ; tableau « Peas-Green 1 1/2 ».
+- [vérifié] Haricots verts : 3 minutes à l'eau bouillante.
+- [vérifié] Refroidir aussitôt à l'eau froide pendant la même durée, égoutter, congeler. — NCHFP : eau à 60 °F (environ 15 °C) ou moins, même durée que le blanchiment, bien égoutter.
 - [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
 
-Sources : https://www.who.int/news-room/fact-sheets/detail/mycotoxins · https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_222_01.html · https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins · https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.1643-16.FR.c1.pdf
+Sources : https://nchfp.uga.edu/how/freeze/general-freezing-information/blanching-vegetables
 
-**Commentaire à épingler :** Trier réduit le risque, sans le supprimer.
+**Commentaire à épingler :** Repère universitaire américain (université de Géorgie), pas une règle marocaine.
 
-**À faire valider par Jaouad :** Jaouad relit à voix haute les scènes 1, 2 et 4. Ne pas dire que le tri élimine tout le risque, ne pas parler de cancer, ne citer aucun chiffre, ne pas accuser le souk. Vérifier sur les images que la moisissure ressemble à de la moisissure. Étiquette IA.
+**À faire valider par Jaouad :** Jaouad relit la darija (scènes 2 à 4 : « القوام », « شوية فالمرة ») et confirme qu'il trouve petits pois et haricots verts au marché à ces dates. Ne pas présenter la référence universitaire américaine comme une règle marocaine. Aucun temps pour les fèves ni les artichauts, aucune durée de conservation, aucune promesse sur les vitamines. Étiquette IA.
 
 ---
 

@@ -16147,142 +16147,154 @@
     "rank": 105,
     "idea": {
       "series": "reflexe",
-      "working_title": "Sellou : griller ne sauve pas une amande moisie",
-      "product": "Amandes et cacahuètes",
-      "angle": "Avant de préparer le sellou du Ramadan, trier les amandes et les cacahuètes et jeter ce qui est moisi, ratatiné ou décoloré, parce que la chaleur seule ne détruit pas les toxines des moisissures.",
-      "why_it_works": "L'accroche dit tout de suite ce qu'on ignore : griller ne répare rien. Le geste se fait le jour même, sans dépense. Une seule consigne de tri au lieu de quatre, puis une limite utile (ne pas essuyer). La fin revient sur le sellou.",
+      "working_title": "Préparer le Ramadan : blanchir les légumes avant de les congeler",
+      "product": "Petits pois et haricots verts frais",
+      "angle": "Avant de remplir le congélateur pour le Ramadan, ne pas congeler les légumes crus : un passage à l'eau bouillante puis à l'eau froide arrête des enzymes qui font perdre goût, couleur et texture. Une seule action : blanchir avant de congeler.",
+      "why_it_works": "Les familles préparent le congélateur avant le Ramadan. Le geste est positif, fait gagner du temps au ftour, évite de jeter, et les deux temps (petits pois, haricots verts) sont faciles à retenir.",
       "hooks": [
         {
-          "fr": "Cette amande moisie, la griller ne la répare pas.",
-          "ary": "هاد اللوزة المعفنة، التحمار ما كيصلحهاش."
+          "fr": "Ces petits pois, ne les congèle pas crus.",
+          "ary": "هاد الجلبانة، ما تجمدهاش وهي نية."
         }
       ],
       "search_keywords": [
-        "sellou",
-        "سلو",
-        "sellou Ramadan 2027",
-        "amandes moisies",
-        "cacahuètes moisies"
+        "blanchir les légumes",
+        "congeler petits pois",
+        "الجلبانة فالكونجيلاتور",
+        "préparer le Ramadan"
       ],
       "shots": [
-        "Très gros plan sur une assiette d'amandes : au centre, une amande couverte d'une moisissure gris-vert, avec le titre SELLOU : GRILLER NE SUFFIT PAS dès la première image (illustration IA)."
+        "Image fixe, très gros plan : un sachet transparent neutre rempli de petits pois crus, posé au bord d'un tiroir de congélateur ouvert, titre NE CONGÈLE PAS CES POIS CRUS entier dès la première image. Aucun texte sur le sachet. Illustration IA."
       ],
-      "claim_risk": "medium",
-      "verify": "Jaouad relit à voix haute les scènes 1, 2 et 4. Ne pas dire que le tri élimine tout le risque, ne pas parler de cancer, ne citer aucun chiffre, ne pas accuser le souk. Vérifier sur les images que la moisissure ressemble à de la moisissure. Étiquette IA.",
-      "publish_window": "Du 11 au 31 janvier 2027, avant que les familles préparent le sellou (Ramadan vers le 8 février).",
+      "claim_risk": "faible",
+      "verify": "Jaouad relit la darija (scènes 2 à 4 : « القوام », « شوية فالمرة ») et confirme qu'il trouve petits pois et haricots verts au marché à ces dates. Ne pas présenter la référence universitaire américaine comme une règle marocaine. Aucun temps pour les fèves ni les artichauts, aucune durée de conservation, aucune promesse sur les vitamines. Étiquette IA.",
+      "publish_window": "18 au 30 janvier 2027, avant le Ramadan (vers le 8 février).",
       "id": "i-new-105",
       "status": "scripted",
-      "created": "2026-12-27T00:00:00",
-      "peur": "Sécurité et conservation",
-      "preuve_reelle": "Filme 3 secondes, vu de dessus : ta main trie des amandes et des cacahuètes sur un grand plateau et écarte du doigt une graine tachée ou ratatinée.",
-      "commentaire_epingle": "Trier réduit le risque, sans le supprimer.",
+      "created": "2026-12-28T00:00:00",
+      "peur": "Geste de chef",
+      "preuve_reelle": "Filme 3 secondes, vu de dessus, ta main qui secoue une passoire de petits pois refroidis pour bien les égoutter.",
+      "commentaire_epingle": "Repère universitaire américain (université de Géorgie), pas une règle marocaine.",
       "vague": 1
     },
     "script": {
-      "title": "Sellou : griller ne sauve pas une amande moisie",
+      "title": "Préparer le Ramadan : blanchir les légumes avant de les congeler",
       "series": "reflexe",
       "language": "ary",
       "hook_title": {
-        "fr": "SELLOU : GRILLER NE SUFFIT PAS",
-        "ary": "سلو: التحمار وحدو ما كيكفيش"
+        "fr": "NE CONGÈLE PAS CES POIS CRUS",
+        "ary": "ما تجمدش الجلبانة نية"
       },
       "scenes": [
         {
           "role": "hook",
           "visual": "broll",
-          "text": "هاد اللوزة المعفنة، التحمار ما كيصلحهاش.",
+          "text": "هاد الجلبانة، ما تجمدهاش وهي نية.",
           "on_screen": "",
-          "broll_prompt": "Extreme macro close-up of shelled brown-skinned almonds on a pale ceramic plate, one almond in the centre clearly carrying a patchy grey-green fuzzy mould, soft side daylight, slow push-in. No text, no logos, no brand names."
+          "broll_prompt": "Static extreme close-up of a clear plain freezer bag full of fresh raw bright green shelled peas, resting on the front edge of an open home freezer drawer, light cold mist, crisp soft light. No text, no logos, no brand names."
         },
         {
           "role": "result",
           "visual": "broll",
-          "text": "حيت السخانة وحدها ما كتقضيش على سموم العفن.",
-          "on_screen": "CHAUFFER NE DÉTRUIT PAS TOUT",
-          "broll_prompt": "Close-up of whole almonds and shelled peanuts lying in a single layer in a wide dark pan over a low gas flame, warm kitchen light, static camera. No text, no logos, no brand names."
+          "text": "إنزيمات الخضرة كيقدرو يخسرو البنة واللون والقوام.",
+          "on_screen": "GOÛT, COULEUR, TEXTURE",
+          "broll_prompt": "Static macro of freshly shelled green peas and whole raw green beans resting together on a plain wooden kitchen table, soft side window light, shallow depth of field. No text, no logos, no brand names."
+        },
+        {
+          "role": "result",
+          "visual": "broll",
+          "text": "الما اللي كيغلي كيوقفهم.",
+          "on_screen": "PRESQUE TOUS LES LÉGUMES",
+          "broll_prompt": "Static close shot of a large stainless steel pot of clear water at a rolling boil on a home gas stove, thick steam rising, warm kitchen light. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "قبل ما تحمر، قلّب اللوز والكاوكاو حبة حبة.",
-          "on_screen": "TRIE AMANDES ET CACAHUÈTES",
-          "broll_prompt": "Top-down shot of raw almonds and shelled peanuts spread in one layer on a wide round tray on a wooden kitchen table, one fingertip slowly sliding a single almond aside, bright window light. No text, no logos, no brand names."
+          "text": "شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.",
+          "on_screen": "PETITS POIS 1 MIN 30",
+          "broll_prompt": "Top view of a small portion of bright green peas resting in a metal skimmer on a white plate next to a large steaming pot, static camera, daylight. No text, no logos, no brand names."
         },
         {
           "role": "step",
           "visual": "broll",
-          "text": "المعفنة، المكمشة واللي تبدل لونها: رميها.",
-          "on_screen": "DOUTEUSE : JETTE",
-          "broll_prompt": "Macro shot of a small white saucer holding a few spoiled nuts, two peanuts with dark stains, one shrunken wrinkled almond and one with grey mould, a tray of clean nuts blurred behind, soft daylight, static camera. No text, no logos, no brand names."
+          "text": "اللوبيا الخضرا، تلاتة د الدقايق.",
+          "on_screen": "HARICOTS VERTS 3 MIN",
+          "broll_prompt": "Close-up of a neat handful of whole glossy bright green beans lying on a plain pale plate on a wooden table, faint steam, soft daylight, slow push-in. No text, no logos, no brand names."
         },
         {
-          "role": "limit",
+          "role": "step",
           "visual": "broll",
-          "text": "وما تمسحش العفن، يقدر يكون دخل لداخل.",
-          "on_screen": "N'ESSUIE PAS LE MOISI",
-          "broll_prompt": "Static close-up of an adult hand holding one almond with a grey mould patch between thumb and index finger above a small white saucer, soft kitchen daylight, shallow depth of field. No text, no logos, no brand names."
+          "text": "للما البارد نفس المدة، صفيها وجمدها.",
+          "on_screen": "EAU FROIDE, MÊME DURÉE",
+          "broll_prompt": "Static top view of bright green peas already resting in a wide glass bowl of cold water with ice cubes, an empty metal colander beside it, cool soft daylight. No text, no logos, no brand names."
         },
         {
           "role": "cta",
           "visual": "broll",
-          "text": "صيفطها فالواتساب للي كيصاوب السلو فداركم.",
+          "text": "صيفطها للي كيوجد لرمضان.",
           "on_screen": "ENVOIE SUR WHATSAPP",
-          "broll_prompt": "Slow push-in on a round serving plate heaped with a cone of brown Moroccan sellou decorated with whole golden almonds, a glass of mint tea beside it, warm evening lamp light. No text, no logos, no brand names."
+          "broll_prompt": "Slow push-in on flat clear plain freezer bags filled with frosted green peas and green beans, resting on a shelf inside an open home freezer, cool white light. No text, no logos, no brand names."
         }
       ],
       "claims": [],
       "needs_expert_review": true,
       "search_keywords": [
-        "sellou",
-        "سلو",
-        "sellou Ramadan 2027",
-        "amandes moisies",
-        "cacahuètes moisies"
+        "blanchir les légumes",
+        "congeler petits pois",
+        "الجلبانة فالكونجيلاتور",
+        "préparer le Ramadan"
       ],
       "fr_reference": [
-        "Cette amande moisie, la griller ne la répare pas.",
-        "Parce que la chaleur seule ne détruit pas les toxines des moisissures.",
-        "Avant de griller, trie les amandes et les cacahuètes une par une.",
-        "Moisie, ratatinée ou décolorée : jette-la.",
-        "Et n'essuie pas le moisi : il peut être entré à l'intérieur.",
-        "Envoie-la sur WhatsApp à celui qui prépare le sellou chez vous."
+        "Ces petits pois, ne les congèle pas crus.",
+        "Des enzymes peuvent abîmer le goût, la couleur et la texture.",
+        "L'eau bouillante les arrête.",
+        "Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie.",
+        "Les haricots verts, trois minutes.",
+        "Dans l'eau froide la même durée, égoutte et congèle.",
+        "Envoie-la à celui qui prépare le Ramadan."
       ],
       "factcheck": {
         "verdict": "pass",
-        "note": "Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.",
+        "note": "Rédigé et vérifié par Claude (recherche web, 28/12/2026). À relire par Jaouad.",
         "claims": [
           {
             "scene": 1,
-            "claim": "Griller ne répare pas une amande moisie.",
+            "claim": "Ne pas congeler les petits pois crus : les blanchir d'abord.",
             "status": "supported",
-            "note": "OMS : jeter les graines moisies ; CFS : le grillage ne suffit pas à retirer la plupart des toxines."
+            "note": "NCHFP (université de Géorgie) : blanchiment requis pour presque tous les légumes à congeler ; petits pois dans le tableau. Page rouverte le 28/12/2026."
           },
           {
             "scene": 2,
-            "claim": "La chaleur seule ne détruit pas les toxines des moisissures.",
+            "claim": "Des enzymes des légumes peuvent faire perdre goût, couleur et texture.",
             "status": "supported",
-            "note": "CFS : elles ne peuvent pas être complètement détruites par la cuisson. La chaleur peut en réduire une partie : ne pas dire qu'elle ne fait rien."
+            "note": "NCHFP : « enzyme actions which can cause loss of flavor, color and texture »."
           },
           {
             "scene": 3,
-            "claim": "Trier amandes et cacahuètes avant de griller.",
+            "claim": "L'eau bouillante arrête ces enzymes ; presque tous les légumes en ont besoin avant congélation.",
             "status": "supported",
-            "note": "OMS : inspecter. Le moment est un choix pratique."
+            "note": "NCHFP : « a must for almost all vegetables to be frozen ». Référence américaine, pas une règle marocaine."
           },
           {
             "scene": 4,
-            "claim": "Jeter ce qui est moisi, ratatiné ou décoloré.",
+            "claim": "Par petites quantités ; temps compté dès le retour de l'ébullition ; petits pois 1 min 30.",
             "status": "supported",
-            "note": "OMS."
+            "note": "NCHFP : retour à l'ébullition en moins d'1 minute, sinon trop de légumes ; tableau « Peas-Green 1 1/2 »."
           },
           {
             "scene": 5,
-            "claim": "Ne pas essuyer le moisi, il peut avoir pénétré.",
+            "claim": "Haricots verts : 3 minutes à l'eau bouillante.",
             "status": "supported",
-            "note": "OMS : les moisissures peuvent pénétrer profondément dans les aliments (formulation générale)."
+            "note": "NCHFP : tableau « Beans-Snap, Green, or Wax 3 »."
           },
           {
             "scene": 6,
+            "claim": "Refroidir aussitôt à l'eau froide pendant la même durée, égoutter, congeler.",
+            "status": "supported",
+            "note": "NCHFP : eau à 60 °F (environ 15 °C) ou moins, même durée que le blanchiment, bien égoutter."
+          },
+          {
+            "scene": 7,
             "claim": "Demande de partage sur WhatsApp.",
             "status": "supported",
             "note": "Appel à l'action."
@@ -16291,10 +16303,7 @@
         "issues": [],
         "required_disclaimer": "",
         "sources": [
-          "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
-          "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_222_01.html",
-          "https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins",
-          "https://www.onssa.gov.ma/wp-content/uploads/2021/11/ARR.1643-16.FR.c1.pdf"
+          "https://nchfp.uga.edu/how/freeze/general-freezing-information/blanching-vegetables"
         ]
       },
       "approval": "pending"
