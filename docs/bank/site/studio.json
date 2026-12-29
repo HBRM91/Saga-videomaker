@@ -9213,7 +9213,11 @@
   "102": "Hygiène, froid et matériel",
   "103": "Poissons et fruits de mer",
   "104": "Budget et anti-gaspillage",
-  "105": "Fruits et légumes"
+  "105": "Fruits et légumes",
+  "106": "Étiquettes et réglementation",
+  "107": "Sucre, miel et pâtisserie",
+  "108": "Hygiène, froid et matériel",
+  "109": "Ramadan et fêtes"
  },
  "aide": {
   "bienvenue": {
@@ -9958,6 +9962,10 @@
   "102": "La bouteille presque vide : ne la chauffe pas, ne la couche pas",
   "103": "Sardines : l'œil et le nez ne suffisent pas",
   "104": "Prix en rayon et prix en caisse : lequel s'applique",
-  "105": "Préparer le Ramadan : blanchir les légumes avant de les congeler"
+  "105": "Préparer le Ramadan : blanchir les légumes avant de les congeler",
+  "106": "Balance du marché : tu dois pouvoir lire la pesée",
+  "107": "Eau de rose de Kelâat M'gouna-Dadès : ce que l'appellation garantit",
+  "108": "Javel et esprit de sel : jamais dans une bouteille de boisson",
+  "109": "Yennayer : le noyau porte-chance, les petits servis sans noyau"
  }
 }

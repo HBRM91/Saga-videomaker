@@ -1,6 +1,6 @@
-# Banque de 105 idées virales + scripts complets
+# Banque de 109 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 29/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -12,7 +12,7 @@ Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valid
 - Il peut **reformuler avec ses propres mots** : c'est son avis d'expert qui prime.
 - **Étude de marché (6 déc. 2026)** : les accroches sont des **affirmations ou des phrases entre guillemets** (jamais une question) ; chaque idée cible **une peur** (artificiel, santé, fraude, gaspillage…) et propose **un plan réel à filmer** (étiquette, produit, geste) : les images IA ne servent jamais de preuve.
 - **Fin de vidéo = partage WhatsApp** ; la question qui engageait la discussion est devenue le **commentaire à épingler**.
-- **Origine des vérifications** : 20 scripts ont passé le vérificateur automatique ; 85 ont été rédigés et vérifiés par Claude avec recherche web. Les sources sont listées dans chaque fiche.
+- **Origine des vérifications** : 20 scripts ont passé le vérificateur automatique ; 89 ont été rédigés et vérifiés par Claude avec recherche web. Les sources sont listées dans chaque fiche.
 - **⚠️ Points à vérifier en priorité** : affirmations marquées `partiel` / `non étayé` / `pratique risquée` (une « croyance fausse » dans une vidéo *Vrai ou Faux* est celle que la vidéo démonte).
 
 ## Calendrier de publication
@@ -23,9 +23,11 @@ Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valid
 | toute l'année | #13, #29, #30, #32, #37, #40, #41, #42, #43, #44, #45, #46, #47, #48, #49, #50, #53, #54, #55, #56, #57, #58, #59, #61, #62, #66, #67, #68, #69, #71, #77, #79, #80, #81, #82, #84, #85, #86, #87, #89, #90, #91, #92, #93, #94, #95, #96, #97, #98, #99, #100 |
 | hiver : soupes, miel, thym, cadeaux de fin d'année | #21, #23 |
 | maintenant et tout l'hiver (décembre à février) | #34 |
+| Du 7 au 12 janvier 2027. Date ferme : après Yennayer (14 janvier), la vidéo ne sert plus. | #109 |
 | décembre-janvier | #01, #03, #04, #06, #15, #16, #19, #22, #24, #26, #27, #52 |
 | avant Ramadan (mi-janvier à début février 2027) | #05, #09, #10, #11, #25, #31, #35, #36, #38, #39 |
 | avant Ramadan | #51, #60, #64, #70, #73, #74, #75, #76, #83 |
+| 15 au 25 janvier 2027, avant le grand ménage d'avant Ramadan (vers le 8 février). | #108 |
 | Ramadan 2027 | #07, #08, #28 |
 | Ramadan | #63, #72 |
 | Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février). | #101 |
@@ -33,6 +35,8 @@ Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valid
 | Janvier 2027, avant le Ramadan (vers le 8 février) ; à republier aux premières chaleurs. | #103 |
 | Janvier 2027, avant les courses du Ramadan (vers le 8 février). Pas la même semaine que la banque n°60 (même décret). | #104 |
 | 18 au 30 janvier 2027, avant le Ramadan (vers le 8 février). | #105 |
+| Du 20 janvier au 3 février 2027, avant les achats du Ramadan (vers le 8 février). Pas la même semaine que la banque n°104 (prix en rayon et prix en caisse). | #106 |
+| 25 janvier au 5 février 2027, juste avant le Ramadan (vers le 8 février). | #107 |
 | avant l'Aïd al-Adha (avril-mai 2027) | #02, #14, #17, #18, #20 |
 | avant l'Aïd al-Adha | #78 |
 | été | #65, #88 |
@@ -70,6 +74,8 @@ Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valid
 - **#102** La bouteille presque vide : ne la chauffe pas, ne la couche pas  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#103** Sardines : l'œil et le nez ne suffisent pas  _(Le Réflexe du Chef · Sécurité et conservation)_
 - **#105** Préparer le Ramadan : blanchir les légumes avant de les congeler  _(Le Réflexe du Chef · Geste de chef)_
+- **#108** Javel et esprit de sel : jamais dans une bouteille de boisson  _(Le Réflexe du Chef · Sécurité et conservation)_
+- **#109** Yennayer : le noyau porte-chance, les petits servis sans noyau  _(Le Réflexe du Chef · Fierté du terroir)_
 
 **2 · Avant le Ramadan**
 
@@ -103,6 +109,8 @@ Chef Jaouad · public marocain · généré le 28/12/2026. **Brouillons à valid
 - **#76** Chebakia : dorée, pas brune  _(Terroir du Maroc · Gestes de pro)_
 - **#77** Herbes fraîches : la botte comme un bouquet  _(Le Réflexe du Chef · Anti-gaspillage)_
 - **#104** Prix en rayon et prix en caisse : lequel s'applique  _(Le Réflexe du Chef · Bon choix et budget)_
+- **#106** Balance du marché : tu dois pouvoir lire la pesée  _(Le Réflexe du Chef · Bon choix et budget)_
+- **#107** Eau de rose de Kelâat M'gouna-Dadès : ce que l'appellation garantit  _(Le Réflexe du Chef · Fierté du terroir)_
 
 **3 · Avant l'Aïd al-Adha**
 
@@ -2309,7 +2317,7 @@ Sources : https://www.anses.fr/fr/content/lacrylamide-dans-les-aliments · https
 
 ---
 
-## Le Réflexe du Chef  (58 idées)
+## Le Réflexe du Chef  (62 idées)
 _Un réflexe de 20 secondes avant d'acheter ou de manger : ce que l'industrie fait, ce que le chef vérifie, le signe du vrai._
 
 ### #03 · Huile d'olive : Vierge ou Extra Vierge
@@ -5485,6 +5493,226 @@ Sources : https://nchfp.uga.edu/how/freeze/general-freezing-information/blanchin
 **Commentaire à épingler :** Repère universitaire américain (université de Géorgie), pas une règle marocaine.
 
 **À faire valider par Jaouad :** Jaouad relit la darija (scènes 2 à 4 : « القوام », « شوية فالمرة ») et confirme qu'il trouve petits pois et haricots verts au marché à ces dates. Ne pas présenter la référence universitaire américaine comme une règle marocaine. Aucun temps pour les fèves ni les artichauts, aucune durée de conservation, aucune promesse sur les vitamines. Étiquette IA.
+
+---
+
+### #106 · Balance du marché : tu dois pouvoir lire la pesée
+
+`risque : moyen` · `période : Du 20 janvier au 3 février 2027, avant les achats du Ramadan (vers le 8 février). Pas la même semaine que la banque n°104 (prix en rayon et prix en caisse).` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** Geste de tous les jours au souk et chez l'épicier. L'objet vu de dos pose le problème dès la première image, la règle donne une raison, le geste ne coûte rien et n'accuse aucun commerçant.
+
+**Promesse :** Au Maroc, une balance destinée à la vente directe au public doit être installée de façon que le client lise facilement le poids et les indications de prix. Une seule action : regarder l'afficheur avant de payer et, s'il est tourné de l'autre côté, demander calmement qu'on le tourne.
+
+**Peur ciblée :** Bon choix et budget · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, côté client, ta main qui tourne l'afficheur de ta balance vers la caméra, sans enseigne ni marque visible.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : La balance de vente, tu dois pouvoir la lire.  
+  DAR : الميزان ديال البيع، خاصك تقدر تقراه.
+
+**Titre à l'écran :** TU DOIS POUVOIR LIRE LA BALANCE / خاصك تقدر تقرا الميزان
+
+**Script complet**
+
+1. _(plan)_ الميزان ديال البيع، خاصك تقدر تقراه.
+   - repère FR : La balance de vente, tu dois pouvoir la lire.
+2. _(plan)_ فالتمر ولا اللحم، الميزان هو اللي كيحدد شحال غتخلص.
+   - repère FR : Pour les dattes ou la viande, c'est la balance qui décide de ce que tu paies.
+   - à l'écran : `TU PAIES AU POIDS`
+3. _(plan)_ قرار فالمغرب: ميزان البيع خاصو يتحط باش تقرا مزيان الوزن والثمن.
+   - repère FR : Un arrêté au Maroc : la balance de vente doit être installée pour que tu lises bien le poids et le prix.
+   - à l'écran : `POIDS ET PRIX LISIBLES`
+4. _(plan)_ قبل ما تخلص، شوف الشاشة.
+   - repère FR : Avant de payer, regarde l'afficheur.
+   - à l'écran : `REGARDE AVANT DE PAYER`
+5. _(plan)_ إلا ما بانتش ليك، قول بالأدب: دورها ليا عافاك.
+   - repère FR : Si tu ne le vois pas, dis poliment : tourne-le vers moi, s'il te plaît.
+   - à l'écran : `FAIS TOURNER L'AFFICHEUR`
+6. _(plan)_ صيفطها فالواتساب للي كيتقدى لداركم.
+   - repère FR : Envoie-la sur WhatsApp à celui qui fait les courses chez toi.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.
+- [vérifié] La balance de vente directe doit permettre au client de lire facilement le résultat de la pesée. — Arrêté n° 2167-10 du 19 juillet 2010, article 15, lu au Bulletin officiel n° 5880 du 7 octobre 2010 (p. 1884) : les instruments destinés à la vente directe au public doivent être installés de façon que le consommateur puisse lire aisément le résultat de la pesée et les indications de prix.
+- [vérifié] Pour un produit vendu au poids, le montant suit le poids. — Constat de bon sens pour les produits vendus au poids : le montant suit la masse. L'arrêté n° 2167-10, article 17 e (BO n° 5880, p. 1884-1885), cite « déterminer le prix en fonction de la masse pour la vente directe au public », mais cet article vise une classe d'exactitude précise (le texte français dit « inférieure à la classe III ») : ne pas l'invoquer à l'écran.
+- [vérifié] La balance de vente doit être installée de façon que le client lise facilement le poids et les indications de prix. — Article 15, 2e alinéa, lu au BO n° 5880 (p. 1884, édition de traduction officielle) ; même texte dans le recueil V5 du ministère (mai 2024). Loi de base : loi n° 2-79 sur les unités de mesure, modifiée par la loi n° 22-03 ; elle est encore visée, avec le décret n° 2-05-813, par l'arrêté n° 1642.26 du 27 juillet 2026 (BO n° 7560).
+- [vérifié] Regarder l'afficheur avant de payer. — Geste proposé, découlant de l'article 15. Le texte n'impose rien au client.
+- [vérifié] scène 5 : « Si tu ne le vois pas, dis poliment : tourne-le vers moi, s'il te plaît. » — Geste proposé. L'obligation de l'article 15 porte sur l'installation ; la vidéo n'annonce ni droit de repesée ni sanction.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.sgg.gov.ma/BO/bo_fr/2010/bo_5880_fr.pdf · https://www.mcinet.gov.ma/sites/default/files/inline-files/RECUEIL%20JURIDIQUE%20%20FR%20-%20V5%20.pdf · https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7560_Ar.pdf
+
+**Commentaire à épingler :** Source : arrêté n° 2167-10, article 15.
+
+**À faire valider par Jaouad :** Relecture humaine (droit). Articles 11 et 15 lus au Bulletin officiel n° 5880. Aucun texte modifiant ou remplaçant l'arrêté n° 2167-10 trouvé au 29/12/2026 : le recueil V5 du ministère (mai 2024) n'en signale aucun, et les numéros arabes de l'édition générale du BO récupérés du 7290 (11 avril 2024) au 7571 (21 décembre 2026) ne citent pas « 2167.10 » (le 7410 n'a pas été trouvé, aucun numéro à partir du 7572 ; recherche refaite une seconde fois le 29/12/2026, même résultat). Dans la période d'avril 2024 à décembre 2026, c'est le texte voisin n° 2166-10 (pesage automatique) qui a été modifié (arrêté n° 1642.26, BO n° 7560 du 12 novembre 2026). Avant de publier, regarder sur sgg.gov.ma les numéros parus après le 21 décembre 2026. Ne pas dire que les vendeurs trichent, qu'une balance mal tournée est fausse, un montant d'amende, ou un droit d'exiger une repesée. Ton respectueux envers les commerçants. Étiquette IA si images IA.
+
+---
+
+### #107 · Eau de rose de Kelâat M'gouna-Dadès : ce que l'appellation garantit
+
+`risque : faible` · `période : 25 janvier au 5 février 2027, juste avant le Ramadan (vers le 8 février).` · `durée ≈ 22.5 s`
+
+**Pourquoi ça marche au Maroc :** L'accroche est un détail visible dès la première image (une eau totalement transparente). Le sujet touche la fierté d'un terroir marocain et les gâteaux du Ramadan. Le repère tient en trois mentions sur une étiquette, n'accuse personne et ne promet pas que la bouteille se trouve en rayon.
+
+**Promesse :** Avant le Ramadan, dire ce que garantit l'appellation d'origine protégée « Eau de rose de Kelâat M'gouna-Dadès » (incolore, sans éthanol, rose de Damas fraîche de l'aire, distillée sur place), sans rien dire des autres eaux de rose. Un seul réflexe : savoir à quoi se reconnaît une bouteille sous appellation (logo officiel, mention AOP avec le nom complet, organisme de certification), sans envoyer personne en chercher une.
+
+**Peur ciblée :** Fierté du terroir · **vague :** 2 · Avant le Ramadan
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, de très près, la colonne de gauche de la page 197 du Bulletin officiel n° 7480, du haut (« absence de l'éthanol », « couleur : incolore ») jusqu'au début de l'article 5, pour que le nom « Eau de Rose de Kelâat M'gouna-Dadès » soit visible. Aucune bouteille à chercher.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : On dirait de l'eau, mais c'est de l'eau de rose de Kelâat M'gouna.  
+  DAR : بحال الما، ولكن هادا ماء الورد ديال قلعة مكونة.
+
+**Titre à l'écran :** TRANSPARENTE, ET C'EST DE LA ROSE / بحال الما، وهو ماء الورد
+
+**Script complet**
+
+1. _(plan)_ بحال الما، ولكن هادا ماء الورد ديال قلعة مكونة.
+   - repère FR : On dirait de l'eau, mais c'est de l'eau de rose de Kelâat M'gouna.
+2. _(plan)_ فالـ AOP، كيتقطر غير من الورد الدمشقي الطري ديال المنطقة.
+   - repère FR : En AOP, elle est distillée uniquement à partir de la rose de Damas fraîche de la région.
+   - à l'écran : `UNE SEULE ROSE, FRAÎCHE`
+3. _(plan)_ ما فيه حتى لون وحتى إيثانول.
+   - repère FR : Elle n'a ni couleur ni éthanol.
+   - à l'écran : `NI COULEUR NI ÉTHANOL`
+4. _(plan)_ هادشي على هاد التسمية بوحدها.
+   - repère FR : Cela vaut pour cette appellation seulement.
+   - à l'écran : `POUR CETTE APPELLATION`
+5. _(plan)_ اللون ما كيكفيش. قرعة AOP خاصها اللوگو، السمية كاملة وشكون راقبها.
+   - repère FR : La couleur ne suffit pas : une bouteille AOP doit porter le logo, le nom complet et l'organisme de certification.
+   - à l'écran : `LOGO, AOP + NOM, ORGANISME`
+6. _(plan)_ صيفطها للي كيصاوب الحلوى.
+   - repère FR : Envoie-la à celui ou celle qui prépare les gâteaux.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.
+- [vérifié] L'eau de rose d'appellation « Kelâat M'gouna-Dadès » a l'apparence de l'eau : elle est incolore. — BO n° 7480 du 5 février 2026, p. 196-197, arrêté n° 2760-25 du 24 novembre 2025, nouvel article 4 : « couleur : incolore » (version arabe ouverte au BO n° 7479 du 2 février 2026, p. 876-877 : « اللون : شفاف » ; la note de bas de page du BO français renvoie au n° 7478, écart sans effet sur le contenu). En vigueur : publié au BO ; au 29/12/2026 la page ONSSA des appellations liste toujours l'arrêté n° 1800-18 qu'il modifie, et aucune abrogation n'a été trouvée.
+- [vérifié] En appellation, elle est obtenue par distillation de la rose fraîche, uniquement de la variété Rosa damascena produite dans l'aire. — Même arrêté, article 4 ; l'article 5 impose aussi la production dans l'aire de l'appellation.
+- [vérifié] Elle est incolore et sans éthanol. — Même arrêté, article 4 : « absence de l'éthanol ».
+- [vérifié] Ces caractéristiques valent pour cette appellation, pas pour toutes les eaux de rose. — L'arrêté ne définit que le produit d'appellation.
+- [vérifié] La couleur seule n'identifie pas le produit. L'eau de rose sous appellation doit porter la mention « Appellation d'Origine Protégée » ou « AOP » suivie du nom complet, le logo officiel de l'AOP et la référence de l'organisme de certification et de contrôle. — Arrêté n° 1800-18, article 7 (BO n° 6722 du 1er novembre 2018), relu le 29/12/2026 : les trois mentions sont regroupées dans le même champ visuel sur la même étiquette. L'arrêté n° 2760-25 remplace seulement les articles 4 et 5, pas l'article 7. La phrase énonce la règle d'étiquetage ; elle ne dit pas qu'une telle bouteille se trouve en magasin.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7480_fr.pdf · https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7479_Ar.pdf · https://www.onssa.gov.ma/wp-content/uploads/2023/02/ARR.1800-18.FR_-1.pdf · https://www.onssa.gov.ma/reglementation/reglementation-connexe/signes-distinctifs-dorigine-et-de-qualite/appellations-dorigine
+
+**Commentaire à épingler :** La couleur ne suffit pas : logo, AOP, nom complet et organisme de contrôle.
+
+**À faire valider par Jaouad :** Aucune bouteille portant les mentions AOP n'a été trouvée en ligne le 29/12/2026 : ne pas dire qu'elle se trouve en magasin, et ne pas présenter comme AOP une bouteille qui n'a pas les trois mentions, même si elle vient de Kelâat M'gouna. Près des gâteaux, ne montrer qu'une bouteille vendue comme alimentaire. Ne pas filmer ni montrer une étiquette qui porte des allégations de santé. Ne pas dire « vraie » ou « fausse » eau de rose, ni qu'une eau colorée est une fraude, ni que les autres contiennent de l'alcool. Aucun bienfait pour la peau ou la santé, aucun prix. Étiquette IA : les bouteilles à l'écran sont des illustrations.
+
+---
+
+### #108 · Javel et esprit de sel : jamais dans une bouteille de boisson
+
+`risque : élevé` · `période : 15 au 25 janvier 2027, avant le grand ménage d'avant Ramadan (vers le 8 février).` · `durée ≈ 24.0 s`
+
+**Pourquoi ça marche au Maroc :** La bouteille ressemble à de l'eau : la première image suffit à créer le doute. Le geste se vérifie le jour même sous l'évier, avant le grand ménage d'avant Ramadan. Les consignes d'urgence contredisent des réflexes courants et se transfèrent à la famille. Aucun vendeur ni marque n'est visé.
+
+**Promesse :** Un produit ménager transvasé dans une bouteille d'eau sans étiquette peut être bu par un petit enfant. Une seule action : chaque produit reste dans son emballage d'origine, hors de portée des enfants. En cas d'ingestion : ne pas faire vomir, ne rien faire avaler, appeler et aller aux urgences.
+
+**Peur ciblée :** Sécurité et conservation · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, de près, ta main qui range hors de portée des enfants un produit ménager dans son emballage d'origine, sans marque lisible.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Cette bouteille ne contient pas d'eau : c'est de la javel.  
+  DAR : هاد القرعة ما فيهاش الما، فيها جافيل.
+
+**Titre à l'écran :** JAVEL : JAMAIS EN BOUTEILLE D'EAU / جافيل ماشي فقرعة ديال الما
+
+**Script complet**
+
+1. _(plan)_ هاد القرعة ما فيهاش الما، فيها جافيل.
+   - repère FR : Cette bouteille ne contient pas d'eau : c'est de la javel.
+2. _(plan)_ الدري الصغير يقدر يسحاب ليه ما، ويشرب منها.
+   - repère FR : Un petit enfant peut croire que c'est de l'eau et boire.
+   - à l'écran : `UN ENFANT PEUT BOIRE`
+3. _(plan)_ خلي جافيل والما القاطع فالقراعي ديالهم، بعاد على الدراري.
+   - repère FR : Laisse la javel et l'esprit de sel dans leurs bouteilles d'origine, loin des enfants.
+   - à l'écran : `SA BOUTEILLE D'ORIGINE, HORS DE PORTÉE`
+4. _(plan)_ وإلا شرب منها، ما تحاولش تقيّيه.
+   - repère FR : Et s'il en a bu, n'essaie pas de le faire vomir.
+   - à l'écran : `NE FAIS PAS VOMIR`
+5. _(plan)_ وما تعطيه والو يشربو، لا حليب لا زيت.
+   - repère FR : Et ne lui donne rien à boire : ni lait ni huile.
+   - à l'écran : `NI LAIT NI HUILE`
+6. _(plan)_ عيط لمركز التسمم وديه دغيا للمستعجلات.
+   - repère FR : Appelle le Centre Anti Poison et emmène-le vite aux urgences.
+   - à l'écran : `CENTRE ANTIPOISON 0801 000 180`
+7. _(plan)_ صيفطها فالواتساب للي فالدار.
+   - repère FR : Envoie-la sur WhatsApp à ceux de la maison.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.
+- [vérifié] Mise en situation : de la javel transvasée dans une bouteille d'eau. — CAPM, Toxicologie Maroc n° 18 (2013), p. 6 : intoxications favorisées par le produit transvasé dans une bouteille à usage alimentaire non étiquetée. L'image est une illustration, pas un cas réel.
+- [vérifié] Un petit enfant peut confondre avec de l'eau et boire. — CAPM p. 6 : transvasement ; chez l'enfant, tranche d'âge la plus concernée : 1 à 4 ans. NHS (page relue le 12 juin 2025) : garder les produits liquides dans leur emballage d'origine pour qu'ils ne soient pas pris pour des boissons.
+- [vérifié] Laisser la javel et l'esprit de sel dans leur bouteille d'origine, hors de portée des enfants. — OMS (page mise à jour le 30 septembre 2022 ; recueil, chapitre mis à jour en 2024) : pas de produits chimiques dans des bouteilles à boire, hors de portée des enfants. NHS : emballage d'origine. Association des centres antipoison (France) : ne jamais déconditionner un produit, encore moins dans un conditionnement alimentaire. Thèse de médecine, Université Cadi Ayyad (Marrakech, 2018) : ne pas transvaser les caustiques dans des bouteilles alimentaires ; esprit de sel = acide chlorhydrique. Vocabulaire : « الما القاطع » = acide chlorhydrique est un usage de la presse marocaine (https://ar.yabiladi.com/articles/details/83067/), aucune page officielle trouvée.
+- [vérifié] En cas d'ingestion, ne pas faire vomir. — CAPM p. 7 (les vomissements aggravent les lésions) et p. 9 (vomissements provoqués à proscrire). Concordant : NHS, association des centres antipoison (France), thèse de Marrakech 2018.
+- [vérifié] Ne rien faire avaler, ni lait ni huile. — CAPM p. 7 (aucune ingestion solide ou liquide) et p. 9 (proscrire lait, yaourt, huile d'olive). Concordant : NHS, association des centres antipoison (France), thèse de Marrakech 2018. Avis différent : Poison Control (États-Unis, https://www.poison.org/first-aid-for-poisonings) conseille une petite quantité d'eau ou de lait après un caustique. Le script suit la consigne marocaine.
+- [vérifié] Appeler le Centre Anti Poison (0801 000 180) et aller aux urgences. — Numéro 0801 000 180, 24 h/24 et 7 j/7 : page du ministère de la Santé (certification de 2017), dépêche MAP du 10 juillet 2025 sur maroc.ma (écrit 080 100 01 80, mêmes chiffres) et PDF du CAPM p. 9. CAPM p. 7 : l'ingestion de caustiques est une urgence médico-chirurgicale.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.capm-sante.ma/uploads/documents/46.pdf · https://www.sante.gov.ma/Pages/Communiques.aspx?IDCom=245 · https://maroc.ma/fr/actualites/region-de-loriental-sensibilisation-contre-les-risques-des-piqures-de-scorpions-et-morsures-de · https://www.who.int/tools/your-life-your-health/other-health-topics/health-and-the-environment/ensuring-the-safe-handling-of-chemicals
+
+**Commentaire à épingler :** Centre Anti Poison : 0801 000 180.
+
+**À faire valider par Jaouad :** Relecture humaine obligatoire (santé, urgence, enfants). Jaouad relit les scènes 3 à 6 (« الما القاطع » ; « ما تحاولش تقيّيه ») et appelle le 0801 000 180 avant publication pour vérifier que la ligne répond. Ouvrir à la main le PDF du Centre Anti Poison (le site demande une vérification anti-robot). Conduite marocaine écrite en 2013 pour les soignants : aucun chiffre à l'écran ni dans les légendes sauf le numéro. Ne pas dire que toute javel brûle : le CAPM classe la javel à 12° parmi les irritants. Étiquette IA.
+
+---
+
+### #109 · Yennayer : le noyau porte-chance, les petits servis sans noyau
+
+`risque : élevé` · `période : Du 7 au 12 janvier 2027. Date ferme : après Yennayer (14 janvier), la vidéo ne sert plus.` · `durée ≈ 22.0 s`
+
+**Pourquoi ça marche au Maroc :** Un noyau au milieu d'un plat de fête ressemble à une erreur : on veut savoir pourquoi il est là. La vidéo célèbre la tradition puis donne un geste simple, fait avant le repas.
+
+**Promesse :** Dans certaines familles, un noyau de datte caché dans la tagoula porte chance à celui qui le trouve. On garde le jeu : l'assiette des enfants de 5 ans et moins est servie avant de cacher le noyau, et tous les autres sont prévenus.
+
+**Peur ciblée :** Fierté du terroir · **vague :** 1 · À tourner maintenant (saison)
+
+**Plan réel à filmer (1 plan) :** Filme 3 secondes, de près, le grand plat de tagoula avec le noyau de datte bien visible au milieu du puits de beurre.
+
+**Anciennes accroches (avant l'étude de marché : souvent des questions, à reformuler en affirmation)**
+- FR : Ce noyau de datte au milieu de la tagoula n'est pas une erreur.  
+  DAR : هاد العظمة ديال التمر وسط تاكلا ماشي غلط.
+
+**Titre à l'écran :** CE NOYAU N'EST PAS UNE ERREUR / هاد العظمة ماشي غلط
+
+**Script complet**
+
+1. _(plan)_ هاد العظمة ديال التمر وسط تاكلا ماشي غلط.
+   - repère FR : Ce noyau de datte au milieu de la tagoula n'est pas une erreur.
+2. _(plan)_ فبعض العائلات كيخبيوها فليلة يناير، واللي لقاها كيقولو محظوظ.
+   - repère FR : Dans certaines familles, on le cache pour Yennayer, et celui qui le trouve est dit chanceux.
+   - à l'écran : `QUI LE TROUVE : CHANCEUX`
+3. _(plan)_ ولكن الدراري ديال خمس سنين ولا قل، ياكلو بلا عظم.
+   - repère FR : Mais les enfants de cinq ans et moins mangent sans noyau.
+   - à l'écran : `JUSQU'À 5 ANS : SANS NOYAU`
+4. _(plan)_ عمر طبسيل الصغير قبل ما تخبي العظمة.
+   - repère FR : Sers l'assiette du petit avant de cacher le noyau.
+   - à l'écran : `SERS L'ENFANT AVANT`
+5. _(plan)_ وقول للكل: كاينة عظمة، ردو البال لسنانكم.
+   - repère FR : Et dis à tout le monde : il y a un noyau, attention à vos dents.
+   - à l'écran : `ATTENTION AUX DENTS`
+6. _(plan)_ صيفطها فالواتساب للعائلة.
+   - repère FR : Envoie-la à la famille sur WhatsApp.
+   - à l'écran : `ENVOIE SUR WHATSAPP`
+
+**Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.
+- [vérifié] Un noyau de datte est placé exprès dans la tagoula pour Yennayer. — MAP Express, site de l'agence MAP (11 janvier 2016) : « la tradition veut qu'un noyau de datte soit dissimulé dans "Tagulla" ». Revue Filigranes, article de B. Saih et I. Toumi, Université Ibn Zohr (p. 214) : un noyau de datte (aghermi) est caché dans certains plats.
+- [vérifié] Dans certaines familles, celui qui trouve le noyau est réputé chanceux. — MAP Express : celui qui tombe dessus est « le chanceux de l'année ». Université Ibn Zohr : « d'après la légende », la chance lui sourit toute l'année. C'est une croyance, les usages varient.
+- [vérifié] Les enfants de 5 ans et moins mangent sans noyau. — Department for Education (Angleterre), rubrique « children age 5 and under » : « remove any stones and pips from fruit before serving ». Conseil étranger appliqué à ce plat, pas une règle marocaine. La page dit aussi qu'un enfant peut s'étouffer à tout âge.
+- [vérifié] Servir l'enfant avant de cacher le noyau. — Geste proposé pour appliquer la consigne ci-dessus.
+- [vérifié] Prévenir tout le monde qu'il y a un noyau, pour les dents. — Geste de prudence proposé. La vidéo n'affirme aucun fait sur les dents et aucune source officielle n'est citée sur ce point. « للكل » et non « للكبار » : les enfants de plus de 5 ans doivent aussi être prévenus.
+- [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
+
+Sources : https://www.mapexpress.ma/actualite/culture-et-medias/nouvel-an-amazigh-2966-yennayer-gloire-lhomme-terre-memoire · https://journals.imist.ma/index.php/filigranes/fr/article/download/639/450/1180 · https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/food-safety · https://www.maroc.ma/fr/actualites/id-yennayer-une-celebration-collective-qui-ravive-la-memoire-et-preserve-lidentite-nationale
+
+**Commentaire à épingler :** Un enfant peut s'étouffer à tout âge : préviens toute la table.
+
+**À faire valider par Jaouad :** Jaouad confirme la coutume et le mot (« عظمة » ou « علفة » ; « أغورمي » est ambigu : Filigranes nomme ainsi le noyau, MAP Express nomme « Ighermi » le chanceux). Coutume : MAP Express (agence MAP, 2016) et un article de la revue Filigranes (auteurs de l'Université Ibn Zohr), pages ouvertes. Les 5 ans et moins : Department for Education (Angleterre), conseil sur les noyaux des fruits, à ne pas présenter comme une règle marocaine. Relecture humaine (sécurité des enfants). Étiquette IA. Publier avant le 12 janvier.
 
 ---
 
