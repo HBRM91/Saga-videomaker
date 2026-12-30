@@ -1,6 +1,6 @@
 # Banque de 109 idées virales + scripts complets
 
-Chef Jaouad · public marocain · généré le 29/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
+Chef Jaouad · public marocain · généré le 30/12/2026. **Brouillons à valider par Jaouad (contenu et formulation) avant tout enregistrement.**
 
 ## Comment lire ce document
 - **Format sans avatar (6 déc. 2026)** : voix off + plans de coupe + **un mot-clé géant par plan** (écrit `à l'écran`), 18 à 26 secondes, **48 mots maximum**. Aucun avatar, aucune synchronisation des lèvres.
@@ -5216,7 +5216,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 
 ### #101 · Qatran : l'État demande l'arrêt dans la poterie alimentaire
 
-`risque : moyen` · `période : Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février).` · `durée ≈ 23.0 s`
+`risque : moyen` · `période : Janvier 2027, idéalement dans la seconde moitié du mois, avant le Ramadan (vers le 8 février).` · `durée ≈ 24.0 s`
 
 **Pourquoi ça marche au Maroc :** Un objet connu, le gobelet à eau au qatran, et une nouvelle claire. La suite répond à la question du spectateur : que faire de celui de la maison.
 
@@ -5242,9 +5242,9 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 3. _(plan)_ حللو عينات مزوقة بيه، ولقاو فيها الزرنيخ بنسبة عالية.
    - repère FR : On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic.
    - à l'écran : `ARSENIC DANS LES ÉCHANTILLONS`
-4. _(plan)_ المشكل فالقطران، ماشي فالفخار كامل.
-   - repère FR : Le problème, c'est le qatran, pas toute la poterie.
-   - à l'écran : `LE PROBLÈME : LE QATRAN`
+4. _(plan)_ هاد الطلب على القطران، ماشي الفخار كامل.
+   - repère FR : Cette demande vise le qatran, pas toute la poterie.
+   - à l'écran : `LA DEMANDE VISE LE QATRAN`
 5. _(plan)_ قلّب فخار داركم: المقطرن ما تاكل ما تشرب فيه.
    - repère FR : Vérifie la poterie de la maison : au qatran, on n'y mange pas et on n'y boit pas.
    - à l'écran : `NI BOIRE NI MANGER DEDANS`
@@ -5256,7 +5256,7 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 - [vérifié] Ce type de gobelet au qatran ne devrait plus être fabriqué. — La décision vise la production de poterie pour usage alimentaire (SNRTnews). Elle ne dit pas qu'en posséder un est illégal.
 - [vérifié] En juin 2026, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire. — Courrier du 22 juin 2026 aux chambres d'artisanat, relayé par SNRTnews, Le Matin et d'autres. La presse parle d'interdiction ; aucun texte publié au Bulletin officiel trouvé.
 - [vérifié] Des échantillons décorés au qatran ont été analysés et contenaient un taux élevé d'arsenic. — SNRTnews et Le Matin. Aucun taux chiffré ni nom de laboratoire publié.
-- [vérifié] Le problème est le qatran, pas toute la poterie. — Toxicologues du Centre Anti Poison cités par Le Matin (presse).
+- [vérifié] La demande de juin 2026 vise le qatran, pas toute la poterie. — Le Matin : la mesure met en cause l'huile de cade, pas la poterie traditionnelle. Ne pas en conclure qu'une poterie sans qatran est sûre : un tajine vernissé marocain a été retiré en France (RappelConso, décembre 2026).
 - [partiel] Vérifier la poterie de la maison et ne plus manger ni boire dans une pièce au qatran. — Conseil de précaution cohérent avec la décision et l'avis des toxicologues. Le courrier vise les producteurs, pas les consommateurs.
 - [vérifié] Demande de partage sur WhatsApp. — Appel à l'action.
 
@@ -5465,7 +5465,7 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf · 
    - à l'écran : `GOÛT, COULEUR, TEXTURE`
 3. _(plan)_ الما اللي كيغلي كيوقفهم.
    - repère FR : L'eau bouillante les arrête.
-   - à l'écran : `PRESQUE TOUS LES LÉGUMES`
+   - à l'écran : `EAU BOUILLANTE D'ABORD`
 4. _(plan)_ شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
    - repère FR : Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie.
    - à l'écran : `PETITS POIS 1 MIN 30`

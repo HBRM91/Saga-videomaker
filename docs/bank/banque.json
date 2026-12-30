@@ -5922,7 +5922,7 @@
           "visual": "broll",
           "text": "هاد المجمر وسط الدار يقدر يقتل.",
           "on_screen": "",
-          "broll_prompt": "Extreme low close-up of a round terracotta Moroccan charcoal brazier, open top, glowing orange embers only, no pot, no grill, no tall flames, on a zellige floor, a low sofa and wool blanket behind, blue night window, slow push-in. No text, no logos, no brand names."
+          "broll_prompt": "Low medium shot, clearly inside a living room, of a round terracotta Moroccan charcoal brazier, open top, glowing orange embers only, no pot, no grill, no tall flames, on a zellige floor, a low sofa and wool blanket behind, blue night window, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "result",
@@ -5950,7 +5950,7 @@
           "visual": "broll",
           "text": "وما تنعسش والمجمر شاعل.",
           "on_screen": "NE DORS PAS AVEC",
-          "broll_prompt": "Slow pan across a dim Moroccan living room at night, a folded wool blanket and a cushion on a low sofa, a lit clay brazier glowing on the floor nearby, nobody in the room. No text, no logos, no brand names."
+          "broll_prompt": "Slow pan across a dim Moroccan living room at night, a folded wool blanket and a cushion on a low sofa, a clear bare tiled floor with no brazier and no fire anywhere in the room, nobody in the room. No text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -5977,11 +5977,6 @@
       "claims": [
         {
           "claim": "Le charbon produit du monoxyde de carbone : ne jamais l'utiliser à l'intérieur, même avec ventilation",
-          "kind": "fact",
-          "confidence": "high"
-        },
-        {
-          "claim": "Ne jamais utiliser d'essence pour allumer le charbon ; utiliser des allume-feu adaptés",
           "kind": "fact",
           "confidence": "high"
         },
@@ -15521,7 +15516,7 @@
         "poterie alimentaire Maroc"
       ],
       "shots": [
-        "Très gros plan dans un petit gobelet en terre cuite vide, l'intérieur enduit de qatran brun-noir, bord noir et points à l'extérieur, avec le titre QATRAN : L'ÉTAT DIT STOP dès la première image."
+        "Très gros plan dans un petit gobelet en terre cuite vide, l'intérieur enduit de qatran brun-noir, bord noir et points à l'extérieur, avec le titre QATRAN : L'ÉTAT DIT STOP dès la première image. Grande croix rouge sur le gobelet dès la première image (ajoutée au montage)."
       ],
       "claim_risk": "medium",
       "verify": "Vérifier qu'aucun texte plus récent n'existe. Ne pas dire « interdit par la loi » : c'est une circulaire aux professionnels. Jaouad valide « الغراف المقطرن » et « طلبات يتحبس ». Sur l'image, le qatran doit se lire comme un enduit. Ne pas accuser les potiers, ne nommer aucune maladie. Activer l'étiquette IA.",
@@ -15548,7 +15543,7 @@
           "visual": "broll",
           "text": "هاد الغراف المقطرن، ما بقاش خاصو يتصاوب.",
           "on_screen": "",
-          "broll_prompt": "Extreme close-up looking down into one small unglazed Moroccan terracotta drinking cup, empty, its inner wall brushed with a glossy dark brown-black tar coating, black painted rim and black dots outside, wooden table, hard side light, slow push-in. No text, no logos, no brand names."
+          "broll_prompt": "Close three-quarter view from slightly above of one small unglazed Moroccan terracotta drinking cup, empty, showing both inside and outside, uneven sticky brown-black tar smears on the inner wall with bare reddish clay visible between them, tar-darkened rim and tar dots outside, wooden table, hard side light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "result",
@@ -15562,13 +15557,13 @@
           "visual": "broll",
           "text": "حللو عينات مزوقة بيه، ولقاو فيها الزرنيخ بنسبة عالية.",
           "on_screen": "ARSENIC DANS LES ÉCHANTILLONS",
-          "broll_prompt": "Macro shot gliding across the inner wall of an empty terracotta cup, thick glossy dark brown-black tar strokes soaked into the rough porous clay, raking side light, shallow depth of field. No text, no logos, no brand names."
+          "broll_prompt": "Macro shot gliding across the inner wall of an empty terracotta cup, thin uneven brown-black tar smears soaked into the rough porous clay, bare reddish clay visible between them, raking side light, shallow depth of field. No text, no logos, no brand names."
         },
         {
           "role": "limit",
           "visual": "broll",
-          "text": "المشكل فالقطران، ماشي فالفخار كامل.",
-          "on_screen": "LE PROBLÈME : LE QATRAN",
+          "text": "هاد الطلب على القطران، ماشي الفخار كامل.",
+          "on_screen": "LA DEMANDE VISE LE QATRAN",
           "broll_prompt": "Static shot of a plain undecorated terracotta water jug, one bowl and one cup, bare reddish clay, grouped on a woven straw mat near a sunny window, warm light, slow push-in. No text, no logos, no brand names."
         },
         {
@@ -15599,7 +15594,7 @@
         "Ce gobelet au qatran, on ne devrait plus le fabriquer.",
         "En juin, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire.",
         "On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic.",
-        "Le problème, c'est le qatran, pas toute la poterie.",
+        "Cette demande vise le qatran, pas toute la poterie.",
         "Vérifie la poterie de la maison : au qatran, on n'y mange pas et on n'y boit pas.",
         "Envoie-la sur WhatsApp à celui qui aime l'eau au goût de qatran."
       ],
@@ -15627,9 +15622,9 @@
           },
           {
             "scene": 4,
-            "claim": "Le problème est le qatran, pas toute la poterie.",
+            "claim": "La demande de juin 2026 vise le qatran, pas toute la poterie.",
             "status": "supported",
-            "note": "Toxicologues du Centre Anti Poison cités par Le Matin (presse)."
+            "note": "Le Matin : la mesure met en cause l'huile de cade, pas la poterie traditionnelle. Ne pas en conclure qu'une poterie sans qatran est sûre : un tajine vernissé marocain a été retiré en France (RappelConso, décembre 2026)."
           },
           {
             "scene": 5,
@@ -15679,7 +15674,7 @@
         "البوطة فالشتا"
       ],
       "shots": [
-        "Gros plan bas sur une bouteille de butane grise, sans marque, debout sur le carrelage, une bouilloire fumante posée à côté, lumière froide d'hiver, titre NE CHAUFFE JAMAIS LA BOUTEILLE dès la première image."
+        "Gros plan bas sur une bouteille de butane grise, sans marque, debout sur le carrelage, une main qui tient une bouilloire fumante juste au-dessus sans verser, grande croix rouge ajoutée au montage, lumière froide d'hiver, titre NE CHAUFFE JAMAIS LA BOUTEILLE dès la première image."
       ],
       "claim_risk": "medium",
       "verify": "Relecture humaine obligatoire (sécurité). Jaouad valide « تنعسهاش », « سد البوطة » et « الروبيني ». Ne pas dire que la mise en garde date de cet hiver, ne donner aucun chiffre de victimes, ne pas promettre qu'une bouteille debout est sans risque. Vérifier sur les images : bouteille debout, sans marque ni couleur reconnaissable, détendeur et collerette plausibles. Étiquette IA.",
@@ -15706,7 +15701,7 @@
           "visual": "broll",
           "text": "واخا البوطة قربات تسالي، ما تسخنهاش.",
           "on_screen": "",
-          "broll_prompt": "Low close-up of one plain grey steel butane gas cylinder with a round top collar standing upright on a tiled Moroccan kitchen floor, a steaming metal kettle standing on the floor right beside it, cold winter window light, slow push-in. No text, no logos, no brand names."
+          "broll_prompt": "Low close-up of one plain grey steel butane gas cylinder with a round top collar standing upright on a tiled Moroccan kitchen floor, one adult hand holding a steaming metal kettle upright just above the top collar of the cylinder, not tilted, no water falling, cold winter window light, slow push-in. No text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -15734,7 +15729,7 @@
           "visual": "broll",
           "text": "وزارة الداخلية ووزارة الطاقة حذرو، خليها ديما واقفة.",
           "on_screen": "DEBOUT : AVIS DE 2017",
-          "broll_prompt": "Static eye-level shot of one plain grey butane cylinder standing upright and steady on a flat tiled floor in an airy kitchen corner, beside an open window, a light curtain stirring gently, soft daylight. No text, no logos, no brand names."
+          "broll_prompt": "Static eye-level shot of one plain grey butane cylinder standing upright and steady on a flat tiled floor in an airy kitchen corner with bare tiled walls, below a small open window, the floor around the cylinder completely empty, soft daylight. No text, no logos, no brand names."
         },
         {
           "role": "step",
@@ -15748,7 +15743,7 @@
           "visual": "broll",
           "text": "صيفطها فالواتساب للي كيبدل البوطة فداركم.",
           "on_screen": "ENVOIE À TA FAMILLE",
-          "broll_prompt": "Static shot of one plain grey butane cylinder standing upright just inside an open wooden front door, ready to be exchanged, bright winter daylight behind it, nobody in frame, slow push-in. No text, no logos, no brand names."
+          "broll_prompt": "Static shot of one plain grey butane cylinder standing upright just inside an open wooden front door, its top valve bare, no regulator and no hose attached, ready to be exchanged, bright winter daylight behind it, nobody in frame, slow push-in. No text, no logos, no brand names."
         }
       ],
       "claims": [],
@@ -16164,7 +16159,7 @@
         "préparer le Ramadan"
       ],
       "shots": [
-        "Image fixe, très gros plan : un sachet transparent neutre rempli de petits pois crus, posé au bord d'un tiroir de congélateur ouvert, titre NE CONGÈLE PAS CES POIS CRUS entier dès la première image. Aucun texte sur le sachet. Illustration IA."
+        "Image fixe, très gros plan : un sachet transparent neutre rempli de petits pois crus, à côté d'un tiroir de congélateur ouvert et de quelques cosses fraîches, grande croix rouge ajoutée au montage, titre NE CONGÈLE PAS CES POIS CRUS entier dès la première image. Aucun texte sur le sachet. Illustration IA."
       ],
       "claim_risk": "faible",
       "verify": "Jaouad relit la darija (scènes 2 à 4 : « القوام », « شوية فالمرة ») et confirme qu'il trouve petits pois et haricots verts au marché à ces dates. Ne pas présenter la référence universitaire américaine comme une règle marocaine. Aucun temps pour les fèves ni les artichauts, aucune durée de conservation, aucune promesse sur les vitamines. Étiquette IA.",
@@ -16191,7 +16186,7 @@
           "visual": "broll",
           "text": "هاد الجلبانة، ما تجمدهاش وهي نية.",
           "on_screen": "",
-          "broll_prompt": "Static extreme close-up of a clear plain freezer bag full of fresh raw bright green shelled peas, resting on the front edge of an open home freezer drawer, light cold mist, crisp soft light. No text, no logos, no brand names."
+          "broll_prompt": "Very close view of one transparent plain plastic bag full of raw bright green shelled peas standing on a kitchen counter beside an open home freezer drawer, two whole fresh green pea pods, one split open showing its peas, lying next to the bag, light cold mist. No text, no logos, no brand names."
         },
         {
           "role": "result",
@@ -16204,7 +16199,7 @@
           "role": "result",
           "visual": "broll",
           "text": "الما اللي كيغلي كيوقفهم.",
-          "on_screen": "PRESQUE TOUS LES LÉGUMES",
+          "on_screen": "EAU BOUILLANTE D'ABORD",
           "broll_prompt": "Static close shot of a large stainless steel pot of clear water at a rolling boil on a home gas stove, thick steam rising, warm kitchen light. No text, no logos, no brand names."
         },
         {
@@ -16212,7 +16207,7 @@
           "visual": "broll",
           "text": "شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.",
           "on_screen": "PETITS POIS 1 MIN 30",
-          "broll_prompt": "Top view of a small portion of bright green peas resting in a metal skimmer on a white plate next to a large steaming pot, static camera, daylight. No text, no logos, no brand names."
+          "broll_prompt": "Static top view of a large stainless steel pot on a home gas stove, a small portion of bright green shelled peas already in the clear water at a rolling boil, light steam, daylight. No text, no logos, no brand names."
         },
         {
           "role": "step",

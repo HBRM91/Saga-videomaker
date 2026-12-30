@@ -42,9 +42,9 @@ En juin, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran da
 ```
 On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic. · à l'écran : ARSENIC DANS LES ÉCHANTILLONS
 ```
-4. المشكل فالقطران، ماشي فالفخار كامل.
+4. هاد الطلب على القطران، ماشي الفخار كامل.
 ```
-Le problème, c'est le qatran, pas toute la poterie. · à l'écran : LE PROBLÈME : LE QATRAN
+Cette demande vise le qatran, pas toute la poterie. · à l'écran : LA DEMANDE VISE LE QATRAN
 ```
 5. قلّب فخار داركم: المقطرن ما تاكل ما تشرب فيه.
 ```
@@ -317,7 +317,7 @@ Des enzymes peuvent abîmer le goût, la couleur et la texture. · à l'écran :
 ```
 3. الما اللي كيغلي كيوقفهم.
 ```
-L'eau bouillante les arrête. · à l'écran : PRESQUE TOUS LES LÉGUMES
+L'eau bouillante les arrête. · à l'écran : EAU BOUILLANTE D'ABORD
 ```
 4. شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
 ```
