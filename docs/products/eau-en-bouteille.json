@@ -1,0 +1,36 @@
+{
+ "slug": "eau-en-bouteille",
+ "category_fr": "Bouteille d'eau en plastique",
+ "searched_on": "2026-12-29",
+ "content_look_fr": "Bouteille PET transparente et lisse, bouchon à vis, liquide incolore, sans étiquette ni marque.",
+ "brands_seen": [
+  "Sidi Ali",
+  "Sidi Harazem",
+  "Aïn Saïss",
+  "Ain Atlas",
+  "Oulmès"
+ ],
+ "notes": "Cotes d'une bouteille PET vide vendue en ligne, pas d'une bouteille d'eau marocaine. La recherche Open Food Facts n'a rien renvoyé.",
+ "formats": [
+  {
+   "id": "bouteille-1500ml",
+   "label_fr": "Bouteille PET 1,5 L",
+   "market": "générique",
+   "pack": "bottle",
+   "material": "PET",
+   "net_value": 1500,
+   "net_unit": "ml",
+   "net_url": "https://www.polsinelli.it/fr/bouteille-en-pet-1-5-l-avec-bouchon-169-pcs-P2444.htm",
+   "net_quote": "Capacité: 1,5 L",
+   "size_mm": {
+    "diameter": 85,
+    "height": 330
+   },
+   "size_url": "https://www.polsinelli.it/fr/bouteille-en-pet-1-5-l-avec-bouchon-169-pcs-P2444.htm",
+   "size_quote": "Capacité: 1,5 L - Couleur: transparent - Diamètre: 8,5 cm - Hauteur: 33 cm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à une bouteille PET 1,5 L vide vendue pour la vinification (Italie). Aucune cote d'une bouteille d'eau marocaine.",
+   "name_en": "water bottle"
+  }
+ ]
+}

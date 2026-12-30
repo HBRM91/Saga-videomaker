@@ -1,0 +1,46 @@
+{
+ "scenes": {
+  "1": {
+   "mode": "still",
+   "still_prompt": "Extreme close-up of a wide round clay dish of thick barley porridge with a central well of melted butter, one single small brown date pit resting half sunk in the porridge, clearly visible, warm festive evening light",
+   "shows_fr": "un noyau de datte dans un grand plat de tagoula",
+   "camera": "push_in",
+   "product": false
+  },
+  "2": {
+   "mode": "still",
+   "still_prompt": "Top view of one large round clay dish of barley porridge with a golden butter well, several plain wooden spoons resting around it on a low table with a woven red cloth, warm lamp light",
+   "shows_fr": "le grand plat partagé avec les cuillères",
+   "camera": "static",
+   "product": false
+  },
+  "3": {
+   "mode": "still",
+   "still_prompt": "Close view of one very small plain clay bowl of smooth barley porridge with a small wooden spoon, standing beside the rim of a much larger shared clay dish, soft warm light",
+   "shows_fr": "un petit bol à part à côté du grand plat",
+   "camera": "static",
+   "product": false
+  },
+  "4": {
+   "mode": "still",
+   "still_prompt": "Top view of one small plain clay plate of smooth barley porridge set apart on a woven cloth, one single dry brown date pit lying on a tiny saucer beside a large untouched dish of porridge, bright soft light",
+   "shows_fr": "l'assiette du petit servie avant, le noyau encore à part",
+   "camera": "static",
+   "product": false
+  },
+  "5": {
+   "mode": "still",
+   "still_prompt": "Macro view of one single dry brown date pit resting on a wooden spoon, a large clay dish of barley porridge softly blurred behind it, warm evening light",
+   "shows_fr": "un noyau de datte sur une cuillère en bois",
+   "camera": "push_in",
+   "product": false
+  },
+  "6": {
+   "mode": "still",
+   "still_prompt": "Three-quarter view of a round clay dish of barley porridge with a melted butter well on a low wooden table, a small plain bowl of whole brown dates beside it, warm festive lamp light",
+   "shows_fr": "la tagoula et des dattes sur la table",
+   "camera": "pull_out",
+   "product": false
+  }
+ }
+}

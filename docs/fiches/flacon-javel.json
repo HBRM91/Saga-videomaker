@@ -1,0 +1,29 @@
+{
+ "slug": "flacon-javel",
+ "category_fr": "un flacon de produit ménager",
+ "searched_on": "2026-12-29",
+ "format": "flacon opaque d'environ 1 L à bouchon à vis",
+ "material": "PEHD opaque",
+ "content_look": "contenu invisible",
+ "prompt_block": "Household bleach is sold in Morocco in tall opaque plastic bottles with a narrow neck and a screw cap, completely plain",
+ "forbidden": [
+  "a transparent bottle showing the liquid",
+  "a drinking water bottle shape"
+ ],
+ "sources": [
+  {
+   "url": "https://fialoplastiki.gr/fr/produit-2/chlorine-1250/",
+   "says": "flacon javel PEHD 1250 ml, 296 x 88 x 88 mm"
+  },
+  {
+   "url": "https://marplast.ma/flacon-1l-javel",
+   "says": "Maroc : flacon javel PEHD 1 L"
+  }
+ ],
+ "brands_seen": [
+  "ACE",
+  "Javel La Croix",
+  "Magix",
+  "Marplast"
+ ]
+}

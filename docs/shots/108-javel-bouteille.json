@@ -1,0 +1,87 @@
+{
+ "scenes": {
+  "1": {
+   "mode": "still",
+   "still_prompt": "Close-up of one capped transparent plastic bottle full of clear colourless liquid standing upright on a tiled floor under a kitchen sink, beside yellow cleaning gloves and a sponge, soft daylight",
+   "shows_fr": "une bouteille d'eau pleine rangée avec les produits ménagers",
+   "camera": "push_in",
+   "product": true,
+   "fiche": "bouteille-eau",
+   "format": "eau-en-bouteille/bouteille-1500ml",
+   "objects": [
+    {
+     "id": "bottle",
+     "state": "closed"
+    }
+   ]
+  },
+  "2": {
+   "mode": "still",
+   "still_prompt": "Low view from the height of a small child of one capped transparent plastic bottle of clear liquid standing upright on a kitchen floor, a small wooden toy car beside it, no people, soft morning light",
+   "shows_fr": "une bouteille d'eau par terre, à hauteur d'enfant",
+   "camera": "static",
+   "product": true,
+   "fiche": "bouteille-eau",
+   "format": "eau-en-bouteille/bouteille-1500ml",
+   "objects": [
+    {
+     "id": "bottle",
+     "state": "closed"
+    }
+   ]
+  },
+  "3": {
+   "mode": "still",
+   "still_prompt": "Eye-level view of two closed opaque white household cleaning bottles with smooth plain sides standing upright on a high wooden wall shelf in a tidy tiled laundry corner, soft window light",
+   "shows_fr": "deux flacons de produits ménagers rangés en hauteur",
+   "camera": "pan_right",
+   "product": true,
+   "fiche": "flacon-javel",
+   "format": "eau-de-javel/flacon-1250ml",
+   "objects": [
+    {
+     "id": "bottles",
+     "state": "closed",
+     "opaque": true
+    }
+   ]
+  },
+  "4": {
+   "mode": "still",
+   "still_prompt": "Close-up of one capped transparent plastic bottle of clear liquid lying on its side on a tiled floor next to one single small child's slipper, no people, cool window light",
+   "shows_fr": "une bouteille renversée près d'un chausson d'enfant",
+   "camera": "push_in",
+   "product": true,
+   "fiche": "bouteille-eau",
+   "format": "eau-en-bouteille/bouteille-1500ml",
+   "objects": [
+    {
+     "id": "bottle",
+     "state": "closed"
+    }
+   ]
+  },
+  "5": {
+   "mode": "still",
+   "still_prompt": "Close static view of one full glass of white milk and one small clear glass cruet of golden olive oil standing untouched on a wooden kitchen table, soft window light",
+   "shows_fr": "un verre de lait et de l'huile d'olive, intacts",
+   "camera": "static",
+   "product": false
+  },
+  "6": {
+   "mode": "still",
+   "still_prompt": "Close-up of one adult hand holding a plain black mobile phone seen from its blank back, just above a low wooden table in a bright Moroccan home hallway, front door ajar behind",
+   "shows_fr": "une main qui tient un téléphone",
+   "camera": "push_in",
+   "product": false,
+   "hands": 1
+  },
+  "7": {
+   "mode": "still",
+   "still_prompt": "Static view of an open wooden cupboard under a kitchen sink with only a folded cloth, a sponge and yellow cleaning gloves on its clean shelf, warm soft light",
+   "shows_fr": "le placard sous l'évier sans aucune bouteille",
+   "camera": "static",
+   "product": false
+  }
+ }
+}

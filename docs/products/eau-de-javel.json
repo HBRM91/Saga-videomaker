@@ -1,0 +1,35 @@
+{
+ "slug": "eau-de-javel",
+ "category_fr": "Flacon d'eau de javel",
+ "searched_on": "2026-12-29",
+ "content_look_fr": "Flacon en plastique PEHD opaque, plus haut qu'une main, bouchon à vis, sans étiquette ni marque. Le liquide ne se voit pas.",
+ "brands_seen": [
+  "ACE",
+  "Javel La Croix",
+  "Magix",
+  "Marplast"
+ ],
+ "notes": "Un fabricant marocain (Marplast) propose un flacon javel PEHD de 1 L sans cotes publiées : https://marplast.ma/flacon-1l-javel",
+ "formats": [
+  {
+   "id": "flacon-1250ml",
+   "label_fr": "Flacon PEHD 1,25 L",
+   "market": "générique",
+   "pack": "bottle",
+   "material": "PEHD",
+   "net_value": 1250,
+   "net_unit": "ml",
+   "net_url": "https://fialoplastiki.gr/fr/produit-2/chlorine-1250/",
+   "net_quote": "Sa contenance nominale est de 1250ml.",
+   "size_mm": {
+    "diameter": 88,
+    "height": 296
+   },
+   "size_url": "https://fialoplastiki.gr/fr/produit-2/chlorine-1250/",
+   "size_quote": "CAPACITÉ NOMINALE 1250ml - DIMENSIONS (Hauteur x Largeur x Profondeur) 296mm x 88mm x 88mm",
+   "size_basis": "derived",
+   "size_method": "Emprunté à un flacon de javel d'un fabricant grec. Aucune cote d'un flacon marocain.",
+   "name_en": "bleach bottle"
+  }
+ ]
+}

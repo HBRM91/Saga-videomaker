@@ -1,0 +1,26 @@
+{
+ "slug": "bouteille-eau",
+ "category_fr": "une bouteille d'eau en plastique",
+ "searched_on": "2026-12-29",
+ "format": "bouteille transparente de 1,5 L à bouchon à vis",
+ "material": "PET transparent",
+ "content_look": "liquide clair comme de l'eau",
+ "prompt_block": "A tall smooth transparent plastic drinking water bottle with a short neck and a small screw cap, completely plain",
+ "forbidden": [
+  "a glass bottle or a jug instead of a plastic water bottle",
+  "a printed label or a brand-coloured wrap"
+ ],
+ "sources": [
+  {
+   "url": "https://www.polsinelli.it/fr/bouteille-en-pet-1-5-l-avec-bouchon-169-pcs-P2444.htm",
+   "says": "1,5 L, transparent, Ø 8,5 cm, hauteur 33 cm"
+  }
+ ],
+ "brands_seen": [
+  "Sidi Ali",
+  "Sidi Harazem",
+  "Aïn Saïss",
+  "Ain Atlas",
+  "Oulmès"
+ ]
+}
