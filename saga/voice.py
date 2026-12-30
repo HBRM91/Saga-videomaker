@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import shutil
 import subprocess
 from pathlib import Path
@@ -55,6 +56,20 @@ def _clean(src: Path, dst: Path) -> None:
     media.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-ac", "1", "-ar", "48000", "-af", af, str(dst)])
 
 
+def spoken_hash(s: dict) -> str:
+    """Fingerprint of the spoken lines, kept in the timeline: an edited line needs a new voice before any delivery."""
+    lines = [s.get("language"), [scr.strip_tags(sc["text"]) for sc in s["scenes"]]]
+    return hashlib.sha1(json.dumps(lines, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def _new_voice(proj: store.Project, s: dict) -> None:
+    """Call before the old voice is replaced: its delivery is wrong, and so are translations of lines since edited."""
+    shutil.rmtree(proj.path(store.DELIVERY), ignore_errors=True)
+    old = (store.read_json(proj.path("voice", "timeline.json"), {}) or {}).get("script")
+    if old and old != spoken_hash(s):
+        proj.path("subtitles", "translations.json").unlink(missing_ok=True)
+
+
 def _assemble(proj: store.Project, files: list[Path], gap: float, source: str) -> dict:
     """scene wavs -> voice/master.wav (scenes separated by `gap` s of silence) + voice/timeline.json"""
     vdir = proj.path("voice")
@@ -70,7 +85,7 @@ def _assemble(proj: store.Project, files: list[Path], gap: float, source: str) -
         lines += [f"file '{f.name}'", f"file '{sil.name}'"]
     (vdir / "concat.txt").write_text("\n".join(lines) + "\n")
     media.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(vdir / "concat.txt"), "-c", "copy", str(vdir / "master.wav")])
-    timeline = {"gap": gap, "total": round(t, 3), "scenes": scenes, "source": source}
+    timeline = {"gap": gap, "total": round(t, 3), "scenes": scenes, "source": source, "script": spoken_hash(proj.script)}
     store.write_json(vdir / "timeline.json", timeline)
     return timeline
 
@@ -81,6 +96,7 @@ def build(proj: store.Project, ledger: api.Ledger | None = None) -> dict:
     ledger = ledger or api.Ledger()
     cfg = config.settings()["voice"]
     s = proj.script
+    _new_voice(proj, s)
     vdir = proj.path("voice")
     vdir.mkdir(exist_ok=True)
     files = []
@@ -118,6 +134,7 @@ def import_recording(proj: store.Project, files: list[Path], ledger: api.Ledger 
     ledger = ledger or api.Ledger()
     s = proj.script
     n = len(s["scenes"])
+    _new_voice(proj, s)
     vdir = proj.path("voice")
     for old in vdir.glob("*") if vdir.exists() else []:
         old.unlink()
@@ -144,7 +161,8 @@ def import_recording(proj: store.Project, files: list[Path], ledger: api.Ledger 
             wav = vdir / f"scene_{i + 1:02d}.wav"
             media.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", str(master), "-c", "copy", str(wav)])
             scenes.append({"n": i + 1, "start": a, "dur": round(b - a, 3), "end": b, "file": wav.name})
-        timeline = {"gap": 0.0, "total": round(total, 3), "scenes": scenes, "source": "human-single", "match_ratio": loc["ratio"]}
+        timeline = {"gap": 0.0, "total": round(total, 3), "scenes": scenes, "source": "human-single", "match_ratio": loc["ratio"],
+                    "script": spoken_hash(s)}
         store.write_json(vdir / "timeline.json", timeline)
         store.write_json(vdir / "words.json", loc["words"])
         if loc["ratio"] < 0.7:
@@ -187,6 +205,7 @@ def import_native(proj: store.Project, clips: list[Path], ledger: api.Ledger | N
     s = proj.script
     n = len(s["scenes"])
     vdir = proj.path("voice")
+    _new_voice(proj, s)
     shutil.rmtree(vdir, ignore_errors=True)
     vdir.mkdir()
     segs, off = [], 0.0
@@ -223,7 +242,8 @@ def import_native(proj: store.Project, clips: list[Path], ledger: api.Ledger | N
             length = min(b - a + 0.2, media.duration(seg["clip"]) - local)
             media.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{local:.3f}", "-i", str(seg["clip"]), "-t", f"{length:.3f}", "-an",
                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(proj.path("clips", f"s{i + 1:02d}.mp4"))])
-    timeline = {"gap": 0.0, "total": round(total, 3), "scenes": scenes, "source": "native", "match_ratio": loc["ratio"]}
+    timeline = {"gap": 0.0, "total": round(total, 3), "scenes": scenes, "source": "native", "match_ratio": loc["ratio"],
+                "script": spoken_hash(s)}
     store.write_json(vdir / "timeline.json", timeline)
     # captions = the approved script (what SHOULD be said), timed to the scratch speech; the engine may paraphrase or misspeak
     script_words = []
@@ -253,6 +273,7 @@ def teleprompter(proj: store.Project, reference: store.Project | None = None) ->
     s = proj.script
     rtl = s["language"] in ("ary", "ar")
     ref = reference.script["scenes"] if reference and len(reference.script["scenes"]) == len(s["scenes"]) else None
+    spoken = "en français, comme tu parles, en tutoyant" if s["language"] == "fr" else "darija mélangé de français comme d'habitude"
     cards = []
     for i, sc in enumerate(s["scenes"], 1):
         raw = sc["text"]
@@ -274,7 +295,7 @@ p{{margin:0 0 10px}} .tips{{padding:14px;color:#bbb;font-size:15px;direction:ltr
 <header><b>{html.escape(s['title'])}</b><button onclick="z(-4)">A−</button><button onclick="z(4)">A+</button>
 <label>Défilement <input id="sp" type="range" min="0" max="6" value="0"></label></header>
 <div class="tips"><b>Avant d'enregistrer :</b> lis tout le script. Si un fait est faux ou si une phrase sonne mal, <b>dis-le à ta façon : l'expert, c'est toi</b>.<br>
-<b>Enregistrement :</b> endroit calme, téléphone à ~20 cm de la bouche, darija mélangé de français comme d'habitude, ton naturel (comme à un ami).
+<b>Enregistrement :</b> endroit calme, téléphone à ~20 cm de la bouche, {spoken}, ton naturel (comme à un ami).
 Une seule prise pour toute la vidéo, avec 1 seconde de pause entre les scènes. Si une scène rate, enregistre juste celle-là à part.
 Les températures sont en degrés Celsius.</div>
 <div id="t">{''.join(cards)}</div>

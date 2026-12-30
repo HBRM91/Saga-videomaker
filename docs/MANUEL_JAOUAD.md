@@ -445,6 +445,10 @@ Astuces :
 
 ## Questions fréquentes
 
+**Qu’est-ce que je reçois pour chaque vidéo ?**
+
+Quatre fichiers : la vidéo brute avec la voix en français, sans aucun texte ni musique ; les sous-titres à part ; un fichier avec le titre et les mots-clés à l’écran ; et la miniature du reel. Avant de publier, ajoute le titre dès la première image et choisis ta musique.
+
 **J’ai oublié mon code. Que faire ?**
 
 Demande à Hamza de te le redonner. Il ne s’écrit nulle part dans le studio, et personne d’autre ne peut le retrouver à ta place.

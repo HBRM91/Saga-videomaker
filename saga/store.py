@@ -29,6 +29,8 @@ def write_json(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+DELIVERY = "livraison"      # per project: the raw video, subtitle files and thumbnail that are handed over
+
 class Project:
     def __init__(self, path: Path):
         self.dir = Path(path)

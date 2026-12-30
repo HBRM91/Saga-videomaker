@@ -39,9 +39,9 @@ def _music() -> Path | None:
     return random.Random(len(tracks)).choice(tracks) if tracks else None
 
 
-def _mix_audio(master: Path, total: float, out: Path) -> None:
+def _mix_audio(master: Path, total: float, out: Path, music: bool = True) -> None:
     rn = config.settings()["render"]
-    music = _music()
+    music = _music() if music else None
     voice = "aresample=48000,acompressor=threshold=-20dB:ratio=3:attack=5:release=90"
     norm = f"loudnorm=I={rn['loudness_lufs']}:TP=-1.5:LRA=11"
     if music:

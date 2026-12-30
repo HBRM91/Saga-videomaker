@@ -1,7 +1,7 @@
 """One-shot orchestration: approved script -> voice -> clips -> captions -> render -> post pack."""
 from __future__ import annotations
 
-from . import api, captions, config, llm, package, render, shots, stills, store, visuals, voice
+from . import api, captions, config, deliver, llm, package, render, shots, stills, store, visuals, voice
 
 
 def make(proj: store.Project, force: bool = False, redo: bool = False, log=print, over_cap: bool = False) -> str:
@@ -11,6 +11,9 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
         raise SystemExit(f"{proj.id} is '{s.get('approval')}'. Read review.md then `saga approve {proj.id}`.")
     ledger = api.Ledger()
     st = config.settings()
+    warning = deliver.language_warning(s)
+    if warning:
+        log(warning)
     bad = shots.lint_script(s)
     if bad:
         raise SystemExit("shot linter:\n  - " + "\n  - ".join(bad))
@@ -70,6 +73,12 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
             render.variant(proj, lang)
     except llm.NeedsSession:
         missing.append(f"subtitle translations for {langs}  ->  write subtitles JSON, then: saga import-subtitles {proj.id} file.json")
+    reason = deliver.blocked(proj)
+    if reason:
+        deliver.discard(proj)
+        log(f"    {reason}")
+    else:
+        log(f"    raw video + subtitle files + thumbnail: {deliver.build(proj)}")
     log("6/6 post pack")
     try:
         package.build(proj)
@@ -81,5 +90,5 @@ def make(proj: store.Project, force: bool = False, redo: bool = False, log=print
         for m in missing:
             log("      - " + m)
         return "waiting-text"
-    log(f"done: {proj.path('final.mp4')}   (spent ${proj.state['cost_usd']})")
+    log(f"done: {proj.path('final.mp4') if reason else proj.path(deliver.FOLDER)}   (spent ${proj.state['cost_usd']})")
     return "done"

@@ -36,35 +36,35 @@ DEDANS, CE MAJMAR PEUT TUER
 ```
 1. هاد المجمر وسط الدار يقدر يقتل.
 ```
-Ce brasero, dans la maison, peut tuer.
+À l'intérieur, ce brasero peut tuer.
 ```
 2. كيطلع غاز ما كيبانش وما كيتشمش.
 ```
-Il dégage un gaz qu'on ne voit pas et qu'on ne sent pas. · à l'écran : MONOXYDE DE CARBONE
+Son gaz : invisible, inodore. · à l'écran : MONOXYDE DE CARBONE
 ```
 3. واخا تحل الشرجم، ما تشعلش المجمر لداخل.
 ```
-Même fenêtre ouverte, n'allume pas le majmar à l'intérieur. · à l'écran : MÊME FENÊTRE OUVERTE : NON
+Jamais de majmar dedans, même fenêtre ouverte. · à l'écran : MÊME FENÊTRE OUVERTE : NON
 ```
 4. وما تدخّلش المجمر للدار، واخا يبان طفى.
 ```
-Et ne rentre pas le majmar, même s'il a l'air éteint. · à l'écran : MÊME « ÉTEINT » : DEHORS
+Même s'il semble éteint, laisse-le dehors. · à l'écran : MÊME « ÉTEINT » : DEHORS
 ```
 5. وما تنعسش والمجمر شاعل.
 ```
-Et ne dors pas quand le majmar est allumé. · à l'écran : NE DORS PAS AVEC
+Ne dors pas s'il est allumé. · à l'écran : NE DORS PAS AVEC
 ```
 6. إلا ضركم الراس ولا دختو، حلو البيبان وخرجو.
 ```
-Mal de tête ou vertige : ouvrez les portes et sortez. · à l'écran : MAL DE TÊTE, VERTIGE : SORTEZ
+Mal de tête, vertige : aérez, sortez tous. · à l'écran : MAL DE TÊTE, VERTIGE : SORTEZ
 ```
 7. وعيطو على 15 ولا مركز التسمم.
 ```
-Et appelez le 15 ou le Centre Anti Poison. · à l'écran : 15 OU 0801 000 180
+Appelez le 15 ou le Centre Antipoison. · à l'écran : 15 OU 0801 000 180
 ```
 8. صيفطها لداركم فالواتساب.
 ```
-Envoie-la à ta famille sur WhatsApp. · à l'écran : ENVOIE À TA FAMILLE
+Partage sur WhatsApp. · à l'écran : ENVOIE À TA FAMILLE
 ### TikTok
 ```
 المجمر وسط الدار خطر : monoxyde de carbone فالشتا.

@@ -80,7 +80,7 @@ def test_post_md_is_french_with_copy_ready_blocks(hook):
     block = f"```text\nCumin : lis la liste. Envoie à ta famille.\n\n{TAG} #épices\n```"
     assert md.count(block) == 2                                                       # TikTok + Instagram
     assert "```text\nLis la liste.\n#Shorts\n```" in md
-    assert "cover.jpg" in md and "Add AI label" in md and "Musique choisie" in md and "saga published" in md
+    assert "livraison/miniature.jpg" in md and "Add AI label" in md and "Musique choisie" in md and "saga published" in md
     for english in ("BEFORE POSTING", "Suggested time", "Pinned comment", "Which file where", "After posting", "next free slot",
                     "captions burned", "Alt text", "Title:", "Tags:"):
         assert english not in md, english

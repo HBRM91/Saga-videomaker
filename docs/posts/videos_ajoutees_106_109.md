@@ -179,31 +179,31 @@ JAVEL : JAMAIS EN BOUTEILLE D'EAU
 ```
 1. هاد القرعة ما فيهاش الما، فيها جافيل.
 ```
-Cette bouteille ne contient pas d'eau : c'est de la javel.
+Dans cette bouteille d'eau, de la javel.
 ```
 2. الدري الصغير يقدر يسحاب ليه ما، ويشرب منها.
 ```
-Un petit enfant peut croire que c'est de l'eau et boire. · à l'écran : UN ENFANT PEUT BOIRE
+Un enfant peut la boire. · à l'écran : UN ENFANT PEUT BOIRE
 ```
 3. خلي جافيل والما القاطع فالقراعي ديالهم، بعاد على الدراري.
 ```
-Laisse la javel et l'esprit de sel dans leurs bouteilles d'origine, loin des enfants. · à l'écran : SA BOUTEILLE D'ORIGINE, HORS DE PORTÉE
+Javel, esprit de sel : bouteille d'origine, loin des enfants. · à l'écran : SA BOUTEILLE D'ORIGINE, HORS DE PORTÉE
 ```
 4. وإلا شرب منها، ما تحاولش تقيّيه.
 ```
-Et s'il en a bu, n'essaie pas de le faire vomir. · à l'écran : NE FAIS PAS VOMIR
+S'il en boit, ne le fais pas vomir. · à l'écran : NE FAIS PAS VOMIR
 ```
 5. وما تعطيه والو يشربو، لا حليب لا زيت.
 ```
-Et ne lui donne rien à boire : ni lait ni huile. · à l'écran : NI LAIT NI HUILE
+Ne lui donne rien, ni lait, ni huile. · à l'écran : NI LAIT NI HUILE
 ```
 6. عيط لمركز التسمم وديه دغيا للمستعجلات.
 ```
-Appelle le Centre Anti Poison et emmène-le vite aux urgences. · à l'écran : CENTRE ANTIPOISON 0801 000 180
+Appelle le Centre Antipoison, emmène-le aux urgences. · à l'écran : CENTRE ANTIPOISON 0801 000 180
 ```
 7. صيفطها فالواتساب للي فالدار.
 ```
-Envoie-la sur WhatsApp à ceux de la maison. · à l'écran : ENVOIE SUR WHATSAPP
+Partage sur WhatsApp. · à l'écran : ENVOIE SUR WHATSAPP
 ### TikTok
 ```
 جافيل فقرعة ديال الما: الدري الصغير يقدر يشربها.
@@ -257,27 +257,27 @@ CE NOYAU N'EST PAS UNE ERREUR
 ```
 1. هاد العظمة ديال التمر وسط تاكلا ماشي غلط.
 ```
-Ce noyau de datte au milieu de la tagoula n'est pas une erreur.
+Ce noyau de datte dans la tagoula n'est pas une erreur.
 ```
 2. فبعض العائلات كيخبيوها فليلة يناير، واللي لقاها كيقولو محظوظ.
 ```
-Dans certaines familles, on le cache pour Yennayer, et celui qui le trouve est dit chanceux. · à l'écran : QUI LE TROUVE : CHANCEUX
+Pour Yennayer, certains le cachent. Le trouver porterait chance. · à l'écran : QUI LE TROUVE : CHANCEUX
 ```
 3. ولكن الدراري ديال خمس سنين ولا قل، ياكلو بلا عظم.
 ```
-Mais les enfants de cinq ans et moins mangent sans noyau. · à l'écran : JUSQU'À 5 ANS : SANS NOYAU
+Les enfants jusqu'à cinq ans, sans noyau. · à l'écran : JUSQU'À 5 ANS : SANS NOYAU
 ```
 4. عمر طبسيل الصغير قبل ما تخبي العظمة.
 ```
-Sers l'assiette du petit avant de cacher le noyau. · à l'écran : SERS L'ENFANT AVANT
+Sers le petit avant de cacher le noyau. · à l'écran : SERS L'ENFANT AVANT
 ```
 5. وقول للكل: كاينة عظمة، ردو البال لسنانكم.
 ```
-Et dis à tout le monde : il y a un noyau, attention à vos dents. · à l'écran : ATTENTION AUX DENTS
+Préviens tout le monde du noyau : attention aux dents. · à l'écran : ATTENTION AUX DENTS
 ```
 6. صيفطها فالواتساب للعائلة.
 ```
-Envoie-la à la famille sur WhatsApp. · à l'écran : ENVOIE SUR WHATSAPP
+Partage sur WhatsApp. · à l'écran : ENVOIE SUR WHATSAPP
 ### TikTok
 ```
 فبعض العائلات، اللي يلقى عظمة التمر وسط تاكلا كيقولو محظوظ.

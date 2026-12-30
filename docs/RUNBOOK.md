@@ -21,13 +21,13 @@
 | 3. Read the queue, fix odd wording in `output/<id>/script.json` | `saga review` | 10 min |
 | 4. Approve | `saga approve --all` | 10 s |
 | 5. Teleprompter pages are generated for every approved script | `saga batch` (stops with "waiting for Jaouad's recording") | automatic |
-| **6. Jaouad records the week's voice-overs** (phone, teleprompter page, one take per video, ~1 min each, 48 words max) and **picks his music** (mp3 into `assets/music/`) | | **~10 min for 5 videos** |
+| **6. Jaouad records the week's voice-overs** (phone, teleprompter page, one take per video, ~1 min each, 48 words max) and **picks his music** (added in the editor over `livraison/video.mp4`) | | **~10 min for 5 videos** |
 | 7. Import each recording | `saga voice-import <video> file.m4a` | 1 min |
 | 8. Produce the videos (b-roll, captions, render, subtitles, post pack). **No lip-sync, no avatar.** | `saga batch`, then the Claude Code fulfil skill for Kling jobs | 20-40 min, runs alone |
-| 9. Look at each `final.mp4` once: you are the last quality gate | | 10 min |
-| 10. Schedule from `post.md` (TikTok/Reels: `final.mp4`; YouTube: `final_clean.mp4` + SRT files) | | 15 min |
+| 9. Look at each `livraison/video.mp4` and `miniature.jpg` once: you are the last quality gate | | 10 min |
+| 10. Add the title (`titres-ecran.srt`) and music to `livraison/video.mp4`, then schedule from `post.md` | | 15 min |
 
-**Before posting** any MP4, also one edited outside the pipeline: `saga precheck final.mp4 --caption legende.txt` (errors exit 1; answer the six questions on the contact sheet).
+**Before posting**, check the MP4 you will really upload (your edit of `livraison/video.mp4`): `saga precheck <video.mp4> --caption legende.txt` (errors exit 1; answer the six questions on the contact sheet).
 **After posting:** `saga published <video> --url <link> --ai-label oui|non --caption-file legende.txt --music "<title>"`; `saga status` flags a missing AI label or a caption that differs from the pack.
 **Caption rules** (`saga import-package` refuses a breach): at most 5 hashtags, the series tag, at most 300 characters before the hashtags (aim for 220), no "comment this word" or "tag friends" bait. Aim for one call to action (warning only).
 

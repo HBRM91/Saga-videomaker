@@ -32,27 +32,27 @@ QATRAN : L'ÉTAT DIT STOP
 ```
 1. هاد الغراف المقطرن، ما بقاش خاصو يتصاوب.
 ```
-Ce gobelet au qatran, on ne devrait plus le fabriquer.
+Ce gobelet au qatran : à ne plus fabriquer.
 ```
 2. فيونيو، كتابة الدولة للصناعة التقليدية طلبات يتحبس القطران ففخار الماكلة.
 ```
-En juin, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire. · à l'écran : DEMANDE OFFICIELLE : JUIN 2026
+En juin, l'État a demandé l'arrêt du qatran en poterie alimentaire. · à l'écran : DEMANDE OFFICIELLE : JUIN 2026
 ```
 3. حللو عينات مزوقة بيه، ولقاو فيها الزرنيخ بنسبة عالية.
 ```
-On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic. · à l'écran : ARSENIC DANS LES ÉCHANTILLONS
+Des poteries au qatran, analysées, contenaient beaucoup d'arsenic. · à l'écran : ARSENIC DANS LES ÉCHANTILLONS
 ```
 4. هاد الطلب على القطران، ماشي الفخار كامل.
 ```
-Cette demande vise le qatran, pas toute la poterie. · à l'écran : LA DEMANDE VISE LE QATRAN
+La demande concerne le qatran, pas toute la poterie. · à l'écran : LA DEMANDE VISE LE QATRAN
 ```
 5. قلّب فخار داركم: المقطرن ما تاكل ما تشرب فيه.
 ```
-Vérifie la poterie de la maison : au qatran, on n'y mange pas et on n'y boit pas. · à l'écran : NI BOIRE NI MANGER DEDANS
+Au qatran : ni manger ni boire dedans. · à l'écran : NI BOIRE NI MANGER DEDANS
 ```
 6. صيفطها فالواتساب للي كيبغي الما بالقطران.
 ```
-Envoie-la sur WhatsApp à celui qui aime l'eau au goût de qatran. · à l'écran : ENVOIE SUR WHATSAPP
+Partage sur WhatsApp. · à l'écran : ENVOIE SUR WHATSAPP
 ### TikTok
 ```
 القطران (huile de cade) ففخار الماكلة: كتابة الدولة طلبات يتحبس. عينات لقاو فيها الزرنيخ بنسبة عالية.
@@ -101,31 +101,31 @@ NE CHAUFFE JAMAIS LA BOUTEILLE
 ```
 1. واخا البوطة قربات تسالي، ما تسخنهاش.
 ```
-Même si la bouteille est presque vide, ne la chauffe pas.
+Bouteille de gaz presque vide : ne la chauffe pas.
 ```
 2. لا فالما السخون، لا حدا العافية.
 ```
-Ni dans l'eau chaude, ni près du feu. · à l'écran : NI EAU CHAUDE, NI FEU
+Pas d'eau chaude, et loin du feu. · à l'écran : NI EAU CHAUDE, NI FEU
 ```
 3. وما تميلهاش، وما تنعسهاش على جنبها.
 ```
-Et ne la penche pas, ne la couche pas sur le côté. · à l'écran : NI PENCHÉE, NI COUCHÉE
+Ne la penche pas, ne la couche pas. · à l'écran : NI PENCHÉE, NI COUCHÉE
 ```
 4. هاد الحركات كيجيبو حوادث خطيرة.
 ```
-Ces gestes provoquent des accidents graves. · à l'écran : ACCIDENTS GRAVES
+Risque d'accidents graves. · à l'écran : ACCIDENTS GRAVES
 ```
 5. وزارة الداخلية ووزارة الطاقة حذرو، خليها ديما واقفة.
 ```
-Les ministères de l'Intérieur et de l'Énergie ont mis en garde : garde-la toujours debout. · à l'écran : DEBOUT : AVIS DE 2017
+Deux ministères ont prévenu : garde-la debout. · à l'écran : DEBOUT : AVIS DE 2017
 ```
 6. ملي تسالي، سد البوطة. طفي أي عافية حداك، عاد بدلها.
 ```
-Quand elle est finie, ferme la bouteille. Éteins toute flamme autour, puis change-la. · à l'écran : FERME, AUCUNE FLAMME AUTOUR
+Vide : ferme-la, éteins toute flamme autour, change-la. · à l'écran : FERME, AUCUNE FLAMME AUTOUR
 ```
 7. صيفطها فالواتساب للي كيبدل البوطة فداركم.
 ```
-Envoie-la sur WhatsApp à celui qui change la bouteille chez vous. · à l'écran : ENVOIE À TA FAMILLE
+Partage sur WhatsApp. · à l'écran : ENVOIE À TA FAMILLE
 ### TikTok
 ```
 Bouteille de gaz فالشتا: ما تسخنهاش، ما تميلهاش، ما تنعسهاش. خليها واقفة. صيفط هاد الفيديو لداركم فالواتساب.
@@ -309,11 +309,11 @@ NE CONGÈLE PAS CES POIS CRUS
 ```
 1. هاد الجلبانة، ما تجمدهاش وهي نية.
 ```
-Ces petits pois, ne les congèle pas crus.
+Ne congèle pas ces petits pois crus.
 ```
 2. إنزيمات الخضرة كيقدرو يخسرو البنة واللون والقوام.
 ```
-Des enzymes peuvent abîmer le goût, la couleur et la texture. · à l'écran : GOÛT, COULEUR, TEXTURE
+Des enzymes peuvent abîmer goût, couleur, texture. · à l'écran : GOÛT, COULEUR, TEXTURE
 ```
 3. الما اللي كيغلي كيوقفهم.
 ```
@@ -321,19 +321,19 @@ L'eau bouillante les arrête. · à l'écran : EAU BOUILLANTE D'ABORD
 ```
 4. شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
 ```
-Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie. · à l'écran : PETITS POIS 1 MIN 30
+Par petites quantités. Dès que ça rebout : les pois, une minute trente. · à l'écran : PETITS POIS 1 MIN 30
 ```
 5. اللوبيا الخضرا، تلاتة د الدقايق.
 ```
-Les haricots verts, trois minutes. · à l'écran : HARICOTS VERTS 3 MIN
+Haricots verts : trois minutes. · à l'écran : HARICOTS VERTS 3 MIN
 ```
 6. للما البارد نفس المدة، صفيها وجمدها.
 ```
-Dans l'eau froide la même durée, égoutte et congèle. · à l'écran : EAU FROIDE, MÊME DURÉE
+Puis eau froide, même durée, égoutte, congèle. · à l'écran : EAU FROIDE, MÊME DURÉE
 ```
 7. صيفطها للي كيوجد لرمضان.
 ```
-Envoie-la à celui qui prépare le Ramadan. · à l'écran : ENVOIE SUR WHATSAPP
+Partage sur WhatsApp avant Ramadan. · à l'écran : ENVOIE SUR WHATSAPP
 ### TikTok
 ```
 سلق الخضرة قبل ما تجمدها.

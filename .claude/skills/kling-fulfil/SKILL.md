@@ -51,7 +51,7 @@ The script must be approved first. Never call a model without `model` and, for v
    `curl -s -X POST <upload_url> --form-string "ticket=<ticket>" -F "file=@<path>;type=<mime>"` -> `data.url`. Reuse URLs.
 6. Download the result (`urlWithoutWatermark` when present) to `<dir>/<job.out>` (create `clips/`). URLs expire in 24 h.
    The clip's own audio is ignored by the renderer; no need to mute.
-7. When every job file exists: `saga make <project>` (renders, captions, post pack). Show the user `final.mp4` frames and the post pack.
+7. When every job file exists: `saga make <project>` (renders, captions, post pack). Send the user the files of `livraison/` (raw video, subtitle files, thumbnail) and the post pack.
 
 ## Quality gates before you hand over
 - **Format du produit reconnaissable, jamais un produit réel** (règle du 6 déc. 2026): avant de soumettre, relis chaque prompt: pas d'emballage générique sans indice (« plain unbranded sachet »), pas de marque. Décris la forme et le contenu de la catégorie (pot de cumin moulu + graines, bouteille d'huile neutre…). Après génération, rejette un plan où la catégorie n'est pas identifiable ou où une marque / un texte lisible apparaît.

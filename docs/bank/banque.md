@@ -2809,27 +2809,27 @@ Sources : https://choice.com.au/food-and-drink/groceries/snack-foods/articles/ca
 **Script complet**
 
 1. _(plan)_ هاد المجمر وسط الدار يقدر يقتل.
-   - repère FR : Ce brasero, dans la maison, peut tuer.
+   - repère FR : À l'intérieur, ce brasero peut tuer.
 2. _(plan)_ كيطلع غاز ما كيبانش وما كيتشمش.
-   - repère FR : Il dégage un gaz qu'on ne voit pas et qu'on ne sent pas.
+   - repère FR : Son gaz : invisible, inodore.
    - à l'écran : `MONOXYDE DE CARBONE`
 3. _(plan)_ واخا تحل الشرجم، ما تشعلش المجمر لداخل.
-   - repère FR : Même fenêtre ouverte, n'allume pas le majmar à l'intérieur.
+   - repère FR : Jamais de majmar dedans, même fenêtre ouverte.
    - à l'écran : `MÊME FENÊTRE OUVERTE : NON`
 4. _(plan)_ وما تدخّلش المجمر للدار، واخا يبان طفى.
-   - repère FR : Et ne rentre pas le majmar, même s'il a l'air éteint.
+   - repère FR : Même s'il semble éteint, laisse-le dehors.
    - à l'écran : `MÊME « ÉTEINT » : DEHORS`
 5. _(plan)_ وما تنعسش والمجمر شاعل.
-   - repère FR : Et ne dors pas quand le majmar est allumé.
+   - repère FR : Ne dors pas s'il est allumé.
    - à l'écran : `NE DORS PAS AVEC`
 6. _(plan)_ إلا ضركم الراس ولا دختو، حلو البيبان وخرجو.
-   - repère FR : Mal de tête ou vertige : ouvrez les portes et sortez.
+   - repère FR : Mal de tête, vertige : aérez, sortez tous.
    - à l'écran : `MAL DE TÊTE, VERTIGE : SORTEZ`
 7. _(plan)_ وعيطو على 15 ولا مركز التسمم.
-   - repère FR : Et appelez le 15 ou le Centre Anti Poison.
+   - repère FR : Appelez le 15 ou le Centre Antipoison.
    - à l'écran : `15 OU 0801 000 180`
 8. _(plan)_ صيفطها لداركم فالواتساب.
-   - repère FR : Envoie-la à ta famille sur WhatsApp.
+   - repère FR : Partage sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web). Sources rouvertes les 26 et 27/12/2026 ; nouveau titre et nouvelle première image. À relire par Jaouad.
@@ -5235,21 +5235,21 @@ Sources : https://www.onssa.gov.ma/wp-content/uploads/2022/11/DEC.2-12-389.FR_.c
 **Script complet**
 
 1. _(plan)_ هاد الغراف المقطرن، ما بقاش خاصو يتصاوب.
-   - repère FR : Ce gobelet au qatran, on ne devrait plus le fabriquer.
+   - repère FR : Ce gobelet au qatran : à ne plus fabriquer.
 2. _(plan)_ فيونيو، كتابة الدولة للصناعة التقليدية طلبات يتحبس القطران ففخار الماكلة.
-   - repère FR : En juin, le secrétariat d'État à l'Artisanat a demandé l'arrêt du qatran dans la poterie alimentaire.
+   - repère FR : En juin, l'État a demandé l'arrêt du qatran en poterie alimentaire.
    - à l'écran : `DEMANDE OFFICIELLE : JUIN 2026`
 3. _(plan)_ حللو عينات مزوقة بيه، ولقاو فيها الزرنيخ بنسبة عالية.
-   - repère FR : On a analysé des échantillons décorés avec, et on y a trouvé un taux élevé d'arsenic.
+   - repère FR : Des poteries au qatran, analysées, contenaient beaucoup d'arsenic.
    - à l'écran : `ARSENIC DANS LES ÉCHANTILLONS`
 4. _(plan)_ هاد الطلب على القطران، ماشي الفخار كامل.
-   - repère FR : Cette demande vise le qatran, pas toute la poterie.
+   - repère FR : La demande concerne le qatran, pas toute la poterie.
    - à l'écran : `LA DEMANDE VISE LE QATRAN`
 5. _(plan)_ قلّب فخار داركم: المقطرن ما تاكل ما تشرب فيه.
-   - repère FR : Vérifie la poterie de la maison : au qatran, on n'y mange pas et on n'y boit pas.
+   - repère FR : Au qatran : ni manger ni boire dedans.
    - à l'écran : `NI BOIRE NI MANGER DEDANS`
 6. _(plan)_ صيفطها فالواتساب للي كيبغي الما بالقطران.
-   - repère FR : Envoie-la sur WhatsApp à celui qui aime l'eau au goût de qatran.
+   - repère FR : Partage sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
@@ -5291,24 +5291,24 @@ Sources : https://snrtnews.com/article/154306 · https://lematin.ma/societe/le-c
 **Script complet**
 
 1. _(plan)_ واخا البوطة قربات تسالي، ما تسخنهاش.
-   - repère FR : Même si la bouteille est presque vide, ne la chauffe pas.
+   - repère FR : Bouteille de gaz presque vide : ne la chauffe pas.
 2. _(plan)_ لا فالما السخون، لا حدا العافية.
-   - repère FR : Ni dans l'eau chaude, ni près du feu.
+   - repère FR : Pas d'eau chaude, et loin du feu.
    - à l'écran : `NI EAU CHAUDE, NI FEU`
 3. _(plan)_ وما تميلهاش، وما تنعسهاش على جنبها.
-   - repère FR : Et ne la penche pas, ne la couche pas sur le côté.
+   - repère FR : Ne la penche pas, ne la couche pas.
    - à l'écran : `NI PENCHÉE, NI COUCHÉE`
 4. _(plan)_ هاد الحركات كيجيبو حوادث خطيرة.
-   - repère FR : Ces gestes provoquent des accidents graves.
+   - repère FR : Risque d'accidents graves.
    - à l'écran : `ACCIDENTS GRAVES`
 5. _(plan)_ وزارة الداخلية ووزارة الطاقة حذرو، خليها ديما واقفة.
-   - repère FR : Les ministères de l'Intérieur et de l'Énergie ont mis en garde : garde-la toujours debout.
+   - repère FR : Deux ministères ont prévenu : garde-la debout.
    - à l'écran : `DEBOUT : AVIS DE 2017`
 6. _(plan)_ ملي تسالي، سد البوطة. طفي أي عافية حداك، عاد بدلها.
-   - repère FR : Quand elle est finie, ferme la bouteille. Éteins toute flamme autour, puis change-la.
+   - repère FR : Vide : ferme-la, éteins toute flamme autour, change-la.
    - à l'écran : `FERME, AUCUNE FLAMME AUTOUR`
 7. _(plan)_ صيفطها فالواتساب للي كيبدل البوطة فداركم.
-   - repère FR : Envoie-la sur WhatsApp à celui qui change la bouteille chez vous.
+   - repère FR : Partage sur WhatsApp.
    - à l'écran : `ENVOIE À TA FAMILLE`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 27/12/2026). À relire par Jaouad.
@@ -5459,24 +5459,24 @@ Sources : https://almostahlik.ma/pdf/Fiche%20Pratique%20Affichage%20prix.pdf · 
 **Script complet**
 
 1. _(plan)_ هاد الجلبانة، ما تجمدهاش وهي نية.
-   - repère FR : Ces petits pois, ne les congèle pas crus.
+   - repère FR : Ne congèle pas ces petits pois crus.
 2. _(plan)_ إنزيمات الخضرة كيقدرو يخسرو البنة واللون والقوام.
-   - repère FR : Des enzymes peuvent abîmer le goût, la couleur et la texture.
+   - repère FR : Des enzymes peuvent abîmer goût, couleur, texture.
    - à l'écran : `GOÛT, COULEUR, TEXTURE`
 3. _(plan)_ الما اللي كيغلي كيوقفهم.
    - repère FR : L'eau bouillante les arrête.
    - à l'écran : `EAU BOUILLANTE D'ABORD`
 4. _(plan)_ شوية فالمرة. ملي يرجع يغلي، الجلبانة دقيقة ونص.
-   - repère FR : Par petites quantités. Dès que l'eau rebout : les petits pois, une minute et demie.
+   - repère FR : Par petites quantités. Dès que ça rebout : les pois, une minute trente.
    - à l'écran : `PETITS POIS 1 MIN 30`
 5. _(plan)_ اللوبيا الخضرا، تلاتة د الدقايق.
-   - repère FR : Les haricots verts, trois minutes.
+   - repère FR : Haricots verts : trois minutes.
    - à l'écran : `HARICOTS VERTS 3 MIN`
 6. _(plan)_ للما البارد نفس المدة، صفيها وجمدها.
-   - repère FR : Dans l'eau froide la même durée, égoutte et congèle.
+   - repère FR : Puis eau froide, même durée, égoutte, congèle.
    - à l'écran : `EAU FROIDE, MÊME DURÉE`
 7. _(plan)_ صيفطها للي كيوجد لرمضان.
-   - repère FR : Envoie-la à celui qui prépare le Ramadan.
+   - repère FR : Partage sur WhatsApp avant Ramadan.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 28/12/2026). À relire par Jaouad.
@@ -5625,24 +5625,24 @@ Sources : https://www.sgg.gov.ma/BO/FR/2873/2026/BO_7480_fr.pdf · https://www.s
 **Script complet**
 
 1. _(plan)_ هاد القرعة ما فيهاش الما، فيها جافيل.
-   - repère FR : Cette bouteille ne contient pas d'eau : c'est de la javel.
+   - repère FR : Dans cette bouteille d'eau, de la javel.
 2. _(plan)_ الدري الصغير يقدر يسحاب ليه ما، ويشرب منها.
-   - repère FR : Un petit enfant peut croire que c'est de l'eau et boire.
+   - repère FR : Un enfant peut la boire.
    - à l'écran : `UN ENFANT PEUT BOIRE`
 3. _(plan)_ خلي جافيل والما القاطع فالقراعي ديالهم، بعاد على الدراري.
-   - repère FR : Laisse la javel et l'esprit de sel dans leurs bouteilles d'origine, loin des enfants.
+   - repère FR : Javel, esprit de sel : bouteille d'origine, loin des enfants.
    - à l'écran : `SA BOUTEILLE D'ORIGINE, HORS DE PORTÉE`
 4. _(plan)_ وإلا شرب منها، ما تحاولش تقيّيه.
-   - repère FR : Et s'il en a bu, n'essaie pas de le faire vomir.
+   - repère FR : S'il en boit, ne le fais pas vomir.
    - à l'écran : `NE FAIS PAS VOMIR`
 5. _(plan)_ وما تعطيه والو يشربو، لا حليب لا زيت.
-   - repère FR : Et ne lui donne rien à boire : ni lait ni huile.
+   - repère FR : Ne lui donne rien, ni lait, ni huile.
    - à l'écran : `NI LAIT NI HUILE`
 6. _(plan)_ عيط لمركز التسمم وديه دغيا للمستعجلات.
-   - repère FR : Appelle le Centre Anti Poison et emmène-le vite aux urgences.
+   - repère FR : Appelle le Centre Antipoison, emmène-le aux urgences.
    - à l'écran : `CENTRE ANTIPOISON 0801 000 180`
 7. _(plan)_ صيفطها فالواتساب للي فالدار.
-   - repère FR : Envoie-la sur WhatsApp à ceux de la maison.
+   - repère FR : Partage sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.
@@ -5683,21 +5683,21 @@ Sources : https://www.capm-sante.ma/uploads/documents/46.pdf · https://www.sant
 **Script complet**
 
 1. _(plan)_ هاد العظمة ديال التمر وسط تاكلا ماشي غلط.
-   - repère FR : Ce noyau de datte au milieu de la tagoula n'est pas une erreur.
+   - repère FR : Ce noyau de datte dans la tagoula n'est pas une erreur.
 2. _(plan)_ فبعض العائلات كيخبيوها فليلة يناير، واللي لقاها كيقولو محظوظ.
-   - repère FR : Dans certaines familles, on le cache pour Yennayer, et celui qui le trouve est dit chanceux.
+   - repère FR : Pour Yennayer, certains le cachent. Le trouver porterait chance.
    - à l'écran : `QUI LE TROUVE : CHANCEUX`
 3. _(plan)_ ولكن الدراري ديال خمس سنين ولا قل، ياكلو بلا عظم.
-   - repère FR : Mais les enfants de cinq ans et moins mangent sans noyau.
+   - repère FR : Les enfants jusqu'à cinq ans, sans noyau.
    - à l'écran : `JUSQU'À 5 ANS : SANS NOYAU`
 4. _(plan)_ عمر طبسيل الصغير قبل ما تخبي العظمة.
-   - repère FR : Sers l'assiette du petit avant de cacher le noyau.
+   - repère FR : Sers le petit avant de cacher le noyau.
    - à l'écran : `SERS L'ENFANT AVANT`
 5. _(plan)_ وقول للكل: كاينة عظمة، ردو البال لسنانكم.
-   - repère FR : Et dis à tout le monde : il y a un noyau, attention à vos dents.
+   - repère FR : Préviens tout le monde du noyau : attention aux dents.
    - à l'écran : `ATTENTION AUX DENTS`
 6. _(plan)_ صيفطها فالواتساب للعائلة.
-   - repère FR : Envoie-la à la famille sur WhatsApp.
+   - repère FR : Partage sur WhatsApp.
    - à l'écran : `ENVOIE SUR WHATSAPP`
 
 **Vérification :** `validé` — Rédigé et vérifié par Claude (recherche web, 29/12/2026). À relire par Jaouad.

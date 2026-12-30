@@ -27,7 +27,7 @@ audience:
 # Language policy. Moroccans speak Darija: a Modern-Standard-Arabic voice (like the "6 métiers" video)
 # sounds like a news bulletin and under-performs. Darija voice + Arabic-script captions + short French keywords on screen.
 language:
-  default: ary
+  default: fr                     # voice language of every generation (user, 30 Dec 2026); Darija stays available
   spoken:
     ary: "Darija marocaine naturelle (Casablanca/Rabat), lettres arabes. Mots français courants autorisés (food cost, label, bio...). PAS de fusha."
     fr:  "Français oral simple, tutoiement, phrases courtes."

@@ -56,6 +56,7 @@ On n'investit donc rien dans l'audio : pas de voix premium, pas de lip-sync, pas
 
 - Aucun lip-sync dans ce format (pas d'avatar) : **plus de dépense HeyGen/ElevenLabs vidéo**.
 - Les **sous-titres** restent des données séparées : `final_clean.mp4` (sans texte de sous-titre) + `subtitles/*.srt` pour YouTube ; les sous-titres darija brûlés sont une **variante de rendu**.
+- **Livraison (depuis le 30 déc. 2026)** : dossier `livraison/` = vidéo brute en voix française (aucun texte, aucune musique), `sous-titres_fr.srt`, `titres-ecran.srt` (titre et mots-clés minutés), `miniature.jpg`.
 - **Kling** : ≈ durée x 8 crédits (~200 crédits pour 21 s, plans d'environ 3 s). Réutiliser les plans génériques (mains qui retournent un paquet, macro d'étiquette, pinces) depuis `assets/broll/`.
 - Export 1080x1920 (le pipeline) puis version 720p si le poids compte (`ffmpeg -vf scale=720:1280`).
 

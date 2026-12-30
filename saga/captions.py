@@ -239,6 +239,20 @@ def _hook_events(script: dict, hook_langs: list[str] | None = None, cover: bool 
     return ev
 
 
+def titles_srt(script: dict, timeline: dict, lang: str = "fr") -> str:
+    """Hook title + on-screen keywords as their own SRT: the raw video carries no text, the editor adds it from this file."""
+    cs = []
+    for sc, tsc in zip(script["scenes"], timeline["scenes"]):
+        kw = (sc.get("on_screen") or "").strip()
+        if kw and tsc["n"] > 1:
+            cs.append({"start": tsc["start"] + 0.1, "end": tsc["end"], "text": kw})
+    title = ((script.get("hook_title") or {}).get(lang) or "").strip()
+    if title:
+        end = float(config.settings()["render"].get("hook_seconds", 2.4))
+        cs.insert(0, {"start": 0.0, "end": min([end] + [c["start"] for c in cs]), "text": title})
+    return to_srt(cs)
+
+
 def hook_ass(script: dict, out: Path) -> Path:
     """ASS file with only the hook title, at time 0 (1080x1920): burned on the cover image."""
     out.write_text(_header() + "\n".join(_hook_events(script, cover=True)) + "\n", encoding="utf-8")

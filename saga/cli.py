@@ -8,7 +8,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from . import __version__, bank, captions, config, db, ideas, learn, llm, pipeline, plan as planner, products, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
+from . import __version__, bank, captions, config, db, deliver, ideas, learn, llm, pipeline, plan as planner, products, render as rnd, script as scr, shots as sh, stills, store, studio, visuals, voice
 
 
 def _p(ref: str) -> store.Project:
@@ -182,6 +182,7 @@ def cmd_import_subtitles(a) -> None:
     store.write_json(sub / "translations.json", cache)
     done = captions.export_subtitles(p, list(cache))
     print("subtitles written for:", ", ".join(done), f"-> {sub}")
+    deliver.refresh(p)
 
 
 def cmd_lint(a) -> None:
@@ -224,12 +225,18 @@ def cmd_subtitles(a) -> None:
     print("subtitles written for:", ", ".join(done), f"-> {p.path('subtitles')}")
     for lang in [x for x in (a.burn or "").split(",") if x]:
         print("burned:", rnd.variant(p, lang))
+    deliver.refresh(p)
 
 
 def cmd_render(a) -> None:
     p = _p(a.project)
     captions.build(p)
     print(rnd.render(p))
+    deliver.refresh(p)
+
+
+def cmd_deliver(a) -> None:
+    print(deliver.build(_p(a.project)))
 
 
 def cmd_clips(a) -> None:
@@ -423,7 +430,8 @@ def cmd_db(a) -> None:
 
 
 def cmd_load_bank(a) -> None:
-    print(f"{bank.load_bank(Path(a.bundle), a.lang, a.rank)} scripts loaded as projects (pending approval)")
+    lang = a.lang or deliver.voice_lang()
+    print(f"{bank.load_bank(Path(a.bundle), lang, a.rank)} scripts loaded as projects (pending approval), voice: {lang}")
 
 
 def cmd_status(a) -> None:
@@ -477,6 +485,7 @@ def main(argv: list[str] | None = None) -> None:
     sp = add("subtitles", cmd_subtitles, "write SRT/VTT/ASS per language (+ optional burned-in versions)")
     sp.add_argument("project"); sp.add_argument("--langs", default="fr,en"); sp.add_argument("--burn", help="comma list, e.g. fr,en")
     sp = add("render", cmd_render, "re-render final.mp4 / final_clean.mp4"); sp.add_argument("project")
+    sp = add("deliver", cmd_deliver, "rebuild livraison/: raw video, subtitle files, thumbnail (free)"); sp.add_argument("project")
     sp = add("clips", cmd_clips, "generate pending clips only"); sp.add_argument("project")
     sp = add("jobs", cmd_jobs, "list pending clip jobs (for the Kling fulfil skill)"); sp.add_argument("project")
     sp.add_argument("--over-cap", action="store_true", help="exceed the Kling credit cap of this video")
@@ -506,8 +515,8 @@ def main(argv: list[str] | None = None) -> None:
     sp.add_argument("-n", type=int, default=50); sp.add_argument("--workers", type=int, default=5)
     sp.add_argument("--out", default="docs/bank"); sp.add_argument("--skip-scripts", action="store_true")
     sp.add_argument("--reuse", action="store_true", help="curate from the candidates already in the bank (no new idea generation)")
-    sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle (--lang fr: French voice-over draft; --rank N: only those)")
-    sp.add_argument("bundle"); sp.add_argument("--lang", choices=["fr"], default=None); sp.add_argument("--rank", type=int, nargs="*", default=None)
+    sp = add("load-bank", cmd_load_bank, "recreate projects from a banque.json bundle (French voice by default, --lang ary for Darija; --rank N: only those)")
+    sp.add_argument("bundle"); sp.add_argument("--lang", choices=["fr", "ary"], default=None); sp.add_argument("--rank", type=int, nargs="*", default=None)
     sp = add("studio", cmd_studio, "validate docs/studio/studio.json and write the web studio data (docs/bank/site/studio.json)")
     sp.add_argument("--out", default="docs/bank/site")
     sp = add("db", cmd_db, "rebuild the database of every script in the website (`saga db <words>` searches it)")

@@ -128,7 +128,9 @@ def make_cover(proj: store.Project) -> Path:
     mask = Image.linear_gradient("L").rotate(180).resize((1080, 760)).point(lambda v: int(v * 0.55))
     im.paste(shade.crop((0, 0, 1080, 760)), (0, 0), mask)
     out = proj.path("cover.jpg")
-    ass = captions.hook_ass(proj.script, proj.path("cover.ass"))     # libass: font fallback for '%' and French in Darija titles
+    title = proj.script.get("hook_title") or {}
+    wanted = {x: title[x] for x in config.settings()["delivery"]["cover_langs"] if title.get(x)}   # none: every language
+    ass = captions.hook_ass(dict(proj.script, hook_title=wanted or title), proj.path("cover.ass"))     # libass: font fallback for '%' and French in Darija titles
     plain = proj.path("cover_plain.png")
     im.save(plain)
     media.run(["ffmpeg", "-y", "-v", "error", "-i", plain.name, "-vf",
@@ -167,7 +169,10 @@ def build(proj: store.Project, copy: dict | None = None) -> dict:
         print("  attention :", w)
     plat = config.platforms()
     ai_flag = needs_ai_label(s)
-    post = {"project": proj.id, "title": s["title"], "video": "final.mp4", "cover": "cover.jpg",
+    voice_source = str((store.read_json(proj.path("voice", "timeline.json"), {}) or {}).get("source", ""))
+    post = {"project": proj.id, "title": s["title"], "voice_source": voice_source, 
+            "video": "final.mp4" if voice_source == "native" else "livraison/video.mp4",
+            "cover": "cover.jpg" if voice_source == "native" else "livraison/miniature.jpg",
             "schedule": _schedule(proj), "copy": copy,
             "subtitles": sorted(x.stem for x in proj.path("subtitles").glob("*.srt")) if proj.path("subtitles").exists() else [], "ai_disclosure_required": ai_flag,
             "ai_disclosure_steps": {k: plat[k]["ai_label"] for k in ("tiktok", "instagram_reels", "youtube_shorts")} if ai_flag else {}}
@@ -198,11 +203,22 @@ def _post_md(p: dict) -> str:
     else:
         L += ["## 0. Étiquette IA", "Pas nécessaire pour les images (tous les plans sont filmés). L'activer quand même si la voix est générée par IA.", ""]
     subs = p.get("subtitles") or []
-    L += ["## Musique", "Musique choisie : ______________________ (à noter après publication avec `--music`)", "",
-          "## Quel fichier pour quelle plateforme",
-          "- **TikTok / Instagram Reels** : `final.mp4` (sous-titres incrustés, langue principale). Autres langues : `final_<langue>.mp4` s'il existe, idéalement sur un compte dans cette langue.",
-          "- **YouTube Shorts** : `final_clean.mp4` (SANS sous-titres incrustés) + les fichiers de sous-titres dans YouTube Studio -> Sous-titres -> Ajouter une langue -> Importer un fichier : "
-          + (", ".join(f"`subtitles/{x}.srt`" for x in subs) or "(lancer `saga subtitles`)") + ".", ""]
+    L += ["## Musique", "Musique choisie : ______________________ (à noter après publication avec `--music`)", ""]
+    if p.get("voice_source") == "native":
+        L += ["## COUPE GUIDE : NE PAS PUBLIER",
+              "La voix vient du moteur vidéo et peut se tromper sur les chiffres. Il n'y a pas de dossier de livraison : "
+              "enregistrer la voix, puis `saga voice-import` et `saga make`.", ""]
+    else:
+        if p.get("voice_source") == "tts":
+            L += ["## Voix provisoire",
+                  "La voix est une synthèse. La remplacer par la voix de Jaouad avant publication (`saga voice-import`, puis `saga make`).", ""]
+        L += ["## Fichiers livrés (dossier `livraison/`)",
+              "- `video.mp4` : vidéo brute, sans aucun texte, avec la voix seule (la musique est à ajouter).",
+              "- Sous-titres : " + (", ".join(f"`sous-titres_{x}.srt`" for x in subs) or "(dans `livraison/`)") + ".",
+              "- `titres-ecran.srt` : le titre et les mots-clés géants, avec leur minutage.",
+              "- `miniature.jpg` : la couverture du reel.", "",
+              "**Avant de publier :** ajouter le titre dès la première image et les mots-clés (fichier `titres-ecran.srt`), puis la musique.",
+              "Sur YouTube, les fichiers de sous-titres s'importent dans YouTube Studio -> Sous-titres.", ""]
     L += ["## TikTok", *_fence(_caption_block(tt)), f"Commentaire épinglé : {tt.get('pinned_comment', '')}", "",
           "## Instagram Reels", *_fence(_caption_block(ig)), f"Texte alternatif : {ig.get('alt_text', '')}", "",
           "## YouTube Shorts", "Titre :", *_fence(yt.get("title", "")), "Description :", *_fence(yt.get("description", "")),
@@ -307,6 +323,8 @@ def precheck(video: Path, caption_file: Path | None = None) -> dict:
             raise SystemExit(f"Fichier introuvable : {f}")
     media.need_ffmpeg()
     errors, warnings = render.verify(video), []
+    folder = video.resolve().parent
+    project = folder.parent if folder.name == store.DELIVERY else folder
     length = media.duration(video)
     if length > 30:
         warnings.append(f"la vidéo dure {length:.1f} s : plus de 30 s")
@@ -316,11 +334,11 @@ def precheck(video: Path, caption_file: Path | None = None) -> dict:
     elif cut > 3.0:
         warnings.append(f"premier changement de plan à {cut:.1f} s : après 3 s")
     if caption_file:
-        series = (store.read_json(video.parent / "script.json", {}) or {}).get("series")
+        series = (store.read_json(project / "script.json", {}) or {}).get("series")
         e, w = lint_caption(Path(caption_file).read_text(encoding="utf-8-sig"), [], series, "Légende")
         errors, warnings = errors + e, warnings + w
-    ass = video.parent / "captions.ass"
+    ass = project / "captions.ass"
     times = [0.0, 1.0, 3.0] + (_numbered_captions(ass) if ass.exists() else [])
-    sheet = video.with_name(f"{video.stem}_precheck.jpg")
+    sheet = (project if folder.name == store.DELIVERY else video.parent) / f"{video.stem}_precheck.jpg"
     _sheet(video, times, length, sheet)
     return {"errors": errors, "warnings": warnings, "frames": times, "sheet": sheet}

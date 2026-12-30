@@ -76,6 +76,10 @@ captions:
 budget:
   max_usd_per_video: 3.0          # `saga make` refuses to start above this estimate (override with --force)
 
+delivery:                         # standing model for every video (user, 30 Dec 2026): raw video + subtitle files + thumbnail
+  voice_lang: fr                  # spoken language of new videos (load-bank default; `--lang ary` for Darija)
+  cover_langs: [fr]               # language of the title on the thumbnail
+
 subtitles:
   langs: [fr, en]                 # SRT/VTT/ASS are written for the speech language + these (translated, same timing)
   burn: []                        # also render final_<lang>.mp4 with captions burned in (e.g. [fr] for a French TikTok account)

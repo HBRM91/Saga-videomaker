@@ -44,7 +44,7 @@ def test_auto_approve_policy_only_for_low_risk_and_passed_factcheck(fake_llm):
 
 
 def test_localize_keeps_structure_and_requires_new_approval(fake_llm):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     scr.approve(proj)
 
     class Loc(FakeLLM):

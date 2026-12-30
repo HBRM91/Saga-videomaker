@@ -28,7 +28,7 @@ saga review                      # read them; fix wording in output/<id>/script.
 saga approve --all
 saga batch                       # voice + clips + captions + render + post packs
 ```
-Each video ends up in `output/<date>_<slug>/` with `final.mp4`, `cover.jpg`, `post.md` (copy, hashtags, AI-label steps), `review.md`.
+Each video ends up in `output/<date>_<slug>/`. What you hand over is its `livraison/` folder: `video.mp4` (raw: no burned text, French voice, no music), `sous-titres_fr.srt`, `titres-ecran.srt` (on-screen title and keywords, timed) and `miniature.jpg`. The project also keeps `post.md` (copy, hashtags, AI-label steps) and `review.md`.
 
 ## Session mode: you give the idea, Claude makes it
 By default (`llm.provider: session` in `config/settings.yaml`) no text model is called through an API. You run Claude Code in this repository, say
@@ -82,12 +82,13 @@ Use it through Claude Code: `saga make` stops with the list of clip jobs, then a
 (`.claude/skills/kling-fulfil/SKILL.md`), then `saga make` again.
 
 ### Subtitles: one clean master, many languages
-The caption data is language-neutral. Every video produces:
+The caption data is language-neutral. What you publish from is `livraison/`; the other files are previews and variants:
 
 | File | Use |
 |---|---|
-| `final.mp4` | captions burned in (speech language): **TikTok / Reels**, where most people watch muted and burned-in styling drives retention |
-| `final_clean.mp4` + `subtitles/<lang>.srt` | **YouTube Shorts**: upload the clean video and one SRT per language; viewers pick their language and you can translate title/description natively |
+| `livraison/video.mp4` + the SRT files + `miniature.jpg` | **the handover**, for every platform: add the title and keywords (`titres-ecran.srt`) and the music in your editor |
+| `final.mp4` | preview with captions burned in (speech language) |
+| `final_clean.mp4` | preview without text, with the music bed |
 | `subtitles/<lang>.vtt`, `.ass` | other players / re-burning |
 | `final_<lang>.mp4` (`saga subtitles <video> --burn fr`) | same footage and voice with burned captions in another language (~40 s, no re-render of the footage), ideally for a language-specific account |
 

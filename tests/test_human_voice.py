@@ -45,7 +45,7 @@ def total_len():
 
 
 def test_make_waits_for_the_recording_and_writes_a_teleprompter(human):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     scr.approve(proj)
     assert pipeline.make(proj) == "waiting-voice"
     html = proj.path("recording", "teleprompter.html").read_text(encoding="utf-8")
@@ -55,7 +55,7 @@ def test_make_waits_for_the_recording_and_writes_a_teleprompter(human):
 
 
 def test_single_recording_is_cut_into_scenes_and_the_video_is_finished(human, monkeypatch, tmp_path):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     scr.approve(proj)
     rec = tmp_path / "jaouad.wav"
     tone(rec, total_len())
@@ -73,12 +73,12 @@ def test_single_recording_is_cut_into_scenes_and_the_video_is_finished(human, mo
     # the caption-free file has the same length as the captioned one and no burned subtitles pass
     assert abs(media.duration(proj.path("final.mp4")) - media.duration(proj.path("final_clean.mp4"))) < 0.2
     post = proj.path("post.md").read_text(encoding="utf-8")
-    assert "final_clean.mp4" in post and "subtitles/fr.srt" in post
+    assert "livraison/" in post and "sous-titres_fr.srt" in post and "miniature.jpg" in post
 
 
 def test_burned_variant_in_another_language_reuses_the_base_render(human, monkeypatch, tmp_path):
     from saga import render
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     scr.approve(proj)
     rec = tmp_path / "j.wav"
     tone(rec, total_len())
@@ -92,7 +92,7 @@ def test_burned_variant_in_another_language_reuses_the_base_render(human, monkey
 
 
 def test_one_file_per_scene(human, tmp_path):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     files = []
     for i in range(len(SCRIPT["scenes"])):
         f = tmp_path / f"s{i}.wav"
@@ -105,7 +105,7 @@ def test_one_file_per_scene(human, tmp_path):
 
 
 def test_recording_that_misses_a_scene_is_rejected_with_a_clear_message(human, monkeypatch, tmp_path):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     rec = tmp_path / "j.wav"
     tone(rec, total_len())
     fake_stt(monkeypatch, skip_scene=3)
@@ -137,7 +137,7 @@ def talking_clip(path, speech_s, total_s, color):
 
 
 def test_guide_cut_uses_engine_speech_and_cuts_avatar_scenes_from_the_clips(human, monkeypatch, tmp_path):
-    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]))
+    proj = scr.write(ideas.pick(ideas.generate(n=1)[0]["id"]), "ary")
     scr.approve(proj)
     c1, c2 = tmp_path / "a.mp4", tmp_path / "b.mp4"
     talking_clip(c1, 5.0, 8.0, "red")      # scenes 1-4 spoken in the first 5 s, then 3 s of silence (must be trimmed)

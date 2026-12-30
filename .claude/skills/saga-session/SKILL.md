@@ -27,9 +27,9 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
 1. **Read the editorial brain** (once per session): `saga/prompts/script.md` (rules + JSON schema), `saga/prompts/hooks.md`,
    `config/brand.yaml` (guardrails), `config/series.yaml` (pick the series), `config/market_morocco.md`, `config/voice_samples.md`.
 2. **Write the script JSON** in `scratchpad/<slug>.json` following the schema of `script.md`:
-   `title, series, language (ary), hook_title{fr,ary}, scenes[{role,visual,text,on_screen,broll_prompt}], claims[], needs_expert_review, search_keywords`.
-   Darija in Arabic script (Casablanca spoken style, Latin loan-words), sentences <= 11 words, 6-8 scenes, **all b-roll (no avatar, every series is `avatar: none`)**, <= 48 words in total, `hook_title.fr` + an `on_screen` keyword (French CAPS, 2-5 words) on every scene, hook first, voice-over sign-off/question last (docs/FORMAT_REFLEXE.md).
-   Add `fr_reference` (one French line per scene, for Jaouad) and `idea` / `verify` notes (French).
+   `title, series, language (fr; ary only when the user asks for Darija), hook_title{fr,ary}, scenes[{role,visual,text,on_screen,broll_prompt}], claims[], needs_expert_review, search_keywords`.
+   Spoken French (tutoiement, short lines; in a Darija script: Arabic script, Casablanca style), sentences <= 11 words, 6-8 scenes, **all b-roll (no avatar, every series is `avatar: none`)**, <= 48 words in total, `hook_title.fr` + an `on_screen` keyword (French CAPS, 2-5 words) on every scene, hook first, voice-over sign-off/question last (docs/FORMAT_REFLEXE.md).
+   In a Darija script, add `fr_reference` (one French line per scene). Add `idea` / `verify` notes (French).
 2b. **Format du produit dans chaque plan**: les `broll_prompt` décrivent la forme et le contenu typiques de la catégorie (pot, sachet kraft transparent, bouteille, brique), reconnaissables sans sous-titre, **sans marque, sans logo, sans texte lisible, jamais un vrai produit** (voir `docs/PROMPTS.md` § 1b).
 3. **Fact-check it yourself, every scene**, not only the listed claims: WebSearch (or Firecrawl search) primary sources (FSA, USDA/FSIS, CDC, ONSSA, COI, EU texts).
    Check: numbers, temperatures (°C), health wording, internal consistency between scenes, home tests state their limit.
@@ -37,7 +37,7 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
    `"factcheck": {"verdict": "pass|revise|block", "claims": [{"claim","status": supported|partly|unsupported|false|risky,"note","sources":[...]}], "issues": [], "sources": [urls], "required_disclaimer": ""}`.
    `block` means do not produce it. High-risk topics (`vrai_faux`, meat re-freezing, CO/charcoal, parasites, medical) always need Jaouad/expert validation: set `needs_expert_review: true`.
 4. `saga lint <file>.json` -> fix errors, read warnings. Then `saga import-script <file>.json [--idea <id>]` -> creates `output/<date>_<slug>/` with `review.md`.
-5. **Show the user** the script (Darija + French reference), the fact-check verdict with sources and the open points. **Stop and wait for approval**:
+5. **Show the user** the script (the spoken French lines), the fact-check verdict with sources and the open points. **Stop and wait for approval**:
    `saga approve <project>` only after the user says yes. Never approve a `block`.
 
 ## After approval
@@ -51,7 +51,7 @@ Anything addressed to Jaouad (notes, teleprompter, banners) is **French only**; 
      import: `saga import-package <project> post_copy.json`. Darija + French search words in the first line; no medical claims; reflect any disclaimer.
    - **Subtitle translations** -> `subs.json` = `{"fr": {"hook_title","scenes":[{"text","on_screen"}]}, "en": {...}}` following `saga/prompts/subs.md`
      (same scene count, numbers/units unchanged, no `[tags]`); import: `saga import-subtitles <project> subs.json`.
-   - Then `saga make <project>` again (it does not re-render a finished video) -> `final.mp4`, `final_clean.mp4`, `subtitles/*.srt`, `cover.jpg`, `post.md`.
+   - Then `saga make <project>` again (it does not re-render a finished video) -> `livraison/` (raw video, subtitle files, thumbnail), `post.md`.
 10. Keep the AI-disclosure checklist in every post pack. Report to the user: files, what was spent (Kling credits), what Jaouad must still check.
 
 ## Ideas (no script yet)
@@ -65,3 +65,9 @@ Write scripts one by one with the same procedure (no external API, so no surpris
 ## Don't
 - Don't call `saga bank`, `saga script`, `saga batch` or `saga localize` for text generation in session mode: they need an API (they exit with code 3).
 - Don't approve scripts yourself, don't use ElevenLabs for anything but voice, don't spend Kling/ElevenLabs credits without telling the user the estimate, don't put secrets in the repo.
+
+## Delivery model (every video, user request 30 Dec 2026)
+- Write and import scripts with `language: fr` (French voice). Darija only when the user asks.
+- Send the user the four files of `output/<project>/livraison/`: `video.mp4` (raw: no text, voice only), `sous-titres_fr.srt`, `titres-ecran.srt`, `miniature.jpg`. Not `final.mp4`, unless asked.
+- `saga deliver <project>` rebuilds that folder for free. Bank scripts need their French lines under the word limit first (`load-bank` says which).
+

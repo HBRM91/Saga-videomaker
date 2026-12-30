@@ -101,7 +101,7 @@ def _script_one(idea: dict, language: str | None) -> tuple[dict, str | None, str
     return idea, None, err
 
 
-def build_scripts(picked: list[dict], workers: int = 5, language: str | None = None, log=print) -> list[dict]:
+def build_scripts(picked: list[dict], workers: int = 5, language: str | None = "ary", log=print) -> list[dict]:
     out, done = [], 0
     with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = [ex.submit(_script_one, i, language) for i in picked]
@@ -351,6 +351,9 @@ def load_bank(path: Path, lang: str | None = None, ranks: list[int] | None = Non
         proj.save_script(s)
         proj.mark("script")
         scr.review_file(proj)
+        errors, _ = scr.lint(s)
+        if errors:
+            print(f"  ! bank #{e['rank']:02d} ({s['language']}) to fix before approval: " + "; ".join(errors))
         n += 1
     return n
 
